@@ -1,0 +1,59 @@
+"""Environment-based configuration. Loads optional .env in project directory."""
+from __future__ import annotations
+
+import os
+from dataclasses import dataclass
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT / ".env")
+
+
+def _bool(name: str, default: bool) -> bool:
+    return os.getenv(name, str(default)).strip().lower() in {"true", "1", "yes", "on"}
+
+
+@dataclass(frozen=True)
+class Settings:
+    models_dir: Path = ROOT / "models"
+    device: str = "auto"
+    enable_browser: bool = True
+    enable_requests: bool = True
+    navigation_timeout_ms: int = 20000
+    requests_timeout_s: int = 12
+    max_pending_scans: int = 8
+    job_ttl_seconds: int = 3600
+    api_key: str = ""
+    cors_origins: tuple[str, ...] = ()
+    brand_lookup_enabled: bool = False
+    brand_lookup_base_url: str = ""
+    brand_lookup_api_path: str = ""
+    brand_lookup_timeout_seconds: float = 180
+    brand_lookup_http_timeout_seconds: float = 15
+    brand_lookup_cache_ttl_seconds: int = 86400
+
+    @classmethod
+    def from_env(cls) -> "Settings":
+        folder = Path(os.getenv("MODELS_DIR", "models"))
+        if not folder.is_absolute():
+            folder = ROOT / folder
+        return cls(
+            models_dir=folder,
+            device=os.getenv("UPIG_DEVICE", "auto"),
+            enable_browser=_bool("ENABLE_BROWSER", True),
+            enable_requests=_bool("ENABLE_REQUESTS", True),
+            navigation_timeout_ms=max(1000, int(os.getenv("NAVIGATION_TIMEOUT_MS", 20000))),
+            requests_timeout_s=max(2, int(os.getenv("REQUESTS_TIMEOUT_S", 12))),
+            max_pending_scans=max(1, int(os.getenv("MAX_PENDING_SCANS", 8))),
+            job_ttl_seconds=max(60, int(os.getenv("JOB_TTL_SECONDS", 3600))),
+            api_key=os.getenv("API_KEY", ""),
+            cors_origins=tuple(s.strip() for s in os.getenv("CORS_ORIGINS", "").split(",") if s.strip()),
+            brand_lookup_enabled=_bool("BRAND_LOOKUP_ENABLED", False),
+            brand_lookup_base_url=os.getenv("BRAND_LOOKUP_BASE_URL", "").strip(),
+            brand_lookup_api_path=os.getenv("BRAND_LOOKUP_API_PATH", "").strip(),
+            brand_lookup_timeout_seconds=max(.1, float(os.getenv("BRAND_LOOKUP_TIMEOUT_SECONDS", 180))),
+            brand_lookup_http_timeout_seconds=max(.1, float(os.getenv("BRAND_LOOKUP_HTTP_TIMEOUT_SECONDS", 15))),
+            brand_lookup_cache_ttl_seconds=max(0, int(os.getenv("BRAND_LOOKUP_CACHE_TTL_SECONDS", 86400))),
+        )
