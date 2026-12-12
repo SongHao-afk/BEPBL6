@@ -2,8 +2,6 @@
 __pycache__/
 .pytest_cache/
 .env
-models/*
-!models/.gitkeep
 *.pt
 *.pth
 *.ckpt
