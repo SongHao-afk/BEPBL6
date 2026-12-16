@@ -5,11 +5,12 @@ import hmac
 import logging
 from contextlib import asynccontextmanager
 
-from fastapi import Depends, FastAPI, Header, HTTPException, Request, status
+from fastapi import Depends, FastAPI, Header, HTTPException, Request, Response, status
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from .config import Settings
+from .explanation import RagExplainer
 from .jobs import QueueFull, ScanManager
 from .service import UPIGService
 from .url_safety import UnsafeURL, normalize_http_url, validate_public_url
@@ -17,19 +18,29 @@ from .url_safety import UnsafeURL, normalize_http_url, validate_public_url
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
 
+def check_scan_id(scan_id: str):
+    if len(scan_id) != 32 or not all(ch in "0123456789abcdef" for ch in scan_id):
+        raise HTTPException(status_code=404, detail="Scan not found")
+
+
 class URLPayload(BaseModel):
     url: str = Field(..., min_length=3, max_length=2048,
                      examples=["https://example.org/"])
+    explain: bool = Field(False, description="Also return the XAI explanation in result.xai (exact node/relation "
+                                             "Shapley, Integrated Gradients, signed Grad-CAM, RAG query candidates); "
+                                             "adds about 1-2 s. Scans also get a Vietnamese explanation for normal "
+                                             "users: see result.explanation_url")
 
 
 def create_app(config: Settings | None = None) -> FastAPI:
     cfg = config or Settings.from_env()
     service = UPIGService(cfg)
+    explainer = RagExplainer(cfg)
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         service.initialize()
-        app.state.scans = ScanManager(service, cfg.max_pending_scans, cfg.job_ttl_seconds)
+        app.state.scans = ScanManager(service, cfg.max_pending_scans, cfg.job_ttl_seconds, explainer=explainer)
         yield
         app.state.scans.close()
 
@@ -58,6 +69,7 @@ def create_app(config: Settings | None = None) -> FastAPI:
         return {"status": "ok" if service.ready else "model_unavailable",
                 "model_loaded": service.ready, "model_error": service.model_error,
                 "browser_enabled": cfg.enable_browser,
+                "explanation_enabled": explainer.available(),
                 "queue": app.state.scans.counts()}
 
     @app.get("/ready", tags=["service"])
@@ -78,7 +90,7 @@ def create_app(config: Settings | None = None) -> FastAPI:
         except UnsafeURL as exc:
             raise HTTPException(status_code=422, detail=str(exc)) from exc
         try:
-            return service.predict_url_only(url)
+            return service.predict_url_only(url, explain=payload.explain)
         except Exception as exc:
             logging.exception("URL-only inference failed")
             raise HTTPException(status_code=500, detail="Model inference failed") from exc
@@ -86,26 +98,49 @@ def create_app(config: Settings | None = None) -> FastAPI:
     @app.post("/api/v1/scans", status_code=status.HTTP_202_ACCEPTED,
               tags=["inference"], dependencies=[Depends(require_api_key)])
     def start_scan(payload: URLPayload):
-        """Queue a URL+HTML+screenshot scan. Poll GET /api/v1/scans/{scan_id}."""
+        """Queue a URL+HTML+screenshot scan. Poll GET /api/v1/scans/{scan_id}. With "explain": true the result
+        also carries result.xai, computed on the same HTML and screenshot."""
         require_model()
         try:
             url = validate_public_url(payload.url)
         except UnsafeURL as exc:
             raise HTTPException(status_code=422, detail=str(exc)) from exc
         try:
-            return app.state.scans.submit(url)
+            return app.state.scans.submit(url, explain=payload.explain)
         except QueueFull as exc:
             raise HTTPException(status_code=429, detail=str(exc), headers={"Retry-After": "10"}) from exc
 
     @app.get("/api/v1/scans/{scan_id}", tags=["inference"],
              dependencies=[Depends(require_api_key)])
     def scan_status(scan_id: str):
-        if len(scan_id) != 32 or not all(ch in "0123456789abcdef" for ch in scan_id):
-            raise HTTPException(status_code=404, detail="Scan not found")
+        check_scan_id(scan_id)
         job = app.state.scans.get(scan_id)
         if job is None:
             raise HTTPException(status_code=404, detail="Scan not found or expired")
         return job
+
+    @app.get("/api/v1/scans/{scan_id}/screenshot", tags=["inference"], response_class=Response,
+             responses={200: {"content": {"image/jpeg": {}}, "description": "Captured viewport (1440x900)"}},
+             dependencies=[Depends(require_api_key)])
+    def scan_screenshot(scan_id: str):
+        """Screenshot the crawler captured for a completed scan (kept in memory for JOB_TTL_SECONDS, newest 50 scans)."""
+        check_scan_id(scan_id)
+        data = app.state.scans.screenshot(scan_id)
+        if data is None:
+            raise HTTPException(status_code=404, detail="Screenshot not found or expired")
+        return Response(content=data, media_type="image/jpeg", headers={"Cache-Control": "private, max-age=3600"})
+
+    @app.get("/api/v1/scans/{scan_id}/explanation", tags=["inference"],
+             dependencies=[Depends(require_api_key)])
+    def scan_explanation(scan_id: str):
+        """Vietnamese explanation of a scan submitted with "explain": true. It is there as soon as the scan is done;
+        while status is queued or running the RAG service is still looking for its sources (about 30-60 s).
+        status: queued | running | completed (see explanation.sources_status) | unavailable (see reason)."""
+        check_scan_id(scan_id)
+        state = app.state.scans.explanation(scan_id)
+        if state is None:
+            raise HTTPException(status_code=404, detail="Scan not found or expired")
+        return state
 
     return app
 

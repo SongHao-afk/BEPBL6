@@ -1,0 +1,221 @@
+{
+  "architecture": "upig-v6-htmlfirst-xai",
+  "hparams": {
+    "d": 96,
+    "host_max": 96,
+    "path_max": 192,
+    "html_byte_max": 1536,
+    "image_w": 256,
+    "image_h": 160,
+    "graph_layers": 2,
+    "visual_cap_html": 0.0,
+    "visual_cap_nohtml": 5.0
+  },
+  "parameters": 628326,
+  "scratch_training": true,
+  "pretrained_weights": false,
+  "stages": {
+    "A_text_best_epoch": 6,
+    "B_image_best_epoch": 4,
+    "C_fusion_best_epoch": 1
+  },
+  "image_stage_report": {
+    "val_auc": 0.8519072890183397,
+    "val_rows_two_class_sources": 2865,
+    "val_f1": 0.7661770543866614,
+    "threshold": 0.4799999999999999,
+    "val_one_label_sources_accuracy": 0.8299379982285208,
+    "hf_holdout_benign_specificity": 0.8615591397849462,
+    "best_epoch": 4
+  },
+  "thresholds_from_val": {
+    "url": 0.48999999999999994,
+    "url_html": 0.10999999999999999,
+    "url_image": 0.48999999999999994,
+    "full": 0.10999999999999999
+  },
+  "threshold_policy": "text_anchored: full uses the url_html cutoff, url_image the url cutoff",
+  "visual_caps": {
+    "visual_cap_html": 0.0,
+    "visual_cap_nohtml": 5.0
+  },
+  "freeze_text_in_fusion": true,
+  "image_only_threshold": 0.22999999999999998,
+  "manifest_signatures": {
+    "train": "34eca6be840b4d5ddd04ae22be5b153fb16f5fc7ef1f2623dd0426ccb701ef39",
+    "val": "1429ed325cdf61c82947a3857936cd03d4f3ee3f3f30c7fcd404a64d974467d8",
+    "test": "5548604aa6d1da938c99460665d3b30d9f87247dfc8d7ff1b8c935ac5501fffc"
+  },
+  "run_mode": "full",
+  "counts": {
+    "train": 61563,
+    "val": 7718,
+    "test": 7733
+  },
+  "image_counts": {
+    "test": 4116,
+    "val": 3994,
+    "train": 31412
+  },
+  "huggingface": {
+    "attached": true,
+    "source": "/kaggle/input/notebooks/haonguyen36/caobenhuggingface/benign_screenshots.zip",
+    "kind": "zip",
+    "metadata_rows": 7924,
+    "rejected_by_reason": {
+      "domain_in_val_or_test": 184,
+      "duplicate_metadata_image_hash": 115,
+      "over_group_cap": 2,
+      "near_duplicate_of_val_test_image": 46,
+      "quality_collapsed_thin_strip": 29,
+      "duplicate_within_hf": 25,
+      "quality_extremely_sparse": 15,
+      "quality_almost_single_color": 7,
+      "quality_blank_flat": 2
+    },
+    "train": {
+      "0": 6755
+    },
+    "holdout": {
+      "0": 744
+    },
+    "groups_train": 5187,
+    "groups_holdout": 591
+  },
+  "new_crawl": {
+    "roots": [
+      "/kaggle/input/notebooks/haonguyen36/datafromclaude1/benign_crawl_part1 (benign)",
+      "/kaggle/input/notebooks/haonguyen36/notebookc4335aa4eb/phishpedia_phish (phishing)",
+      "/kaggle/input/notebooks/honguyn36hihi/datafromclaude2/benign_crawl_part2 (benign)",
+      "/kaggle/input/notebooks/qtramm0412/datafromclaude4/benign_crawl_part4 (benign)"
+    ],
+    "used": true,
+    "rejected_by_reason": {
+      "benign:url_duplicate": 23,
+      "benign:html_duplicate": 8,
+      "phishing:html_duplicate": 4
+    },
+    "kept": 11512,
+    "split_method": "domain_aware_three_tier (same optimizer as CAO70K)",
+    "split_optimizer": {
+      "loss": 6.202335449332109e-06,
+      "samples_by_split": [
+        8360,
+        1045,
+        1045
+      ],
+      "domain_counts": [
+        2531,
+        317,
+        316
+      ],
+      "total_domains": 3164,
+      "target_counts": [
+        8360.0,
+        1045.0,
+        1045.0
+      ],
+      "candidates": 2
+    },
+    "tier_thresholds_own_p33_p67": {
+      "crawl_benign": {
+        "url_len": {
+          "p33": 40.0,
+          "p67": 65.0
+        },
+        "html_bytes_size": {
+          "p33": 104779.99999999999,
+          "p67": 261395.99999999983
+        },
+        "html_tag_scan": {
+          "p33": 259.0,
+          "p67": 465.0
+        }
+      },
+      "phishpedia": {
+        "url_len": {
+          "p33": 47.0,
+          "p67": 74.0
+        },
+        "html_bytes_size": {
+          "p33": 8321.333333333332,
+          "p67": 27843.333333333318
+        },
+        "html_tag_scan": {
+          "p33": 65.0,
+          "p67": 158.0
+        }
+      }
+    },
+    "kept_domain_split_from_pbl6_or_cao70k": 1004,
+    "by_split": {
+      "train": 9265,
+      "val": 1129,
+      "test": 1118
+    },
+    "domains": 3881,
+    "domains_shared_with_pbl6_or_cao70k": 148,
+    "by_source_label": {
+      "crawl_benign/0": 6751,
+      "phishpedia/1": 4761
+    },
+    "by_split_source": {
+      "test/crawl_benign": 632,
+      "test/phishpedia": 486,
+      "train/crawl_benign": 5469,
+      "train/phishpedia": 3796,
+      "val/crawl_benign": 650,
+      "val/phishpedia": 479
+    }
+  },
+  "screenshot_reliance_test": {
+    "split": "test",
+    "source": "all",
+    "n_url_html_image": 4116,
+    "screenshot_flip_rate": 0.0,
+    "flips_fixing_error": 0,
+    "flips_causing_error": 0,
+    "mean_abs_visual_adjustment": 0.0,
+    "saturated_at_cap_rate": 0.0,
+    "visual_share_of_evidence": 0.0,
+    "url_html_f1": 0.9256153638084934,
+    "full_f1": 0.9256153638084934,
+    "image_only_f1": 0.7860696517412935,
+    "image_only_accuracy": 0.8015063168124392
+  },
+  "image_only_eval": {
+    "test": {
+      "n": 4116,
+      "accuracy": 0.8015063168124392,
+      "precision": 0.7630910015251652,
+      "recall": 0.8104751619870411,
+      "f1": 0.7860696517412935,
+      "roc_auc": 0.8830018068519182,
+      "tn": 1798,
+      "fp": 466,
+      "fn": 351,
+      "tp": 1501,
+      "specificity": 0.7941696113074205
+    },
+    "hf_holdout": {
+      "n": 744,
+      "accuracy": 0.8266129032258065,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": null,
+      "tn": 615,
+      "fp": 129,
+      "fn": 0,
+      "tp": 0,
+      "specificity": 0.8266129032258065
+    }
+  },
+  "image_preprocessing": "viewport 1440x900 (width->1440, top 900 CSS px, centre crop if wider than 16:10) -> 256x160 bilinear -> JPEG q85 -> ImageNet mean/std constants",
+  "model_path": "models/upig_v6_htmlfirst_best.pt",
+  "module_path": "upig_v6_xai.py",
+  "rag_input_schema": "upig-rag-input-v2 (+evidence_hierarchy)",
+  "xai_cases": 9,
+  "knowledge_base_built": false,
+  "test_used_only_after_selection": true
+}

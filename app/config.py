@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -17,7 +17,7 @@ def _bool(name: str, default: bool) -> bool:
 
 @dataclass(frozen=True)
 class Settings:
-    models_dir: Path = ROOT / "models"
+    models_dir: Path = ROOT / "models" / "xaiv7"  # also models/xaiv6, models/xaiv8, models/xaiv5
     device: str = "auto"
     enable_browser: bool = True
     enable_requests: bool = True
@@ -33,10 +33,14 @@ class Settings:
     brand_lookup_timeout_seconds: float = 180
     brand_lookup_http_timeout_seconds: float = 15
     brand_lookup_cache_ttl_seconds: int = 86400
+    rag_explain_url: str = ""  # RAGCLAUDE demo server, e.g. http://127.0.0.1:8001; empty = no explanation
+    rag_explain_timeout_seconds: float = 240
+    # Same value as RAG_API_KEY on the RAG machine; needed when RAG runs on another machine.
+    rag_explain_api_key: str = field(default="", repr=False)
 
     @classmethod
     def from_env(cls) -> "Settings":
-        folder = Path(os.getenv("MODELS_DIR", "models"))
+        folder = Path(os.getenv("MODELS_DIR", "models/xaiv7"))
         if not folder.is_absolute():
             folder = ROOT / folder
         return cls(
@@ -56,4 +60,7 @@ class Settings:
             brand_lookup_timeout_seconds=max(.1, float(os.getenv("BRAND_LOOKUP_TIMEOUT_SECONDS", 180))),
             brand_lookup_http_timeout_seconds=max(.1, float(os.getenv("BRAND_LOOKUP_HTTP_TIMEOUT_SECONDS", 15))),
             brand_lookup_cache_ttl_seconds=max(0, int(os.getenv("BRAND_LOOKUP_CACHE_TTL_SECONDS", 86400))),
+            rag_explain_url=os.getenv("RAG_EXPLAIN_URL", "").strip(),
+            rag_explain_timeout_seconds=max(5.0, float(os.getenv("RAG_EXPLAIN_TIMEOUT_SECONDS", 240))),
+            rag_explain_api_key=os.getenv("RAG_EXPLAIN_API_KEY", "").strip(),
         )

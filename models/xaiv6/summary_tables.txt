@@ -1,0 +1,272 @@
+===== Run
+{"run_mode": "full", "arch": "upig-v6-htmlfirst-xai", "saved_at": "2026-12-15 00:07:23", "stage_a_checkpoint": true, "fusion_checkpoint": true, "evaluated": true, "finished_all_cells": true}
+
+===== f1 (%) — all sources, VAL thresholds
+split           train    val   test
+requested_mode                     
+full            99.77  90.45  93.85
+url             93.13  84.74  90.19
+url_html        99.77  90.45  93.85
+url_image       95.49  86.67  91.52
+
+===== accuracy (%) — all sources, VAL thresholds
+split           train    val   test
+requested_mode                     
+full            99.79  91.11  94.10
+url             93.67  86.32  90.75
+url_html        99.79  91.11  94.10
+url_image       95.80  87.87  91.98
+
+===== TEST by source (requested modalities present)
+      source requested_mode    n  accuracy       f1  roc_auc  specificity
+         all            url 7733  0.907539 0.901907 0.969022     0.921690
+crawl_benign            url  632  0.984177 0.000000      NaN     0.984177
+        pbl6            url 3004  0.880493 0.863134 0.944112     0.925949
+  phishpedia            url  486  0.958848 0.978992      NaN     0.000000
+ phreshphish            url 3611  0.909720 0.911987 0.974221     0.895623
+         all       url_html 7733  0.941032 0.938462 0.985687     0.938735
+crawl_benign       url_html  632  0.993671 0.000000      NaN     0.993671
+        pbl6       url_html 3004  0.912783 0.904380 0.968245     0.919829
+  phishpedia       url_html  486  0.979424 0.989605      NaN     0.000000
+ phreshphish       url_html 3611  0.950152 0.951404 0.990907     0.936588
+         all      url_image 4116  0.929057 0.918753 0.975899     0.959806
+crawl_benign      url_image  632  0.992089 0.000000      NaN     0.992089
+        pbl6      url_image 2998  0.906938 0.893714 0.959370     0.947304
+  phishpedia      url_image  486  0.983539 0.991701      NaN     0.000000
+         all           full 4116  0.933188 0.925615 0.980087     0.940813
+crawl_benign           full  632  0.993671 0.000000      NaN     0.993671
+        pbl6           full 2998  0.912942 0.904431 0.968331     0.920343
+  phishpedia           full  486  0.979424 0.989605      NaN     0.000000
+
+===== Screenshot reliance (val/test)
+split                    source  n_url_html_image  screenshot_flip_rate  flips_fixing_error  flips_causing_error  mean_abs_visual_adjustment  saturated_at_cap_rate  visual_share_of_evidence  url_html_f1  full_f1  image_only_f1  image_only_accuracy
+  val                       all              3994                   0.0                   0                    0                         0.0                    0.0                       0.0       0.8590   0.8590         0.7785               0.7994
+  val              crawl_benign               650                   0.0                   0                    0                         0.0                    0.0                       0.0       0.0000   0.0000         0.0000               0.8400
+  val                      pbl6              2865                   0.0                   0                    0                         0.0                    0.0                       0.0       0.8136   0.8136         0.7611               0.7812
+  val                phishpedia               479                   0.0                   0                    0                         0.0                    0.0                       0.0       0.9873   0.9873         0.9212               0.8539
+  val benign_with_password_form                93                   0.0                   0                    0                         0.0                    0.0                       0.0       0.0000   0.0000         0.0000               0.6774
+ test                       all              4116                   0.0                   0                    0                         0.0                    0.0                       0.0       0.9256   0.9256         0.7861               0.8015
+ test              crawl_benign               632                   0.0                   0                    0                         0.0                    0.0                       0.0       0.0000   0.0000         0.0000               0.9066
+ test                      pbl6              2998                   0.0                   0                    0                         0.0                    0.0                       0.0       0.9044   0.9044         0.7606               0.7715
+ test                phishpedia               486                   0.0                   0                    0                         0.0                    0.0                       0.0       0.9896   0.9896         0.9188               0.8498
+ test benign_with_password_form                78                   0.0                   0                    0                         0.0                    0.0                       0.0       0.0000   0.0000         0.0000               0.6667
+
+===== Thresholds from VAL
+{"url": 0.48999999999999994, "url_html": 0.10999999999999999, "url_image": 0.48999999999999994, "full": 0.10999999999999999}
+
+===== Visual caps
+{"visual_cap_html": 0.0, "visual_cap_nohtml": 5.0}
+
+===== Visual cap calibration (VAL)
+{
+ "html": [
+  {
+   "cap": 0.0,
+   "rows": 2865,
+   "val_f1": 0.8136324418,
+   "flips": 0,
+   "flips_fixing_error": 0,
+   "flips_causing_error": 0
+  },
+  {
+   "cap": 0.5,
+   "rows": 2865,
+   "val_f1": 0.8126079447,
+   "flips": 2,
+   "flips_fixing_error": 0,
+   "flips_causing_error": 2
+  },
+  {
+   "cap": 1.0,
+   "rows": 2865,
+   "val_f1": 0.8126079447,
+   "flips": 2,
+   "flips_fixing_error": 0,
+   "flips_causing_error": 2
+  },
+  {
+   "cap": 1.5,
+   "rows": 2865,
+   "val_f1": 0.8126079447,
+   "flips": 2,
+   "flips_fixing_error": 0,
+   "flips_causing_error": 2
+  },
+  {
+   "cap": 2.0,
+   "rows": 2865,
+   "val_f1": 0.8126079447,
+   "flips": 2,
+   "flips_fixing_error": 0,
+   "flips_causing_error": 2
+  },
+  {
+   "cap": 2.5,
+   "rows": 2865,
+   "val_f1": 0.8126079447,
+   "flips": 2,
+   "flips_fixing_error": 0,
+   "flips_causing_error": 2
+  }
+ ],
+ "nohtml": [
+  {
+   "cap": 0.0,
+   "rows": 2865,
+   "val_f1": 0.723960766,
+   "flips": 0,
+   "flips_fixing_error": 0,
+   "flips_causing_error": 0
+  },
+  {
+   "cap": 1.0,
+   "rows": 2865,
+   "val_f1": 0.7490636704,
+   "flips": 141,
+   "flips_fixing_error": 98,
+   "flips_causing_error": 43
+  },
+  {
+   "cap": 2.5,
+   "rows": 2865,
+   "val_f1": 0.7686703097,
+   "flips": 255,
+   "flips_fixing_error": 169,
+   "flips_causing_error": 86
+  },
+  {
+   "cap": 5.0,
+   "rows": 2865,
+   "val_f1": 0.7787769784,
+   "flips": 305,
+   "flips_fixing_error": 202,
+   "flips_causing_error": 103
+  }
+ ],
+ "tolerance": 0.002
+}
+
+===== Image-only head
+{
+ "test": {
+  "n": 4116,
+  "accuracy": 0.8015063168124392,
+  "precision": 0.7630910015251652,
+  "recall": 0.8104751619870411,
+  "f1": 0.7860696517412935,
+  "roc_auc": 0.8830018068519182,
+  "tn": 1798,
+  "fp": 466,
+  "fn": 351,
+  "tp": 1501,
+  "specificity": 0.7941696113074205
+ },
+ "hf_holdout": {
+  "n": 744,
+  "accuracy": 0.8266129032258065,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "roc_auc": null,
+  "tn": 615,
+  "fp": 129,
+  "fn": 0,
+  "tp": 0,
+  "specificity": 0.8266129032258065
+ }
+}
+
+===== New crawl (benign + Phishpedia)
+{
+ "roots": [
+  "/kaggle/input/notebooks/haonguyen36/datafromclaude1/benign_crawl_part1 (benign)",
+  "/kaggle/input/notebooks/haonguyen36/notebookc4335aa4eb/phishpedia_phish (phishing)",
+  "/kaggle/input/notebooks/honguyn36hihi/datafromclaude2/benign_crawl_part2 (benign)",
+  "/kaggle/input/notebooks/qtramm0412/datafromclaude4/benign_crawl_part4 (benign)"
+ ],
+ "used": true,
+ "rejected_by_reason": {
+  "benign:url_duplicate": 23,
+  "benign:html_duplicate": 8,
+  "phishing:html_duplicate": 4
+ },
+ "kept": 11512,
+ "split_method": "domain_aware_three_tier (same optimizer as CAO70K)",
+ "tier_thresholds_own_p33_p67": {
+  "crawl_benign": {
+   "url_len": {
+    "p33": 40.0,
+    "p67": 65.0
+   },
+   "html_bytes_size": {
+    "p33": 104779.99999999999,
+    "p67": 261395.99999999983
+   },
+   "html_tag_scan": {
+    "p33": 259.0,
+    "p67": 465.0
+   }
+  },
+  "phishpedia": {
+   "url_len": {
+    "p33": 47.0,
+    "p67": 74.0
+   },
+   "html_bytes_size": {
+    "p33": 8321.333333333332,
+    "p67": 27843.333333333318
+   },
+   "html_tag_scan": {
+    "p33": 65.0,
+    "p67": 158.0
+   }
+  }
+ },
+ "kept_domain_split_from_pbl6_or_cao70k": 1004,
+ "by_split": {
+  "train": 9265,
+  "val": 1129,
+  "test": 1118
+ },
+ "domains": 3881,
+ "domains_shared_with_pbl6_or_cao70k": 148,
+ "by_source_label": {
+  "crawl_benign/0": 6751,
+  "phishpedia/1": 4761
+ },
+ "by_split_source": {
+  "test/crawl_benign": 632,
+  "test/phishpedia": 486,
+  "train/crawl_benign": 5469,
+  "train/phishpedia": 3796,
+  "val/crawl_benign": 650,
+  "val/phishpedia": 479
+ }
+}
+
+===== Hugging Face
+{
+ "attached": true,
+ "source": "/kaggle/input/notebooks/haonguyen36/caobenhuggingface/benign_screenshots.zip",
+ "kind": "zip",
+ "metadata_rows": 7924,
+ "rejected_by_reason": {
+  "domain_in_val_or_test": 184,
+  "duplicate_metadata_image_hash": 115,
+  "over_group_cap": 2,
+  "near_duplicate_of_val_test_image": 46,
+  "quality_collapsed_thin_strip": 29,
+  "duplicate_within_hf": 25,
+  "quality_extremely_sparse": 15,
+  "quality_almost_single_color": 7,
+  "quality_blank_flat": 2
+ },
+ "train": {
+  "0": 6755
+ },
+ "holdout": {
+  "0": 744
+ },
+ "groups_train": 5187,
+ "groups_holdout": 591
+}

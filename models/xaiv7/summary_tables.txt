@@ -1,0 +1,476 @@
+===== Run
+{"run_mode": "full", "arch": "upig-v7-htmlbiased-xai", "saved_at": "2026-12-15 17:00:36", "stage_a_checkpoint": true, "fusion_checkpoint": true, "evaluated": true, "finished_all_cells": true}
+
+===== f1 (%) — all sources, VAL thresholds
+split           train    val   test
+requested_mode                     
+full            98.32  93.30  94.48
+url             91.57  85.12  89.79
+url_html        98.31  90.23  94.03
+url_image       93.75  90.74  91.30
+
+===== accuracy (%) — all sources, VAL thresholds
+split           train    val   test
+requested_mode                     
+full            98.42  93.65  94.70
+url             92.07  86.23  90.24
+url_html        98.42  91.00  94.28
+url_image       94.12  91.12  91.70
+
+===== TEST by source (requested modalities present)
+      source requested_mode    n  accuracy       f1  roc_auc  specificity
+         all            url 7733  0.902366 0.897904 0.967209     0.903656
+crawl_benign            url  632  0.993671 0.000000      NaN     0.993671
+        pbl6            url 3004  0.867510 0.854745 0.938222     0.878213
+  phishpedia            url  486  0.942387 0.970339      NaN     0.000000
+ phreshphish            url 3611  0.909997 0.912328 0.973769     0.895062
+         all       url_html 7733  0.942842 0.940270 0.986263     0.941700
+crawl_benign       url_html  632  0.996835 0.000000      NaN     0.996835
+        pbl6       url_html 3004  0.919441 0.911420 0.967359     0.928397
+  phishpedia       url_html  486  0.983539 0.991701      NaN     0.000000
+ phreshphish       url_html 3611  0.947383 0.948676 0.991094     0.934343
+         all      url_image 4116  0.923469 0.914005 0.975388     0.939488
+crawl_benign      url_image  632  0.976266 0.000000      NaN     0.976266
+        pbl6      url_image 2998  0.900934 0.889138 0.958337     0.925245
+  phishpedia      url_image  486  0.993827 0.996904      NaN     0.000000
+         all           full 4116  0.946793 0.941082 0.985901     0.948763
+crawl_benign           full  632  0.990506 0.000000      NaN     0.990506
+        pbl6           full 2998  0.929286 0.922628 0.975671     0.932598
+  phishpedia           full  486  0.997942 0.998970      NaN     0.000000
+
+===== Screenshot reliance (val/test)
+split                    source  n_url_html_image  screenshot_flip_rate  flips_fixing_error  flips_causing_error  mean_abs_visual_adjustment  saturated_at_cap_rate  visual_share_of_evidence  url_html_f1  full_f1  image_only_f1  image_only_accuracy
+  val                       all              3994                0.0754                 253                   48                      1.2203                 0.1244                    0.2431       0.8474   0.9153         0.7926               0.8177
+  val              crawl_benign               650                0.0123                   1                    7                      0.8201                 0.0077                    0.1234       0.0000   0.0000         0.0000               0.8831
+  val                      pbl6              2865                0.0995                 244                   41                      1.1579                 0.1197                    0.2661       0.7939   0.8908         0.7670               0.7937
+  val                phishpedia               479                0.0167                   8                    0                      2.1363                 0.3111                    0.3136       0.9895   0.9979         0.9320               0.8727
+  val benign_with_password_form                93                0.0645                   3                    3                      0.8902                 0.0000                    0.2469       0.0000   0.0000         0.0000               0.6774
+ test                       all              4116                0.0340                  86                   54                      1.1638                 0.0683                    0.2276       0.9320   0.9411         0.7868               0.8112
+ test              crawl_benign               632                0.0063                   0                    4                      0.8304                 0.0174                    0.1232       0.0000   0.0000         0.0000               0.9051
+ test                      pbl6              2998                0.0424                  78                   49                      1.0742                 0.0420                    0.2388       0.9115   0.9226         0.7607               0.7855
+ test                phishpedia               486                0.0185                   8                    1                      2.1504                 0.2963                    0.3168       0.9917   0.9990         0.9176               0.8477
+ test benign_with_password_form                78                0.0513                   4                    0                      0.8313                 0.0000                    0.2358       0.0000   0.0000         0.0000               0.7308
+
+===== Thresholds from VAL
+{"url": 0.36999999999999994, "url_html": 0.30999999999999994, "url_image": 0.36999999999999994, "full": 0.30999999999999994}
+
+===== Visual caps + text temperature
+{"visual_cap_html": 3.0, "visual_cap_nohtml": 5.0, "text_scale_html": 0.5573835561711805, "text_scale_url": 0.8412176266743044}
+
+===== Stage C0 text temperature (fusion holdout)
+{
+ "fit_on": "fusion holdout (TRAIN domains stage A never saw), rows weighted to the TRAIN source mix",
+ "clip": [
+  0.1,
+  1.0
+ ],
+ "source_weights": {
+  "pbl6": 0.7284148204067794,
+  "phreshphish": 1.7730747850719863,
+  "crawl_benign": 0.7043272922971636,
+  "phishpedia": 0.7067181855638444
+ },
+ "rows": {
+  "url_html": 10854,
+  "url": 10854
+ },
+ "rows_by_source": {
+  "url_html": {
+   "pbl6": 5665,
+   "phreshphish": 2873,
+   "crawl_benign": 1369,
+   "phishpedia": 947
+  },
+  "url": {
+   "pbl6": 5665,
+   "phreshphish": 2873,
+   "crawl_benign": 1369,
+   "phishpedia": 947
+  }
+ },
+ "before": {
+  "url_html": {
+   "nll": 0.17888330950677983,
+   "ece_10bin": 0.03221305923437831,
+   "error_rate_at_0_5": 0.05407848906685063,
+   "median_abs_logit": 7.533303260803223,
+   "share_abs_logit_over_5": 0.7577851483324121
+  },
+  "url": {
+   "nll": 0.24233539683763047,
+   "ece_10bin": 0.016966506449025868,
+   "error_rate_at_0_5": 0.09850704056711794,
+   "median_abs_logit": 3.6741127967834473,
+   "share_abs_logit_over_5": 0.35341809471162705
+  }
+ },
+ "after": {
+  "url_html": {
+   "nll": 0.14372023030798778,
+   "ece_10bin": 0.005922774072233265,
+   "error_rate_at_0_5": 0.05407848906685063,
+   "median_abs_logit": 4.19893936122245,
+   "share_abs_logit_over_5": 0.3852036115717708
+  },
+  "url": {
+   "nll": 0.23898059593613932,
+   "ece_10bin": 0.010203767406435735,
+   "error_rate_at_0_5": 0.09850704056711794,
+   "median_abs_logit": 3.0907284470438627,
+   "share_abs_logit_over_5": 0.2576008844665561
+  }
+ },
+ "text_scale_html": 0.5573835561711805,
+ "text_scale_url": 0.8412176266743044,
+ "val_auc_before_after": {
+  "url": [
+   0.9355098747518713,
+   0.9355098747518712
+  ],
+  "url_html": [
+   0.9602011812416037,
+   0.9602011139136737
+  ]
+ }
+}
+
+===== Fusion holdout split
+{
+ "fusion_frac_image_domains": 0.25,
+ "fusion_frac_noimage_domains": 0.1,
+ "text_rows": 50709,
+ "text_share_of_train": 0.8236928024950051,
+ "text_domains": 33535,
+ "fusion_rows": 10854,
+ "fusion_rows_with_image_stage_c": 7852,
+ "fusion_rows_without_image_c0_only": 3002,
+ "fusion_domains": 7797,
+ "stage_b_graph_images": 23560,
+ "hf_dropped_near_dup_of_fusion_screenshots": 18,
+ "hf_kept_for_stage_b": 6737,
+ "stage_b_graph_images_near_dup_of_fusion_le4bits_audit_only": 3628,
+ "by_source_label": [
+  {
+   "src": "crawl_benign",
+   "y": 0,
+   "rows": 5469,
+   "images": 5469,
+   "holdout_rows": 1369,
+   "holdout_images": 1369,
+   "holdout_row_share": 0.2503199854,
+   "holdout_image_share": 0.2503199854
+  },
+  {
+   "src": "pbl6",
+   "y": 0,
+   "rows": 12982,
+   "images": 12699,
+   "holdout_rows": 3204,
+   "holdout_images": 3175,
+   "holdout_row_share": 0.2468032661,
+   "holdout_image_share": 0.2500196866
+  },
+  {
+   "src": "pbl6",
+   "y": 1,
+   "rows": 10423,
+   "images": 9448,
+   "holdout_rows": 2461,
+   "holdout_images": 2361,
+   "holdout_row_share": 0.2361124436,
+   "holdout_image_share": 0.2498941575
+  },
+  {
+   "src": "phishpedia",
+   "y": 1,
+   "rows": 3796,
+   "images": 3796,
+   "holdout_rows": 947,
+   "holdout_images": 947,
+   "holdout_row_share": 0.2494731296,
+   "holdout_image_share": 0.2494731296
+  },
+  {
+   "src": "phreshphish",
+   "y": 0,
+   "rows": 14255,
+   "images": 0,
+   "holdout_rows": 1415,
+   "holdout_images": 0,
+   "holdout_row_share": 0.0992634163,
+   "holdout_image_share": null
+  },
+  {
+   "src": "phreshphish",
+   "y": 1,
+   "rows": 14638,
+   "images": 0,
+   "holdout_rows": 1458,
+   "holdout_images": 0,
+   "holdout_row_share": 0.099603771,
+   "holdout_image_share": null
+  }
+ ]
+}
+
+===== Visual cap calibration (VAL)
+{
+ "html": [
+  {
+   "cap": 1.0,
+   "rows": 2865,
+   "text_only_f1": 0.7938997821,
+   "val_f1": 0.8362548097,
+   "f1_drop": -0.0423550276,
+   "flips": 142,
+   "flip_rate": 0.0495636998,
+   "flips_fixing_error": 116,
+   "flips_causing_error": 26,
+   "mean_abs_visual": 0.6334154606,
+   "visual_share": 0.1654935786
+  },
+  {
+   "cap": 1.5,
+   "rows": 2865,
+   "text_only_f1": 0.7938997821,
+   "val_f1": 0.8464135021,
+   "f1_drop": -0.05251372,
+   "flips": 177,
+   "flip_rate": 0.0617801047,
+   "flips_fixing_error": 143,
+   "flips_causing_error": 34,
+   "mean_abs_visual": 0.8111551404,
+   "visual_share": 0.2025269158
+  },
+  {
+   "cap": 2.0,
+   "rows": 2865,
+   "text_only_f1": 0.7938997821,
+   "val_f1": 0.8565471226,
+   "f1_drop": -0.0626473405,
+   "flips": 205,
+   "flip_rate": 0.0715532286,
+   "flips_fixing_error": 167,
+   "flips_causing_error": 38,
+   "mean_abs_visual": 0.9513910413,
+   "visual_share": 0.2295048066
+  },
+  {
+   "cap": 2.5,
+   "rows": 2865,
+   "text_only_f1": 0.7938997821,
+   "val_f1": 0.8749487495,
+   "f1_drop": -0.0810489674,
+   "flips": 250,
+   "flip_rate": 0.0872600349,
+   "flips_fixing_error": 209,
+   "flips_causing_error": 41,
+   "mean_abs_visual": 1.0650281906,
+   "visual_share": 0.250062665
+  },
+  {
+   "cap": 3.0,
+   "rows": 2865,
+   "text_only_f1": 0.7938997821,
+   "val_f1": 0.890776699,
+   "f1_drop": -0.0968769169,
+   "flips": 285,
+   "flip_rate": 0.0994764398,
+   "flips_fixing_error": 244,
+   "flips_causing_error": 41,
+   "mean_abs_visual": 1.1579101086,
+   "visual_share": 0.2660683746
+  }
+ ],
+ "nohtml": [
+  {
+   "cap": 2.5,
+   "rows": 2865,
+   "text_only_f1": 0.7395470383,
+   "val_f1": 0.8793868495,
+   "f1_drop": -0.1398398112,
+   "flips": 445,
+   "flip_rate": 0.1553228621,
+   "flips_fixing_error": 372,
+   "flips_causing_error": 73,
+   "mean_abs_visual": 1.4003325701,
+   "visual_share": 0.3949980712
+  },
+  {
+   "cap": 3.5,
+   "rows": 2865,
+   "text_only_f1": 0.7395470383,
+   "val_f1": 0.8943802312,
+   "f1_drop": -0.1548331928,
+   "flips": 479,
+   "flip_rate": 0.1671902269,
+   "flips_fixing_error": 406,
+   "flips_causing_error": 73,
+   "mean_abs_visual": 1.6279728413,
+   "visual_share": 0.4315021652
+  },
+  {
+   "cap": 5.0,
+   "rows": 2865,
+   "text_only_f1": 0.7395470383,
+   "val_f1": 0.8987693529,
+   "f1_drop": -0.1592223146,
+   "flips": 491,
+   "flip_rate": 0.1713787086,
+   "flips_fixing_error": 417,
+   "flips_causing_error": 74,
+   "mean_abs_visual": 1.8370672464,
+   "visual_share": 0.4613547031
+  }
+ ],
+ "policy": {
+  "html": {
+   "chosen": 3.0,
+   "rule": "largest cap within the F1-drop / flip-rate / visual-share limits",
+   "candidates": [
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+   ],
+   "max_f1_drop": 0.01,
+   "max_flip_rate": 0.1,
+   "max_visual_share": 0.35
+  },
+  "nohtml": {
+   "chosen": 5.0,
+   "rule": "best VAL F1 without HTML (ties: smaller cap)",
+   "candidates": [
+    2.5,
+    3.5,
+    5.0
+   ]
+  }
+ }
+}
+
+===== Image-only head
+{
+ "test": {
+  "n": 4116,
+  "accuracy": 0.8112244897959183,
+  "precision": 0.7997769102063581,
+  "recall": 0.7742980561555075,
+  "f1": 0.7868312757201646,
+  "roc_auc": 0.8790241568660373,
+  "tn": 1905,
+  "fp": 359,
+  "fn": 418,
+  "tp": 1434,
+  "specificity": 0.8414310954063604
+ },
+ "hf_holdout": {
+  "n": 744,
+  "accuracy": 0.8991935483870968,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "roc_auc": null,
+  "tn": 669,
+  "fp": 75,
+  "fn": 0,
+  "tp": 0,
+  "specificity": 0.8991935483870968
+ }
+}
+
+===== New crawl (benign + Phishpedia)
+{
+ "roots": [
+  "/kaggle/input/notebooks/haonguyen36/datafromclaude1/benign_crawl_part1 (benign)",
+  "/kaggle/input/notebooks/haonguyen36/notebookc4335aa4eb/phishpedia_phish (phishing)",
+  "/kaggle/input/notebooks/honguyn36hihi/datafromclaude2/benign_crawl_part2 (benign)",
+  "/kaggle/input/notebooks/qtramm0412/datafromclaude4/benign_crawl_part4 (benign)"
+ ],
+ "used": true,
+ "rejected_by_reason": {
+  "benign:url_duplicate": 23,
+  "benign:html_duplicate": 8,
+  "phishing:html_duplicate": 4
+ },
+ "kept": 11512,
+ "split_method": "domain_aware_three_tier (same optimizer as CAO70K)",
+ "tier_thresholds_own_p33_p67": {
+  "crawl_benign": {
+   "url_len": {
+    "p33": 40.0,
+    "p67": 65.0
+   },
+   "html_bytes_size": {
+    "p33": 104779.99999999999,
+    "p67": 261395.99999999983
+   },
+   "html_tag_scan": {
+    "p33": 259.0,
+    "p67": 465.0
+   }
+  },
+  "phishpedia": {
+   "url_len": {
+    "p33": 47.0,
+    "p67": 74.0
+   },
+   "html_bytes_size": {
+    "p33": 8321.333333333332,
+    "p67": 27843.333333333318
+   },
+   "html_tag_scan": {
+    "p33": 65.0,
+    "p67": 158.0
+   }
+  }
+ },
+ "kept_domain_split_from_pbl6_or_cao70k": 1004,
+ "by_split": {
+  "train": 9265,
+  "val": 1129,
+  "test": 1118
+ },
+ "domains": 3881,
+ "domains_shared_with_pbl6_or_cao70k": 148,
+ "by_source_label": {
+  "crawl_benign/0": 6751,
+  "phishpedia/1": 4761
+ },
+ "by_split_source": {
+  "test/crawl_benign": 632,
+  "test/phishpedia": 486,
+  "train/crawl_benign": 5469,
+  "train/phishpedia": 3796,
+  "val/crawl_benign": 650,
+  "val/phishpedia": 479
+ }
+}
+
+===== Hugging Face
+{
+ "attached": true,
+ "source": "/kaggle/input/notebooks/haonguyen36/caobenhuggingface/benign_screenshots.zip",
+ "kind": "zip",
+ "metadata_rows": 7924,
+ "rejected_by_reason": {
+  "domain_in_val_or_test": 184,
+  "duplicate_metadata_image_hash": 115,
+  "over_group_cap": 2,
+  "near_duplicate_of_val_test_image": 46,
+  "quality_collapsed_thin_strip": 29,
+  "duplicate_within_hf": 25,
+  "quality_extremely_sparse": 15,
+  "quality_almost_single_color": 7,
+  "quality_blank_flat": 2
+ },
+ "train": {
+  "0": 6755
+ },
+ "holdout": {
+  "0": 744
+ },
+ "groups_train": 5187,
+ "groups_holdout": 591
+}

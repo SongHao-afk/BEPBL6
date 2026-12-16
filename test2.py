@@ -1,17 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Batch-test 16 websites with the SAME U-PIG Custom CNN detector as FastAPI.
+"""Batch-test 16 websites with the SAME U-PIG detector as FastAPI (U-PIG v5-XAI).
 
 Place this file in your backend root, next to ``app/`` and ``models/``.
 
-Required checkpoints in models/ (from the SAME Custom CNN Kaggle run):
-    upig_phase1_best.pt
-    upig_phase2_best.pt
-    decision_thresholds_from_val.json
+Required checkpoint in models/ (Kaggle output of trainkientrucmoicoxai.ipynb):
+    upig_v5_xai_best.pt
 
 This script imports ``app.upig_model.UPIGDetector`` and reuses its model,
-preprocessing and validation thresholds. It does NOT load the old MobileNetV3
-resume checkpoint, Qwen or XAI.
+preprocessing and validation thresholds. It does NOT run XAI.
 
 Examples:
     python test_16_urls_upig_customcnn.py
@@ -436,7 +433,7 @@ def run(args):
         d.mkdir(parents=True, exist_ok=True)
     detector = None if args.crawl_only else load_custom_cnn_detector(args.models, args.device)
     if detector:
-        print("Using U-PIG CUSTOM CNN + relational graph from app.upig_model (same as FastAPI).")
+        print("Using U-PIG v5-XAI from app.upig_model (same as FastAPI).")
     total = len(TEST_URLS)
     chosen = set(range(1, min(args.limit, total) + 1))
     if args.only:

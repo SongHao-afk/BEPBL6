@@ -1,6 +1,7 @@
 """U-PIG singleton model, with one-time checkpoint loading and serialized inference."""
 from __future__ import annotations
 
+import io
 import logging
 import tempfile
 import threading
@@ -11,11 +12,12 @@ from .config import Settings
 from .brand_lookup import BrandLookupClient
 
 log = logging.getLogger(__name__)
-REQUIRED_FILES = (
-    "upig_phase1_best.pt",
-    "upig_phase2_best.pt",
-    "decision_thresholds_from_val.json",
-)
+# One checkpoint carries weights, scalers and per-mode VAL thresholds. MODELS_DIR must hold ONE of these
+# (same names as app.upig_model.CHECKPOINT_NAMES; repeated here so /health works without torch installed).
+REQUIRED_FILES = ("upig_v7_htmlbiased_best.pt", "upig_v6_htmlfirst_best.pt", "upig_v8_htmlweighted_best.pt",
+                  "upig_v5_xai_best.pt")
+# Result key that carries the screenshot JPEG from scan_url to the job store; never sent as JSON.
+SCREENSHOT_KEY = "_screenshot_jpeg"
 
 
 class UPIGService:
@@ -27,9 +29,9 @@ class UPIGService:
         self.brand_lookup = BrandLookupClient(config)
 
     def initialize(self):
-        missing = [name for name in REQUIRED_FILES if not (self.config.models_dir / name).is_file()]
-        if missing:
-            self.model_error = "Missing checkpoint files: " + ", ".join(missing)
+        if not any((self.config.models_dir / name).is_file() for name in REQUIRED_FILES):
+            self.model_error = (f"Missing checkpoint in {self.config.models_dir}: expected one of "
+                                + ", ".join(REQUIRED_FILES))
             log.warning("Model unavailable: %s", self.model_error)
             return
         try:
@@ -47,7 +49,7 @@ class UPIGService:
             self.model_error = None
         except Exception as exc:
             self.model_error = f"{type(exc).__name__}: {str(exc)[:240]}"
-            log.exception("Unable to load U-PIG checkpoints")
+            log.exception("Unable to load the U-PIG checkpoint from %s", self.config.models_dir)
             self.model = None
 
     @property
@@ -59,10 +61,17 @@ class UPIGService:
             return {"ready": False, "error": self.model_error, "required_files": REQUIRED_FILES}
         return {
             "ready": True,
-            "architecture": "U-PIG v3 (URL Transformer + HTML Byte CNN + Custom Visual CNN + typed graph)",
+            "architecture": getattr(self.model, "description", None),
+            "model_version": getattr(self.model, "model_version", None),
+            "model_key": getattr(self.model, "model_key", None),
+            "image_only_threshold": getattr(self.model, "image_only_threshold", None),
+            "visual_caps": getattr(self.model, "visual_caps", None),
             "epoch": self.model.epoch,
             "device": str(self.model.device),
             "thresholds": dict(self.model.thresholds),
+            "val_f1": dict(getattr(self.model, "val_f1", {}) or {}),
+            "checkpoint_sha256": getattr(self.model, "checkpoint_sha256", None),
+            "probability_calibrated": False,
             "labels": ["BENIGN", "PHISHING"],
         }
 
@@ -85,6 +94,8 @@ class UPIGService:
             "url": url,
             "prediction": raw["prediction"],
             "phishing_probability": round(float(raw["phishing_probability"]), 8),
+            "phishing_logit": (round(float(raw["phishing_logit"]), 6)
+                               if raw.get("phishing_logit") is not None else None),
             "threshold": float(raw["threshold"]),
             "mode": mode,
             "features_used": features_used,
@@ -94,15 +105,41 @@ class UPIGService:
             "html_status": (crawl or {}).get("html_status", "NOT_REQUESTED"),
             "screenshot_status": (crawl or {}).get("screenshot_status", "NOT_REQUESTED"),
             "crawl_attempts": (crawl or {}).get("attempts", 0),
-            "warning": warning or (crawl or {}).get("crawl_warning"),
+            "warning": warning or raw.get("warning") or (crawl or {}).get("crawl_warning"),
         }
+        # v6, v7, v8 (absent for v5): what URL+HTML alone said, and how much the screenshot moved it.
+        if raw.get("text_probability") is not None:
+            result["text_probability"] = round(float(raw["text_probability"]), 8)
+            result["text_threshold"] = float(raw["text_threshold"])
+        if "screenshot_effect" in raw:
+            effect = raw["screenshot_effect"]
+            result["screenshot_effect"] = None if effect is None else {
+                "adjustment_logit": round(float(effect["adjustment_logit"]), 6),
+                "cap_logit": float(effect["cap_logit"]),
+                "changed_label": bool(effect["changed_label"]),
+                "image_only_probability": round(float(effect["image_only_probability"]), 8),
+                "image_only_threshold": effect.get("image_only_threshold"),
+            }
         return result
 
-    def predict_url_only(self, url: str):
+    def predict_url_only(self, url: str, explain: bool = False):
         started = time.perf_counter()
         prediction = self._predict(url, None, None)
         result = self._result(url, prediction, int((time.perf_counter() - started) * 1000))
+        if explain:
+            result["xai"] = self._explain(url, None, None)
         return self._attach_brand_analysis(result, url)
+
+    def _explain(self, url: str, html: str | None, screenshot: Path | None) -> dict:
+        """XAI on exactly the inputs that were scored. Never fails the request: errors are reported in the result."""
+        if not hasattr(self.model, "explain"):
+            return {"status": "UNSUPPORTED"}
+        try:
+            with self._lock:
+                return self.model.explain(url, html, screenshot)
+        except Exception as exc:
+            log.exception("XAI explanation failed")
+            return {"status": "FAILED", "error": f"{type(exc).__name__}: {str(exc)[:150]}"}
 
     def _attach_brand_analysis(self, result: dict, url: str):
         result['brand_analysis'] = None
@@ -118,8 +155,11 @@ class UPIGService:
             result['brand_analysis'] = {'status': 'UNAVAILABLE'}
         return result
 
-    def scan_url(self, url: str):
-        """Runs in a single background worker thread. Untrusted HTML never persists."""
+    def scan_url(self, url: str, explain: bool = False):
+        """Runs in a single background worker thread. Untrusted HTML never persists.
+
+        With ``explain`` the XAI runs inside the temporary folder, on the same HTML and screenshot that were scored.
+        """
         started = time.perf_counter()
         crawl = None
         warning = None
@@ -140,13 +180,39 @@ class UPIGService:
                 warning = "Website capture failed; used URL-only inference"
                 crawl = {"html": None, "screenshot": None, "html_status": "CRAWL_ERROR",
                          "screenshot_status": "CRAWL_ERROR", "attempts": 0}
+            html, screenshot = crawl.get("html"), crawl.get("screenshot")
             try:
-                result = self._predict(url, crawl.get("html"), crawl.get("screenshot"))
+                result = self._predict(url, html, screenshot)
             except Exception as exc:
-                if not (crawl.get("html") or crawl.get("screenshot")):
+                if not (html or screenshot):
                     raise
                 log.warning("Multimodal inference failed; retrying URL-only: %s", type(exc).__name__)
+                html = screenshot = None
                 result = self._predict(url, None, None)
                 warning = "Multimodal preprocessing/inference failed; used URL-only scoring"
             result = self._result(url, result, int((time.perf_counter() - started) * 1000), crawl, warning)
-        return self._attach_brand_analysis(result, url)
+            if explain:
+                result["xai"] = self._explain(url, html, screenshot)
+            # The temporary folder is deleted on exit: keep a JPEG copy so the app can show what was captured.
+            preview = self._screenshot_preview(crawl.get("screenshot"))
+        result = self._attach_brand_analysis(result, url)
+        if preview:
+            result[SCREENSHOT_KEY] = preview
+        return result
+
+    @staticmethod
+    def _screenshot_preview(path) -> bytes | None:
+        """JPEG copy of the crawler's 1440x900 viewport screenshot, or None if there is none."""
+        if not path:
+            return None
+        try:
+            from PIL import Image
+
+            with Image.open(path) as im:
+                rgb = im.convert("RGB")
+            buf = io.BytesIO()
+            rgb.save(buf, "JPEG", quality=80, optimize=True)
+            return buf.getvalue()
+        except Exception as exc:
+            log.warning("Screenshot preview unavailable: %s", type(exc).__name__)
+            return None

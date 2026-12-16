@@ -1,0 +1,272 @@
+{
+  "info": {
+    "name": "U-PIG v6 local: luồng như app điện thoại",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Gọi backend bepbl6 đúng thứ tự như app Flutter: kiểm tra server, xem model, bắt đầu scan full (URL + HTML + ảnh chụp), rồi hỏi kết quả mỗi 2 giây tới khi xong (tối đa 5 phút).\n\nĐổi trang cần kiểm tra ở biến collection `targetUrl`. `apiKey` để trống khi chạy local.\n\nChạy tự động: chuột phải folder \"Luồng như app điện thoại\" → Run folder → Run. Bước 4 tự hỏi lại cho tới khi scan xong. Chạy tay: Send lần lượt 1 → 4, bước 4 Send lại tới khi status là completed. Kết quả dạng bảng ở tab Visualize (hoặc Preview) của response bước 4."
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// Same headers as the Flutter app (dio_client + network_interceptor):",
+          "// JSON in and out, X-API-Key only when a key is configured.",
+          "pm.request.headers.upsert({ key: 'Accept', value: 'application/json' });",
+          "const apiKey = pm.collectionVariables.get('apiKey');",
+          "if (apiKey) {",
+          "  pm.request.headers.upsert({ key: 'X-API-Key', value: apiKey });",
+          "}"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    },
+    {
+      "key": "targetUrl",
+      "value": "https://sv.dut.udn.vn/PageDangNhap.aspx"
+    },
+    {
+      "key": "apiKey",
+      "value": ""
+    },
+    {
+      "key": "scan_id",
+      "value": ""
+    },
+    {
+      "key": "poll_count",
+      "value": "0"
+    }
+  ],
+  "item": [
+    {
+      "name": "Luồng như app điện thoại",
+      "description": "Đúng các API và thứ tự app Flutter gọi (phishing_api.dart, scan_cubit.dart).",
+      "item": [
+        {
+          "name": "1. Kiểm tra server (GET /health)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const body = pm.response.json();",
+                  "pm.test('Model đã nạp (model_loaded = true)', () => {",
+                  "  pm.expect(body.model_loaded, body.model_error || '').to.eql(true);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/health",
+            "description": "App gọi khi mở để hiện trạng thái server."
+          }
+        },
+        {
+          "name": "2. Thông tin model (GET /api/v1/model)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const m = pm.response.json();",
+                  "pm.test('Backend đang chạy U-PIG v6, v7 hoặc v8', () => pm.expect(m.model_version).to.match(/^upig-v[678]-/));",
+                  "pm.test('Có ngưỡng cho cả 4 chế độ', () => {",
+                  "  pm.expect(m.thresholds).to.have.all.keys('url', 'url_html', 'url_image', 'full');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/v1/model",
+            "description": "Kiến trúc, epoch, ngưỡng từng chế độ."
+          }
+        },
+        {
+          "name": "3. Bắt đầu scan full (POST /api/v1/scans)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 202: server đã nhận scan', () => pm.response.to.have.status(202));",
+                  "if (pm.response.code !== 202) {",
+                  "  console.log('Server từ chối:', pm.response.text());",
+                  "} else {",
+                  "  const job = pm.response.json();",
+                  "  pm.collectionVariables.set('scan_id', job.scan_id);",
+                  "  pm.collectionVariables.set('poll_count', '0');",
+                  "  console.log('scan_id =', job.scan_id, '| status =', job.status);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/scans",
+            "description": "Giống bấm nút Quét trên app. Trả 202 kèm scan_id; script tự lưu scan_id.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"url\": \"{{targetUrl}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "4. Lấy kết quả scan (GET /api/v1/scans/{scan_id})",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// The app asks every 2 seconds and gives up after 5 minutes (scan_cubit.dart).",
+                  "const POLL_MS = 2000;",
+                  "const MAX_POLLS = 150;",
+                  "const runAgain = (name) => (pm.execution && pm.execution.setNextRequest)",
+                  "  ? pm.execution.setNextRequest(name)",
+                  "  : postman.setNextRequest(name);",
+                  "",
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const job = pm.response.json();",
+                  "",
+                  "if (job.status === 'queued' || job.status === 'running') {",
+                  "  const polls = Number(pm.collectionVariables.get('poll_count') || 0) + 1;",
+                  "  pm.collectionVariables.set('poll_count', String(polls));",
+                  "  if (polls > MAX_POLLS) {",
+                  "    pm.test('Scan xong trong 5 phút', () => pm.expect.fail('Quá 5 phút: app cũng sẽ báo timeout'));",
+                  "  } else {",
+                  "    console.log('Lần hỏi ' + polls + ': ' + job.status + '. Bấm Send tay thì đợi vài giây rồi Send lại.');",
+                  "    // Collection Runner: wait 2 s, then run this same request again, exactly like the app.",
+                  "    runAgain(pm.info.requestName);",
+                  "    setTimeout(() => {}, POLL_MS);",
+                  "  }",
+                  "} else {",
+                  "  pm.collectionVariables.set('poll_count', '0');",
+                  "  pm.test('Scan hoàn tất (status = completed)', () => pm.expect(job.status, job.error || '').to.eql('completed'));",
+                  "  const r = job.result || {};",
+                  "  const f = r.features_used || {};",
+                  "  const brand = r.brand_analysis || {};",
+                  "  pm.test('Chạy chế độ full: URL + HTML + ảnh chụp', () => pm.expect(r.mode).to.eql('full'));",
+                  "  pm.test('Có kết luận PHISHING hoặc BENIGN', () => pm.expect(['PHISHING', 'BENIGN']).to.include(r.prediction));",
+                  "  console.log('KẾT QUẢ:', r.prediction, '| p =', r.phishing_probability, '| ngưỡng =', r.threshold, '| mode =', r.mode);",
+                  "",
+                  "  const template = `",
+                  "    <style>",
+                  "      body { font-family: Segoe UI, sans-serif; }",
+                  "      table { border-collapse: collapse; }",
+                  "      td { border: 1px solid #ccc; padding: 4px 10px; }",
+                  "      td:first-child { font-weight: 600; background: #f6f6f6; }",
+                  "    </style>",
+                  "    <h3>{{prediction}}: xác suất {{prob}} (ngưỡng {{threshold}}, chế độ {{mode}})</h3>",
+                  "    <table>",
+                  "      <tr><td>URL</td><td>{{url}}</td></tr>",
+                  "      <tr><td>URL cuối</td><td>{{final_url}}</td></tr>",
+                  "      <tr><td>Dùng URL / HTML / ảnh</td><td>{{features}}</td></tr>",
+                  "      <tr><td>HTML</td><td>{{html_status}}</td></tr>",
+                  "      <tr><td>Ảnh chụp</td><td>{{screenshot_status}}</td></tr>",
+                  "      <tr><td>HTTP status</td><td>{{http_status}}</td></tr>",
+                  "      <tr><td>Thời gian</td><td>{{elapsed_ms}} ms</td></tr>",
+                  "      <tr><td>Cảnh báo</td><td>{{warning}}</td></tr>",
+                  "      <tr><td>Brand Lookup</td><td>{{brand}}</td></tr>",
+                  "    </table>`;",
+                  "  pm.visualizer.set(template, {",
+                  "    prediction: r.prediction,",
+                  "    prob: Number(r.phishing_probability).toFixed(4),",
+                  "    threshold: Number(r.threshold).toFixed(2),",
+                  "    mode: r.mode,",
+                  "    url: r.url,",
+                  "    final_url: r.final_url || '-',",
+                  "    features: [f.url, f.html, f.screenshot].map(x => (x ? 'có' : 'không')).join(' / '),",
+                  "    html_status: r.html_status,",
+                  "    screenshot_status: r.screenshot_status,",
+                  "    http_status: r.http_status == null ? '-' : r.http_status,",
+                  "    elapsed_ms: r.elapsed_ms,",
+                  "    warning: r.warning || '-',",
+                  "    brand: r.brand_analysis ? (brand.status + (brand.brand_name ? ': ' + brand.brand_name : '')) : 'tắt',",
+                  "  });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/v1/scans/{{scan_id}}",
+            "description": "App hỏi lại mỗi 2 giây tới khi status là completed hoặc failed."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Thêm (app không dùng)",
+      "item": [
+        {
+          "name": "Chỉ chấm URL (POST /api/v1/predict)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test('Chỉ dùng URL (mode = url)', () => pm.expect(r.mode).to.eql('url'));",
+                  "console.log('CHỈ URL:', r.prediction, '| p =', r.phishing_probability, '| ngưỡng =', r.threshold);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/predict",
+            "description": "Không crawl, chỉ dùng URL. Để so sánh với kết quả full.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"url\": \"{{targetUrl}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

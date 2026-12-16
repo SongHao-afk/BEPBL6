@@ -1,503 +1,352 @@
-# Source-derived U-PIG preprocessing and architecture.
-# The Phase1/Phase2 code below is copied verbatim from the uploaded inference script.
-# Do not modify dimensions, normalization, image preprocessing, or threshold logic.
+"""U-PIG inference for the API (v7-HTMLBIASED by default; v6, v8 and v5 loadable), plus the public-page
+capture rules used by safe_crawler.
+
+The network, its preprocessing and the checkpoint rules come from the training notebooks, copied verbatim:
+    app/upig_v6_xai.py  <- cell 3 of upig_v6_htmlfirst_train.ipynb (screenshot -> 1440x900 viewport -> 256x160)
+    app/upig_v7_xai.py  <- cell 3 of upig_v7_htmlbiased_train.ipynb   (same URL/HTML/screenshot input as v6)
+    app/upig_v8_xai.py  <- cell 3 of upig_v8_htmlweighted_train.ipynb (same URL/HTML/screenshot input as v6)
+    app/upig_v5_xai.py  <- cell 3 of trainkientrucmoicoxai.ipynb   (screenshot -> white letterbox 192x192)
+
+Model folders (``MODELS_DIR``, default ``models/xaiv7``). The detector picks the version from the checkpoint
+file it finds in that folder:
+    models/xaiv6/upig_v6_htmlfirst_best.pt   U-PIG v6-HTMLFIRST
+    models/xaiv7/upig_v7_htmlbiased_best.pt  U-PIG v7-HTMLBIASED (default)
+    models/xaiv8/upig_v8_htmlweighted_best.pt  U-PIG v8-HTMLWEIGHTED
+    models/xaiv5/upig_v5_xai_best.pt         U-PIG v5-XAI
+    models/xaiv3/                            old v3 phase1/phase2 files, kept for reference only (no loader)
+Each folder may also hold thresholds_from_val.json, a copy of the checkpoint thresholds, checked for equality.
+
+Load ONLY a checkpoint produced by your own training run.
+"""
 from __future__ import annotations
-import io
-import ipaddress
+
+import hashlib
+import inspect
 import json
+import logging
+import math
 import re
+import tempfile
+import time
+from dataclasses import dataclass
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from types import ModuleType
+from urllib.parse import urlsplit
+
 import numpy as np
 import torch
-from torch import nn
-from torch.nn import functional as F
-from PIL import Image, ImageOps, ImageFile
 from bs4 import BeautifulSoup
-import tldextract
+from PIL import Image
+
+from . import upig_v5_xai as M5
+from . import upig_v6_xai as M6
+from . import upig_v7_xai as M7
+from . import upig_v8_xai as M8
+from .evidence import ground_evidence
+
+log = logging.getLogger(__name__)
 ROOT = Path(__file__).resolve().parent.parent
-MODEL_DIR = ROOT / "models"
+MODEL_DIR = ROOT / "models" / "xaiv7"
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-ImageFile.LOAD_TRUNCATED_IMAGES = True
-Image.MAX_IMAGE_PIXELS = 210_000_000
-EXT = tldextract.TLDExtract(suffix_list_urls=None)
-IMAGE_FEATURE_DIM = 256
-IMAGE_SIZE = 224
-HOST_MAX = 96
-PATH_MAX = 192
-HTML_BYTE_MAX = 1536
-URL_NUM_DIM = 28
-HTML_STRUCT_DIM = 26
-HIDDEN_DIM = 128
+THRESHOLDS_NAME = "thresholds_from_val.json"
 MODES = ("url", "url_html", "url_image", "full")
-
-# Phase1 URL preprocessing (exact)
-def normalize_url(url):
-    if not isinstance(url,str):return ''
-    url=url.strip()
-    if not url:return ''
-    if not re.match(r'^[A-Za-z][A-Za-z0-9+.-]*://',url):url='https://'+url
-    try:
-        p=urlsplit(url);host=(p.hostname or '').lower().rstrip('.')
-        if not host:return ''
-        port=p.port;scheme=(p.scheme or 'https').lower()
-        netloc=('['+host+']' if ':' in host else host)
-        if port and not (scheme=='http' and port==80) and not (scheme=='https' and port==443):netloc+=f':{port}'
-        return urlunsplit((scheme,netloc,p.path or '/',p.query or '', ''))
-    except (ValueError,AttributeError):return ''
+assert all(tuple(M.MODES) == MODES for M in (M5, M6, M7, M8))
 
 
-
-# Phase1 URL feature extraction (exact)
-
-EXT=tldextract.TLDExtract(suffix_list_urls=None)
-SUSPICIOUS_WORDS=('login','signin','verify','secure','account','update','confirm','password','wallet',
-                  'payment','support','auth','recover','bank','webscr','session','free','suspend','unlock')
-URL_NUMERIC_NAMES=['len_url','len_host','len_path','len_query','num_dots','num_hyphens','num_at','num_percent',
-                   'num_digits','num_equals','num_amp','num_qmark','num_slashes','num_subdomains',
-                   'hostname_entropy','path_entropy','digit_ratio','special_ratio','host_is_ip',
-                   'has_https','has_port','has_punycode','has_suspicious_word','num_suspicious_words',
-                   'suspicious_tld','path_depth','num_query_params','has_encoded_chars']
-SUSP_TLDS={'tk','ml','ga','cf','gq','top','xyz','click','work','support'}
-
-def entropy(s):
-    if not s:return 0.
-    _,c=np.unique(list(s),return_counts=True);p=c/c.sum();return float(-(p*np.log2(p)).sum())
-
-def url_parts(url):
-    p=urlsplit(normalize_url(url));host=p.hostname or ''
-    path=(p.path or '/')+('?' + p.query if p.query else '')
-    return host,path
-
-def url_numeric(url):
-    url=normalize_url(url);p=urlsplit(url);host=p.hostname or '';path=p.path or '/';query=p.query or ''
-    ext=EXT(host);digit=sum(c.isdigit() for c in url);special=sum(not c.isalnum() for c in url)
-    try:ipaddress.ip_address(host);is_ip=1.
-    except ValueError:is_ip=0.
-    n_susp=sum(w in url.lower() for w in SUSPICIOUS_WORDS)
-    values=[len(url),len(host),len(path),len(query),url.count('.'),url.count('-'),url.count('@'),url.count('%'),
-            digit,url.count('='),url.count('&'),url.count('?'),url.count('/'),max(0,len(host.split('.'))-2),
-            entropy(host),entropy(path+query),digit/max(len(url),1),special/max(len(url),1),is_ip,
-            float(p.scheme=='https'),float(p.port is not None) if ':' not in host else 0.,
-            float('xn--' in host),float(n_susp>0),n_susp,float(ext.suffix in SUSP_TLDS),
-            len([x for x in path.split('/') if x]),len([x for x in query.split('&') if x]),float('%' in url)]
-    assert len(values)==len(URL_NUMERIC_NAMES)
-    # Compress heavy-tailed counts; proportions, entropy, booleans are already bounded.
-    return np.asarray([np.log1p(max(0,v)) if i in range(14) or i in (23,25,26) else v
-                       for i,v in enumerate(values)],dtype=np.float32)
-
-def byte_encode(s,n):
-    a=np.zeros((n,),dtype=np.int64);data=str(s).encode('utf-8','replace')
-    if len(data)>n:
-        keep=n//2;data=data[:keep]+data[-(n-keep):]
-    for i,b in enumerate(data):a[i]=b+1
-    return a
-# Phase1 HTML preprocessor (exact)
-HTML_KEYS=['log_html_size','n_forms','n_password_inputs','n_text_inputs','n_hidden_inputs',
-           'n_email_inputs','n_tel_inputs','n_payment_inputs','n_iframes','n_scripts','n_external_scripts',
-           'n_links','n_external_links','n_form_external','n_form_http','n_form_blank',
-           'n_meta_refresh','n_obfuscated_js','n_fetch_calls','n_js_redirects','n_on_handlers',
-           'n_hidden_elements','n_credential_words','has_post_form','has_cross_host_action','n_distinct_action_hosts']
-HTML_LIMIT=80000
-CREDENTIAL_WORDS=('password','credit card','cvv','verify account','sign in','log in','bank account','one-time password')
-JS_OBF=('atob(','fromcharcode','eval(','unescape(','document.write(')
-JS_REDIRECT=('location.href','location.replace','window.location','document.location')
-
-def read_html_file(path):
-    if not path:return ''
-    try:
-        with open(path,'r',encoding='utf-8',errors='replace') as f:return f.read(HTML_LIMIT)
-    except (OSError,UnicodeError):return ''
-
-def extract_html_features(html,url):
-    if not html or not html.strip():return np.zeros(len(HTML_KEYS),dtype=np.float32),0
-    soup=BeautifulSoup(html,'lxml')
-    host=(urlsplit(normalize_url(url)).hostname or '').lower()
-    reg=EXT(host);base=f'{reg.domain}.{reg.suffix}' if reg.suffix else host
-    forms=soup.find_all('form',limit=100)
-    inputs=soup.find_all('input',limit=500)
-    scripts=soup.find_all('script',limit=200)
-    iframes=soup.find_all('iframe',limit=100)
-    links=soup.find_all('a',limit=500)
-    ext_form=0;insecure=0;blank=0;actions=set();posts=0
-    for form in forms:
-        act=str(form.get('action') or '').strip();posts+=int(str(form.get('method') or '').lower()=='post')
-        if not act:blank+=1;continue
-        target=urlsplit(urljoin(normalize_url(url),act));ah=(target.hostname or '').lower()
-        ar=EXT(ah);domain=(f'{ar.domain}.{ar.suffix}' if ar.suffix else ah)
-        if ah:actions.add(domain)
-        ext_form+=int(bool(ah) and domain!=base)
-        insecure+=int(target.scheme=='http')
-    external_links=0
-    for a in links:
-        href=str(a.get('href') or '')
-        ah=(urlsplit(urljoin(normalize_url(url),href)).hostname or '').lower()
-        ar=EXT(ah);domain=f'{ar.domain}.{ar.suffix}' if ar.suffix else ah
-        external_links+=int(bool(ah) and domain!=base)
-    source=' '.join(s.get_text(' ',strip=True)[:3000] for s in scripts)[:50000].lower()
-    txt=soup.get_text(' ',strip=True)[:30000].lower()
-    types=[str(x.get('type') or 'text').lower() for x in inputs]
-    meta_refresh=sum(str(m.get('http-equiv','')).lower()=='refresh' for m in soup.find_all('meta',limit=100))
-    handlers=sum(1 for t in soup.find_all(True,limit=2500) for k in t.attrs if str(k).lower().startswith('on'))
-    hidden=sum('display:none' in str(t.get('style','')).replace(' ','').lower() for t in soup.find_all(True,limit=2500))
-    data=[len(html),len(forms),types.count('password'),types.count('text'),types.count('hidden'),
-          types.count('email'),types.count('tel'),sum(t in ('number','creditcard') for t in types),
-          len(iframes),len(scripts),sum(bool(x.get('src')) for x in scripts),len(links),external_links,
-          ext_form,insecure,blank,meta_refresh,sum(w in source for w in JS_OBF),
-          source.count('fetch('),sum(w in source for w in JS_REDIRECT),handlers,hidden,
-          sum(w in txt for w in CREDENTIAL_WORDS),int(posts>0),int(ext_form>0),len(actions)]
-    assert len(data)==len(HTML_KEYS),(len(data),len(HTML_KEYS))
-    return np.asarray([np.log1p(v) if i in (0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,25) else v
-                       for i,v in enumerate(data)],dtype=np.float32),1
+@dataclass(frozen=True)
+class ModelSpec:
+    key: str
+    module: ModuleType
+    checkpoint: str
+    description: str
+    notebook: str
 
 
-# Security-prioritized HTML text for a NEW trainable byte CNN. This is NOT M3/CodeBERT.
-def compact_html_signal(html):
-    if not html:return ''
-    soup=BeautifulSoup(html,'lxml')
-    parts=[]
-    if soup.title:parts.append('TITLE '+soup.title.get_text(' ',strip=True)[:256])
-    for tag in soup.find_all('form',limit=24):
-        parts.append('FORM method='+str(tag.get('method') or '')+' action='+str(tag.get('action') or '')[:256])
-    for tag in soup.find_all('input',limit=96):
-        parts.append('INPUT '+' '.join(str(tag.get(k) or '')[:80] for k in ('type','name','id','placeholder','autocomplete')))
-    for tag in soup.find_all('meta',limit=30):
-        parts.append('META '+str(tag.get('http-equiv') or '')+' '+str(tag.get('content') or '')[:160])
-    for tag in soup.find_all('iframe',limit=24):
-        parts.append('IFRAME '+str(tag.get('src') or '')[:256])
-    for tag in soup.find_all('script',limit=32):
-        parts.append('SCRIPT '+str(tag.get('src') or '')[:160]+' '+tag.get_text(' ',strip=True)[:400])
-    for tag in soup.find_all('a',limit=32):
-        parts.append('LINK '+str(tag.get('href') or '')[:256])
-    parts.append('BODY '+soup.get_text(' ',strip=True)[:1024])
-    return '\n'.join(parts)
+SPECS = (
+    ModelSpec("v7", M7, "upig_v7_htmlbiased_best.pt",
+              "U-PIG v7-HTMLBIASED (URL+HTML lead with a calibrated temperature; a MobileNetV3 screenshot branch "
+              "trained on held-out TRAIN domains always adds a bounded adjustment)",
+              "upig_v7_htmlbiased_train.ipynb (output folder upig_v7_htmlbiased/models/)"),
+    ModelSpec("v6", M6, "upig_v6_htmlfirst_best.pt",
+              "U-PIG v6-HTMLFIRST (URL+HTML decide; the screenshot adds a bounded adjustment whose cap "
+              "was chosen on VAL; 4-node typed relational graph)",
+              "upig_v6_htmlfirst_train.ipynb (output folder upig_v6_htmlfirst/models/)"),
+    ModelSpec("v8", M8, "upig_v8_htmlweighted_best.pt",
+              "U-PIG v8-HTMLWEIGHTED (calibrated URL+HTML logit plus the screenshot CNN's own calibrated vote, "
+              "added with a fixed share and bounded)",
+              "upig_v8_htmlweighted_train.ipynb (output folder upig_v8_htmlweighted/models/)"),
+    ModelSpec("v5", M5, "upig_v5_xai_best.pt",
+              "U-PIG v5-XAI (byte URL/HTML encoders + custom visual CNN + 4-node typed relational graph)",
+              "trainkientrucmoicoxai.ipynb (output folder upig_v5_xai/models/)"),
+)
+CHECKPOINT_NAMES = tuple(spec.checkpoint for spec in SPECS)
+CHECKPOINT_NAME = SPECS[0].checkpoint  # default (v7)
+ARCHITECTURE = M7.ARCH_VERSION
 
 
+def find_spec(models_dir: Path) -> ModelSpec | None:
+    """The version whose checkpoint file is in ``models_dir`` (the default, v7, first if several are there)."""
+    return next((spec for spec in SPECS if (Path(models_dir) / spec.checkpoint).is_file()), None)
 
-# Source: Phase2 Notebook cell 9 (URL, HTML and typed graph)
-# Typed URL/HTML Graph architecture is copied IDENTICALLY from Phase1 for strict state load.
-class ByteURLBranch(nn.Module):
-    def __init__(self,d=128,max_position=192):
-        super().__init__()
-        self.emb=nn.Embedding(257,48,padding_idx=0)
-        self.pos=nn.Embedding(max_position,48)
-        self.conv=nn.Sequential(nn.Conv1d(48,d,5,padding=2,stride=2),nn.GELU(),nn.Dropout(.1))
-        layer=nn.TransformerEncoderLayer(d_model=d,nhead=4,dim_feedforward=256,dropout=.12,batch_first=True,activation='gelu')
-        self.transformer=nn.TransformerEncoder(layer,num_layers=2,enable_nested_tensor=False)
-        self.score=nn.Linear(d,1)
-    def forward(self,ids):
-        b,l=ids.shape
-        mask=ids.ne(0)
-        x=self.emb(ids)+self.pos(torch.arange(l,device=ids.device)).unsqueeze(0)*mask.unsqueeze(-1)
-        x=self.conv(x.transpose(1,2)).transpose(1,2)
-        # Conv stride 2: any non-padding byte in the receptive field => valid position
-        down=F.max_pool1d(mask.float().unsqueeze(1),kernel_size=5,padding=2,stride=2).squeeze(1)>0
-        x=self.transformer(x,src_key_padding_mask=~down)
-        logits=self.score(x).squeeze(-1).masked_fill(~down,-1e4)
-        weight=torch.softmax(logits,dim=1)
-        return (x*weight.unsqueeze(-1)).sum(1)
 
-class RelGraphLayer(nn.Module):
-    def __init__(self,d):
-        super().__init__()
-        self.relation=nn.ModuleList([nn.Linear(d,d,bias=False) for _ in range(4)])
-        self.self_layer=nn.Linear(d,d)
-        self.norm=nn.LayerNorm(d)
-        self.dropout=nn.Dropout(.12)
-    def forward(self,h,mask,host_form_mismatch):
-        # relation 0: URL HOST <-> PATH ; 1: HOST <-> HTML ; 2: HOST <-> IMAGE ; 3: HTML <-> IMAGE
-        rels=[(0,1,0),(1,0,0),(0,2,1),(2,0,1),(0,3,2),(3,0,2),(2,3,3),(3,2,3)]
-        outs=[self.self_layer(h[:,k]) for k in range(4)]
-        counts=[torch.ones_like(mask[:,0:1]) for _ in range(4)]
-        for dst,src,r in rels:
-            ok=(mask[:,dst:dst+1]*mask[:,src:src+1])
-            strength=(1.+.35*host_form_mismatch) if r==1 else 1.
-            msg=self.relation[r](h[:,src])*ok*strength
-            outs[dst]=outs[dst]+msg
-            counts[dst]=counts[dst]+ok
-        out=torch.stack([outs[k]/counts[k].clamp_min(1.) for k in range(4)],dim=1)
-        out=self.norm(h+self.dropout(F.gelu(out)))
-        return out*mask.unsqueeze(-1)
+def _sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with open(path, "rb") as handle:
+        for block in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest()
 
-class HTMLByteEncoder(nn.Module):
-    # New trainable encoder, NOT CodeBERT/old M3. Runtime-friendly on Kaggle T4.
-    def __init__(self,d=128):
-        super().__init__()
-        self.embedding=nn.Embedding(257,32,padding_idx=0)
-        self.cnn=nn.Sequential(
-            nn.Conv1d(32,64,kernel_size=7,stride=2,padding=3),nn.GELU(),
-            nn.Conv1d(64,d,kernel_size=5,stride=2,padding=2),nn.GELU(),
-            nn.Conv1d(d,d,kernel_size=3,padding=1),nn.GELU())
-        self.proj=nn.Sequential(nn.Linear(2*d,d),nn.LayerNorm(d))
-    def forward(self,ids):
-        x=self.embedding(ids).transpose(1,2)
-        x=self.cnn(x)
-        mask=F.max_pool1d(ids.ne(0).float().unsqueeze(1),kernel_size=7,stride=2,padding=3)
-        mask=F.max_pool1d(mask,kernel_size=5,stride=2,padding=2)>0
-        x=x*mask
-        m=x.sum(dim=2)/mask.sum(dim=2).clamp_min(1.)
-        z=x.masked_fill(~mask,-1e4).amax(dim=2)
-        z=torch.where(mask.any(dim=2),z,torch.zeros_like(z))
-        return self.proj(torch.cat([m,z],dim=-1))
 
-class UPIG(nn.Module):
-    def __init__(self,html_d,image_d,d=128):
-        super().__init__()
-        self.byte=ByteURLBranch(d)
-        self.num_proj=nn.Sequential(nn.Linear(len(URL_NUMERIC_NAMES),d),nn.GELU(),nn.LayerNorm(d))
-        self.html_byte=HTMLByteEncoder(d)
-        self.html_proj=nn.Sequential(nn.Linear(html_d+d,d),nn.GELU(),nn.Linear(d,d),nn.LayerNorm(d))
-        self.image_proj=nn.Sequential(nn.Linear(image_d,d),nn.GELU(),nn.Linear(d,d),nn.LayerNorm(d))
-        self.node_kind=nn.Parameter(torch.zeros(4,d))
-        self.graph=nn.ModuleList([RelGraphLayer(d) for _ in range(2)])
-        self.readout=nn.Sequential(nn.Linear(2*d,d),nn.GELU(),nn.Dropout(.25),nn.Linear(d,1))
-    def encode_base(self,b):
-        host=self.byte(b['host'])+self.num_proj(b['num'])
-        path=self.byte(b['path'])
-        html=self.html_proj(torch.cat([b['html_struct'],self.html_byte(b['html_bytes'])],dim=-1))
-        image=self.image_proj(b['image_feat'])
-        return torch.stack([host,path,html,image],dim=1)+self.node_kind.unsqueeze(0)
-    def predict_from_encoded(self,encoded,b,allow_html=True,allow_image=True):
-        bs=encoded.shape[0];device=encoded.device
-        if isinstance(allow_html,bool):allow_html=torch.full((bs,),float(allow_html),device=device)
-        if isinstance(allow_image,bool):allow_image=torch.full((bs,),float(allow_image),device=device)
-        hflag=b['has_html']*allow_html.float()
-        iflag=b['has_image']*allow_image.float()
-        mask=torch.stack([torch.ones_like(hflag),torch.ones_like(hflag),hflag,iflag],dim=1)
-        h=encoded*mask.unsqueeze(-1)
-        mismatch=b['edge_mismatch'].float().clamp(0,1).unsqueeze(1)
-        for layer in self.graph:h=layer(h,mask,mismatch)
-        pooled=(h*mask.unsqueeze(-1)).sum(1)/mask.sum(1,keepdim=True).clamp_min(1.)
-        return self.readout(torch.cat([h[:,0],pooled],dim=-1)).squeeze(1)
-    def forward(self,b,allow_html=True,allow_image=True):
-        return self.predict_from_encoded(self.encode_base(b),b,allow_html,allow_image)
+def _sigmoid(x: float) -> float:
+    if x >= 0:
+        return 1.0 / (1.0 + math.exp(-x))
+    z = math.exp(x)
+    return z / (1.0 + z)
 
-# Source: Phase2 Notebook cell 10 (custom visual CNN)
-# CUSTOM VISUAL CNN viết từ torch.nn layers: cảm hứng MobileNetV3 nhưng KHÔNG copy kiến trúc/model.
-# Primitive definitions: depthwise, pointwise, inverted bottleneck, SE, hard nonlinearities.
-class HardSigmoid(nn.Module):
-    def forward(self,x):return F.relu6(x+3.,inplace=False)/6.
 
-class HardSwish(nn.Module):
-    def forward(self,x):return x*(F.relu6(x+3.,inplace=False)/6.)
+def _valid_thresholds(raw, source: str) -> dict[str, float]:
+    if not isinstance(raw, dict):
+        raise ValueError(f"{source}: thresholds must be a mapping")
+    out = {}
+    for mode in MODES:
+        value = raw.get(mode)
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not 0 < float(value) < 1:
+            raise ValueError(f"{source}: invalid threshold for {mode}: {value!r}")
+        out[mode] = float(value)
+    return out
 
-def make_divisible(v,divisor=8):
-    return max(divisor,int((v+divisor/2)//divisor*divisor))
 
-class ConvNormAct(nn.Sequential):
-    def __init__(self,in_ch,out_ch,kernel=3,stride=1,groups=1,act='hs'):
-        a=HardSwish() if act=='hs' else nn.ReLU(inplace=True) if act=='relu' else nn.Identity()
-        super().__init__(nn.Conv2d(in_ch,out_ch,kernel,stride,padding=kernel//2,groups=groups,bias=False),
-                         nn.BatchNorm2d(out_ch),a)
-
-class SqueezeExcite(nn.Module):
-    def __init__(self,ch,reduction=4):
-        super().__init__();reduced=make_divisible(ch//reduction,8)
-        self.reduce=nn.Conv2d(ch,reduced,1)
-        self.expand=nn.Conv2d(reduced,ch,1)
-        self.gate=HardSigmoid()
-    def forward(self,x):
-        scale=F.adaptive_avg_pool2d(x,1)
-        scale=F.relu(self.reduce(scale),inplace=True)
-        return x*self.gate(self.expand(scale))
-
-class InvertedResidualBlock(nn.Module):
-    def __init__(self,in_ch,out_ch,kernel,stride,expand,se,act):
-        super().__init__()
-        hidden=make_divisible(in_ch*expand,8)
-        self.use_skip=(stride==1 and in_ch==out_ch)
-        components=[]
-        if hidden!=in_ch:components.append(ConvNormAct(in_ch,hidden,kernel=1,act=act))
-        components.append(ConvNormAct(hidden,hidden,kernel=kernel,stride=stride,groups=hidden,act=act))
-        if se:components.append(SqueezeExcite(hidden))
-        components.append(ConvNormAct(hidden,out_ch,kernel=1,act='none'))
-        self.layers=nn.Sequential(*components)
-    def forward(self,x):
-        out=self.layers(x)
-        return x+out if self.use_skip else out
-
-class CustomPhishingVisualCNN(nn.Module):
-    """Self-built screenshot encoder, not the torchvision MobileNetV3 architecture/weights.
-    Custom channel stages: 16->24->32->48->72->96, adapted to webpage layout.
-    """
-    def __init__(self,output_dim=256):
-        super().__init__()
-        self.stem=ConvNormAct(3,16,kernel=3,stride=2,act='hs')
-        # Each tuple (out_channels, kernel, stride, expansion, use_SE, activation)
-        stages=[
-          (16,3,1,2,True,'relu'),
-          (24,3,2,3,False,'relu'),(24,3,1,3,False,'relu'),
-          (32,5,2,3,True,'relu'),(32,5,1,3,True,'hs'),
-          (48,5,2,4,True,'hs'),(48,5,1,4,True,'hs'),
-          (72,5,2,4,True,'hs'),(72,5,1,4,True,'hs'),
-          (96,5,1,4,True,'hs'),(96,5,1,4,True,'hs')]
-        blocks=[];channels=16
-        for output,k,s,e,with_se,act in stages:
-            blocks.append(InvertedResidualBlock(channels,output,k,s,e,with_se,act));channels=output
-        self.blocks=nn.Sequential(*blocks)
-        self.final_conv=ConvNormAct(channels,192,kernel=1,stride=1,act='hs')
-        self.proj=nn.Sequential(nn.Linear(192,output_dim),nn.LayerNorm(output_dim),HardSwish())
-    def forward(self,images):
-        x=self.stem(images)
-        x=self.blocks(x)
-        x=self.final_conv(x)
-        x=F.adaptive_avg_pool2d(x,1).flatten(1)
-        return self.proj(x)
-
-class UPIGStage2(UPIG):
-    def __init__(self,html_d,image_d,d=128):
-        super().__init__(html_d,image_d,d)
-        self.image_backbone=CustomPhishingVisualCNN(output_dim=image_d)
-        self.image_aux=nn.Linear(image_d,1)
-        self.visual_pretrained=False
-
-    def encode_with_image(self,b,include_image=True):
-        n=len(b['host']);device=b['host'].device
-        features=torch.zeros(n,IMAGE_FEATURE_DIM,device=device,dtype=torch.float32)
-        if include_image:
-            valid=torch.nonzero(b['has_image']>.5,as_tuple=False).view(-1)
-            if valid.numel()>0:
-                # No CNN forward on CAO70K/other missing-image rows.
-                image_features=self.image_backbone(b['image_tensor'].index_select(0,valid))
-                features=features.index_copy(0,valid,image_features)
-        data=dict(b);data['image_feat']=features
-        return super().encode_base(data),features
-
-    def forward(self,b,allow_html=True,allow_image=True):
-        encoded,_=self.encode_with_image(b,include_image=bool(allow_image))
-        return self.predict_from_encoded(encoded,b,allow_html,allow_image)
-
+def _valid_scalers(raw, module: ModuleType) -> dict[str, np.ndarray]:
+    sizes = {"url": len(module.URL_NUMERIC_NAMES), "html": len(module.HTML_KEYS)}
+    out = {}
+    for prefix, size in sizes.items():
+        mean = np.asarray(raw[f"{prefix}_mean"], dtype=np.float32)
+        scale = np.asarray(raw[f"{prefix}_scale"], dtype=np.float32)
+        if mean.shape != (size,) or scale.shape != (size,):
+            raise ValueError(f"Scaler {prefix} has shape {mean.shape}/{scale.shape}, expected ({size},)")
+        if not (np.isfinite(mean).all() and np.isfinite(scale).all() and (scale > 0).all()):
+            raise ValueError(f"Scaler {prefix} contains non-finite or non-positive values")
+        out[f"{prefix}_mean"], out[f"{prefix}_scale"] = mean, scale
+    return out
 
 
 class UPIGDetector:
-    """Inference wrapper for the 8-epoch Custom-CNN Phase2 checkpoints."""
+    """U-PIG detector: 4-node typed graph (HOST, PATH, HTML, IMAGE) with relational readout.
+
+    ``predict`` keeps the result keys of the previous backend (mode, phishing_probability, threshold,
+    prediction, phishing_logit, available_modalities). v6, v7 and v8 add ``text_probability`` (URL+HTML
+    alone) and ``screenshot_effect`` (how far the screenshot moved the logit, and the CNN's own opinion).
+    """
 
     def __init__(self, models_dir: Path, device: torch.device = DEVICE):
         self.device = torch.device(device)
         models_dir = Path(models_dir)
-        p1_path = models_dir / "upig_phase1_best.pt"
-        p2_path = models_dir / "upig_phase2_best.pt"
-        thresholds_path = models_dir / "decision_thresholds_from_val.json"
-        for path in (p1_path,p2_path,thresholds_path):
-            if not path.is_file():
-                raise FileNotFoundError(
-                    f"Missing {path}. Use outputs from Kaggle notebooks "
-                    "thietkecnnphase1 and thietkecnnphase2. "
-                    "Do not rename old MobileNet Resume checkpoints."
-                )
-        # The training checkpoints contain NumPy arrays, so weights_only=False is
-        # necessary on these files. LOAD ONLY files generated by your own training.
-        p1 = torch.load(p1_path, map_location="cpu", weights_only=False)
-        p2 = torch.load(p2_path, map_location="cpu", weights_only=False)
-        if p1.get("architecture_version") != "upig-v3-custom-cnn":
-            raise ValueError("Phase 1 is NOT the custom-CNN U-PIG v3 checkpoint")
-        if p2.get("architecture") != "upig-v3-custom-mobile-style-cnn-scratch":
-            raise ValueError("Phase 2 is NOT the custom visual CNN checkpoint")
-        if p2.get("visual_pretrained") is not False:
-            raise ValueError("Expected a scratch-trained custom CNN")
-        if p2.get("image_size") != IMAGE_SIZE:
-            raise ValueError("Checkpoint has a different screenshot size")
-        if p2.get("phase1_signatures") != p1.get("manifest_signatures"):
-            raise ValueError("Phase 1/2 checkpoints belong to different experiments")
-        if p2.get("phase1_best_epoch") != p1.get("epoch"):
-            raise ValueError("Phase 1 best epoch does not match Phase 2 handoff")
-        hparams = p1["hparams"]
-        dims = dict(hidden_dim=HIDDEN_DIM,host_max=HOST_MAX,path_max=PATH_MAX,
-                    html_byte_max=HTML_BYTE_MAX,image_dim=IMAGE_FEATURE_DIM,
-                    html_dim=HTML_STRUCT_DIM)
-        for key, expected in dims.items():
-            if int(hparams.get(key, -1)) != expected:
-                raise ValueError(f"Mismatch {key}: expected {expected}, found {hparams.get(key)}")
-            if int(p2["hparams"].get(key, -1)) != expected:
-                raise ValueError(f"Mismatch {key} in Phase 2 hparams")
-        self.url_mean = np.asarray(p1["url_scaler_mean"], dtype=np.float32)
-        self.url_scale = np.asarray(p1["url_scaler_scale"], dtype=np.float32)
-        self.html_mean = np.asarray(p1["html_scaler_mean"], dtype=np.float32)
-        self.html_scale = np.asarray(p1["html_scaler_scale"], dtype=np.float32)
-        if (self.url_mean.shape != (URL_NUM_DIM,) or self.url_scale.shape != (URL_NUM_DIM,)
-                or self.html_mean.shape != (HTML_STRUCT_DIM,)
-                or self.html_scale.shape != (HTML_STRUCT_DIM,)):
-            raise ValueError("Scaler feature dimension mismatch")
-        if (np.any(self.url_scale <= 0) or np.any(self.html_scale <= 0)
-                or not np.isfinite(self.url_mean).all() or not np.isfinite(self.html_mean).all()
-                or not np.isfinite(self.url_scale).all() or not np.isfinite(self.html_scale).all()):
-            raise ValueError("Invalid Phase 1 train-only scalers")
-        self.thresholds = json.loads(thresholds_path.read_text(encoding="utf-8-sig"))
-        for mode in MODES:
-            th = self.thresholds.get(mode)
-            if not isinstance(th, (int, float)) or not (0 < float(th) < 1):
-                raise ValueError(f"Invalid validation threshold for {mode}: {th}")
-            self.thresholds[mode] = float(th)
-        self.model = UPIGStage2(HTML_STRUCT_DIM, IMAGE_FEATURE_DIM, HIDDEN_DIM)
-        # strict=True ensures no old MobileNet weights slip into the new model.
-        self.model.load_state_dict(p2["state_dict"],strict=True)
+        spec = find_spec(models_dir)
+        if spec is None:
+            raise FileNotFoundError(
+                f"No checkpoint in {models_dir}. Expected one of: {', '.join(CHECKPOINT_NAMES)} "
+                f"(v7: copy upig_v7_htmlbiased/models/{SPECS[0].checkpoint} from the Kaggle output of "
+                "upig_v7_htmlbiased_train into models/xaiv7/)."
+            )
+        self.spec = spec
+        self.M = M = spec.module
+        path = models_dir / spec.checkpoint
+        # weights_only=True: tensors and plain containers only, never pickled code.
+        ckpt = torch.load(path, map_location="cpu", weights_only=True)
+        if ckpt.get("architecture") != M.ARCH_VERSION:
+            raise ValueError(f"{path.name} is not a {M.ARCH_VERSION} checkpoint "
+                             f"(found {ckpt.get('architecture')!r})")
+        self.hparams = dict(ckpt["hparams"])
+        self.scalers = _valid_scalers(ckpt["scalers"], M)
+        self.thresholds = _valid_thresholds(ckpt["thresholds"], path.name)
+        thresholds_file = models_dir / THRESHOLDS_NAME
+        if thresholds_file.is_file():
+            on_disk = _valid_thresholds(json.loads(thresholds_file.read_text(encoding="utf-8-sig")),
+                                        THRESHOLDS_NAME)
+            if any(abs(on_disk[m] - self.thresholds[m]) > 1e-9 for m in MODES):
+                raise ValueError(f"{THRESHOLDS_NAME} does not match the thresholds stored in "
+                                 f"{spec.checkpoint}; both files must come from the same training run")
+        kwargs = dict(self.hparams)
+        if "load_image_weights" in inspect.signature(M.UPIGXAI).parameters:
+            kwargs["load_image_weights"] = False  # every weight comes from the checkpoint, never a download
+        self.model = M.UPIGXAI(**kwargs)
+        self.model.load_state_dict(ckpt["state_dict"], strict=True)
         self.model.to(self.device).eval()
-        self.epoch = int(p2["epoch"])
-        self.model_version = p2["architecture"]
-        print(f"U-PIG CUSTOM CNN LOADED | best epoch={self.epoch} | device={self.device}")
-        print("Decision thresholds:", self.thresholds)
+        # v8 has no "epoch": its last stage is a calibration on VAL, nothing is trained there.
+        self.epoch = int(ckpt["epoch"]) if ckpt.get("epoch") is not None else None
+        self.model_key = spec.key
+        self.model_version = M.ARCH_VERSION
+        self.description = spec.description
+        self.models_dir = models_dir
+        self.val_f1 = {k: float(v) for k, v in (ckpt.get("val_f1") or {}).items()}
+        value = ckpt.get("image_only_threshold")
+        self.image_only_threshold = float(value) if isinstance(value, (int, float)) and 0 < value < 1 else None
+        self.visual_caps = ({k: float(self.hparams[k]) for k in ("visual_cap_html", "visual_cap_nohtml")}
+                            if "visual_cap_html" in self.hparams else None)
+        self.checkpoint_sha256 = _sha256(path)
+        log.info("U-PIG %s loaded from %s | epoch=%s | device=%s | thresholds=%s | visual caps=%s",
+                 spec.key, path, self.epoch, self.device, self.thresholds, self.visual_caps)
 
     def prepare_input(self, url: str, html: str | None, screenshot: Path | None):
-        norm = normalize_url(url)
-        if not norm:
-            raise ValueError(f"Invalid input URL: {url!r}")
-        host, path = url_parts(norm)
-        num = (url_numeric(norm) - self.url_mean) / self.url_scale
-        has_html = bool(html and html.strip())
-        if has_html:
-            html = html[:HTML_LIMIT]
-            features, available = extract_html_features(html, norm)
-            has_html = bool(available)
-            html_num = (features-self.html_mean)/self.html_scale
-            html_bytes = byte_encode(compact_html_signal(html),HTML_BYTE_MAX)
-            edge_mismatch = float(features[HTML_KEYS.index("has_cross_host_action")] > 0)
-        else:
-            html_num = np.zeros(HTML_STRUCT_DIM,dtype=np.float32)
-            html_bytes = np.zeros(HTML_BYTE_MAX,dtype=np.int64)
-            edge_mismatch = 0.
-
-        image = torch.zeros(3,IMAGE_SIZE,IMAGE_SIZE,dtype=torch.float32)
-        has_image = bool(screenshot and Path(screenshot).is_file())
-        if has_image:
-            # IDENTICAL to Phase2 cell4/5: letterbox on white, JPEG quality 85,
-            # then divide by 255 and normalize by training ImageNet stats.
-            with Image.open(screenshot) as im:
-                im=ImageOps.pad(im.convert('RGB'),(IMAGE_SIZE,IMAGE_SIZE),
-                    method=Image.Resampling.BILINEAR,color=(255,255,255))
-                mem=io.BytesIO()
-                im.save(mem,'JPEG',quality=85,optimize=False)
-            mem.seek(0)
-            with Image.open(mem) as im:
-                pixels=np.asarray(im.convert('RGB'),dtype=np.float32)/255.
-            mean=np.asarray([.485,.456,.406],dtype=np.float32)
-            std=np.asarray([.229,.224,.225],dtype=np.float32)
-            image=torch.from_numpy(((pixels-mean)/std).transpose(2,0,1).copy())
-        batch=dict(
-            host=torch.from_numpy(byte_encode(host,HOST_MAX)[None]).long().to(self.device),
-            path=torch.from_numpy(byte_encode(path,PATH_MAX)[None]).long().to(self.device),
-            num=torch.from_numpy(num[None].astype(np.float32)).to(self.device),
-            html_bytes=torch.from_numpy(html_bytes[None]).long().to(self.device),
-            html_struct=torch.from_numpy(html_num[None].astype(np.float32)).to(self.device),
-            image_tensor=image.unsqueeze(0).to(self.device),
-            image_feat=torch.zeros(1,IMAGE_FEATURE_DIM,dtype=torch.float32,device=self.device),
-            has_html=torch.tensor([float(has_html)],dtype=torch.float32,device=self.device),
-            has_image=torch.tensor([float(has_image)],dtype=torch.float32,device=self.device),
-            edge_mismatch=torch.tensor([edge_mismatch],dtype=torch.float32,device=self.device),
-        )
-        return batch,has_html,has_image
+        """Returns (batch, warning). An unreadable screenshot is dropped; URL and HTML are kept."""
+        kwargs = dict(scalers=self.scalers, hparams=self.hparams, device=self.device)
+        if isinstance(screenshot, (str, Path)) and not Path(screenshot).is_file():
+            screenshot = None
+        try:
+            return self.M.prepare_local_batch(url, html=html, screenshot=screenshot, **kwargs), None
+        except (OSError, ValueError, Image.DecompressionBombError) as exc:
+            if screenshot is None:
+                raise
+            log.warning("Screenshot unreadable (%s); scoring without the IMAGE node", type(exc).__name__)
+            batch = self.M.prepare_local_batch(url, html=html, screenshot=None, **kwargs)
+            return batch, "Screenshot could not be read; scored without it"
 
     @torch.inference_mode()
-    def predict(self, url: str, html: str | None, screenshot: Path | None):
-        batch,has_html,has_image=self.prepare_input(url,html,screenshot)
-        mode="full" if has_html and has_image else (
-            "url_html" if has_html else ("url_image" if has_image else "url"))
-        with torch.autocast('cuda',dtype=torch.float16,enabled=self.device.type=='cuda'):
-            logits=self.model(batch,allow_html=has_html,allow_image=has_image)
-        prob=float(torch.sigmoid(logits.float())[0].item())
-        if not np.isfinite(prob) or not 0 <= prob <= 1:
-            raise RuntimeError("Invalid probability from U-PIG")
-        return dict(mode=mode,phishing_probability=prob,threshold=self.thresholds[mode],
-                    prediction="PHISHING" if prob >= self.thresholds[mode] else "BENIGN")
+    def predict(self, url: str, html: str | None, screenshot: Path | None, requested_mode: str = "full"):
+        if requested_mode not in MODES:
+            raise ValueError(f"requested_mode must be one of {MODES}")
+        batch, warning = self.prepare_input(url, html, screenshot)
+        mode = self.M.effective_mode(batch, requested_mode)
+        has_html, has_image = self.M.MODES[mode]
+        extra = {}
+        if self.visual_caps is not None:  # v6, v7, v8: URL+HTML logit + bounded screenshot adjustment
+            details = self.model(batch, mode, return_details=True)
+            logit = float(details["logit"].float()[0])
+            text_logit = float(details["text_logit"].float()[0])
+            text_mode = "url_html" if has_html else "url"
+            extra["text_probability"] = _sigmoid(text_logit)
+            extra["text_threshold"] = self.thresholds[text_mode]
+            extra["screenshot_effect"] = None
+            if has_image:
+                adjustment = float(details["visual_adjustment"].float()[0])
+                cap = float(details["visual_cap"].float()[0])
+                image_p = _sigmoid(float(self.model.image_logit(batch["image_tensor"]).float()[0]))
+                extra["screenshot_effect"] = {
+                    "adjustment_logit": adjustment,
+                    "cap_logit": cap,
+                    "changed_label": (_sigmoid(logit) >= self.thresholds[mode])
+                                     != (extra["text_probability"] >= self.thresholds[text_mode]),
+                    "image_only_probability": image_p,
+                    "image_only_threshold": self.image_only_threshold,
+                }
+        else:
+            logit = float(self.model(batch, mode).float()[0])
+        prob = _sigmoid(logit)
+        if not math.isfinite(logit) or not 0.0 <= prob <= 1.0:
+            raise RuntimeError("Invalid output from U-PIG")
+        threshold = self.thresholds[mode]
+        return dict(mode=mode, phishing_logit=logit, phishing_probability=prob, threshold=threshold,
+                    prediction="PHISHING" if prob >= threshold else "BENIGN",
+                    available_modalities={"url": True, "html": has_html, "image": has_image},
+                    warning=warning, **extra)
+
+    def explain(self, url: str, html: str | None, screenshot: Path | None, requested_mode: str = "full",
+                steps: int = 32) -> dict:
+        """Full XAI of the training module (``explain_upig``) for one page, as a readable dict (``summarize_xai``).
+
+        Exact node / relation Shapley, Integrated Gradients and signed Grad-CAM on the same inputs ``predict``
+        scores. Needs gradients, so it must not run under ``torch.inference_mode`` (about 1-2 s on CPU).
+        """
+        if requested_mode not in MODES:
+            raise ValueError(f"requested_mode must be one of {MODES}")
+        batch, _ = self.prepare_input(url, html, screenshot)
+        thresholds = dict(self.thresholds)
+        if self.image_only_threshold is not None:
+            thresholds["image_only"] = self.image_only_threshold
+        started = time.perf_counter()
+        with tempfile.TemporaryDirectory(prefix="upig_xai_") as folder:
+            self.M.explain_upig(self.model, batch, scalers=self.scalers, thresholds=thresholds, output_dir=folder,
+                                requested_mode=requested_mode, steps=steps)
+            # Read back the JSON files explain_upig wrote: plain JSON types only, finite numbers guaranteed.
+            report = json.loads((Path(folder) / "xai_evidence.json").read_text(encoding="utf-8"))
+            rag = json.loads((Path(folder) / "rag_input.json").read_text(encoding="utf-8"))
+            with np.load(Path(folder) / "input_attributions.npz", allow_pickle=False) as z:
+                attrs = {k: z[k] for k in z.files}
+        signs = self._signs(batch, url, html, attrs, report["prediction"])
+        summary = summarize_xai(report, rag, int((time.perf_counter() - started) * 1000))
+        return {**summary, "signs": signs}
+
+    def _signs(self, batch, url: str, html: str | None, attrs: dict, prediction: dict) -> dict:
+        """Readable signs the model relied on (``app.evidence``). A failure here must not lose the rest of the XAI."""
+        try:
+            return ground_evidence(self.M, self.model, self.scalers, batch, url, html, attrs,
+                                   prediction["effective_mode"], prediction["label"].upper())
+        except Exception as exc:
+            log.exception("Could not measure the readable signs")
+            return {"status": "FAILED", "error": f"{type(exc).__name__}: {str(exc)[:150]}", "signs": []}
+
+
+XAI_TOP_FEATURES = 10
+XAI_TOP_REGIONS = 8
+
+
+def _round(value, digits: int = 4):
+    return None if value is None else round(float(value), digits)
+
+
+def summarize_xai(report: dict, rag: dict | None = None, elapsed_ms: int | None = None) -> dict:
+    """Readable view of ``xai_evidence.json`` (v5 to v8) plus the RAG query candidates, for API clients.
+
+    Every score is in phishing-logit units: > 0 pushes toward PHISHING, < 0 toward BENIGN. Node / relation
+    Shapley, readout terms and Integrated Gradients are separate views with different baselines; never add them.
+    """
+    ev = report.get("evidence", {})
+    graph = ev.get("graph", {})
+    pred = report.get("prediction", {})
+    decision = ev.get("hierarchy")  # not in v5: URL+HTML decision first, then the bounded screenshot adjustment
+    cam = ev.get("visual_gradcam") or {}
+    mismatch = ev.get("direct_host_html_mismatch") or {}
+    scalars = sorted(ev.get("scalar_features", []), key=lambda r: -abs(r["score"]))
+    regions = sorted(ev.get("byte_regions", []), key=lambda r: -abs(r["score"]))
+
+    def cam_side(side: str) -> dict:
+        part = cam.get(side) or {}
+        return {"max_activation": _round(part.get("max_activation")), "top_cells": part.get("top_cells", [])}
+
+    notes = ["Scores are phishing-logit units: > 0 toward PHISHING, < 0 toward BENIGN.",
+             "nodes/relations 'shapley', 'readout_term' and top_features 'ig' are separate views with different "
+             "baselines: do not add them together.",
+             "top_text_regions.text is text taken from the scanned page (untrusted), shown for inspection only."]
+    if decision and decision.get("visual_cap_logit") == 0:
+        notes.append("The screenshot cap is 0 for this mode, so the screenshot changes nothing here and Grad-CAM is "
+                     "empty; the IMAGE node Shapley value only comes from coalitions without HTML. Read "
+                     "decision.visual_adjustment_logit for the real screenshot effect.")
+    return {
+        "status": "OK",
+        "schema_version": report.get("schema_version"),
+        "elapsed_ms": elapsed_ms,
+        "prediction": {"label": pred.get("label"), "probability": _round(pred.get("phishing_probability"), 8),
+                       "logit": _round(pred.get("phishing_logit")), "threshold": pred.get("threshold"),
+                       "mode": pred.get("effective_mode")},
+        "bias": _round(graph.get("bias")),  # bias + all readout_term values = logit
+        "decision": decision,
+        "nodes": [{"node": n["node"], "shapley": _round(n["score"]),
+                   "readout_term": _round(n.get("contextual_readout_score")),
+                   "probability_without_node": _round(n.get("without_node_probability"), 6),
+                   "direction": n["direction"]} for n in graph.get("nodes", [])],
+        "relations": [{"relation": e["relation"], "shapley": _round(e["score"]),
+                       "readout_term": _round(e.get("contextual_readout_score")),
+                       "probability_without_relation": _round(e.get("without_edge_probability"), 6),
+                       "direction": e["direction"]} for e in graph.get("edges", [])],
+        "host_html_mismatch": {"observed": mismatch.get("observed_value"), "score": _round(mismatch.get("score"))},
+        "top_features": [{"node": r.get("input_node"), "feature": r["feature"], "value": r.get("observed_value"),
+                          "ig": _round(r["score"]), "direction": r["direction"]} for r in scalars[:XAI_TOP_FEATURES]],
+        # every scalar feature (same order), used to build the evidence package for the RAG explanation
+        "features": [{"node": r.get("input_node"), "feature": r["feature"], "value": r.get("observed_value"),
+                      "ig": _round(r["score"]), "direction": r["direction"]} for r in scalars],
+        "top_text_regions": [{"part": r.get("modality"),
+                              "bytes": [r.get("start_encoded_byte"), r.get("end_encoded_byte_exclusive")],
+                              "text": r.get("snippet_local_only"), "ig": _round(r["score"]),
+                              "direction": r["direction"]} for r in regions[:XAI_TOP_REGIONS]],
+        "gradcam": {"grid": cam.get("native_grid_shape"), "phishing": cam_side("phishing"),
+                    "benign": cam_side("benign")},
+        "retrieval_queries": [{"query": q["query"], "directions": q.get("directions", []),
+                               "evidence_ids": q.get("evidence_ids", [])}
+                              for q in (rag or {}).get("retrieval_queries", [])],
+        "ig_quality_ok": report.get("diagnostics", {}).get("ig_quality_ok"),
+        "graph_limitation": graph.get("limitation"),
+        "notes": notes,
+    }
 
 
 # Capture-validation helpers from source (network fetch is in safe_crawler.py).
