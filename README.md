@@ -142,6 +142,65 @@ Two options for Flutter:
 
 For a full scan, HTML and screenshots are **never invented**. If a site is blocked, unavailable, or cannot be captured, the server falls back to the URL-only branch with its **own trained validation threshold**, not a different model. Intermediate HTML/images live in a temporary directory and are deleted after inference. Inference uses the **entered URL**; `final_url` is returned separately (preserving the original preprocessing contract).
 
+## Brand Knowledge Base (BKB) and review
+
+The backend keeps the BKB itself, in `BKB_DIR` (default `data/bkb`, not in git), in the brand-folder format of
+`data_bkb_v0006_embedded`:
+
+```
+data/bkb/
+├── brands/<slug>__lookup-<id>/   brand.json, embedding_input.json, provenance.json, logos/
+├── manifest.json                 list of brand folders and counts
+├── index.json                    names, aliases and domains of every brand (built by the import tool)
+└── proposals/<id>/               brands Brand Lookup found that are NOT in the BKB: proposal.json, logos/
+```
+
+Put a BKB there once (hard links on the same drive, so no extra disk space; `--copy` copies instead):
+
+```powershell
+python tools\import_bkb.py D:\path\to\data_bkb_v0006_embedded      # into data\bkb, then builds index.json
+python tools\import_bkb.py --reindex                                 # rebuild index.json only
+```
+
+Pipeline for every Brand Lookup (the BKB loads in the background at startup; without a BKB everything
+works as before and `brand_analysis.bkb` is null):
+
+1. `BKBStore.candidates(url)` picks at most 8 BKB brands that may be the site's brand: brands that list the
+   URL's domain, then brands whose name or alias appears in the address.
+2. The lookup request becomes `{"url": ..., "bkb_candidates": [{brand_id, name, aliases, domains, reason}]}`;
+   the lookup service (backend_chat) puts them in its ChatGPT question and answers with a `bkb` block.
+3. The answer is checked against the whole BKB: an upstream `IN_BKB` is accepted only for a brand id the BKB
+   has; otherwise the brand name and official domains are compared with every brand.
+4. `brand_analysis.bkb` = `{status, brand_id, brand_name, matched_by, domain_in_bkb, domains, logos, proposal_id}`
+   with `status` `IN_BKB`, `NOT_IN_BKB` or `UNKNOWN` (no brand found). `domain_in_bkb` says whether the scanned
+   URL's own domain is one of that BKB brand's domains.
+5. `NOT_IN_BKB` stores a proposal (name, aliases, official domains, logos already downloaded by the lookup
+   service, sources, the URL seen). The same brand seen again only adds an observation.
+
+A reviewer then approves or rejects it (web app page **BKB review**). Approving writes a new
+`brands/<slug>__lookup-<id>/` folder with `brand.json` in the same 16 keys as the existing brands
+(`schema_version` 5, `domain_evidence` with `source_kind: MANUAL_REVIEW`), `embedding_input.json`,
+`provenance.json` (who/when/which proposal) and the chosen logos, and adds the brand to `manifest.json` and
+`index.json`. The id is `lookup:Q<wikidata id>` when the reviewer gives one, else `lookup:NEW<12 hex>`.
+The new brand is used by the next lookup right away. Logo embeddings are not computed here.
+
+All routes need `X-API-Key`:
+
+| Method | Route | Purpose |
+|---|---|---|
+| GET | `/api/v1/bkb` | availability, number of brands, pending proposals (also in `/health`) |
+| POST | `/api/v1/bkb/check` | `{"url", "texts": []}` -> BKB candidates for a URL, nothing is fetched |
+| GET | `/api/v1/bkb/brands?q=` | search by name, alias or domain |
+| GET | `/api/v1/bkb/brands/{brand_id}`, `.../logos/{n}` | a brand's `brand.json`, its logos |
+| GET | `/api/v1/bkb/proposals?state=PENDING\|APPROVED\|REJECTED\|ALL` | proposals, newest first |
+| GET | `/api/v1/bkb/proposals/{id}`, `.../logos/{file}` | one proposal, its logos |
+| POST | `/api/v1/bkb/proposals/{id}/approve` | optional edits: `lookup_name`, `aliases`, `all_legitimate_domains`, `official_websites`, `wikidata_qid`, `logos`, `note`, `force` |
+| POST | `/api/v1/bkb/proposals/{id}/reject` | `{"reason"}` |
+
+Approve answers 409 with `detail.conflicts` when the BKB already has a brand with the same name or domain;
+`force: true` adds it anyway. Anyone holding the API key can review: there are no separate reviewer accounts.
+Tests: `tests/test_bkb.py`.
+
 ## 1. Checkpoint (required)
 
 The backend runs **U-PIG v7-HTMLBIASED** (`upig-v7-htmlbiased-xai`) by default, trained by the Kaggle

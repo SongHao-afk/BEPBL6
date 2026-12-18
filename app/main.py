@@ -5,10 +5,12 @@ import hmac
 import logging
 from contextlib import asynccontextmanager
 
-from fastapi import Depends, FastAPI, Header, HTTPException, Request, Response, status
+from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request, Response, status
+from fastapi.responses import FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+from .bkb import BKBError
 from .config import Settings
 from .explanation import RagExplainer
 from .jobs import QueueFull, ScanManager
@@ -30,6 +32,33 @@ class URLPayload(BaseModel):
                                              "Shapley, Integrated Gradients, signed Grad-CAM, RAG query candidates); "
                                              "adds about 1-2 s. Scans also get a Vietnamese explanation for normal "
                                              "users: see result.explanation_url")
+
+
+class BKBCheckPayload(BaseModel):
+    url: str = Field(..., min_length=3, max_length=2048)
+    texts: list[str] = Field(default_factory=list, max_length=10,
+                             description="page title, site name: names in them are matched with the BKB too")
+
+
+class ApprovePayload(BaseModel):
+    """Reviewer's corrections; a field left out keeps the proposal's own value."""
+    lookup_name: str | None = Field(None, max_length=200)
+    aliases: list[str] | None = Field(None, max_length=60)
+    all_legitimate_domains: list[str] | None = Field(None, max_length=30)
+    official_websites: list[str] | None = Field(None, max_length=10)
+    wikidata_qid: str | None = Field(None, max_length=13, description="Q12345; empty = a local id is made")
+    logos: list[str] | None = Field(None, max_length=10, description="logo file names to keep; omit = all")
+    note: str | None = Field(None, max_length=500)
+    force: bool = Field(False, description="add although a BKB brand has the same name or domain")
+
+
+class RejectPayload(BaseModel):
+    reason: str | None = Field(None, max_length=500)
+
+
+# Logos come from websites: never let a browser run one as a page (an SVG can carry script).
+LOGO_HEADERS = {"X-Content-Type-Options": "nosniff", "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+                "Cache-Control": "private, max-age=3600"}
 
 
 def create_app(config: Settings | None = None) -> FastAPI:
@@ -64,9 +93,21 @@ def create_app(config: Settings | None = None) -> FastAPI:
         if not service.ready:
             raise HTTPException(status_code=503, detail=service.model_error or "Model is unavailable")
 
+    def bkb():
+        if not service.bkb.ready:
+            raise HTTPException(status_code=503, detail=service.bkb.error or "BKB is still loading")
+        return service.bkb
+
+    def bkb_call(function, *args):
+        try:
+            return function(*args)
+        except BKBError as exc:
+            raise HTTPException(status_code=exc.status, detail={"message": exc.message, **exc.extra}) from exc
+
     @app.get("/health", tags=["service"])
     def health():
-        return {"status": "ok" if service.ready else "model_unavailable",
+        return {"bkb": service.bkb.stats(),
+                "status": "ok" if service.ready else "model_unavailable",
                 "model_loaded": service.ready, "model_error": service.model_error,
                 "browser_enabled": cfg.enable_browser,
                 "explanation_enabled": explainer.available(),
@@ -141,6 +182,62 @@ def create_app(config: Settings | None = None) -> FastAPI:
         if state is None:
             raise HTTPException(status_code=404, detail="Scan not found or expired")
         return state
+
+    # ------------------------------------------------------------ Brand Knowledge Base
+    @app.get("/api/v1/bkb", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    def bkb_stats():
+        return service.bkb.stats()
+
+    @app.post("/api/v1/bkb/check", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    def bkb_check(payload: BKBCheckPayload):
+        """BKB brands that may be the brand of this URL (by its domain, then by names in the address and texts).
+        This is what Brand Lookup sends to the lookup service as bkb_candidates. Nothing is fetched."""
+        try:
+            url = normalize_http_url(payload.url)
+        except UnsafeURL as exc:
+            raise HTTPException(status_code=422, detail=str(exc)) from exc
+        candidates = bkb().candidates(url, payload.texts)
+        return {"url": url, "domain_in_bkb": any(c["reason"] == "domain" for c in candidates), "candidates": candidates}
+
+    @app.get("/api/v1/bkb/brands", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    def bkb_search(q: str = Query(..., min_length=2, max_length=200), limit: int = Query(20, ge=1, le=50)):
+        return {"brands": bkb().search(q, limit)}
+
+    @app.get("/api/v1/bkb/brands/{brand_id}", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    def bkb_brand(brand_id: str):
+        return bkb_call(bkb().brand, brand_id)
+
+    @app.get("/api/v1/bkb/brands/{brand_id}/logos/{number}", tags=["bkb"], response_class=FileResponse,
+             dependencies=[Depends(require_api_key)])
+    def bkb_brand_logo(brand_id: str, number: int):
+        path, kind = bkb_call(bkb().brand_logo, brand_id, number)
+        return FileResponse(path, media_type=kind, headers=LOGO_HEADERS)
+
+    @app.get("/api/v1/bkb/proposals", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    def bkb_proposals(state: str = Query("PENDING", pattern="^(PENDING|APPROVED|REJECTED|ALL)$")):
+        """Brands Brand Lookup found that are not in the BKB, newest first."""
+        return {"proposals": bkb().proposals(None if state == "ALL" else state)}
+
+    @app.get("/api/v1/bkb/proposals/{proposal_id}", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    def bkb_proposal(proposal_id: str):
+        return bkb_call(bkb().proposal, proposal_id)
+
+    @app.get("/api/v1/bkb/proposals/{proposal_id}/logos/{name}", tags=["bkb"], response_class=FileResponse,
+             dependencies=[Depends(require_api_key)])
+    def bkb_proposal_logo(proposal_id: str, name: str):
+        path, kind = bkb_call(bkb().proposal_logo, proposal_id, name)
+        return FileResponse(path, media_type=kind, headers=LOGO_HEADERS)
+
+    @app.post("/api/v1/bkb/proposals/{proposal_id}/approve", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    def bkb_approve(proposal_id: str, payload: ApprovePayload):
+        """Add the brand to the BKB: a new brands/<slug>__lookup-<id>/ folder with brand.json, embedding_input.json,
+        provenance.json and logos/, plus its line in manifest.json and index.json. 409 with detail.conflicts when
+        the BKB already has a brand with the same name or domain (send force=true to add it anyway)."""
+        return bkb_call(bkb().approve, proposal_id, payload.model_dump(exclude_unset=True))
+
+    @app.post("/api/v1/bkb/proposals/{proposal_id}/reject", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    def bkb_reject(proposal_id: str, payload: RejectPayload):
+        return bkb_call(bkb().reject, proposal_id, payload.reason)
 
     return app
 

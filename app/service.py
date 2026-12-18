@@ -9,6 +9,7 @@ import time
 from pathlib import Path
 
 from .config import Settings
+from .bkb import BKBStore
 from .brand_lookup import BrandLookupClient
 
 log = logging.getLogger(__name__)
@@ -20,15 +21,23 @@ REQUIRED_FILES = ("upig_v7_htmlbiased_best.pt", "upig_v6_htmlfirst_best.pt", "up
 SCREENSHOT_KEY = "_screenshot_jpeg"
 
 
+def config_has_bkb(config: Settings) -> bool:
+    return config.bkb_dir is not None
+
+
 class UPIGService:
     def __init__(self, config: Settings):
         self.config = config
         self.model = None
         self.model_error: str | None = None
         self._lock = threading.Lock()
-        self.brand_lookup = BrandLookupClient(config)
+        self.bkb = BKBStore(config.bkb_dir)
+        self.brand_lookup = BrandLookupClient(config, bkb=self.bkb)
 
     def initialize(self):
+        # The BKB index loads in a second; only a first run without index.json reads every brand folder.
+        if config_has_bkb(self.config):
+            threading.Thread(target=self.bkb.load, daemon=True, name="upig_bkb_load").start()
         if not any((self.config.models_dir / name).is_file() for name in REQUIRED_FILES):
             self.model_error = (f"Missing checkpoint in {self.config.models_dir}: expected one of "
                                 + ", ".join(REQUIRED_FILES))

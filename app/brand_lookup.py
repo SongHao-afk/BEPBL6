@@ -184,8 +184,9 @@ def normalize_brand(data: dict, hostname: str) -> dict:
 
 
 class BrandLookupClient:
-    def __init__(self, config: Settings, session=None):
+    def __init__(self, config: Settings, session=None, bkb=None):
         self.config = config
+        self.bkb = bkb  # app.bkb.BKBStore or None
         self._session = session
         self._cache = OrderedDict()
         self._pending_jobs = OrderedDict()
@@ -236,6 +237,43 @@ class BrandLookupClient:
                 if retries[0] <= 0:
                     raise
                 retries[0] -= 1
+
+    def _bkb_ready(self):
+        return self.bkb is not None and self.bkb.ready
+
+    def _bkb_check(self, data: dict, result: dict, url: str):
+        """Is the brand the lookup found in our BKB? If not, leave a proposal for a reviewer.
+
+        The lookup service's own answer (data['bkb']) is accepted only for a brand id our BKB has; the
+        name and official domains are then compared with the whole BKB, not just the candidates sent.
+        """
+        if not self._bkb_ready():
+            return None
+        info = {'status': 'UNKNOWN', 'brand_id': None, 'brand_name': None, 'matched_by': None,
+                'domain_in_bkb': None, 'domains': [], 'logos': 0, 'proposal_id': None}
+        try:
+            if not result.get('brand_name'):
+                return info
+            upstream = data.get('bkb') if isinstance(data.get('bkb'), dict) else {}
+            entry, matched_by = None, None
+            if upstream.get('status') == 'IN_BKB' and upstream.get('brand_id') in self.bkb.brands:
+                entry = self.bkb.brands[upstream['brand_id']]
+                matched_by = upstream.get('matched_by') if upstream.get('matched_by') in ('chatgpt', 'domain', 'name') else 'chatgpt'
+            else:
+                found = self.bkb.match(result['brand_name'], result.get('aliases'),
+                                       [d.lstrip('.') for d in result.get('official_domains') or []])
+                if found:
+                    entry, matched_by = found
+            if entry:
+                info.update(status='IN_BKB', brand_id=entry['id'], brand_name=entry['name'], matched_by=matched_by,
+                            domain_in_bkb=self.bkb.domain_belongs(entry['id'], url),
+                            domains=entry['domains'][:10], logos=entry['logos'])
+            else:
+                proposal = self.bkb.propose(result, url, data.get('logos'), self.bkb.candidates(url))
+                info.update(status='NOT_IN_BKB', proposal_id=proposal['id'])
+        except Exception as exc:
+            log.warning('BKB check failed (%s)', type(exc).__name__)
+        return info
 
     def lookup(self, url: str):
         """Wait synchronously, with an absolute budget even for a trickling peer."""
@@ -296,8 +334,12 @@ class BrandLookupClient:
                     data = {'id': pending[1], 'status': 'pending'}
                     log.info('Brand Lookup resuming job %s', pending[1])
                 else:
-                    data = self._request(session, 'POST', self.endpoint, deadline, retries,
-                                         json={'url': lookup_key})
+                    # The lookup service gets the BKB brands that may be this site's brand, and says
+                    # which one it is, if any.
+                    payload = {'url': lookup_key}
+                    if self._bkb_ready():
+                        payload['bkb_candidates'] = self.bkb.candidates(lookup_key)
+                    data = self._request(session, 'POST', self.endpoint, deadline, retries, json=payload)
                 polls = 0
                 previous_status = None
                 while data.get('status') in ('pending', 'running'):
@@ -331,6 +373,7 @@ class BrandLookupClient:
                 if not isinstance(data, dict):
                     raise ValueError('Invalid lookup result')
                 result = normalize_brand(data, hostname)
+                result['bkb'] = self._bkb_check(data, result, lookup_key)
                 with self._cache_lock:
                     self._pending_jobs.pop(lookup_key, None)
                 log.info('Brand Lookup completed: %s', result['status'])

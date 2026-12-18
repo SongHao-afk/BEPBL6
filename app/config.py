@@ -33,6 +33,8 @@ class Settings:
     brand_lookup_timeout_seconds: float = 180
     brand_lookup_http_timeout_seconds: float = 15
     brand_lookup_cache_ttl_seconds: int = 86400
+    # Brand Knowledge Base folder (brands/, index.json, proposals/); None = no BKB. See tools/import_bkb.py.
+    bkb_dir: Path | None = None
     rag_explain_url: str = ""  # RAGCLAUDE demo server, e.g. http://127.0.0.1:8001; empty = no explanation
     rag_explain_timeout_seconds: float = 240
     # Same value as RAG_API_KEY on the RAG machine; needed when RAG runs on another machine.
@@ -43,7 +45,11 @@ class Settings:
         folder = Path(os.getenv("MODELS_DIR", "models/xaiv7"))
         if not folder.is_absolute():
             folder = ROOT / folder
+        bkb_dir = Path(os.getenv("BKB_DIR", "data/bkb").strip() or "data/bkb")
+        if not bkb_dir.is_absolute():
+            bkb_dir = ROOT / bkb_dir
         return cls(
+            bkb_dir=bkb_dir,
             models_dir=folder,
             device=os.getenv("UPIG_DEVICE", "auto"),
             enable_browser=_bool("ENABLE_BROWSER", True),
