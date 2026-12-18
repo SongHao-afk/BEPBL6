@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "7-11",
+    "7-Eleven",
+    "7-إلفن",
+    "7-اليفن",
+    "711",
+    "7仔",
+    "Seven Eleven",
+    "Seven-Eleven",
+    "סבן אילבן",
+    "سون ایلون",
+    "سیون الیون",
+    "เซเว่น อีเลฟเว่น",
+    "ເຊເວັ່ນ ອີເລຟເວັ່ນ",
+    "၇-ဆယ့်တစ်",
+    "セブン-イレブン",
+    "セブンイレブン",
+    "七·十一",
+    "七仔",
+    "七至十一",
+    "柒·拾壹",
+    "柒仔",
+    "세븐일레븐"
+  ],
+  "all_legitimate_domains": [
+    "7-eleven.com"
+  ],
+  "direct_domains": [
+    "7-eleven.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "7-eleven.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/42fef86f792dc5568993f4f52be93ea36cdce6ec25bcd0f55967c4cc8affc2df.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "42fef86f792dc5568993f4f52be93ea36cdce6ec25bcd0f55967c4cc8affc2df",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "7-Eleven",
+      "source_name": "legacy",
+      "source_qid": "Q259340",
+      "source_role": "BASE",
+      "source_asset_path": "assets/42fef86f792dc5568993f4f52be93ea36cdce6ec25bcd0f55967c4cc8affc2df.svg"
+    },
+    {
+      "asset_path": "logos/73afaaf71535251cbb57e5c97c146a7861f2ecf40149211f0b9fb2925c9bf5ad.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "73afaaf71535251cbb57e5c97c146a7861f2ecf40149211f0b9fb2925c9bf5ad",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "7-Eleven",
+      "source_name": "legacy",
+      "source_qid": "Q259340",
+      "source_role": "BASE",
+      "source_asset_path": "assets/73afaaf71535251cbb57e5c97c146a7861f2ecf40149211f0b9fb2925c9bf5ad.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q259340",
+  "lookup_name": "7-Eleven",
+  "member_canonical_brand_ids": [
+    "qid:Q259340"
+  ],
+  "member_qids": [
+    "Q259340"
+  ],
+  "official_websites": [
+    "https://www.7-eleven.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "7-eleven.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

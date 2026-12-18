@@ -1,0 +1,53 @@
+{
+  "aliases": [
+    "INCIBE",
+    "Institut Nacional de Ciberseguretat",
+    "Instituto Nacional de Ciberseguridad"
+  ],
+  "all_legitimate_domains": [
+    "incibe.es"
+  ],
+  "direct_domains": [
+    "incibe.es"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "incibe.es",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image copy.png",
+      "sha256": "8236654e75bc5398f8bf9e1036e153fbfa49cfb3bbf121092bfd240714698843"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "f524fc350ad41201e7b6bf099e2659c1408b56697578fd47b0df4bb7a5318bc5"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5907084",
+  "lookup_name": "INCIBE",
+  "member_canonical_brand_ids": [
+    "qid:Q5907084"
+  ],
+  "member_qids": [
+    "Q5907084"
+  ],
+  "official_websites": [
+    "https://www.incibe.es"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "incibe.es"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

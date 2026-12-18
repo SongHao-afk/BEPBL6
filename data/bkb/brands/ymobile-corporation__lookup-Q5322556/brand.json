@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "EAccess",
+    "Y!mobile",
+    "ymobile",
+    "Ymobile Corporation",
+    "イーアクセス",
+    "ワイモバイル",
+    "ワイモバイル株式会社"
+  ],
+  "all_legitimate_domains": [
+    "ymobile.jp"
+  ],
+  "direct_domains": [
+    "ymobile.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ymobile.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6a5902ffc2b5d3bbc96a30f3eafe837a0d2460c7a1bb2177b40681d99f5c4cf5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "6a5902ffc2b5d3bbc96a30f3eafe837a0d2460c7a1bb2177b40681d99f5c4cf5",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Ymobile Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q5322556",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6a5902ffc2b5d3bbc96a30f3eafe837a0d2460c7a1bb2177b40681d99f5c4cf5.png"
+    },
+    {
+      "asset_path": "logos/b11589f34241910e082225e88f3218ca074d34976f1d124942cc8addbe2bac8e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b11589f34241910e082225e88f3218ca074d34976f1d124942cc8addbe2bac8e",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Ymobile Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q5322556",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b11589f34241910e082225e88f3218ca074d34976f1d124942cc8addbe2bac8e.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5322556",
+  "lookup_name": "Ymobile Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q5322556"
+  ],
+  "member_qids": [
+    "Q5322556"
+  ],
+  "official_websites": [
+    "https://www.ymobile.jp"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ymobile.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

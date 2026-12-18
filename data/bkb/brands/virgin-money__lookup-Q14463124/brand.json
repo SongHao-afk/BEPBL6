@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Virgin Money",
+    "ویرجین مانی",
+    "ヴァージン・マネー"
+  ],
+  "all_legitimate_domains": [
+    "virgin.com"
+  ],
+  "direct_domains": [
+    "virgin.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "virgin.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d111b80007f32d80c3063b62c17e24f5d4fab78097f714d6ce89de2b3acf96d8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d111b80007f32d80c3063b62c17e24f5d4fab78097f714d6ce89de2b3acf96d8",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Virgin Money",
+      "source_name": "legacy",
+      "source_qid": "Q14463124",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d111b80007f32d80c3063b62c17e24f5d4fab78097f714d6ce89de2b3acf96d8.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q14463124",
+  "lookup_name": "Virgin Money",
+  "member_canonical_brand_ids": [
+    "qid:Q14463124"
+  ],
+  "member_qids": [
+    "Q14463124"
+  ],
+  "official_websites": [
+    "http://www.virgin.com/money"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "virgin.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

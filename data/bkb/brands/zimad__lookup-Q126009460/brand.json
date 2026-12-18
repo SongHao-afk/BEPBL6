@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "ZiMAD"
+  ],
+  "all_legitimate_domains": [
+    "zimad.com"
+  ],
+  "direct_domains": [
+    "zimad.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "zimad.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "8325637e9f507eb943ee55829e2b6ea9afd1dbd7c90a225887862e9996384920"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q126009460",
+  "lookup_name": "ZiMAD",
+  "member_canonical_brand_ids": [
+    "qid:Q126009460"
+  ],
+  "member_qids": [
+    "Q126009460"
+  ],
+  "official_websites": [
+    "https://zimad.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "zimad.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

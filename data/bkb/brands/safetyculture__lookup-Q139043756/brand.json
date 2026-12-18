@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "iAuditor",
+    "Mitti",
+    "Mitti Holdings Pty Ltd",
+    "SafetyCulture",
+    "SafetyCulture Pty Ltd"
+  ],
+  "all_legitimate_domains": [
+    "safetyculture.com"
+  ],
+  "direct_domains": [
+    "safetyculture.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "safetyculture.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/aebb21a9ab07f18090a5bc17c4bbdc15b7c875b5be9f304e237a3f667c4a4c81.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "aebb21a9ab07f18090a5bc17c4bbdc15b7c875b5be9f304e237a3f667c4a4c81",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "SafetyCulture",
+      "source_name": "legacy",
+      "source_qid": "Q139043756",
+      "source_role": "BASE",
+      "source_asset_path": "assets/aebb21a9ab07f18090a5bc17c4bbdc15b7c875b5be9f304e237a3f667c4a4c81.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139043756",
+  "lookup_name": "SafetyCulture",
+  "member_canonical_brand_ids": [
+    "qid:Q139043756"
+  ],
+  "member_qids": [
+    "Q139043756"
+  ],
+  "official_websites": [
+    "https://safetyculture.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "safetyculture.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

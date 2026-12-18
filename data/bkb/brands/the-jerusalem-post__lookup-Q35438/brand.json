@@ -1,0 +1,118 @@
+{
+  "aliases": [
+    "Jerusalem Post",
+    "JP",
+    "JPost",
+    "Jpost.com",
+    "Palestine Post",
+    "The Jerusalem Post",
+    "The Palestine Post",
+    "Джерузалем пост",
+    "Джерусалем пост",
+    "Иерусалим пост",
+    "Џерузалем пост",
+    "ג'רוזלם פוסט",
+    "ג'רוסלם פוסט",
+    "דזשערוסאלעם פאוסט",
+    "דזשערוסאלעם פאסט",
+    "די דזשערוסאלעם פאוסט",
+    "דשערוזעלעם פאוסט",
+    "הג'רוזלם פוסט",
+    "זשערוסאַלעם פּאָוסט",
+    "זשערוסאלעם פאוסט",
+    "זשערוסאלעם פאסט",
+    "פלסטיין פוסט",
+    "פלשתיין פוסט",
+    "الجيروزاليم بوست",
+    "الجيروزليم بوست",
+    "اورشلیم پست",
+    "جروزالم پست",
+    "جوروزاليم بوست",
+    "جيروزاليم بوست",
+    "دی جروشلم پوسٹ",
+    "روزنامه جروزالم پست",
+    "روزنامهٔ جروزالم پست",
+    "فلسطین پست",
+    "द जेरुसेलम पोस्ट",
+    "দ্য জেরুজালেম পোস্ট",
+    "দ্য জেরুসালেম পোস্ট",
+    "იერუსალემ პოსტი",
+    "エルサレム・ポスト",
+    "耶路撒冷邮报",
+    "예루살렘 포스트"
+  ],
+  "all_legitimate_domains": [
+    "jpost.com"
+  ],
+  "direct_domains": [
+    "jpost.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jpost.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/92898971e3a62002d87f6a7283eaafbd75b040523f00954b3bce28e16324d150.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "92898971e3a62002d87f6a7283eaafbd75b040523f00954b3bce28e16324d150",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "The Jerusalem Post",
+      "source_name": "legacy",
+      "source_qid": "Q35438",
+      "source_role": "BASE",
+      "source_asset_path": "assets/92898971e3a62002d87f6a7283eaafbd75b040523f00954b3bce28e16324d150.png"
+    },
+    {
+      "asset_path": "logos/a5e8e79b226bbcdcf01ec1d2903ceb522ff958b7459f8fdcb366a9f9deda7098.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a5e8e79b226bbcdcf01ec1d2903ceb522ff958b7459f8fdcb366a9f9deda7098",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "The Jerusalem Post",
+      "source_name": "legacy",
+      "source_qid": "Q35438",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a5e8e79b226bbcdcf01ec1d2903ceb522ff958b7459f8fdcb366a9f9deda7098.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q35438",
+  "lookup_name": "The Jerusalem Post",
+  "member_canonical_brand_ids": [
+    "qid:Q35438"
+  ],
+  "member_qids": [
+    "Q35438"
+  ],
+  "official_websites": [
+    "https://jpost.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "jpost.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

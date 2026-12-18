@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Grong Sparebank"
+  ],
+  "all_legitimate_domains": [
+    "grong-sparebank.no"
+  ],
+  "direct_domains": [
+    "grong-sparebank.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "grong-sparebank.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/03b79708165086e8da166559781dcdd912c481c2d0980732a485e5658148bc76.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "03b79708165086e8da166559781dcdd912c481c2d0980732a485e5658148bc76",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Grong Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q5610207",
+      "source_role": "BASE",
+      "source_asset_path": "assets/03b79708165086e8da166559781dcdd912c481c2d0980732a485e5658148bc76.webp"
+    },
+    {
+      "asset_path": "logos/35938df64f8fbf566f3830196d4d39397814b1208519989e8eb5a8b7ba5b8967.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "35938df64f8fbf566f3830196d4d39397814b1208519989e8eb5a8b7ba5b8967",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Grong Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q5610207",
+      "source_role": "BASE",
+      "source_asset_path": "assets/35938df64f8fbf566f3830196d4d39397814b1208519989e8eb5a8b7ba5b8967.svg"
+    },
+    {
+      "asset_path": "logos/74c574bb96096dc656cf0ed1f81162aa0f5a2cb56df91ee8143ed1863ff3b7fd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "74c574bb96096dc656cf0ed1f81162aa0f5a2cb56df91ee8143ed1863ff3b7fd",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Grong Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q5610207",
+      "source_role": "BASE",
+      "source_asset_path": "assets/74c574bb96096dc656cf0ed1f81162aa0f5a2cb56df91ee8143ed1863ff3b7fd.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5610207",
+  "lookup_name": "Grong Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q5610207"
+  ],
+  "member_qids": [
+    "Q5610207"
+  ],
+  "official_websites": [
+    "https://www.grong-sparebank.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "grong-sparebank.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

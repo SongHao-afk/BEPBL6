@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "GRIN",
+    "GRIN Verlag",
+    "GRINフェアラーク",
+    "kirsten.soerries@grin.com"
+  ],
+  "all_legitimate_domains": [
+    "grin.com"
+  ],
+  "direct_domains": [
+    "grin.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "grin.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5ed49a8764d112736462cc4801dc07d3550fda9fe7211d1f66860520e3d14794.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5ed49a8764d112736462cc4801dc07d3550fda9fe7211d1f66860520e3d14794",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "GRIN Verlag",
+      "source_name": "legacy",
+      "source_qid": "Q1244838",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5ed49a8764d112736462cc4801dc07d3550fda9fe7211d1f66860520e3d14794.svg"
+    },
+    {
+      "asset_path": "logos/f8c6a810b13fa223cc0ca60bb925cea680ee5e608b0cf48ca058a3f6c67a6532.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "f8c6a810b13fa223cc0ca60bb925cea680ee5e608b0cf48ca058a3f6c67a6532",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "GRIN Verlag",
+      "source_name": "legacy",
+      "source_qid": "Q1244838",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f8c6a810b13fa223cc0ca60bb925cea680ee5e608b0cf48ca058a3f6c67a6532.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1244838",
+  "lookup_name": "GRIN Verlag",
+  "member_canonical_brand_ids": [
+    "qid:Q1244838"
+  ],
+  "member_qids": [
+    "Q1244838"
+  ],
+  "official_websites": [
+    "https://www.grin.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "grin.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

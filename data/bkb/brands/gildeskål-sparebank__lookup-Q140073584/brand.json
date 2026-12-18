@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Gildeskål Sparebank"
+  ],
+  "all_legitimate_domains": [
+    "gildeskaal-sparebank.no"
+  ],
+  "direct_domains": [
+    "gildeskaal-sparebank.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gildeskaal-sparebank.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/35bac080217b4c2dbf6f3a70fd504fa8fdd9c9980c1e90bc8713ed8db01018ff.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "35bac080217b4c2dbf6f3a70fd504fa8fdd9c9980c1e90bc8713ed8db01018ff",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Gildeskål Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073584",
+      "source_role": "BASE",
+      "source_asset_path": "assets/35bac080217b4c2dbf6f3a70fd504fa8fdd9c9980c1e90bc8713ed8db01018ff.svg"
+    },
+    {
+      "asset_path": "logos/4d64c0886b6949be91d9f8e8de64dec9910f2f96f7f7a92c9ce91b10abbed2d1.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "4d64c0886b6949be91d9f8e8de64dec9910f2f96f7f7a92c9ce91b10abbed2d1",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Gildeskål Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073584",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4d64c0886b6949be91d9f8e8de64dec9910f2f96f7f7a92c9ce91b10abbed2d1.webp"
+    },
+    {
+      "asset_path": "logos/d43ae71fb3c0a134414bba8460c5c6b1c5f6514ae9526240247c3ae1cbf544bf.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d43ae71fb3c0a134414bba8460c5c6b1c5f6514ae9526240247c3ae1cbf544bf",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Gildeskål Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073584",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d43ae71fb3c0a134414bba8460c5c6b1c5f6514ae9526240247c3ae1cbf544bf.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140073584",
+  "lookup_name": "Gildeskål Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q140073584"
+  ],
+  "member_qids": [
+    "Q140073584"
+  ],
+  "official_websites": [
+    "https://www.gildeskaal-sparebank.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gildeskaal-sparebank.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

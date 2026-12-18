@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "Griffin",
+    "Griffin Bank"
+  ],
+  "all_legitimate_domains": [
+    "griffin.com"
+  ],
+  "direct_domains": [
+    "griffin.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "griffin.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "0f6c5722ef8fffe26ca3400c0d15e8468b1211a71c4d779c4eb3346a9ab92120"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q137591254",
+  "lookup_name": "Griffin Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q137591254"
+  ],
+  "member_qids": [
+    "Q137591254"
+  ],
+  "official_websites": [
+    "https://griffin.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "griffin.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "LabCorp",
+    "Laboratory Corporation of America Holdings",
+    "لب‌کورپ",
+    "لیب کارپ",
+    "ラボラトリー・コーポレイション・オブ・アメリカ・ホールディングス"
+  ],
+  "all_legitimate_domains": [
+    "labcorp.com"
+  ],
+  "direct_domains": [
+    "labcorp.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "labcorp.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/488f84806095e45b3ad2696ac1031c5067478112335f1e9bad2852d6ddb0e5a6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "488f84806095e45b3ad2696ac1031c5067478112335f1e9bad2852d6ddb0e5a6",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "LabCorp",
+      "source_name": "legacy",
+      "source_qid": "Q6466630",
+      "source_role": "BASE",
+      "source_asset_path": "assets/488f84806095e45b3ad2696ac1031c5067478112335f1e9bad2852d6ddb0e5a6.svg"
+    },
+    {
+      "asset_path": "logos/703bac4c1646b713f3b73aea620ec0a0cf6d8c81fceb9521ea69b6a405d8c389.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "703bac4c1646b713f3b73aea620ec0a0cf6d8c81fceb9521ea69b6a405d8c389",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "LabCorp",
+      "source_name": "legacy",
+      "source_qid": "Q6466630",
+      "source_role": "BASE",
+      "source_asset_path": "assets/703bac4c1646b713f3b73aea620ec0a0cf6d8c81fceb9521ea69b6a405d8c389.webp"
+    },
+    {
+      "asset_path": "logos/80af61b6fba7fff41e1fbfb975dec34b2496a0912f3d3cd5ff8edc0b53f62a97.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "80af61b6fba7fff41e1fbfb975dec34b2496a0912f3d3cd5ff8edc0b53f62a97",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "LabCorp",
+      "source_name": "legacy",
+      "source_qid": "Q6466630",
+      "source_role": "BASE",
+      "source_asset_path": "assets/80af61b6fba7fff41e1fbfb975dec34b2496a0912f3d3cd5ff8edc0b53f62a97.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6466630",
+  "lookup_name": "LabCorp",
+  "member_canonical_brand_ids": [
+    "qid:Q6466630"
+  ],
+  "member_qids": [
+    "Q6466630"
+  ],
+  "official_websites": [
+    "https://www.labcorp.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "labcorp.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

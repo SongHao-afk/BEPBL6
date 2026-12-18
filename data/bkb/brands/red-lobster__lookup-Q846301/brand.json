@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Red Lobster",
+    "Red Lobster Hospitality LLC",
+    "Կարմիր խեցգետին",
+    "לובסטר אדום",
+    "רד לובסטר",
+    "ريد لوبستر",
+    "レッドロブスター",
+    "レッドロブスタージャパン",
+    "紅龍蝦餐館",
+    "红龙虾餐厅",
+    "레드 랍스터"
+  ],
+  "all_legitimate_domains": [
+    "redlobster.com"
+  ],
+  "direct_domains": [
+    "redlobster.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "redlobster.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/bf366e983c997a58c41bc35ad0d2910f3871e8df1214a5a2361b03009533f9b7.png",
+      "sha256": "bf366e983c997a58c41bc35ad0d2910f3871e8df1214a5a2361b03009533f9b7",
+      "source_url": "https://www.redlobster.com/static/7a0b9636/favicon.67a8782a1239.ico",
+      "source_page": "https://www.redlobster.com",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "e60d5e4e675a1aaf44a6bca8ec2e8c3b049b38e8f1be52de231cc84e0709af03"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q846301",
+  "lookup_name": "Red Lobster",
+  "member_canonical_brand_ids": [
+    "qid:Q846301"
+  ],
+  "member_qids": [
+    "Q846301"
+  ],
+  "official_websites": [
+    "https://www.redlobster.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "redlobster.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

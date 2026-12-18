@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Bear Transit",
+    "حافلات النقل"
+  ],
+  "all_legitimate_domains": [
+    "pt.berkeley.edu"
+  ],
+  "direct_domains": [
+    "pt.berkeley.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pt.berkeley.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5c2926f8ff21a96a7140a24d33b3e0b7ff159ee214546ab6c476171e5c3a7f0f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5c2926f8ff21a96a7140a24d33b3e0b7ff159ee214546ab6c476171e5c3a7f0f",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Bear Transit",
+      "source_name": "legacy",
+      "source_qid": "Q4876580",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5c2926f8ff21a96a7140a24d33b3e0b7ff159ee214546ab6c476171e5c3a7f0f.svg"
+    },
+    {
+      "asset_path": "logos/688fed10eecea7a792ca2cd8df78b2e31f281333d2356587c62f369c2b3bf9c0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "688fed10eecea7a792ca2cd8df78b2e31f281333d2356587c62f369c2b3bf9c0",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Bear Transit",
+      "source_name": "legacy",
+      "source_qid": "Q4876580",
+      "source_role": "BASE",
+      "source_asset_path": "assets/688fed10eecea7a792ca2cd8df78b2e31f281333d2356587c62f369c2b3bf9c0.svg"
+    },
+    {
+      "asset_path": "logos/e26edfb8ff8828026ebc7eb8a2fe1353c9d459021c703f159dc3dbce5116fab5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e26edfb8ff8828026ebc7eb8a2fe1353c9d459021c703f159dc3dbce5116fab5",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Bear Transit",
+      "source_name": "legacy",
+      "source_qid": "Q4876580",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e26edfb8ff8828026ebc7eb8a2fe1353c9d459021c703f159dc3dbce5116fab5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4876580",
+  "lookup_name": "Bear Transit",
+  "member_canonical_brand_ids": [
+    "qid:Q4876580"
+  ],
+  "member_qids": [
+    "Q4876580"
+  ],
+  "official_websites": [
+    "http://pt.berkeley.edu/around/transit/routes"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "berkeley.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

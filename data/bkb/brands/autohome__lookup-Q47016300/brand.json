@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Autohome",
+    "Autohome Inc.",
+    "Beijing Autohome Information Technology Co.,Ltd.",
+    "北京车之家信息技术有限公司",
+    "汽车之家"
+  ],
+  "all_legitimate_domains": [
+    "autohome.com.cn"
+  ],
+  "direct_domains": [
+    "autohome.com.cn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "autohome.com.cn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ce5406b83e312d26c99bead623a1ef604486372b4ce11aaa8ffc1c94863861ae.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ce5406b83e312d26c99bead623a1ef604486372b4ce11aaa8ffc1c94863861ae",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Autohome",
+      "source_name": "legacy",
+      "source_qid": "Q47016300",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ce5406b83e312d26c99bead623a1ef604486372b4ce11aaa8ffc1c94863861ae.png"
+    },
+    {
+      "asset_path": "logos/f88f67f8e0258ffa69a8c824c97f218aa508bbb3be34e7710af1fc306955c665.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f88f67f8e0258ffa69a8c824c97f218aa508bbb3be34e7710af1fc306955c665",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Autohome",
+      "source_name": "legacy",
+      "source_qid": "Q47016300",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f88f67f8e0258ffa69a8c824c97f218aa508bbb3be34e7710af1fc306955c665.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q47016300",
+  "lookup_name": "Autohome",
+  "member_canonical_brand_ids": [
+    "qid:Q47016300"
+  ],
+  "member_qids": [
+    "Q47016300"
+  ],
+  "official_websites": [
+    "https://www.autohome.com.cn/about/index.htm"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "autohome.com.cn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

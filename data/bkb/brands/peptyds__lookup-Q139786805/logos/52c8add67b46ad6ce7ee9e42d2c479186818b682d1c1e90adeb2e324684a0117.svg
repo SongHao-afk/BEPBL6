@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 168" width="600" height="168" role="img" aria-label="Peptyds">
+  <defs>
+    
+    <radialGradient id="lc-core-d" cx="0.42" cy="0.40" r="0.55">
+      <stop offset="0%" stop-color="#eaf0ff"></stop>
+      <stop offset="28%" stop-color="#7da0ff"></stop>
+      <stop offset="62%" stop-color="#2156E8"></stop>
+      <stop offset="100%" stop-color="#1a42cc" stop-opacity="0.9"></stop>
+    </radialGradient>
+    <radialGradient id="lc-glow-d" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#2156E8" stop-opacity="0.5"></stop>
+      <stop offset="60%" stop-color="#2156E8" stop-opacity="0.12"></stop>
+      <stop offset="100%" stop-color="#2156E8" stop-opacity="0"></stop>
+    </radialGradient>
+    <linearGradient id="lc-vessel-d" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.22)"></stop>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.04)"></stop>
+    </linearGradient>
+  </defs>
+
+  
+
+
+  
+  <g transform="translate(36,36)">
+    
+    <circle cx="48" cy="48" r="38" fill="url(#lc-glow-d)"></circle>
+    
+    <rect x="26" y="14" width="44" height="68" rx="22" fill="rgba(255,255,255,0.02)" stroke="url(#lc-vessel-d)" stroke-width="1.2"></rect>
+    
+    <path d="M30 36 Q48 32 66 36" stroke="rgba(142,223,242,0.35)" stroke-width="0.8" fill="none" stroke-linecap="round"></path>
+    
+    <circle cx="48" cy="54" r="14" fill="url(#lc-core-d)"></circle>
+    
+    <ellipse cx="43" cy="49" rx="4" ry="2.4" fill="rgba(255,255,255,0.7)" transform="rotate(-28 43 49)"></ellipse>
+    
+    <ellipse cx="48" cy="54" rx="20" ry="6.5" fill="none" stroke="rgba(142,223,242,0.28)" stroke-width="0.6" transform="rotate(-18 48 54)"></ellipse>
+  </g>
+
+  
+  <text x="160" y="108" font-family="&#39;Instrument Serif&#39;, Georgia, serif" font-size="84" fill="#fcfdff" letter-spacing="-1">Peptyds</text>
+</svg>

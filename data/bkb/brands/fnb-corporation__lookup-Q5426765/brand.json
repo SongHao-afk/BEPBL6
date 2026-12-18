@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "F.N.B.",
+    "F.N.B. Corporation",
+    "First National Bank",
+    "FNB Corporation",
+    "Primer banco nacional",
+    "اف.ان.بی. کورپوریشن",
+    "ایف این بی کارپوریشن",
+    "第一国民银行",
+    "第一国立銀行",
+    "第一國民銀行"
+  ],
+  "all_legitimate_domains": [
+    "fnb-online.com"
+  ],
+  "direct_domains": [
+    "fnb-online.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fnb-online.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ef0d9284e854c32b211365dc0525a42c52a9086a9fc57085ceb7ff9cc4904e95.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ef0d9284e854c32b211365dc0525a42c52a9086a9fc57085ceb7ff9cc4904e95",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "FNB Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q5426765",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ef0d9284e854c32b211365dc0525a42c52a9086a9fc57085ceb7ff9cc4904e95.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5426765",
+  "lookup_name": "FNB Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q5426765"
+  ],
+  "member_qids": [
+    "Q5426765"
+  ],
+  "official_websites": [
+    "https://www.fnb-online.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fnb-online.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

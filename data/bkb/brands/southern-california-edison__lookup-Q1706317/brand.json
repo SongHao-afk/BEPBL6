@@ -1,0 +1,56 @@
+{
+  "aliases": [
+    "SCE",
+    "SCE Corp",
+    "Southern California Edison",
+    "Southern California Edison Company",
+    "דרום קליפורניה אדיסון",
+    "سادرن کلیفرنیا ادیسن",
+    "ساودێرن کالیفۆڕنیا ئەدیسن",
+    "سدرن کیلیفورنیا ایڈیسن",
+    "サザン・カリフォルニア・エジソン",
+    "南加州愛迪生公司",
+    "南加州爱迪生"
+  ],
+  "all_legitimate_domains": [
+    "sce.com"
+  ],
+  "direct_domains": [
+    "sce.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sce.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "7025970c2b34a2d0178502c036199f2b8bc34a595c3d478f8799527f2ee8bf45"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1706317",
+  "lookup_name": "Southern California Edison",
+  "member_canonical_brand_ids": [
+    "qid:Q1706317"
+  ],
+  "member_qids": [
+    "Q1706317"
+  ],
+  "official_websites": [
+    "https://www.sce.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sce.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

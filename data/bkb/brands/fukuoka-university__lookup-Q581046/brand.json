@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Fukuoka Daigaku",
+    "Fukuoka University",
+    "Fukuokako Unibertsitatea",
+    "Fukuokas universitet",
+    "Ollscoil Fukuoka",
+    "Prifysgol Fukuoka",
+    "Universidad de Fukuoka",
+    "Universidade de Fukuoka",
+    "Universidá de Fukuoka",
+    "Universitat de Fukuoka",
+    "Universiteit van Fukuoka",
+    "Universität Fukuoka",
+    "université de Fukuoka",
+    "Đại học Fukuoka",
+    "Университет Фукуоки",
+    "אוניברסיטת פוקואוקה",
+    "福大",
+    "福岡大学",
+    "福岡大學",
+    "복강대학",
+    "후쿠오카 대학"
+  ],
+  "all_legitimate_domains": [
+    "fukuoka-u.ac.jp"
+  ],
+  "direct_domains": [
+    "fukuoka-u.ac.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fukuoka-u.ac.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/26feb0906618698e03e0aa9be9d86418aec99c1025662b970985a5ccf7c1f89f.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "26feb0906618698e03e0aa9be9d86418aec99c1025662b970985a5ccf7c1f89f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Fukuoka University",
+      "source_name": "legacy",
+      "source_qid": "Q581046",
+      "source_role": "BASE",
+      "source_asset_path": "assets/26feb0906618698e03e0aa9be9d86418aec99c1025662b970985a5ccf7c1f89f.webp"
+    },
+    {
+      "asset_path": "logos/574e67f707cde0e3e985d93af851a899ab9b742f3f96f25e2d4a8a665366dee0.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "574e67f707cde0e3e985d93af851a899ab9b742f3f96f25e2d4a8a665366dee0",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Fukuoka University",
+      "source_name": "legacy",
+      "source_qid": "Q581046",
+      "source_role": "BASE",
+      "source_asset_path": "assets/574e67f707cde0e3e985d93af851a899ab9b742f3f96f25e2d4a8a665366dee0.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q581046",
+  "lookup_name": "Fukuoka University",
+  "member_canonical_brand_ids": [
+    "qid:Q581046"
+  ],
+  "member_qids": [
+    "Q581046"
+  ],
+  "official_websites": [
+    "http://www.fukuoka-u.ac.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fukuoka-u.ac.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

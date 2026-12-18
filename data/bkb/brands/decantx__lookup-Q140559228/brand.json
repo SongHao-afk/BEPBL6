@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Decant X",
+    "DecantX",
+    "DecantX LLC",
+    "DecantX.com"
+  ],
+  "all_legitimate_domains": [
+    "decantx.com"
+  ],
+  "direct_domains": [
+    "decantx.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "decantx.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0879881a5170ceffbc4f348ca7a175e4c8439de406e5dd9c8b4d7ed858840a10.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "0879881a5170ceffbc4f348ca7a175e4c8439de406e5dd9c8b4d7ed858840a10",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "DecantX",
+      "source_name": "legacy",
+      "source_qid": "Q140559228",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0879881a5170ceffbc4f348ca7a175e4c8439de406e5dd9c8b4d7ed858840a10.webp"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "376d53968eecc207312c2a1d625e5e559f0c3bffa311be478c269e69acaaae13"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140559228",
+  "lookup_name": "DecantX",
+  "member_canonical_brand_ids": [
+    "qid:Q140559228"
+  ],
+  "member_qids": [
+    "Q140559228"
+  ],
+  "official_websites": [
+    "https://www.decantx.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "decantx.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

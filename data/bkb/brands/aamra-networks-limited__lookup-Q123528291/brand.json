@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Aamra Networks Limited"
+  ],
+  "all_legitimate_domains": [
+    "aamranetworks.com"
+  ],
+  "direct_domains": [
+    "aamranetworks.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aamranetworks.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/88dcedeeb4a117915563c091f1648634cdd76da28e986172050b7c29e917f5a4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "88dcedeeb4a117915563c091f1648634cdd76da28e986172050b7c29e917f5a4",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Aamra Networks Limited",
+      "source_name": "legacy",
+      "source_qid": "Q123528291",
+      "source_role": "BASE",
+      "source_asset_path": "assets/88dcedeeb4a117915563c091f1648634cdd76da28e986172050b7c29e917f5a4.png"
+    },
+    {
+      "asset_path": "logos/b44bafc26038c5dec9f6fe814112fd06103f62e282f155eb4f1ab181cee42235.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b44bafc26038c5dec9f6fe814112fd06103f62e282f155eb4f1ab181cee42235",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Aamra Networks Limited",
+      "source_name": "legacy",
+      "source_qid": "Q123528291",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b44bafc26038c5dec9f6fe814112fd06103f62e282f155eb4f1ab181cee42235.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q123528291",
+  "lookup_name": "Aamra Networks Limited",
+  "member_canonical_brand_ids": [
+    "qid:Q123528291"
+  ],
+  "member_qids": [
+    "Q123528291"
+  ],
+  "official_websites": [
+    "https://www.aamranetworks.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "aamranetworks.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

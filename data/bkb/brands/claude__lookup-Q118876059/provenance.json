@@ -1,0 +1,44 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q118876059",
+  "member_qids": [
+    "Q118876059"
+  ],
+  "member_canonical_brand_ids": [
+    "qid:Q118876059"
+  ],
+  "source_assets": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/00/7c/eb007c0a-a26e-eb3e-9f89-cb1c37049237/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q118876059",
+      "revision_id": 2555926351,
+      "languages": [
+        "en",
+        "vi"
+      ]
+    },
+    {
+      "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=4",
+      "app_name": "Claude by Anthropic",
+      "publisher": "Anthropic PBC"
+    }
+  ],
+  "logo_sources": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/00/7c/eb007c0a-a26e-eb3e-9f89-cb1c37049237/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "page": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=4"
+    }
+  ],
+  "notes": [
+    "Pending user review; not imported into BKB.",
+    "Original official app icon; not a separate corporate wordmark.",
+    "Domain list is curated and not exhaustive. No feature vectors.",
+    "Excluded ambiguous/historical/version aliases: Claude 2.1"
+  ]
+}

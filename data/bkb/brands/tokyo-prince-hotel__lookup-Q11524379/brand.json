@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Tokyo Prince Hotel",
+    "东京王子大饭店",
+    "東京プリンスホテル",
+    "東京王子大飯店",
+    "東京王子飯店",
+    "도쿄 프린스호텔"
+  ],
+  "all_legitimate_domains": [
+    "princehotels.co.jp"
+  ],
+  "direct_domains": [
+    "princehotels.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "princehotels.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8be8123ce9d06552e16ea58a2ab48ce314d9628804fcea09755170933acc64c5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8be8123ce9d06552e16ea58a2ab48ce314d9628804fcea09755170933acc64c5",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Tokyo Prince Hotel",
+      "source_name": "legacy",
+      "source_qid": "Q11524379",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8be8123ce9d06552e16ea58a2ab48ce314d9628804fcea09755170933acc64c5.png"
+    },
+    {
+      "asset_path": "logos/c47c02973e1334b954777649b25f3fc6ad1545ba471c9ec74a1d118498649dd6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c47c02973e1334b954777649b25f3fc6ad1545ba471c9ec74a1d118498649dd6",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Tokyo Prince Hotel",
+      "source_name": "legacy",
+      "source_qid": "Q11524379",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c47c02973e1334b954777649b25f3fc6ad1545ba471c9ec74a1d118498649dd6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11524379",
+  "lookup_name": "Tokyo Prince Hotel",
+  "member_canonical_brand_ids": [
+    "qid:Q11524379"
+  ],
+  "member_qids": [
+    "Q11524379"
+  ],
+  "official_websites": [
+    "http://www.princehotels.co.jp/tokyo/",
+    "https://www.princehotels.co.jp/tokyo/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "princehotels.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

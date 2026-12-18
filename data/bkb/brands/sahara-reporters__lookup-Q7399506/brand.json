@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Sahara Reporters",
+    "SaharaTV",
+    "مراسلون الصحراء"
+  ],
+  "all_legitimate_domains": [
+    "saharareporters.com"
+  ],
+  "direct_domains": [
+    "saharareporters.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "saharareporters.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/38fe9dbe4000186cd5ccf57ab8fc1e1cec8f6e3754cce0154771fd4551270e07.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "38fe9dbe4000186cd5ccf57ab8fc1e1cec8f6e3754cce0154771fd4551270e07",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "Sahara Reporters",
+      "source_name": "legacy",
+      "source_qid": "Q7399506",
+      "source_role": "BASE",
+      "source_asset_path": "assets/38fe9dbe4000186cd5ccf57ab8fc1e1cec8f6e3754cce0154771fd4551270e07.webp"
+    },
+    {
+      "asset_path": "logos/fe2f4a9736149c778442762c74b4a3dbad3353656f8ae68c4f1480ce620cbbec.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fe2f4a9736149c778442762c74b4a3dbad3353656f8ae68c4f1480ce620cbbec",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Sahara Reporters",
+      "source_name": "legacy",
+      "source_qid": "Q7399506",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fe2f4a9736149c778442762c74b4a3dbad3353656f8ae68c4f1480ce620cbbec.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7399506",
+  "lookup_name": "Sahara Reporters",
+  "member_canonical_brand_ids": [
+    "qid:Q7399506"
+  ],
+  "member_qids": [
+    "Q7399506"
+  ],
+  "official_websites": [
+    "http://saharareporters.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "saharareporters.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

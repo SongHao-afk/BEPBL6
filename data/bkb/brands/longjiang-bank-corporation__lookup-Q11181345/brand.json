@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Longjiang Bank Corporation",
+    "龙江银行"
+  ],
+  "all_legitimate_domains": [
+    "lj-bank.com"
+  ],
+  "direct_domains": [
+    "lj-bank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lj-bank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6a45039e4503a5d091db3d3127ab035a57ec4a3149fb1eb487ec60c00fb5efea.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6a45039e4503a5d091db3d3127ab035a57ec4a3149fb1eb487ec60c00fb5efea",
+      "source_extension": ".gif",
+      "source_file": "logo_01.gif",
+      "source_folder": "Longjiang Bank Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q11181345",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6a45039e4503a5d091db3d3127ab035a57ec4a3149fb1eb487ec60c00fb5efea.gif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11181345",
+  "lookup_name": "Longjiang Bank Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q11181345"
+  ],
+  "member_qids": [
+    "Q11181345"
+  ],
+  "official_websites": [
+    "http://www.lj-bank.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lj-bank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

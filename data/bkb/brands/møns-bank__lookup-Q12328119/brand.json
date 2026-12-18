@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "A/S MØNS BANK",
+    "Møns Bank",
+    "Møns Bank A/S"
+  ],
+  "all_legitimate_domains": [
+    "moensbank.dk"
+  ],
+  "direct_domains": [
+    "moensbank.dk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "moensbank.dk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5db35a81d7a140b3061a9c5848876f0f9b704a09760a2a3b08a266e6d0198304.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5db35a81d7a140b3061a9c5848876f0f9b704a09760a2a3b08a266e6d0198304",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Møns Bank",
+      "source_name": "legacy",
+      "source_qid": "Q12328119",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5db35a81d7a140b3061a9c5848876f0f9b704a09760a2a3b08a266e6d0198304.png"
+    },
+    {
+      "asset_path": "logos/d46183dca23b60ee88e0f5f52c45f953980b6ebed351554cf3e080be19a0a8c6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d46183dca23b60ee88e0f5f52c45f953980b6ebed351554cf3e080be19a0a8c6",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Møns Bank",
+      "source_name": "legacy",
+      "source_qid": "Q12328119",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d46183dca23b60ee88e0f5f52c45f953980b6ebed351554cf3e080be19a0a8c6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12328119",
+  "lookup_name": "Møns Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q12328119"
+  ],
+  "member_qids": [
+    "Q12328119"
+  ],
+  "official_websites": [
+    "https://moensbank.dk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "moensbank.dk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

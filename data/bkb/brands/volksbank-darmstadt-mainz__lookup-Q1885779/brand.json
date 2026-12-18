@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Mainzer Volksbank",
+    "Mainzer Volksbank eG",
+    "MVB",
+    "Volksbank Darmstadt Mainz",
+    "Volksbank Mainz"
+  ],
+  "all_legitimate_domains": [
+    "mvb.de"
+  ],
+  "direct_domains": [
+    "mvb.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mvb.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8825c4afe748017bbc84cfbe68b282630a91f231e830d5bf61da8c4aa9b08ea3.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8825c4afe748017bbc84cfbe68b282630a91f231e830d5bf61da8c4aa9b08ea3",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Volksbank Darmstadt Mainz",
+      "source_name": "legacy",
+      "source_qid": "Q1885779",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8825c4afe748017bbc84cfbe68b282630a91f231e830d5bf61da8c4aa9b08ea3.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b4e13c3a406c83227f882adfde59fee83273f28542c069dff488320a93a3143b"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1885779",
+  "lookup_name": "Volksbank Darmstadt Mainz",
+  "member_canonical_brand_ids": [
+    "qid:Q1885779"
+  ],
+  "member_qids": [
+    "Q1885779"
+  ],
+  "official_websites": [
+    "https://www.mvb.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mvb.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

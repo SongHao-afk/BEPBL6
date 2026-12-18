@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "N26",
+    "N26 Bank AG",
+    "N26 Bank GmbH",
+    "N26 Bank SE",
+    "Թիվ 26",
+    "بانک ان ۲۶"
+  ],
+  "all_legitimate_domains": [
+    "n26.com"
+  ],
+  "direct_domains": [
+    "n26.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "n26.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d8e0ca75165efaec2d7dbff74ecd23b2ee3525478f5c1302c1b390a3328e7b8c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d8e0ca75165efaec2d7dbff74ecd23b2ee3525478f5c1302c1b390a3328e7b8c",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "N26",
+      "source_name": "legacy",
+      "source_qid": "Q27479372",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d8e0ca75165efaec2d7dbff74ecd23b2ee3525478f5c1302c1b390a3328e7b8c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27479372",
+  "lookup_name": "N26",
+  "member_canonical_brand_ids": [
+    "qid:Q27479372"
+  ],
+  "member_qids": [
+    "Q27479372"
+  ],
+  "official_websites": [
+    "https://n26.com/de-de",
+    "https://n26.com/en-eu",
+    "https://n26.com/es-es/",
+    "https://n26.com/fr-fr"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "n26.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

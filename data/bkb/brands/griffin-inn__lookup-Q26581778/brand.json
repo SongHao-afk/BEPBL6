@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Griffin Inn",
+    "The Griffin Inn",
+    "The Griffin Inn, Banbury"
+  ],
+  "all_legitimate_domains": [
+    "griffininnpub.wordpress.com"
+  ],
+  "direct_domains": [
+    "griffininnpub.wordpress.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "griffininnpub.wordpress.com",
+      "is_legitimate_domain": true,
+      "platform": "wordpress.com",
+      "role": "HOSTED_TENANT",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/11c0775d1f442631bf42224013b6b711e08bb077ae176031a0f2d93fb8c99cfe.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "11c0775d1f442631bf42224013b6b711e08bb077ae176031a0f2d93fb8c99cfe",
+      "source_extension": ".jpg",
+      "source_file": "logo_04.jpg",
+      "source_folder": "Griffin Inn",
+      "source_name": "legacy",
+      "source_qid": "Q26581778",
+      "source_role": "BASE",
+      "source_asset_path": "assets/11c0775d1f442631bf42224013b6b711e08bb077ae176031a0f2d93fb8c99cfe.webp"
+    },
+    {
+      "asset_path": "logos/9a9d86515525f12e2376f199e5b90ade400dde299811bf7141c7d8cbc10915b0.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9a9d86515525f12e2376f199e5b90ade400dde299811bf7141c7d8cbc10915b0",
+      "source_extension": ".jpg",
+      "source_file": "logo_05.jpg",
+      "source_folder": "Griffin Inn",
+      "source_name": "legacy",
+      "source_qid": "Q26581778",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9a9d86515525f12e2376f199e5b90ade400dde299811bf7141c7d8cbc10915b0.webp"
+    },
+    {
+      "asset_path": "logos/f786cfab0c797ca6ef0aa7e61adb5919c2f0d98c3c9df6283398fc46fb423c61.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f786cfab0c797ca6ef0aa7e61adb5919c2f0d98c3c9df6283398fc46fb423c61",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Griffin Inn",
+      "source_name": "legacy",
+      "source_qid": "Q26581778",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f786cfab0c797ca6ef0aa7e61adb5919c2f0d98c3c9df6283398fc46fb423c61.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q26581778",
+  "lookup_name": "Griffin Inn",
+  "member_canonical_brand_ids": [
+    "qid:Q26581778"
+  ],
+  "member_qids": [
+    "Q26581778"
+  ],
+  "official_websites": [
+    "http://griffininnpub.wordpress.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wordpress.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

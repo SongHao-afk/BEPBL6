@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Condor Shop"
+  ],
+  "all_legitimate_domains": [
+    "shop.condor.com"
+  ],
+  "direct_domains": [
+    "shop.condor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "shop.condor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2ff6f2f78608a36a7c58e3a3c984b445a09fb64218272cf3eeb66e17688097e2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2ff6f2f78608a36a7c58e3a3c984b445a09fb64218272cf3eeb66e17688097e2",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Condor Shop",
+      "source_name": "legacy",
+      "source_qid": "Q124437498",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2ff6f2f78608a36a7c58e3a3c984b445a09fb64218272cf3eeb66e17688097e2.svg"
+    },
+    {
+      "asset_path": "logos/e8dcaa8a1ab66bd45ef9279519c45d26d476cedc2f54e29f77405aac1cf6767a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e8dcaa8a1ab66bd45ef9279519c45d26d476cedc2f54e29f77405aac1cf6767a",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Condor Shop",
+      "source_name": "legacy",
+      "source_qid": "Q124437498",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e8dcaa8a1ab66bd45ef9279519c45d26d476cedc2f54e29f77405aac1cf6767a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124437498",
+  "lookup_name": "Condor Shop",
+  "member_canonical_brand_ids": [
+    "qid:Q124437498"
+  ],
+  "member_qids": [
+    "Q124437498"
+  ],
+  "official_websites": [
+    "https://shop.condor.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "condor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

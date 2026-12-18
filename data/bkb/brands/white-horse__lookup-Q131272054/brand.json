@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "White Horse"
+  ],
+  "all_legitimate_domains": [
+    "tesco.com"
+  ],
+  "direct_domains": [
+    "tesco.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tesco.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "afdb72a74202ee7b1dacc31752a1094c7895abdb22b7cf5f1e0f65d326454318"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q131272054",
+  "lookup_name": "White Horse",
+  "member_canonical_brand_ids": [
+    "qid:Q131272054"
+  ],
+  "member_qids": [
+    "Q131272054"
+  ],
+  "official_websites": [
+    "https://www.tesco.com/store-locator/chesterfield/high-st?srsltid=AfmBOoqmb5UbwIGDbfYewIPNG6b-_AymGRkMTpyvokzjd3vC7-YrbT13"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tesco.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

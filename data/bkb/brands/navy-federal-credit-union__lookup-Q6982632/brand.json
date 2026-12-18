@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Navy Federal",
+    "Navy Federal Credit Union",
+    "海军联邦信用合作社",
+    "海軍聯邦信用合作社"
+  ],
+  "all_legitimate_domains": [
+    "navyfederal.org"
+  ],
+  "direct_domains": [
+    "navyfederal.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "navyfederal.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/67343e3d78de1d721c51124ea2cffc033cd0af7067cfb19454b681520de5a6bb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "67343e3d78de1d721c51124ea2cffc033cd0af7067cfb19454b681520de5a6bb",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Navy Federal Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q6982632",
+      "source_role": "BASE",
+      "source_asset_path": "assets/67343e3d78de1d721c51124ea2cffc033cd0af7067cfb19454b681520de5a6bb.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6982632",
+  "lookup_name": "Navy Federal Credit Union",
+  "member_canonical_brand_ids": [
+    "qid:Q6982632"
+  ],
+  "member_qids": [
+    "Q6982632"
+  ],
+  "official_websites": [
+    "https://www.navyfederal.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "navyfederal.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

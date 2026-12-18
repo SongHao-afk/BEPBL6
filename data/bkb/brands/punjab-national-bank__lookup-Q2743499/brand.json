@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Banco Nacional do Punjab",
+    "PNB",
+    "Punjab National Bank",
+    "Punĝaba Nacia Banko",
+    "بانک ملی پنجاب",
+    "بنك البنجاب الوطني",
+    "پنجاب نیشنل بینک",
+    "पंजाब नॅशनल बँक",
+    "पंजाब नेशनल बैंक",
+    "पंजाब नैशनल बैंक",
+    "পঞ্জাৱ নেচনেল বেংক",
+    "পাঞ্জাব ন্যাশেনাল ব্যাঙ্ক",
+    "ਪੰਜਾਬ ਨੈਸ਼ਨਲ ਬੈਂਕ",
+    "பஞ்சாப் தேசிய வங்கி",
+    "పంజాబ్ నేషనల్ బ్యాంకు",
+    "పంజాబ్ నేషనల్ బ్యాంక్",
+    "ಪಂಜಾಬ್ ನ್ಯಾಶನಲ್ ಬ್ಯಾಂಕ್",
+    "ಪಂಜಾಬ್ ನ್ಯಾಷನಲ್ ಬ್ಯಾಂಕ್",
+    "പഞ്ചാബ് നാഷണൽ ബാങ്ക്",
+    "പി എൻ ബി",
+    "パンジャブナショナル銀行",
+    "旁遮普國家銀行",
+    "ꯄꯟꯖꯥꯕ ꯅꯦꯁꯅꯦꯜ ꯕꯦꯡꯀ"
+  ],
+  "all_legitimate_domains": [
+    "pnb.bank.in"
+  ],
+  "direct_domains": [
+    "pnb.bank.in"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pnb.bank.in",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2d6ea8f7185623bc66b3118929107107b5310f2a1ba1181eaf7974bf7d906a4d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2d6ea8f7185623bc66b3118929107107b5310f2a1ba1181eaf7974bf7d906a4d",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Punjab National Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2743499",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2d6ea8f7185623bc66b3118929107107b5310f2a1ba1181eaf7974bf7d906a4d.png"
+    },
+    {
+      "asset_path": "logos/4759f659d811ce173ad78dde7d99760cac445401f6b89c4c6db71f1d415dcf1f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4759f659d811ce173ad78dde7d99760cac445401f6b89c4c6db71f1d415dcf1f",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Punjab National Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2743499",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4759f659d811ce173ad78dde7d99760cac445401f6b89c4c6db71f1d415dcf1f.svg"
+    },
+    {
+      "asset_path": "logos/c8fc232b348b2cdba9454f74beea0686b2ec70189a15204d1a22078e864005d2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c8fc232b348b2cdba9454f74beea0686b2ec70189a15204d1a22078e864005d2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Punjab National Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2743499",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c8fc232b348b2cdba9454f74beea0686b2ec70189a15204d1a22078e864005d2.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2743499",
+  "lookup_name": "Punjab National Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q2743499"
+  ],
+  "member_qids": [
+    "Q2743499"
+  ],
+  "official_websites": [
+    "https://pnb.bank.in/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bank.in"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

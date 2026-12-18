@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Floutel",
+    "Neutralia Operador Global, SLU"
+  ],
+  "all_legitimate_domains": [
+    "floutel.com"
+  ],
+  "direct_domains": [
+    "floutel.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "floutel.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7ab9dea61dba0ece054f3bf3967d22c0c3b44e4a2705de03f569f0c360a44a23.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7ab9dea61dba0ece054f3bf3967d22c0c3b44e4a2705de03f569f0c360a44a23",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Floutel",
+      "source_name": "legacy",
+      "source_qid": "Q140362783",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7ab9dea61dba0ece054f3bf3967d22c0c3b44e4a2705de03f569f0c360a44a23.svg"
+    },
+    {
+      "asset_path": "logos/a86a731c556ff6d4a972af444b9792b98fecf67275c57aad208a258f055dc223.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a86a731c556ff6d4a972af444b9792b98fecf67275c57aad208a258f055dc223",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Floutel",
+      "source_name": "legacy",
+      "source_qid": "Q140362783",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a86a731c556ff6d4a972af444b9792b98fecf67275c57aad208a258f055dc223.png"
+    },
+    {
+      "asset_path": "logos/fa8ea5c6d3a4bc46e7971dccd0006b27727382377953b3170815b3eebbff7e5a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fa8ea5c6d3a4bc46e7971dccd0006b27727382377953b3170815b3eebbff7e5a",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Floutel",
+      "source_name": "legacy",
+      "source_qid": "Q140362783",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fa8ea5c6d3a4bc46e7971dccd0006b27727382377953b3170815b3eebbff7e5a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140362783",
+  "lookup_name": "Floutel",
+  "member_canonical_brand_ids": [
+    "qid:Q140362783"
+  ],
+  "member_qids": [
+    "Q140362783"
+  ],
+  "official_websites": [
+    "https://www.floutel.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "floutel.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

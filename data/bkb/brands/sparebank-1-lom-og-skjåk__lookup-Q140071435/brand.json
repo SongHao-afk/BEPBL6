@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "SpareBank 1 Lom og Skjåk"
+  ],
+  "all_legitimate_domains": [
+    "sparebank1.no"
+  ],
+  "direct_domains": [
+    "sparebank1.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sparebank1.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4b3985ae4688a05db2a17c952dbaca437f3ef35a4dc2e0110bff0c9980e1e7f2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4b3985ae4688a05db2a17c952dbaca437f3ef35a4dc2e0110bff0c9980e1e7f2",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "SpareBank 1 Lom og Skjåk",
+      "source_name": "legacy",
+      "source_qid": "Q140071435",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4b3985ae4688a05db2a17c952dbaca437f3ef35a4dc2e0110bff0c9980e1e7f2.svg"
+    },
+    {
+      "asset_path": "logos/823a3091e9f404fc060409ae20e33278e56380cd7b48cf39fd284dc70a6f5a43.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "823a3091e9f404fc060409ae20e33278e56380cd7b48cf39fd284dc70a6f5a43",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "SpareBank 1 Lom og Skjåk",
+      "source_name": "legacy",
+      "source_qid": "Q140071435",
+      "source_role": "BASE",
+      "source_asset_path": "assets/823a3091e9f404fc060409ae20e33278e56380cd7b48cf39fd284dc70a6f5a43.png"
+    },
+    {
+      "asset_path": "logos/d27293c4f9255411f029595ae3e3f2508ed8d32ac74159ea7f5b77ddb2845ef7.ico",
+      "canonical_content_type": "image/x-icon",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/png",
+      "detected_format": "ICO",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d27293c4f9255411f029595ae3e3f2508ed8d32ac74159ea7f5b77ddb2845ef7",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "SpareBank 1 Lom og Skjåk",
+      "source_name": "legacy",
+      "source_qid": "Q140071435",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d27293c4f9255411f029595ae3e3f2508ed8d32ac74159ea7f5b77ddb2845ef7.ico"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140071435",
+  "lookup_name": "SpareBank 1 Lom og Skjåk",
+  "member_canonical_brand_ids": [
+    "qid:Q140071435"
+  ],
+  "member_qids": [
+    "Q140071435"
+  ],
+  "official_websites": [
+    "https://www.sparebank1.no/nb/lom-skjaak/privat.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sparebank1.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

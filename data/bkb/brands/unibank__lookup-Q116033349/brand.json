@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Unibank",
+    "Юнибанк",
+    "Յունիբանկ"
+  ],
+  "all_legitimate_domains": [
+    "unibank.am"
+  ],
+  "direct_domains": [
+    "unibank.am"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "unibank.am",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8d3404284aebf56ff21b4ab98d3acf0393cd17a70fc06bb8c4367867dd74e0ff.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8d3404284aebf56ff21b4ab98d3acf0393cd17a70fc06bb8c4367867dd74e0ff",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Unibank [Q116033349]",
+      "source_name": "legacy",
+      "source_qid": "Q116033349",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8d3404284aebf56ff21b4ab98d3acf0393cd17a70fc06bb8c4367867dd74e0ff.svg"
+    },
+    {
+      "asset_path": "logos/c3e65add8de41754ae75eb1abb7076685cbaf8b3798a431440dff349151d7ad8.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "c3e65add8de41754ae75eb1abb7076685cbaf8b3798a431440dff349151d7ad8",
+      "source_extension": ".webp",
+      "source_file": "logo_05.webp",
+      "source_folder": "Unibank [Q116033349]",
+      "source_name": "legacy",
+      "source_qid": "Q116033349",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c3e65add8de41754ae75eb1abb7076685cbaf8b3798a431440dff349151d7ad8.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q116033349",
+  "lookup_name": "Unibank",
+  "member_canonical_brand_ids": [
+    "qid:Q116033349"
+  ],
+  "member_qids": [
+    "Q116033349"
+  ],
+  "official_websites": [
+    "https://unibank.am"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "unibank.am"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

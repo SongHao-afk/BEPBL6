@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Accor Live Limitless",
+    "Ibis Budget Semarang Tendean"
+  ],
+  "all_legitimate_domains": [
+    "all.accor.com"
+  ],
+  "direct_domains": [
+    "all.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "all.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1259f1aec526e83c97c5aae5c89ad8a9210fe3835b6603ab8380a3431ec963bb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "1259f1aec526e83c97c5aae5c89ad8a9210fe3835b6603ab8380a3431ec963bb",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Ibis Budget Semarang Tendean",
+      "source_name": "legacy",
+      "source_qid": "Q111138165",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1259f1aec526e83c97c5aae5c89ad8a9210fe3835b6603ab8380a3431ec963bb.svg"
+    },
+    {
+      "asset_path": "logos/63a4362fe72ebe2f4954bbabe6403bc673276f0f9d9a91281af1aa7e9ab88b2f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "63a4362fe72ebe2f4954bbabe6403bc673276f0f9d9a91281af1aa7e9ab88b2f",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "Ibis Budget Semarang Tendean",
+      "source_name": "legacy",
+      "source_qid": "Q111138165",
+      "source_role": "BASE",
+      "source_asset_path": "assets/63a4362fe72ebe2f4954bbabe6403bc673276f0f9d9a91281af1aa7e9ab88b2f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111138165",
+  "lookup_name": "Ibis Budget Semarang Tendean",
+  "member_canonical_brand_ids": [
+    "qid:Q111138165"
+  ],
+  "member_qids": [
+    "Q111138165"
+  ],
+  "official_websites": [
+    "https://all.accor.com/hotel/8430/index.en.shtml"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

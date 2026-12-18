@@ -1,0 +1,70 @@
+{
+  "aliases": [
+    "Physics Wallah",
+    "PW",
+    "फिसिक्स वाला",
+    "ফিজিক্স ওয়ালা",
+    "ఫిజిక్స్ వాలా",
+    "ಫಿಸಿಕ್ಸ್ ವಾಲ"
+  ],
+  "all_legitimate_domains": [
+    "pw.live"
+  ],
+  "direct_domains": [
+    "pw.live"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pw.live",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/efa7fbbfae95dbe4cc8b4b52ac25c9af60d3d45bae9d86c37719ac53cce043a0.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "application/octet-stream",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "efa7fbbfae95dbe4cc8b4b52ac25c9af60d3d45bae9d86c37719ac53cce043a0",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Physics Wallah",
+      "source_name": "legacy",
+      "source_qid": "Q111487437",
+      "source_role": "BASE",
+      "source_asset_path": "assets/efa7fbbfae95dbe4cc8b4b52ac25c9af60d3d45bae9d86c37719ac53cce043a0.webp"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "140362474f000c62fe0cb18ac080ca16e98b3fc20b704d0185dd324313863cf1"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111487437",
+  "lookup_name": "Physics Wallah",
+  "member_canonical_brand_ids": [
+    "qid:Q111487437"
+  ],
+  "member_qids": [
+    "Q111487437"
+  ],
+  "official_websites": [
+    "https://www.pw.live"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pw.live"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

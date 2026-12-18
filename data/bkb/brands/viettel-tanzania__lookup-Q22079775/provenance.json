@@ -1,0 +1,44 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q22079775",
+  "member_canonical_brand_ids": [
+    "qid:Q22079775"
+  ],
+  "member_qids": [
+    "Q22079775"
+  ],
+  "source_assets": [
+    "audit-20261023/cca9d617c98656bea32b25f6a21e729da7465d10cb87e05b70c1cb5bb2bc5c97.png",
+    "audit-20261023/d26939b34e0af038a630cde2fe209e0c000c9cec49f5f141970f69bbe1e61311.png",
+    "audit-20261023/099591d8c759a80cfee542e25b8f8d6715512377f52d07752038870f724bbb33.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/cca9d617c98656bea32b25f6a21e729da7465d10cb87e05b70c1cb5bb2bc5c97.png",
+          "source_url": "https://halotel.co.tz/wp-content/themes/myhalotel/assets/images/logo.png",
+          "source_page": "https://halotel.co.tz"
+        },
+        {
+          "asset_path": "logos/d26939b34e0af038a630cde2fe209e0c000c9cec49f5f141970f69bbe1e61311.png",
+          "source_url": "https://halotel.co.tz/wp-content/themes/myhalotel/assets/images/footer/logo.png",
+          "source_page": "https://halotel.co.tz"
+        },
+        {
+          "asset_path": "logos/099591d8c759a80cfee542e25b8f8d6715512377f52d07752038870f724bbb33.png",
+          "source_url": "https://halotel.co.tz/wp-content/uploads/2026/05/favicon.ico",
+          "source_page": "https://halotel.co.tz"
+        }
+      ]
+    }
+  ]
+}

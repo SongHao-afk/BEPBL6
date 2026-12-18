@@ -1,0 +1,95 @@
+{
+  "aliases": [
+    "FedEx Kinko's",
+    "FedEx Kinko’s",
+    "FedEx Office",
+    "FedEx Office Print & Ship Services Inc.",
+    "Kinko's",
+    "Kinkos",
+    "Kinko’s",
+    "فدکس آفیس",
+    "فيديكس أوفيس",
+    "キンコーズ",
+    "フェデックス・オフィス",
+    "フェデックス・オフィス・プリント&シップ・サーヴィスィズ",
+    "フェデックス・キンコーズ",
+    "联邦快递金考",
+    "聯邦快遞金考",
+    "金考",
+    "金考快印"
+  ],
+  "all_legitimate_domains": [
+    "office.fedex.com"
+  ],
+  "direct_domains": [
+    "office.fedex.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "office.fedex.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/199ad019e19eafe89311ab6b0ac7eda63134e6afef06abb62b37b30447f1c763.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "199ad019e19eafe89311ab6b0ac7eda63134e6afef06abb62b37b30447f1c763",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "FedEx Office",
+      "source_name": "legacy",
+      "source_qid": "Q474379",
+      "source_role": "BASE",
+      "source_asset_path": "assets/199ad019e19eafe89311ab6b0ac7eda63134e6afef06abb62b37b30447f1c763.png"
+    },
+    {
+      "asset_path": "logos/83cd78117d9de1c6320bd61338c90ee71a58508f20df20edccaeb66f5864a701.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "83cd78117d9de1c6320bd61338c90ee71a58508f20df20edccaeb66f5864a701",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "FedEx Office",
+      "source_name": "legacy",
+      "source_qid": "Q474379",
+      "source_role": "BASE",
+      "source_asset_path": "assets/83cd78117d9de1c6320bd61338c90ee71a58508f20df20edccaeb66f5864a701.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q474379",
+  "lookup_name": "FedEx Office",
+  "member_canonical_brand_ids": [
+    "qid:Q474379"
+  ],
+  "member_qids": [
+    "Q474379"
+  ],
+  "official_websites": [
+    "https://office.fedex.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fedex.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

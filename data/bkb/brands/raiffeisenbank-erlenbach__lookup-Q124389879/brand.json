@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Raiffeisenbank Erlenbach",
+    "Raiffeisenbank Erlenbach eG"
+  ],
+  "all_legitimate_domains": [
+    "raiffeisenbank-erlenbach.de"
+  ],
+  "direct_domains": [
+    "raiffeisenbank-erlenbach.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "raiffeisenbank-erlenbach.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4c2617fa45fa993f42c6777525bd9c84a5094c373709dbbf9610d2d794ce2257.jpg",
+      "sha256": "4c2617fa45fa993f42c6777525bd9c84a5094c373709dbbf9610d2d794ce2257",
+      "source_url": "https://atruvia.scene7.com/is/image/atruvia/VR_Bildmarke_180x180",
+      "source_page": "https://www.raiffeisenbank-erlenbach.de/startseite.html",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "JPEG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "67395dfce623dc8e610fba8b4e5ae818cd46872dbc40aba79c0ecaac00d9e391"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124389879",
+  "lookup_name": "Raiffeisenbank Erlenbach",
+  "member_canonical_brand_ids": [
+    "qid:Q124389879"
+  ],
+  "member_qids": [
+    "Q124389879"
+  ],
+  "official_websites": [
+    "https://www.raiffeisenbank-erlenbach.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "raiffeisenbank-erlenbach.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

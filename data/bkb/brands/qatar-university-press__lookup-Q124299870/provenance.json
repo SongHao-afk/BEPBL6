@@ -1,0 +1,25 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q124299870",
+  "member_canonical_brand_ids": [
+    "qid:Q124299870"
+  ],
+  "member_qids": [
+    "Q124299870"
+  ],
+  "source_assets": [
+    "assets/c386396ec70db3608075b5fbfaac4ab1ccaa86ba05a68ab393ec551eb66c3e00.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://qup.qu.edu.qa/favicon.ico",
+      "asset_path": "logos/22c75b8a788a0c67415df026ae99df2c1d97ceaec343bb210d5ec93c647d8654.png"
+    }
+  ]
+}

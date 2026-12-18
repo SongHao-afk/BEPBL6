@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Vân Hải",
+    "Yun Hai",
+    "Yun Hai Shop",
+    "Yun Hai Taiwanese Pantry",
+    "雲海",
+    "雲海嚴選柑仔店"
+  ],
+  "all_legitimate_domains": [
+    "yunhai.shop"
+  ],
+  "direct_domains": [
+    "yunhai.shop"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "yunhai.shop",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d335809b7825ce9d1f75ea39f3eabf9841f1ecd2e93c043b09e884796ce2ada7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d335809b7825ce9d1f75ea39f3eabf9841f1ecd2e93c043b09e884796ce2ada7",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Yun Hai",
+      "source_name": "legacy",
+      "source_qid": "Q124219171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d335809b7825ce9d1f75ea39f3eabf9841f1ecd2e93c043b09e884796ce2ada7.png"
+    },
+    {
+      "asset_path": "logos/fc678348ea70c0e8a1a07d5bf478ece02bf29dd4c697cf6c06bfc96e96aed523.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "fc678348ea70c0e8a1a07d5bf478ece02bf29dd4c697cf6c06bfc96e96aed523",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Yun Hai",
+      "source_name": "legacy",
+      "source_qid": "Q124219171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fc678348ea70c0e8a1a07d5bf478ece02bf29dd4c697cf6c06bfc96e96aed523.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124219171",
+  "lookup_name": "Yun Hai",
+  "member_canonical_brand_ids": [
+    "qid:Q124219171"
+  ],
+  "member_qids": [
+    "Q124219171"
+  ],
+  "official_websites": [
+    "https://yunhai.shop/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "yunhai.shop"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Eco Vadis",
+    "EcoVadis",
+    "EcoVadis SAS"
+  ],
+  "all_legitimate_domains": [
+    "ecovadis.com"
+  ],
+  "direct_domains": [
+    "ecovadis.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ecovadis.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/eaef247b925fe0ff6138a65bccccc764b1377951c4bd9d5e4b9ff99cdf7dd849.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "eaef247b925fe0ff6138a65bccccc764b1377951c4bd9d5e4b9ff99cdf7dd849",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "EcoVadis",
+      "source_name": "legacy",
+      "source_qid": "Q112112465",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eaef247b925fe0ff6138a65bccccc764b1377951c4bd9d5e4b9ff99cdf7dd849.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112112465",
+  "lookup_name": "EcoVadis",
+  "member_canonical_brand_ids": [
+    "qid:Q112112465"
+  ],
+  "member_qids": [
+    "Q112112465"
+  ],
+  "official_websites": [
+    "https://ecovadis.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ecovadis.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

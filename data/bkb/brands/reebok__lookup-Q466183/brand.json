@@ -1,0 +1,121 @@
+{
+  "aliases": [
+    "J.W. Foster and Sons",
+    "Mercury Sports",
+    "Rbk",
+    "Reebok",
+    "Reebok International",
+    "Reebok International Limited",
+    "Реебок",
+    "Рибок",
+    "Рибок ру",
+    "Рібок",
+    "ריבוק",
+    "ريبوك",
+    "ریباک",
+    "ریبوک",
+    "रिबॉक",
+    "ரீபொக்",
+    "రీబాక్",
+    "ರೀಬಾಕ್",
+    "รีบอค",
+    "リーボック",
+    "銳步",
+    "銳跑",
+    "锐步",
+    "리복"
+  ],
+  "all_legitimate_domains": [
+    "reebok.com"
+  ],
+  "direct_domains": [
+    "reebok.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "reebok.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/34c3aa9038f9afb870b3ad4d853ee6cc3307f54c2144428ff18852700ad3ebe2.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "34c3aa9038f9afb870b3ad4d853ee6cc3307f54c2144428ff18852700ad3ebe2",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Reebok",
+      "source_name": "legacy",
+      "source_qid": "Q466183",
+      "source_role": "BASE",
+      "source_asset_path": "assets/34c3aa9038f9afb870b3ad4d853ee6cc3307f54c2144428ff18852700ad3ebe2.avif"
+    },
+    {
+      "asset_path": "logos/845aa5135daa534b69d0369362c8a73110f9deac880441f2dda4cd85043d2565.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "845aa5135daa534b69d0369362c8a73110f9deac880441f2dda4cd85043d2565",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Reebok",
+      "source_name": "legacy",
+      "source_qid": "Q466183",
+      "source_role": "BASE",
+      "source_asset_path": "assets/845aa5135daa534b69d0369362c8a73110f9deac880441f2dda4cd85043d2565.webp"
+    },
+    {
+      "asset_path": "logos/845eca7a724c7724c99d4eb528583051d01b28f2af779d7a14214b1b216852d6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "845eca7a724c7724c99d4eb528583051d01b28f2af779d7a14214b1b216852d6",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Reebok",
+      "source_name": "legacy",
+      "source_qid": "Q466183",
+      "source_role": "BASE",
+      "source_asset_path": "assets/845eca7a724c7724c99d4eb528583051d01b28f2af779d7a14214b1b216852d6.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q466183",
+  "lookup_name": "Reebok",
+  "member_canonical_brand_ids": [
+    "qid:Q466183"
+  ],
+  "member_qids": [
+    "Q466183"
+  ],
+  "official_websites": [
+    "https://www.reebok.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "reebok.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

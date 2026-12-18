@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "PortSwigger"
+  ],
+  "all_legitimate_domains": [
+    "portswigger.net"
+  ],
+  "direct_domains": [
+    "portswigger.net"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "portswigger.net",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1c59156eed69a4e11203fcd4ac95c39a8348713b42415904da6b98bcd0940843.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1c59156eed69a4e11203fcd4ac95c39a8348713b42415904da6b98bcd0940843",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "PortSwigger",
+      "source_name": "legacy",
+      "source_qid": "Q139807798",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1c59156eed69a4e11203fcd4ac95c39a8348713b42415904da6b98bcd0940843.svg"
+    },
+    {
+      "asset_path": "logos/4fcc329b910087f5a22a29ecb8fb4b37b8b74fc30f3e8efc3cc51c90a0d4cff9.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4fcc329b910087f5a22a29ecb8fb4b37b8b74fc30f3e8efc3cc51c90a0d4cff9",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "PortSwigger",
+      "source_name": "legacy",
+      "source_qid": "Q139807798",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4fcc329b910087f5a22a29ecb8fb4b37b8b74fc30f3e8efc3cc51c90a0d4cff9.webp"
+    },
+    {
+      "asset_path": "logos/81af39352944b189ec21972b56196b1ceaa90a0c846903398b441387c638abc4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "81af39352944b189ec21972b56196b1ceaa90a0c846903398b441387c638abc4",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "PortSwigger",
+      "source_name": "legacy",
+      "source_qid": "Q139807798",
+      "source_role": "BASE",
+      "source_asset_path": "assets/81af39352944b189ec21972b56196b1ceaa90a0c846903398b441387c638abc4.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139807798",
+  "lookup_name": "PortSwigger",
+  "member_canonical_brand_ids": [
+    "qid:Q139807798"
+  ],
+  "member_qids": [
+    "Q139807798"
+  ],
+  "official_websites": [
+    "https://portswigger.net"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "portswigger.net"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

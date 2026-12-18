@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Bets10",
+    "Betsafe",
+    "Betsson",
+    "Betsson AB",
+    "Betsson Malta",
+    "Betsson Malta Ltd",
+    "Betsson Malta Ltd.",
+    "Casinoeuro",
+    "بت‌سون",
+    "بیٹسن"
+  ],
+  "all_legitimate_domains": [
+    "betsson.com"
+  ],
+  "direct_domains": [
+    "betsson.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "betsson.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/58df6ec8341b3e488622e5f9ca78daa0a4ec4238418cbc3d3f92f7af87e62384.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "58df6ec8341b3e488622e5f9ca78daa0a4ec4238418cbc3d3f92f7af87e62384",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Betsson",
+      "source_name": "legacy",
+      "source_qid": "Q2723182",
+      "source_role": "BASE",
+      "source_asset_path": "assets/58df6ec8341b3e488622e5f9ca78daa0a4ec4238418cbc3d3f92f7af87e62384.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2723182",
+  "lookup_name": "Betsson",
+  "member_canonical_brand_ids": [
+    "qid:Q2723182"
+  ],
+  "member_qids": [
+    "Q2723182"
+  ],
+  "official_websites": [
+    "https://www.betsson.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "betsson.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

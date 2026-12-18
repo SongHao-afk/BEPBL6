@@ -1,0 +1,87 @@
+{
+  "aliases": [
+    "Mercury",
+    "Mercury Technologies",
+    "Mercury Technologies, Inc",
+    "Mercury Technologies, Inc."
+  ],
+  "all_legitimate_domains": [
+    "mercury.com"
+  ],
+  "direct_domains": [
+    "mercury.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mercury.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2ed16fb63cf3b3035130b87e94ab07f6b507a6499c17968bc1a9f07090a9a9ef.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "2ed16fb63cf3b3035130b87e94ab07f6b507a6499c17968bc1a9f07090a9a9ef",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Mercury Technologies",
+      "source_name": "legacy",
+      "source_qid": "Q108554731",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2ed16fb63cf3b3035130b87e94ab07f6b507a6499c17968bc1a9f07090a9a9ef.svg"
+    },
+    {
+      "asset_path": "logos/f7edf495198e57f6bcdcdebf10e2a974c59a86c87ca37bba7d2923a3bc045904.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "f7edf495198e57f6bcdcdebf10e2a974c59a86c87ca37bba7d2923a3bc045904",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Mercury Technologies",
+      "source_name": "legacy",
+      "source_qid": "Q108554731",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f7edf495198e57f6bcdcdebf10e2a974c59a86c87ca37bba7d2923a3bc045904.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "307ed06c0f9248865841e064f9a5090eff879cce56632d779368c99f2e1aae87"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q108554731",
+  "lookup_name": "Mercury Technologies",
+  "member_canonical_brand_ids": [
+    "qid:Q108554731"
+  ],
+  "member_qids": [
+    "Q108554731"
+  ],
+  "official_websites": [
+    "https://mercury.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mercury.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Nordea Bank Polska"
+  ],
+  "all_legitimate_domains": [
+    "nordea.pl"
+  ],
+  "direct_domains": [
+    "nordea.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nordea.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4273df9fda1edea73177fc0f181a659e190e37e040f09640f67f7bfe822df3b9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4273df9fda1edea73177fc0f181a659e190e37e040f09640f67f7bfe822df3b9",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Nordea Bank Polska",
+      "source_name": "legacy",
+      "source_qid": "Q4978360",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4273df9fda1edea73177fc0f181a659e190e37e040f09640f67f7bfe822df3b9.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4978360",
+  "lookup_name": "Nordea Bank Polska",
+  "member_canonical_brand_ids": [
+    "qid:Q4978360"
+  ],
+  "member_qids": [
+    "Q4978360"
+  ],
+  "official_websites": [
+    "http://www.nordea.pl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nordea.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

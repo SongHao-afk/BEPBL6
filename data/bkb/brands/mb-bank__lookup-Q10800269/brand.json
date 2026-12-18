@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "MB",
+    "MB Bank",
+    "Military Commercial Joint Stock Bank",
+    "Ngân hàng Quân đội",
+    "Ngân hàng Thương mại Cổ phần Quân đội",
+    "Ngân hàng TMCP Quân đội",
+    "越南军队股份商业银行"
+  ],
+  "all_legitimate_domains": [
+    "mbbank.com.vn"
+  ],
+  "direct_domains": [
+    "mbbank.com.vn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mbbank.com.vn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7ddc46affe45102f8393d632d8e2a2be44acb2407fd2743ed278614b8f93f6a0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7ddc46affe45102f8393d632d8e2a2be44acb2407fd2743ed278614b8f93f6a0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "MB Bank",
+      "source_name": "legacy",
+      "source_qid": "Q10800269",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7ddc46affe45102f8393d632d8e2a2be44acb2407fd2743ed278614b8f93f6a0.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10800269",
+  "lookup_name": "MB Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q10800269"
+  ],
+  "member_qids": [
+    "Q10800269"
+  ],
+  "official_websites": [
+    "https://www.mbbank.com.vn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mbbank.com.vn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

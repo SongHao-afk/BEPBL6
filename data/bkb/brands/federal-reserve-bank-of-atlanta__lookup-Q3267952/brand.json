@@ -1,0 +1,73 @@
+{
+  "aliases": [
+    "Atlanta Fed",
+    "Banc de la Reserva Federal d'Atlanta",
+    "Banco de la Reserva Federal de Atlanta",
+    "Federal Reserve Bank of Atlanta",
+    "Ngân hàng dự trữ liên bang Atlanta",
+    "Ngân hàng FED Atlanta",
+    "Федеральний резервний банк Атланти",
+    "Федеральный резервный банк Атланты",
+    "بانک فدرال رزرو آتلانتا",
+    "بانک فدرال رزرو اتلانتا",
+    "بنك الاحتياطي الفيدرالي (أتلانتا)",
+    "アトランタ連邦準備銀行",
+    "アトランタ連銀",
+    "亚特兰大联邦储备银行"
+  ],
+  "all_legitimate_domains": [
+    "atlantafed.org"
+  ],
+  "direct_domains": [
+    "atlantafed.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "atlantafed.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7002d9cf4e367ca4137621e64d71ca9950d349ed1d2b3917a6db02639c861112.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7002d9cf4e367ca4137621e64d71ca9950d349ed1d2b3917a6db02639c861112",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Federal Reserve Bank of Atlanta",
+      "source_name": "legacy",
+      "source_qid": "Q3267952",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7002d9cf4e367ca4137621e64d71ca9950d349ed1d2b3917a6db02639c861112.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3267952",
+  "lookup_name": "Federal Reserve Bank of Atlanta",
+  "member_canonical_brand_ids": [
+    "qid:Q3267952"
+  ],
+  "member_qids": [
+    "Q3267952"
+  ],
+  "official_websites": [
+    "https://www.atlantafed.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "atlantafed.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

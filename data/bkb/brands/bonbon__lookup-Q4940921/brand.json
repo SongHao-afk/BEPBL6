@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "BonBon"
+  ],
+  "all_legitimate_domains": [
+    "bonbon.hr"
+  ],
+  "direct_domains": [
+    "bonbon.hr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bonbon.hr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0e9f3b37dd3f6b2e3d6f83aacb16e0457ff91e1f46993acf3afeddea37a9af54.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0e9f3b37dd3f6b2e3d6f83aacb16e0457ff91e1f46993acf3afeddea37a9af54",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "BonBon",
+      "source_name": "legacy",
+      "source_qid": "Q4940921",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0e9f3b37dd3f6b2e3d6f83aacb16e0457ff91e1f46993acf3afeddea37a9af54.svg"
+    },
+    {
+      "asset_path": "logos/a0be96a359fb77c9e1d50f3c8a0c75872d7f6703544870467dc33b5e1cdc971b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a0be96a359fb77c9e1d50f3c8a0c75872d7f6703544870467dc33b5e1cdc971b",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "BonBon",
+      "source_name": "legacy",
+      "source_qid": "Q4940921",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a0be96a359fb77c9e1d50f3c8a0c75872d7f6703544870467dc33b5e1cdc971b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4940921",
+  "lookup_name": "BonBon",
+  "member_canonical_brand_ids": [
+    "qid:Q4940921"
+  ],
+  "member_qids": [
+    "Q4940921"
+  ],
+  "official_websites": [
+    "http://www.bonbon.hr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bonbon.hr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

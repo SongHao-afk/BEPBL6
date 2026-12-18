@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Albras",
+    "Alumínio Brasileiro",
+    "Alumínio Brasileiro S.A.",
+    "ألبراس",
+    "البراس"
+  ],
+  "all_legitimate_domains": [
+    "hydro.com"
+  ],
+  "direct_domains": [
+    "hydro.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hydro.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/112330a6ae3f6579f6d79f793f8731b32174cedaec1ef0d7de28b74825b3825e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "112330a6ae3f6579f6d79f793f8731b32174cedaec1ef0d7de28b74825b3825e",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Albras",
+      "source_name": "legacy",
+      "source_qid": "Q4712645",
+      "source_role": "BASE",
+      "source_asset_path": "assets/112330a6ae3f6579f6d79f793f8731b32174cedaec1ef0d7de28b74825b3825e.svg"
+    },
+    {
+      "asset_path": "logos/982ca381916ebb7ad85310d516c6c0999527819a06873b81ddae5a922cbbc692.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "982ca381916ebb7ad85310d516c6c0999527819a06873b81ddae5a922cbbc692",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Albras",
+      "source_name": "legacy",
+      "source_qid": "Q4712645",
+      "source_role": "BASE",
+      "source_asset_path": "assets/982ca381916ebb7ad85310d516c6c0999527819a06873b81ddae5a922cbbc692.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4712645",
+  "lookup_name": "Albras",
+  "member_canonical_brand_ids": [
+    "qid:Q4712645"
+  ],
+  "member_qids": [
+    "Q4712645"
+  ],
+  "official_websites": [
+    "http://www.hydro.com/albras/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hydro.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

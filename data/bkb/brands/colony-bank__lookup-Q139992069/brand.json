@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Colony Bank"
+  ],
+  "all_legitimate_domains": [
+    "colony.bank"
+  ],
+  "direct_domains": [
+    "colony.bank"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "colony.bank",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/30cf6e265141c9b9c09d6a212abc91f2b37eea6b14be95ec76b8d84cfb3c7463.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "30cf6e265141c9b9c09d6a212abc91f2b37eea6b14be95ec76b8d84cfb3c7463",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Colony Bank",
+      "source_name": "legacy",
+      "source_qid": "Q139992069",
+      "source_role": "BASE",
+      "source_asset_path": "assets/30cf6e265141c9b9c09d6a212abc91f2b37eea6b14be95ec76b8d84cfb3c7463.png"
+    },
+    {
+      "asset_path": "logos/851637742e33d49847a330bef6cf81b9d5df29c2ce0084414082bbf9979b9808.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "851637742e33d49847a330bef6cf81b9d5df29c2ce0084414082bbf9979b9808",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Colony Bank",
+      "source_name": "legacy",
+      "source_qid": "Q139992069",
+      "source_role": "BASE",
+      "source_asset_path": "assets/851637742e33d49847a330bef6cf81b9d5df29c2ce0084414082bbf9979b9808.png"
+    },
+    {
+      "asset_path": "logos/f516a269ad48245004a613396983966efdfa3fb76731f6b292e5ee028f38e1ef.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f516a269ad48245004a613396983966efdfa3fb76731f6b292e5ee028f38e1ef",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Colony Bank",
+      "source_name": "legacy",
+      "source_qid": "Q139992069",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f516a269ad48245004a613396983966efdfa3fb76731f6b292e5ee028f38e1ef.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139992069",
+  "lookup_name": "Colony Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q139992069"
+  ],
+  "member_qids": [
+    "Q139992069"
+  ],
+  "official_websites": [
+    "https://colony.bank/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "colony.bank"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

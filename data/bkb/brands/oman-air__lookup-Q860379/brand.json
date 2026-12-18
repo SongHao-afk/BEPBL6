@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "OMA",
+    "Oman Air",
+    "Oman Airline",
+    "WY",
+    "עומאן אייר",
+    "الطيران العمانى",
+    "الطيران العماني",
+    "طيران عماني",
+    "عمان ایئر",
+    "عمان ایر",
+    "للطيران العماني",
+    "ओमान एअर",
+    "ओमान एयर",
+    "ওমান এয়ার",
+    "ஓமான் ஏர்",
+    "ഒമാൻ എയർ",
+    "โอมานแอร์",
+    "オマーンエア",
+    "オマーン・エア",
+    "オマーン航空",
+    "阿曼航空",
+    "오만 항공",
+    "오만에어"
+  ],
+  "all_legitimate_domains": [
+    "omanair.com"
+  ],
+  "direct_domains": [
+    "omanair.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "omanair.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/12406b88e7e6918d51554b79206b01b9089c5ba40f5b5b0504ba233838f8ea62.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "12406b88e7e6918d51554b79206b01b9089c5ba40f5b5b0504ba233838f8ea62",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Oman Air",
+      "source_name": "legacy",
+      "source_qid": "Q860379",
+      "source_role": "BASE",
+      "source_asset_path": "assets/12406b88e7e6918d51554b79206b01b9089c5ba40f5b5b0504ba233838f8ea62.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q860379",
+  "lookup_name": "Oman Air",
+  "member_canonical_brand_ids": [
+    "qid:Q860379"
+  ],
+  "member_qids": [
+    "Q860379"
+  ],
+  "official_websites": [
+    "http://www.omanair.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "omanair.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

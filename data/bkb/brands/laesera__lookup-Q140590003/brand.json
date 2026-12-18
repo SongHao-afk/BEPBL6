@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Laesera"
+  ],
+  "all_legitimate_domains": [
+    "laesera.com"
+  ],
+  "direct_domains": [
+    "laesera.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "laesera.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/43886166441b759730a88029e2dda1e8a0e26ece2cdf153cc1538b240ef5a14d.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "43886166441b759730a88029e2dda1e8a0e26ece2cdf153cc1538b240ef5a14d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Laesera",
+      "source_name": "legacy",
+      "source_qid": "Q140590003",
+      "source_role": "BASE",
+      "source_asset_path": "assets/43886166441b759730a88029e2dda1e8a0e26ece2cdf153cc1538b240ef5a14d.webp"
+    },
+    {
+      "asset_path": "logos/91ed8394452bb0869d2482a6e70efbe1b87b0288c339b6f28bf6d3f090045ddb.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "91ed8394452bb0869d2482a6e70efbe1b87b0288c339b6f28bf6d3f090045ddb",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Laesera",
+      "source_name": "legacy",
+      "source_qid": "Q140590003",
+      "source_role": "BASE",
+      "source_asset_path": "assets/91ed8394452bb0869d2482a6e70efbe1b87b0288c339b6f28bf6d3f090045ddb.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140590003",
+  "lookup_name": "Laesera",
+  "member_canonical_brand_ids": [
+    "qid:Q140590003"
+  ],
+  "member_qids": [
+    "Q140590003"
+  ],
+  "official_websites": [
+    "https://www.laesera.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "laesera.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

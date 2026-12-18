@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Large Print Press"
+  ],
+  "all_legitimate_domains": [
+    "gale.com"
+  ],
+  "direct_domains": [
+    "gale.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gale.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/459efd9a3970af639dffbf9927e22a2131364a5f73e493fc616de516bb27daa5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "459efd9a3970af639dffbf9927e22a2131364a5f73e493fc616de516bb27daa5",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Large Print Press",
+      "source_name": "legacy",
+      "source_qid": "Q115234379",
+      "source_role": "BASE",
+      "source_asset_path": "assets/459efd9a3970af639dffbf9927e22a2131364a5f73e493fc616de516bb27daa5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q115234379",
+  "lookup_name": "Large Print Press",
+  "member_canonical_brand_ids": [
+    "qid:Q115234379"
+  ],
+  "member_qids": [
+    "Q115234379"
+  ],
+  "official_websites": [
+    "https://www.gale.com/thorndike"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gale.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

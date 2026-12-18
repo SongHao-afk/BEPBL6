@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Công ty TNHH Truyền hình Cáp Saigontourist",
+    "Saigontourist Cable Television Company",
+    "SCTV",
+    "西贡旅游有线电视有限公司"
+  ],
+  "all_legitimate_domains": [
+    "sctv.com.vn"
+  ],
+  "direct_domains": [
+    "sctv.com.vn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sctv.com.vn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6ee9b18cc0b888ba8ef205d0cb77768141640afa3362c461ad151b29ff717a43.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6ee9b18cc0b888ba8ef205d0cb77768141640afa3362c461ad151b29ff717a43",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Saigontourist Cable Television Company",
+      "source_name": "legacy",
+      "source_qid": "Q10828459",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6ee9b18cc0b888ba8ef205d0cb77768141640afa3362c461ad151b29ff717a43.svg"
+    },
+    {
+      "asset_path": "logos/b9666f51334ed50b7804e3b609d3542515e05952386ea24a249673ef47c5bcb1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "b9666f51334ed50b7804e3b609d3542515e05952386ea24a249673ef47c5bcb1",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Saigontourist Cable Television Company",
+      "source_name": "legacy",
+      "source_qid": "Q10828459",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b9666f51334ed50b7804e3b609d3542515e05952386ea24a249673ef47c5bcb1.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10828459",
+  "lookup_name": "Saigontourist Cable Television Company",
+  "member_canonical_brand_ids": [
+    "qid:Q10828459"
+  ],
+  "member_qids": [
+    "Q10828459"
+  ],
+  "official_websites": [
+    "https://www.sctv.com.vn/",
+    "https://www.sctv.com.vn/en/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sctv.com.vn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

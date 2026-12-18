@@ -1,0 +1,34 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q10800279",
+  "member_canonical_brand_ids": [
+    "qid:Q10800279"
+  ],
+  "member_qids": [
+    "Q10800279"
+  ],
+  "source_assets": [
+    "assets/44b5d1dcc11fb330a1308edc1883dff1ad3e353dd62e8e8ed8f55a4b8bb59c73.jpg",
+    "assets/776e4cffa01f55286b6a73c04d6d64afcdd899498ded1b04ff13dff152381704.png",
+    "assets/85608c8134cfd6d9b75e4165d50a760203c62518a89e31f08b40628502ad90a6.jpg",
+    "assets/b2c0afe43ebe249c25e4a71c56c4999a2a1df0b538eb0a2d390b4b1fe6ab2331.png",
+    "assets/d32824d89011928ee365d78b0f1e711117646f246b2b88171a47d3ae990aea1c.jpg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://vietabank.com.vn/Content/theme_btq/images/favicon.png",
+      "asset_path": "logos/63923a2bd7e1710c410679826f792cb6f8a4dbd59cbac4c50c19cc74b7076023.png"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://vietabank.com.vn/Content/theme_btq/images/icon-512.png",
+      "asset_path": "logos/634cbaa3fd18a88812ecc88d3468d7602c0cf7caf5b0f22a7ac728097d1efc89.png"
+    }
+  ]
+}

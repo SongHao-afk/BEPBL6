@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Heatdry Clothing",
+    "HeatDry, HEATDRY, HeatDry Clothing"
+  ],
+  "all_legitimate_domains": [
+    "heatdryclothing.com"
+  ],
+  "direct_domains": [
+    "heatdryclothing.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "heatdryclothing.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/035dfe63fa0eebcf3d4a1e144f318e565c7462b2b0e1e7bd451632fa90ea10ad.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "035dfe63fa0eebcf3d4a1e144f318e565c7462b2b0e1e7bd451632fa90ea10ad",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Q141268972",
+      "source_name": "legacy",
+      "source_qid": "Q141268972",
+      "source_role": "BASE",
+      "source_asset_path": "assets/035dfe63fa0eebcf3d4a1e144f318e565c7462b2b0e1e7bd451632fa90ea10ad.svg"
+    },
+    {
+      "asset_path": "logos/ad57150a3750b8b40343b687b26a2a6e6e5a83083848a52ad2bcca10ccc5ae76.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ad57150a3750b8b40343b687b26a2a6e6e5a83083848a52ad2bcca10ccc5ae76",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Q141268972",
+      "source_name": "legacy",
+      "source_qid": "Q141268972",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ad57150a3750b8b40343b687b26a2a6e6e5a83083848a52ad2bcca10ccc5ae76.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q141268972",
+  "lookup_name": "Heatdry Clothing",
+  "member_canonical_brand_ids": [
+    "qid:Q141268972"
+  ],
+  "member_qids": [
+    "Q141268972"
+  ],
+  "official_websites": [
+    "https://www.heatdryclothing.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "heatdryclothing.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

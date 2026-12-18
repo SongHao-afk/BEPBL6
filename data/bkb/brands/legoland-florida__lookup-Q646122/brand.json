@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "Legoland",
+    "Legoland Florida",
+    "Legoland Florida Resort",
+    "Леголенд",
+    "Леголенд (Флорида)",
+    "אתר הנופש לגולנד פלורידה",
+    "לגולנד פלורידה",
+    "לגולנד פלורידה ריזורט",
+    "ليجولاند فلوريدا",
+    "レゴランド・フロリダ",
+    "佛罗里达乐高世界",
+    "佛羅里達樂高世界",
+    "佛羅里達樂高樂園"
+  ],
+  "all_legitimate_domains": [
+    "legoland.com"
+  ],
+  "direct_domains": [
+    "legoland.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "legoland.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/24373c21e9bdb1478d90828d78bff4339e52c846ecf68b3e5ad973457996661e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "24373c21e9bdb1478d90828d78bff4339e52c846ecf68b3e5ad973457996661e",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Legoland Florida",
+      "source_name": "legacy",
+      "source_qid": "Q646122",
+      "source_role": "BASE",
+      "source_asset_path": "assets/24373c21e9bdb1478d90828d78bff4339e52c846ecf68b3e5ad973457996661e.svg"
+    },
+    {
+      "asset_path": "logos/792a120fca9cd9567117cde1211708856e2ffddb964243272cbfa5f68d9b85a4.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "792a120fca9cd9567117cde1211708856e2ffddb964243272cbfa5f68d9b85a4",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Legoland Florida",
+      "source_name": "legacy",
+      "source_qid": "Q646122",
+      "source_role": "BASE",
+      "source_asset_path": "assets/792a120fca9cd9567117cde1211708856e2ffddb964243272cbfa5f68d9b85a4.webp"
+    },
+    {
+      "asset_path": "logos/c9da7c95450a6ac5c3af6dbe1a41f22ee586f0f052a3e60ad7cf1e87aed2f1a5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c9da7c95450a6ac5c3af6dbe1a41f22ee586f0f052a3e60ad7cf1e87aed2f1a5",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Legoland Florida",
+      "source_name": "legacy",
+      "source_qid": "Q646122",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c9da7c95450a6ac5c3af6dbe1a41f22ee586f0f052a3e60ad7cf1e87aed2f1a5.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q646122",
+  "lookup_name": "Legoland Florida",
+  "member_canonical_brand_ids": [
+    "qid:Q646122"
+  ],
+  "member_qids": [
+    "Q646122"
+  ],
+  "official_websites": [
+    "https://www.legoland.com/florida/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "legoland.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Indiana University Indianapolis University Library",
+    "IU Indianapolis University Library",
+    "IUPUI University Library",
+    "インディアナ州立大学--パーデュー大学インディアナポリス校舎図書館"
+  ],
+  "all_legitimate_domains": [
+    "library.indianapolis.iu.edu"
+  ],
+  "direct_domains": [
+    "library.indianapolis.iu.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "library.indianapolis.iu.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/15cc9d05dd91d86f499e8de9647ba7cea2214bac3406c6d8fb6cb6d34ea316ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "15cc9d05dd91d86f499e8de9647ba7cea2214bac3406c6d8fb6cb6d34ea316ed",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "IU Indianapolis University Library",
+      "source_name": "legacy",
+      "source_qid": "Q5975426",
+      "source_role": "BASE",
+      "source_asset_path": "assets/15cc9d05dd91d86f499e8de9647ba7cea2214bac3406c6d8fb6cb6d34ea316ed.png"
+    },
+    {
+      "asset_path": "logos/b80e882fc5a34813765024f75c79790be13f05c4747e7ed0dd2c6935e2b19897.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b80e882fc5a34813765024f75c79790be13f05c4747e7ed0dd2c6935e2b19897",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "IU Indianapolis University Library",
+      "source_name": "legacy",
+      "source_qid": "Q5975426",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b80e882fc5a34813765024f75c79790be13f05c4747e7ed0dd2c6935e2b19897.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5975426",
+  "lookup_name": "IU Indianapolis University Library",
+  "member_canonical_brand_ids": [
+    "qid:Q5975426"
+  ],
+  "member_qids": [
+    "Q5975426"
+  ],
+  "official_websites": [
+    "https://library.indianapolis.iu.edu/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "iu.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

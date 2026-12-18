@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Ameris Bank",
+    "Ameris Bank Valdosta"
+  ],
+  "all_legitimate_domains": [
+    "banks.amerisbank.com"
+  ],
+  "direct_domains": [
+    "banks.amerisbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "banks.amerisbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c0046e008fa24a31560406b7c2968e6b1dc29f6d3c13b21ab57dedb297a4faf2.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c0046e008fa24a31560406b7c2968e6b1dc29f6d3c13b21ab57dedb297a4faf2",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Ameris Bank Valdosta",
+      "source_name": "legacy",
+      "source_qid": "Q131450642",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c0046e008fa24a31560406b7c2968e6b1dc29f6d3c13b21ab57dedb297a4faf2.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q131450642",
+  "lookup_name": "Ameris Bank Valdosta",
+  "member_canonical_brand_ids": [
+    "qid:Q131450642"
+  ],
+  "member_qids": [
+    "Q131450642"
+  ],
+  "official_websites": [
+    "https://banks.amerisbank.com/ga/valdosta/3140-inner-perimeter-road-320"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amerisbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

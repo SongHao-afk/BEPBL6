@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Banque Internationale du Benin",
+    "Banque Internationale du Bénin",
+    "BIB",
+    "DEPO 5K",
+    "بانکی نێونەتەوەییی بەنین"
+  ],
+  "all_legitimate_domains": [
+    "bibebank.com"
+  ],
+  "direct_domains": [
+    "bibebank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bibebank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1a989fb8a82fab03747f7c4bfe3aa8e624379d7aa06d587cba61209e0b184b5e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1a989fb8a82fab03747f7c4bfe3aa8e624379d7aa06d587cba61209e0b184b5e",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Banque Internationale du Bénin",
+      "source_name": "legacy",
+      "source_qid": "Q4857064",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1a989fb8a82fab03747f7c4bfe3aa8e624379d7aa06d587cba61209e0b184b5e.svg"
+    },
+    {
+      "asset_path": "logos/4dffed7e3fbdb9441ffe54b574d87f90dd893db82a29945c721b3f52472a2aa2.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4dffed7e3fbdb9441ffe54b574d87f90dd893db82a29945c721b3f52472a2aa2",
+      "source_extension": ".webp",
+      "source_file": "logo_03.webp",
+      "source_folder": "Banque Internationale du Bénin",
+      "source_name": "legacy",
+      "source_qid": "Q4857064",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4dffed7e3fbdb9441ffe54b574d87f90dd893db82a29945c721b3f52472a2aa2.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4857064",
+  "lookup_name": "Banque Internationale du Bénin",
+  "member_canonical_brand_ids": [
+    "qid:Q4857064"
+  ],
+  "member_qids": [
+    "Q4857064"
+  ],
+  "official_websites": [
+    "https://www.bibebank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bibebank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

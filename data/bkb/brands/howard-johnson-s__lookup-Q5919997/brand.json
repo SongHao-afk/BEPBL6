@@ -1,0 +1,87 @@
+{
+  "aliases": [
+    "HJ",
+    "Howard Johnson",
+    "Howard Johnson by Wyndham",
+    "Howard Johnson's",
+    "ハワードジョンソン・ホテル",
+    "ハワード・ジョンソンズ",
+    "豪生酒店",
+    "霍华德·约翰逊酒店",
+    "霍華德·約翰遜酒店"
+  ],
+  "all_legitimate_domains": [
+    "wyndhamhotels.com"
+  ],
+  "direct_domains": [
+    "wyndhamhotels.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wyndhamhotels.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1aec931d16377fe0adea1867dc6edab99a64737da620ab5ce65f3102b1ec91cb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1aec931d16377fe0adea1867dc6edab99a64737da620ab5ce65f3102b1ec91cb",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Howard Johnson's",
+      "source_name": "legacy",
+      "source_qid": "Q5919997",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1aec931d16377fe0adea1867dc6edab99a64737da620ab5ce65f3102b1ec91cb.svg"
+    },
+    {
+      "asset_path": "logos/3e92de18597c77651c4545242b856f091146800631a365caee652af17374da36.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3e92de18597c77651c4545242b856f091146800631a365caee652af17374da36",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Howard Johnson's",
+      "source_name": "legacy",
+      "source_qid": "Q5919997",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3e92de18597c77651c4545242b856f091146800631a365caee652af17374da36.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5919997",
+  "lookup_name": "Howard Johnson's",
+  "member_canonical_brand_ids": [
+    "qid:Q5919997"
+  ],
+  "member_qids": [
+    "Q5919997"
+  ],
+  "official_websites": [
+    "https://www.wyndhamhotels.com/hojo"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wyndhamhotels.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

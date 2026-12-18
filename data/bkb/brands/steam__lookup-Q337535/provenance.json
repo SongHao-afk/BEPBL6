@@ -1,0 +1,43 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q337535",
+  "member_qids": [
+    "Q337535"
+  ],
+  "member_canonical_brand_ids": [
+    "qid:Q337535"
+  ],
+  "source_assets": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/e1/8d/1de18df0-9f13-4bdb-728a-ddc7ecaf9849/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q337535",
+      "revision_id": 2557349757,
+      "languages": [
+        "en",
+        "vi"
+      ]
+    },
+    {
+      "url": "https://apps.apple.com/us/app/steam-mobile/id495369748?uo=4",
+      "app_name": "Steam Mobile",
+      "publisher": "Valve Corporation"
+    }
+  ],
+  "logo_sources": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/e1/8d/1de18df0-9f13-4bdb-728a-ddc7ecaf9849/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "page": "https://apps.apple.com/us/app/steam-mobile/id495369748?uo=4"
+    }
+  ],
+  "notes": [
+    "Pending user review; not imported into BKB.",
+    "Original official app icon; not a separate corporate wordmark.",
+    "Domain list is curated and not exhaustive. No feature vectors."
+  ]
+}

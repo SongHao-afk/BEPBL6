@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "SUSE",
+    "SUSE LINUX GmbH",
+    "SUSE S.A.",
+    "סוזה",
+    "سوزی کورپوریشن",
+    "سوزے ایس اے"
+  ],
+  "all_legitimate_domains": [
+    "suse.com"
+  ],
+  "direct_domains": [
+    "suse.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "suse.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/37a7e86c701b664611d36cd0f1712b254f8dc3863f3249b426751220db9b2116.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "37a7e86c701b664611d36cd0f1712b254f8dc3863f3249b426751220db9b2116",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "SUSE",
+      "source_name": "legacy",
+      "source_qid": "Q14594782",
+      "source_role": "BASE",
+      "source_asset_path": "assets/37a7e86c701b664611d36cd0f1712b254f8dc3863f3249b426751220db9b2116.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q14594782",
+  "lookup_name": "SUSE",
+  "member_canonical_brand_ids": [
+    "qid:Q14594782"
+  ],
+  "member_qids": [
+    "Q14594782"
+  ],
+  "official_websites": [
+    "https://www.suse.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "suse.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

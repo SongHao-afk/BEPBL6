@@ -1,0 +1,25 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q65171780",
+  "member_canonical_brand_ids": [
+    "qid:Q65171780"
+  ],
+  "member_qids": [
+    "Q65171780"
+  ],
+  "source_assets": [
+    "assets/8877834801465ac46019758d98dc4a92ce6499a53aa46e02fa1c860f068e2fb3.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.pvcombank.com.vn/favicon.ico",
+      "asset_path": "logos/41891c936d0d82902e78ed559259c2be4329276288c59b5823fd27c6eb8e2885.png"
+    }
+  ]
+}

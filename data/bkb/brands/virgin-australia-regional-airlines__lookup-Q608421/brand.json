@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "Carnarvon Air Taxis",
+    "OZW",
+    "Skywest Airlines",
+    "Skywest Airlines Pty Ltd",
+    "Skywest Aviation",
+    "Virgin Australia Regional Airlines",
+    "ویرجین استرالیا رجیونال ایرلاینز",
+    "スカイウエスト",
+    "澳洲維珍區域航空",
+    "維珍澳洲區域航空",
+    "維珍澳洲地區航空",
+    "스카이 웨스트 항공",
+    "스카이웨스트 항공"
+  ],
+  "all_legitimate_domains": [
+    "virginaustralia.com"
+  ],
+  "direct_domains": [
+    "virginaustralia.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "virginaustralia.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/35dab5ddd692a7a01c3dea7769fc8a2617ef639b6d7d6c2970fe19af799fcf6a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "35dab5ddd692a7a01c3dea7769fc8a2617ef639b6d7d6c2970fe19af799fcf6a",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Virgin Australia Regional Airlines",
+      "source_name": "legacy",
+      "source_qid": "Q608421",
+      "source_role": "BASE",
+      "source_asset_path": "assets/35dab5ddd692a7a01c3dea7769fc8a2617ef639b6d7d6c2970fe19af799fcf6a.svg"
+    },
+    {
+      "asset_path": "logos/3c4c7eabf6cea6359de74eb2461a7a55fca9b1775e6aa5414343f92e9e5dc368.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3c4c7eabf6cea6359de74eb2461a7a55fca9b1775e6aa5414343f92e9e5dc368",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Virgin Australia Regional Airlines",
+      "source_name": "legacy",
+      "source_qid": "Q608421",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3c4c7eabf6cea6359de74eb2461a7a55fca9b1775e6aa5414343f92e9e5dc368.svg"
+    },
+    {
+      "asset_path": "logos/a707731b8c49b4bc3b5f9019de8239c956263d5883489992542122df9f02e8c0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a707731b8c49b4bc3b5f9019de8239c956263d5883489992542122df9f02e8c0",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Virgin Australia Regional Airlines",
+      "source_name": "legacy",
+      "source_qid": "Q608421",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a707731b8c49b4bc3b5f9019de8239c956263d5883489992542122df9f02e8c0.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q608421",
+  "lookup_name": "Virgin Australia Regional Airlines",
+  "member_canonical_brand_ids": [
+    "qid:Q608421"
+  ],
+  "member_qids": [
+    "Q608421"
+  ],
+  "official_websites": [
+    "http://www.virginaustralia.com/au/en/skywest/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "virginaustralia.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

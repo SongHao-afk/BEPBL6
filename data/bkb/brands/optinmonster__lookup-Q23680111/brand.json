@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "OptinMonster"
+  ],
+  "all_legitimate_domains": [
+    "optinmonster.com"
+  ],
+  "direct_domains": [
+    "optinmonster.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "optinmonster.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/75f9c2ec5e202698e0658bc79296b8b9420b4dcbc6be2b0cd4d0b04ac4fa3677.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "75f9c2ec5e202698e0658bc79296b8b9420b4dcbc6be2b0cd4d0b04ac4fa3677",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "OptinMonster",
+      "source_name": "legacy",
+      "source_qid": "Q23680111",
+      "source_role": "BASE",
+      "source_asset_path": "assets/75f9c2ec5e202698e0658bc79296b8b9420b4dcbc6be2b0cd4d0b04ac4fa3677.png"
+    },
+    {
+      "asset_path": "logos/dae87c13595bfcd6242149dfee4545e3d8c69bcfd5ef92bd3244a1ba5e570501.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "dae87c13595bfcd6242149dfee4545e3d8c69bcfd5ef92bd3244a1ba5e570501",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "OptinMonster",
+      "source_name": "legacy",
+      "source_qid": "Q23680111",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dae87c13595bfcd6242149dfee4545e3d8c69bcfd5ef92bd3244a1ba5e570501.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q23680111",
+  "lookup_name": "OptinMonster",
+  "member_canonical_brand_ids": [
+    "qid:Q23680111"
+  ],
+  "member_qids": [
+    "Q23680111"
+  ],
+  "official_websites": [
+    "http://optinmonster.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "optinmonster.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

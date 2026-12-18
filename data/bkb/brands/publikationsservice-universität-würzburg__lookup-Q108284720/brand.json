@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Publikationsservice Universität Würzburg"
+  ],
+  "all_legitimate_domains": [
+    "bibliothek.uni-wuerzburg.de"
+  ],
+  "direct_domains": [
+    "bibliothek.uni-wuerzburg.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bibliothek.uni-wuerzburg.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/675bae861aee000f7c2d314d21b9c49ad9c7249fb2d7567ae3e44f3b5e823939.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "675bae861aee000f7c2d314d21b9c49ad9c7249fb2d7567ae3e44f3b5e823939",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Publikationsservice Universität Würzburg",
+      "source_name": "legacy",
+      "source_qid": "Q108284720",
+      "source_role": "BASE",
+      "source_asset_path": "assets/675bae861aee000f7c2d314d21b9c49ad9c7249fb2d7567ae3e44f3b5e823939.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q108284720",
+  "lookup_name": "Publikationsservice Universität Würzburg",
+  "member_canonical_brand_ids": [
+    "qid:Q108284720"
+  ],
+  "member_qids": [
+    "Q108284720"
+  ],
+  "official_websites": [
+    "https://www.bibliothek.uni-wuerzburg.de/forschen-publizieren/publikationsberatung/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "uni-wuerzburg.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

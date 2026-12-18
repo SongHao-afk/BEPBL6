@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "The Royal Bank of Scotland plc trading as Williams & Glyn",
+    "Williams & Glyn",
+    "威廉&格林"
+  ],
+  "all_legitimate_domains": [
+    "rbs.co.uk"
+  ],
+  "direct_domains": [
+    "rbs.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rbs.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0203db2b43e224cf28b6dcf6ce96920a4cfbaa1cc344863be7916c65050d2861.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "0203db2b43e224cf28b6dcf6ce96920a4cfbaa1cc344863be7916c65050d2861",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Williams & Glyn",
+      "source_name": "legacy",
+      "source_qid": "Q17020435",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0203db2b43e224cf28b6dcf6ce96920a4cfbaa1cc344863be7916c65050d2861.png"
+    },
+    {
+      "asset_path": "logos/22ae31907e6a2ee89ac516ed38eae3f9cfae515f6f96b99b097994cf38985f8b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "22ae31907e6a2ee89ac516ed38eae3f9cfae515f6f96b99b097994cf38985f8b",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Williams & Glyn",
+      "source_name": "legacy",
+      "source_qid": "Q17020435",
+      "source_role": "BASE",
+      "source_asset_path": "assets/22ae31907e6a2ee89ac516ed38eae3f9cfae515f6f96b99b097994cf38985f8b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17020435",
+  "lookup_name": "Williams & Glyn",
+  "member_canonical_brand_ids": [
+    "qid:Q17020435"
+  ],
+  "member_qids": [
+    "Q17020435"
+  ],
+  "official_websites": [
+    "http://www.rbs.co.uk/williamsandglyn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rbs.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

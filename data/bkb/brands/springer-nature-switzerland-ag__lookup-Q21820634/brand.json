@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Birkhäuser Verlag AG",
+    "Springer International",
+    "Springer International Publishing",
+    "Springer International Publishing AG",
+    "Springer Nature Switzerland AG",
+    "Springer Schweiz",
+    "Springer, Cham"
+  ],
+  "all_legitimate_domains": [
+    "springer.com"
+  ],
+  "direct_domains": [
+    "springer.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "springer.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c544016ee76594d8767f4c497516574f44d0d70d7a4ec8a01511701004c56b34.svg",
+      "sha256": "c544016ee76594d8767f4c497516574f44d0d70d7a4ec8a01511701004c56b34",
+      "detected_format": "SVG",
+      "canonical_content_type": "image/svg+xml",
+      "declared_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/c544016ee76594d8767f4c497516574f44d0d70d7a4ec8a01511701004c56b34.svg",
+      "source_url": "https://link.springer.com/oscar-static/images/logo-springernature-white-0689727e50.svg",
+      "source_page": "https://link.springer.com/brands/springer?error=cookies_not_supported&code=0c5bdb02-2936-4697-9692-7c9d242f8038"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q21820634",
+  "lookup_name": "Springer Nature Switzerland AG",
+  "member_canonical_brand_ids": [
+    "qid:Q21820634"
+  ],
+  "member_qids": [
+    "Q21820634"
+  ],
+  "official_websites": [
+    "http://www.springer.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "springer.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

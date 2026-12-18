@@ -1,0 +1,107 @@
+{
+  "aliases": [
+    "Diksi",
+    "Dixy",
+    "Дикси",
+    "Дикси (торговая сеть)",
+    "Дикси-Юнилэнд",
+    "Діксі",
+    "דיקסי",
+    "دیکسا",
+    "ディクシー"
+  ],
+  "all_legitimate_domains": [
+    "dixy.ru"
+  ],
+  "direct_domains": [
+    "dixy.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dixy.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2159416e5a7605a501fc91f18ceb0c96b50ffba7dad99b224aa46735be8d3539.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "2159416e5a7605a501fc91f18ceb0c96b50ffba7dad99b224aa46735be8d3539",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Dixy",
+      "source_name": "legacy",
+      "source_qid": "Q4161561",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2159416e5a7605a501fc91f18ceb0c96b50ffba7dad99b224aa46735be8d3539.svg"
+    },
+    {
+      "asset_path": "logos/4206cdadadbb670fea6897e5ebf7903fd721ed8ce262cb74904a1717af599f1a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4206cdadadbb670fea6897e5ebf7903fd721ed8ce262cb74904a1717af599f1a",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Dixy",
+      "source_name": "legacy",
+      "source_qid": "Q4161561",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4206cdadadbb670fea6897e5ebf7903fd721ed8ce262cb74904a1717af599f1a.svg"
+    },
+    {
+      "asset_path": "logos/4ccad185ef57b0eee946a3a8f5a3e665c1b26d37da8c8cb8af22a0db476e6a04.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4ccad185ef57b0eee946a3a8f5a3e665c1b26d37da8c8cb8af22a0db476e6a04",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Dixy",
+      "source_name": "legacy",
+      "source_qid": "Q4161561",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4ccad185ef57b0eee946a3a8f5a3e665c1b26d37da8c8cb8af22a0db476e6a04.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4161561",
+  "lookup_name": "Dixy",
+  "member_canonical_brand_ids": [
+    "qid:Q4161561"
+  ],
+  "member_qids": [
+    "Q4161561"
+  ],
+  "official_websites": [
+    "http://www.dixy.ru/en/",
+    "https://dixy.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dixy.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

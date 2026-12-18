@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Fudian Bank",
+    "富滇银行",
+    "昆明市商业银行"
+  ],
+  "all_legitimate_domains": [
+    "fudian-bank.com"
+  ],
+  "direct_domains": [
+    "fudian-bank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fudian-bank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/102908a3917848a70c2e6bfb31d65680b4cf49778801fa2e9750d60af040d2d3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "102908a3917848a70c2e6bfb31d65680b4cf49778801fa2e9750d60af040d2d3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Fudian Bank",
+      "source_name": "legacy",
+      "source_qid": "Q10954481",
+      "source_role": "BASE",
+      "source_asset_path": "assets/102908a3917848a70c2e6bfb31d65680b4cf49778801fa2e9750d60af040d2d3.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10954481",
+  "lookup_name": "Fudian Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q10954481"
+  ],
+  "member_qids": [
+    "Q10954481"
+  ],
+  "official_websites": [
+    "http://www.fudian-bank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fudian-bank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

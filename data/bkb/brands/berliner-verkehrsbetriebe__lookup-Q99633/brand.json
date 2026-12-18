@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "Berliner Verkehrs Aktiengesellschaft",
+    "Berliner Verkehrsbetriebe",
+    "BVG",
+    "Берлинское транспортное общество",
+    "برلنر ورکیہرس بیٹریبے",
+    "بی‌وی‌جی",
+    "ベルリン交通局",
+    "ベルリン市交通局",
+    "ベルリン市交通局（BVG）",
+    "ベルリン運輸公社",
+    "柏林公共交通公司",
+    "柏林公共運輸公司",
+    "베를린교통공사"
+  ],
+  "all_legitimate_domains": [
+    "bvg.de"
+  ],
+  "direct_domains": [
+    "bvg.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bvg.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2a76c9c693523425419c96fdec3becfcf829f159b88c602dddde6e7fd33c60ab.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "2a76c9c693523425419c96fdec3becfcf829f159b88c602dddde6e7fd33c60ab",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Berliner Verkehrsbetriebe",
+      "source_name": "legacy",
+      "source_qid": "Q99633",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2a76c9c693523425419c96fdec3becfcf829f159b88c602dddde6e7fd33c60ab.svg"
+    },
+    {
+      "asset_path": "logos/7c0e2c660abb818a3e9e68a254388ae10db5a678e53d2bbd2bebd5d8105e7b29.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7c0e2c660abb818a3e9e68a254388ae10db5a678e53d2bbd2bebd5d8105e7b29",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Berliner Verkehrsbetriebe",
+      "source_name": "legacy",
+      "source_qid": "Q99633",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7c0e2c660abb818a3e9e68a254388ae10db5a678e53d2bbd2bebd5d8105e7b29.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q99633",
+  "lookup_name": "Berliner Verkehrsbetriebe",
+  "member_canonical_brand_ids": [
+    "qid:Q99633"
+  ],
+  "member_qids": [
+    "Q99633"
+  ],
+  "official_websites": [
+    "https://www.bvg.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bvg.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

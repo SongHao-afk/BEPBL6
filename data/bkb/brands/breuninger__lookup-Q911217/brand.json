@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Breuninger",
+    "Breuninger-Bad",
+    "Breuningerland",
+    "E. Breuninger GmbH & Co",
+    "E. Breuninger GmbH & Co.",
+    "Kaufhaus Breuninger",
+    "Бройнингер",
+    "ブロイニンガー"
+  ],
+  "all_legitimate_domains": [
+    "breuninger.com"
+  ],
+  "direct_domains": [
+    "breuninger.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "breuninger.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/af658727a3404d3619665f1440b2043afdbfc04072dc6b075a9e4da070cb7b3c.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "af658727a3404d3619665f1440b2043afdbfc04072dc6b075a9e4da070cb7b3c",
+      "source_extension": ".jpg",
+      "source_file": "logo_12.jpg",
+      "source_folder": "Breuninger",
+      "source_name": "legacy",
+      "source_qid": "Q911217",
+      "source_role": "BASE",
+      "source_asset_path": "assets/af658727a3404d3619665f1440b2043afdbfc04072dc6b075a9e4da070cb7b3c.jpg"
+    },
+    {
+      "asset_path": "logos/d88430835783d209ac020713b84191ccd25cb184cfcee53f41de6480279787cc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d88430835783d209ac020713b84191ccd25cb184cfcee53f41de6480279787cc",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Breuninger",
+      "source_name": "legacy",
+      "source_qid": "Q911217",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d88430835783d209ac020713b84191ccd25cb184cfcee53f41de6480279787cc.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q911217",
+  "lookup_name": "Breuninger",
+  "member_canonical_brand_ids": [
+    "qid:Q911217"
+  ],
+  "member_qids": [
+    "Q911217"
+  ],
+  "official_websites": [
+    "https://www.breuninger.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "breuninger.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

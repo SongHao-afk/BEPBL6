@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Công ty Cổ phần Dịch vụ Bưu chính Viễn thông Sài Gòn",
+    "Saigon Postel",
+    "Saigon Postel Corp"
+  ],
+  "all_legitimate_domains": [
+    "spt.vn"
+  ],
+  "direct_domains": [
+    "spt.vn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "spt.vn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3eae7eb4d3f3d92195fc5273cc9caccb54ed38a07ad947237968433484ee9172.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3eae7eb4d3f3d92195fc5273cc9caccb54ed38a07ad947237968433484ee9172",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Saigon Postel Corp",
+      "source_name": "legacy",
+      "source_qid": "Q10752014",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3eae7eb4d3f3d92195fc5273cc9caccb54ed38a07ad947237968433484ee9172.png"
+    },
+    {
+      "asset_path": "logos/7a9b111d4d09f99a1d06b7afc36c0ffc66e98c282e13fd0f2da847027de2d5e8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7a9b111d4d09f99a1d06b7afc36c0ffc66e98c282e13fd0f2da847027de2d5e8",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Saigon Postel Corp",
+      "source_name": "legacy",
+      "source_qid": "Q10752014",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7a9b111d4d09f99a1d06b7afc36c0ffc66e98c282e13fd0f2da847027de2d5e8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10752014",
+  "lookup_name": "Saigon Postel Corp",
+  "member_canonical_brand_ids": [
+    "qid:Q10752014"
+  ],
+  "member_qids": [
+    "Q10752014"
+  ],
+  "official_websites": [
+    "https://www.spt.vn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "spt.vn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

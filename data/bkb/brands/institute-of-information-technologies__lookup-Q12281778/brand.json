@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "IIT-BAS",
+    "Institute of Information Technologies",
+    "ИИТ",
+    "Институт по информационни технологии"
+  ],
+  "all_legitimate_domains": [
+    "iit.bas.bg"
+  ],
+  "direct_domains": [
+    "iit.bas.bg"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "iit.bas.bg",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2fbc76fd36abc6b51426d98af1a080c08564d05e87d07dac346b3d338e81744a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2fbc76fd36abc6b51426d98af1a080c08564d05e87d07dac346b3d338e81744a",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Institute of Information Technologies",
+      "source_name": "legacy",
+      "source_qid": "Q12281778",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2fbc76fd36abc6b51426d98af1a080c08564d05e87d07dac346b3d338e81744a.png"
+    },
+    {
+      "asset_path": "logos/b5640265624a1e4ee59cb883d9fe2be12897a42d8ed7b70622c847d1cef9d254.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b5640265624a1e4ee59cb883d9fe2be12897a42d8ed7b70622c847d1cef9d254",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Institute of Information Technologies",
+      "source_name": "legacy",
+      "source_qid": "Q12281778",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b5640265624a1e4ee59cb883d9fe2be12897a42d8ed7b70622c847d1cef9d254.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12281778",
+  "lookup_name": "Institute of Information Technologies",
+  "member_canonical_brand_ids": [
+    "qid:Q12281778"
+  ],
+  "member_qids": [
+    "Q12281778"
+  ],
+  "official_websites": [
+    "http://www.iit.bas.bg/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bas.bg"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

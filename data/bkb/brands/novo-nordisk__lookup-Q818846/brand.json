@@ -1,0 +1,70 @@
+{
+  "aliases": [
+    "Novo Nordisk",
+    "Novo Nordisk A/S",
+    "Ново Нордиск",
+    "Նովո Նորդիսկ",
+    "נובו נורדיסק",
+    "نوفو نورديسك",
+    "نوو نوردیسک",
+    "نووو نورڈسک",
+    "โนโว นอร์ดิสค์",
+    "ノボノルディスク",
+    "ノボ・ノルディスク",
+    "ノボ・ノルディスク・ファーマ",
+    "諾和諾德",
+    "诺和诺德",
+    "노보 노디스크"
+  ],
+  "all_legitimate_domains": [
+    "novonordisk.com"
+  ],
+  "direct_domains": [
+    "novonordisk.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "novonordisk.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e7e058400eac944d6f2e3c12b426003006070a3cfe1e282a056a752d1514dd33.png",
+      "sha256": "e7e058400eac944d6f2e3c12b426003006070a3cfe1e282a056a752d1514dd33",
+      "source_url": "https://www.novonordisk.com/etc.clientlibs/nncorp/components/structure/page/clientlib/resources/favicon-v2.ico",
+      "source_page": "https://www.novonordisk.com/",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "d3bf2ee5f702d38073310617f4eb40e6f21cca97606adfcafbb01dca5a0088bf"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q818846",
+  "lookup_name": "Novo Nordisk",
+  "member_canonical_brand_ids": [
+    "qid:Q818846"
+  ],
+  "member_qids": [
+    "Q818846"
+  ],
+  "official_websites": [
+    "https://www.novonordisk.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "novonordisk.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

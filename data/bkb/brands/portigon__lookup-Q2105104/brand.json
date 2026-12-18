@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Portigon",
+    "Portigon Financial Services",
+    "Portigon Financial Services AG"
+  ],
+  "all_legitimate_domains": [
+    "portigon-ag.de"
+  ],
+  "direct_domains": [
+    "portigon-ag.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "portigon-ag.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6483ea94a76682ef3abdc817ecb579315b7ae559008baca4bac6837fb9819e2f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6483ea94a76682ef3abdc817ecb579315b7ae559008baca4bac6837fb9819e2f",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Q2105104",
+      "source_name": "legacy",
+      "source_qid": "Q2105104",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6483ea94a76682ef3abdc817ecb579315b7ae559008baca4bac6837fb9819e2f.svg"
+    },
+    {
+      "asset_path": "logos/da94995eafc4e679da860970b63246e1083b2875a252c19a8b64af762ca2e7c5.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "da94995eafc4e679da860970b63246e1083b2875a252c19a8b64af762ca2e7c5",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Q2105104",
+      "source_name": "legacy",
+      "source_qid": "Q2105104",
+      "source_role": "BASE",
+      "source_asset_path": "assets/da94995eafc4e679da860970b63246e1083b2875a252c19a8b64af762ca2e7c5.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2105104",
+  "lookup_name": "Portigon",
+  "member_canonical_brand_ids": [
+    "qid:Q2105104"
+  ],
+  "member_qids": [
+    "Q2105104"
+  ],
+  "official_websites": [
+    "http://www.portigon-ag.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "portigon-ag.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

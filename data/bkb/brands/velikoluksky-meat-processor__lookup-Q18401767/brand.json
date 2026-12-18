@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Pabrik daging Velikoluksky",
+    "Velikoluksky Meat Processor",
+    "Великолукский мясокомбинат"
+  ],
+  "all_legitimate_domains": [
+    "vlmk.spb.ru"
+  ],
+  "direct_domains": [
+    "vlmk.spb.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vlmk.spb.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/518be2fe08450e4a226faf0d83832efd65a7c891a8a55240899b1161a3614244.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "518be2fe08450e4a226faf0d83832efd65a7c891a8a55240899b1161a3614244",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Velikoluksky Meat Processor",
+      "source_name": "legacy",
+      "source_qid": "Q18401767",
+      "source_role": "BASE",
+      "source_asset_path": "assets/518be2fe08450e4a226faf0d83832efd65a7c891a8a55240899b1161a3614244.png"
+    },
+    {
+      "asset_path": "logos/64401eaf2e4b383af38421e59459d0ca3aefe6118a08027dcec3d0cc498f13de.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "64401eaf2e4b383af38421e59459d0ca3aefe6118a08027dcec3d0cc498f13de",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Velikoluksky Meat Processor",
+      "source_name": "legacy",
+      "source_qid": "Q18401767",
+      "source_role": "BASE",
+      "source_asset_path": "assets/64401eaf2e4b383af38421e59459d0ca3aefe6118a08027dcec3d0cc498f13de.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q18401767",
+  "lookup_name": "Velikoluksky Meat Processor",
+  "member_canonical_brand_ids": [
+    "qid:Q18401767"
+  ],
+  "member_qids": [
+    "Q18401767"
+  ],
+  "official_websites": [
+    "http://www.vlmk.spb.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "spb.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Lake Union Publishing"
+  ],
+  "all_legitimate_domains": [
+    "amazonpublishing.amazon.com"
+  ],
+  "direct_domains": [
+    "amazonpublishing.amazon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "amazonpublishing.amazon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/98c1b2d459ec9f9db442df00ee8b740cce2bba3a2c12b799a1acaca53c502d69.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "98c1b2d459ec9f9db442df00ee8b740cce2bba3a2c12b799a1acaca53c502d69",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Lake Union Publishing",
+      "source_name": "legacy",
+      "source_qid": "Q105683399",
+      "source_role": "BASE",
+      "source_asset_path": "assets/98c1b2d459ec9f9db442df00ee8b740cce2bba3a2c12b799a1acaca53c502d69.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q105683399",
+  "lookup_name": "Lake Union Publishing",
+  "member_canonical_brand_ids": [
+    "qid:Q105683399"
+  ],
+  "member_qids": [
+    "Q105683399"
+  ],
+  "official_websites": [
+    "https://amazonpublishing.amazon.com/lake-union-publishing.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amazon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

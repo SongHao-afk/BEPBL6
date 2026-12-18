@@ -1,0 +1,50 @@
+{
+  "aliases": [
+    "PIA",
+    "Private Internet Access",
+    "برافيت إنترنت أكسس",
+    "プライベートインターネットアクセス",
+    "프라이빗 인터넷 어세스"
+  ],
+  "all_legitimate_domains": [
+    "privateinternetaccess.com"
+  ],
+  "direct_domains": [
+    "privateinternetaccess.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "privateinternetaccess.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "2096990498e944d0f441e0626f4eaacc699be475cf3bed0d4aa2e4afbf81fdc7"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17076224",
+  "lookup_name": "Private Internet Access",
+  "member_canonical_brand_ids": [
+    "qid:Q17076224"
+  ],
+  "member_qids": [
+    "Q17076224"
+  ],
+  "official_websites": [
+    "https://privateinternetaccess.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "privateinternetaccess.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Accor Live Limitless",
+    "Grand Mercure Harmoni",
+    "Grand Mercure Hotel Harmoni, Jakarta",
+    "Grand Mercure Jakarta Harmoni"
+  ],
+  "all_legitimate_domains": [
+    "all.accor.com"
+  ],
+  "direct_domains": [
+    "all.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "all.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5d7f5072b955080d3a30840327488f24249572134e03cbecaa603ad48b33ffc5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "5d7f5072b955080d3a30840327488f24249572134e03cbecaa603ad48b33ffc5",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Grand Mercure Jakarta Harmoni",
+      "source_name": "legacy",
+      "source_qid": "Q111399484",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5d7f5072b955080d3a30840327488f24249572134e03cbecaa603ad48b33ffc5.svg"
+    },
+    {
+      "asset_path": "logos/6864b87b8432cabe1a521d0f20056997a09e623b10db8e48a3992bd28f56815a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "6864b87b8432cabe1a521d0f20056997a09e623b10db8e48a3992bd28f56815a",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Grand Mercure Jakarta Harmoni",
+      "source_name": "legacy",
+      "source_qid": "Q111399484",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6864b87b8432cabe1a521d0f20056997a09e623b10db8e48a3992bd28f56815a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111399484",
+  "lookup_name": "Grand Mercure Jakarta Harmoni",
+  "member_canonical_brand_ids": [
+    "qid:Q111399484"
+  ],
+  "member_qids": [
+    "Q111399484"
+  ],
+  "official_websites": [
+    "https://all.accor.com/hotel/8535/index.en.shtml"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

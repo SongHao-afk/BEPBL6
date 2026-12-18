@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Canal+",
+    "NC+",
+    "Platforma Canal+",
+    "کینال پلس (پولش ٹی وی فراہم کنندہ)"
+  ],
+  "all_legitimate_domains": [
+    "pl.canalplus.com"
+  ],
+  "direct_domains": [
+    "pl.canalplus.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pl.canalplus.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2148084e111efe2d0d012d470c5b98848e492ebc329dc9db2ddc3ba8f9db36ae.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2148084e111efe2d0d012d470c5b98848e492ebc329dc9db2ddc3ba8f9db36ae",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Canal+",
+      "source_name": "legacy",
+      "source_qid": "Q4845890",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2148084e111efe2d0d012d470c5b98848e492ebc329dc9db2ddc3ba8f9db36ae.svg"
+    },
+    {
+      "asset_path": "logos/4b647c193ed90d331d3632782e2eb84457967e4725b4bcb9744184086a7106b6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4b647c193ed90d331d3632782e2eb84457967e4725b4bcb9744184086a7106b6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Canal+",
+      "source_name": "legacy",
+      "source_qid": "Q4845890",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4b647c193ed90d331d3632782e2eb84457967e4725b4bcb9744184086a7106b6.svg"
+    },
+    {
+      "asset_path": "logos/574748f00dd8d241470338409108389985800da386cab6f92df02ffcd7359b79.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "574748f00dd8d241470338409108389985800da386cab6f92df02ffcd7359b79",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Canal+",
+      "source_name": "legacy",
+      "source_qid": "Q4845890",
+      "source_role": "BASE",
+      "source_asset_path": "assets/574748f00dd8d241470338409108389985800da386cab6f92df02ffcd7359b79.png"
+    },
+    {
+      "asset_path": "logos/fe6d163767195aec51eb3168604f37191af6194577dca83205684ebb411b3c43.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "fe6d163767195aec51eb3168604f37191af6194577dca83205684ebb411b3c43",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Canal+",
+      "source_name": "legacy",
+      "source_qid": "Q4845890",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fe6d163767195aec51eb3168604f37191af6194577dca83205684ebb411b3c43.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4845890",
+  "lookup_name": "Canal+",
+  "member_canonical_brand_ids": [
+    "qid:Q4845890"
+  ],
+  "member_qids": [
+    "Q4845890"
+  ],
+  "official_websites": [
+    "https://pl.canalplus.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "canalplus.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

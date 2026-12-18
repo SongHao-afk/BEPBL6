@@ -1,0 +1,88 @@
+{
+  "aliases": [
+    "kakadu.com",
+    "kakaku.com",
+    "Kakaku.com, Inc.",
+    "カカクコム",
+    "コアプライス",
+    "価格.com",
+    "価格コム",
+    "價格.com",
+    "價格康姆",
+    "株式会社カカクコム"
+  ],
+  "all_legitimate_domains": [
+    "corporate.kakaku.com"
+  ],
+  "direct_domains": [
+    "corporate.kakaku.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "corporate.kakaku.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9770412d966a9b5fcb2fd2ad14dc8628112c94b5346148d8f5bbb9d35a912749.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9770412d966a9b5fcb2fd2ad14dc8628112c94b5346148d8f5bbb9d35a912749",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Kakaku.com, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q11293948",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9770412d966a9b5fcb2fd2ad14dc8628112c94b5346148d8f5bbb9d35a912749.png"
+    },
+    {
+      "asset_path": "logos/c826c1e5df4ae71425247ef677b60102866bd0983f8396c03b06611d3a4ef91c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c826c1e5df4ae71425247ef677b60102866bd0983f8396c03b06611d3a4ef91c",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Kakaku.com, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q11293948",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c826c1e5df4ae71425247ef677b60102866bd0983f8396c03b06611d3a4ef91c.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11293948",
+  "lookup_name": "Kakaku.com, Inc.",
+  "member_canonical_brand_ids": [
+    "qid:Q11293948"
+  ],
+  "member_qids": [
+    "Q11293948"
+  ],
+  "official_websites": [
+    "http://corporate.kakaku.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kakaku.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

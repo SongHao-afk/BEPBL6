@@ -1,0 +1,112 @@
+{
+  "aliases": [
+    "AA",
+    "AAHK",
+    "Airport Authority Hong Kong",
+    "Autorité aéroportuaire de Hong Kong",
+    "سازمان فرودگاهی هنگ کنگ",
+    "হংকং বিমানবন্দর কর্তৃপক্ষ",
+    "机管局",
+    "機管局",
+    "香港机场管理局",
+    "香港机管局",
+    "香港機場管理局",
+    "香港機管局",
+    "香港空港管理局"
+  ],
+  "all_legitimate_domains": [
+    "hongkongairport.com"
+  ],
+  "direct_domains": [
+    "hongkongairport.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hongkongairport.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7d9c2a6540f6d240cfb82cb170a48ea98767a1ce790b02732cf52ebc227a22ab.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7d9c2a6540f6d240cfb82cb170a48ea98767a1ce790b02732cf52ebc227a22ab",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Airport Authority Hong Kong",
+      "source_name": "legacy",
+      "source_qid": "Q4698894",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7d9c2a6540f6d240cfb82cb170a48ea98767a1ce790b02732cf52ebc227a22ab.png"
+    },
+    {
+      "asset_path": "logos/914ee7669123532bdf2cd101a51b2279e594a87b37bb7f3985942c09a4be5253.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "914ee7669123532bdf2cd101a51b2279e594a87b37bb7f3985942c09a4be5253",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Airport Authority Hong Kong",
+      "source_name": "legacy",
+      "source_qid": "Q4698894",
+      "source_role": "BASE",
+      "source_asset_path": "assets/914ee7669123532bdf2cd101a51b2279e594a87b37bb7f3985942c09a4be5253.png"
+    },
+    {
+      "asset_path": "logos/b2f77c0ff5e96973173276687c2cb7cf2e890f34f3ce2b7e84ac1eac10f833ec.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b2f77c0ff5e96973173276687c2cb7cf2e890f34f3ce2b7e84ac1eac10f833ec",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Airport Authority Hong Kong",
+      "source_name": "legacy",
+      "source_qid": "Q4698894",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b2f77c0ff5e96973173276687c2cb7cf2e890f34f3ce2b7e84ac1eac10f833ec.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4698894",
+  "lookup_name": "Airport Authority Hong Kong",
+  "member_canonical_brand_ids": [
+    "qid:Q4698894"
+  ],
+  "member_qids": [
+    "Q4698894"
+  ],
+  "official_websites": [
+    "https://www.hongkongairport.com/en/airport-authority",
+    "https://www.hongkongairport.com/sc/airport-authority",
+    "https://www.hongkongairport.com/tc/airport-authority"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hongkongairport.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

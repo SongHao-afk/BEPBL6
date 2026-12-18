@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "JioMart",
+    "जिओ मार्ट"
+  ],
+  "all_legitimate_domains": [
+    "jiomart.com"
+  ],
+  "direct_domains": [
+    "jiomart.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jiomart.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "471823941e8318ddff5a2279d9d074baa3e4c7903d6b56064db3f2a6158791f5"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q96337137",
+  "lookup_name": "JioMart",
+  "member_canonical_brand_ids": [
+    "qid:Q96337137"
+  ],
+  "member_qids": [
+    "Q96337137"
+  ],
+  "official_websites": [
+    "https://www.jiomart.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "jiomart.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

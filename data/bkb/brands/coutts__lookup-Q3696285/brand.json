@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Coutts",
+    "Coutts & Co",
+    "Coutts & Co.",
+    "Кутс",
+    "کوتز",
+    "クーツ",
+    "クーツ・アンド・カンパニー",
+    "顧資銀行"
+  ],
+  "all_legitimate_domains": [
+    "coutts.com"
+  ],
+  "direct_domains": [
+    "coutts.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "coutts.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/11e1b6653604e0e6f4fb054631d5a66b89076ee04168cbecba8b3ec12b79163f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "11e1b6653604e0e6f4fb054631d5a66b89076ee04168cbecba8b3ec12b79163f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Coutts",
+      "source_name": "legacy",
+      "source_qid": "Q3696285",
+      "source_role": "BASE",
+      "source_asset_path": "assets/11e1b6653604e0e6f4fb054631d5a66b89076ee04168cbecba8b3ec12b79163f.svg"
+    },
+    {
+      "asset_path": "logos/d2f565923c75e5f27db9ffd7d89c49255ef554f0072aa3875bc0cc7ecb422a19.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d2f565923c75e5f27db9ffd7d89c49255ef554f0072aa3875bc0cc7ecb422a19",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Coutts",
+      "source_name": "legacy",
+      "source_qid": "Q3696285",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d2f565923c75e5f27db9ffd7d89c49255ef554f0072aa3875bc0cc7ecb422a19.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3696285",
+  "lookup_name": "Coutts",
+  "member_canonical_brand_ids": [
+    "qid:Q3696285"
+  ],
+  "member_qids": [
+    "Q3696285"
+  ],
+  "official_websites": [
+    "http://www.coutts.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "coutts.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

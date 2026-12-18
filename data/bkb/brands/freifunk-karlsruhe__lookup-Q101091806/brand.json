@@ -1,0 +1,137 @@
+{
+  "aliases": [
+    "ffka",
+    "Freifunk Karlsruhe"
+  ],
+  "all_legitimate_domains": [
+    "karlsruhe.freifunk.net"
+  ],
+  "direct_domains": [
+    "karlsruhe.freifunk.net"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "karlsruhe.freifunk.net",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/590b02f5388b81a44c87efb734649c6db6d9d522baec191245134cf455ceac1a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "590b02f5388b81a44c87efb734649c6db6d9d522baec191245134cf455ceac1a",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Freifunk Karlsruhe",
+      "source_name": "legacy",
+      "source_qid": "Q101091806",
+      "source_role": "BASE",
+      "source_asset_path": "assets/590b02f5388b81a44c87efb734649c6db6d9d522baec191245134cf455ceac1a.png"
+    },
+    {
+      "asset_path": "logos/6cf67b6881eb61f3163830160ed79b18b7a9f7300496492eaed0cb91d077ae7e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "6cf67b6881eb61f3163830160ed79b18b7a9f7300496492eaed0cb91d077ae7e",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Freifunk Karlsruhe",
+      "source_name": "legacy",
+      "source_qid": "Q101091806",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6cf67b6881eb61f3163830160ed79b18b7a9f7300496492eaed0cb91d077ae7e.png"
+    },
+    {
+      "asset_path": "logos/975ffe08b11e9fbfcfcf49edbf4399165385e8ee2ecc35a053aeb3817ce1fc98.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "975ffe08b11e9fbfcfcf49edbf4399165385e8ee2ecc35a053aeb3817ce1fc98",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Freifunk Karlsruhe",
+      "source_name": "legacy",
+      "source_qid": "Q101091806",
+      "source_role": "BASE",
+      "source_asset_path": "assets/975ffe08b11e9fbfcfcf49edbf4399165385e8ee2ecc35a053aeb3817ce1fc98.png"
+    },
+    {
+      "asset_path": "logos/a89cb981becc7ab049e39a375240b55c8e9faf3391b383b4c89ff009a49d7d22.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a89cb981becc7ab049e39a375240b55c8e9faf3391b383b4c89ff009a49d7d22",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Freifunk Karlsruhe",
+      "source_name": "legacy",
+      "source_qid": "Q101091806",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a89cb981becc7ab049e39a375240b55c8e9faf3391b383b4c89ff009a49d7d22.png"
+    },
+    {
+      "asset_path": "logos/f00235930fdd9ddf76b8bc25003cfcc6907eaabbed4d0dbcea55c0786f2f55d4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f00235930fdd9ddf76b8bc25003cfcc6907eaabbed4d0dbcea55c0786f2f55d4",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Freifunk Karlsruhe",
+      "source_name": "legacy",
+      "source_qid": "Q101091806",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f00235930fdd9ddf76b8bc25003cfcc6907eaabbed4d0dbcea55c0786f2f55d4.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q101091806",
+  "lookup_name": "Freifunk Karlsruhe",
+  "member_canonical_brand_ids": [
+    "qid:Q101091806"
+  ],
+  "member_qids": [
+    "Q101091806"
+  ],
+  "official_websites": [
+    "https://karlsruhe.freifunk.net/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "freifunk.net"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

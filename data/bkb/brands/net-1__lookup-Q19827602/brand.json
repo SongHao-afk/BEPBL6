@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Net 1",
+    "Speedtest",
+    "Teracom Mobil",
+    "نیٹ 1"
+  ],
+  "all_legitimate_domains": [
+    "net1.co.id",
+    "net1.dk",
+    "net1.ph"
+  ],
+  "direct_domains": [
+    "net1.co.id",
+    "net1.dk",
+    "net1.ph"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "net1.co.id",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "net1.dk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "net1.ph",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/74f4487e51cff6f3c81cfd4f10b71d6255c6314216ed8d3f9a31b26a2a885fb9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "74f4487e51cff6f3c81cfd4f10b71d6255c6314216ed8d3f9a31b26a2a885fb9",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Net 1",
+      "source_name": "legacy",
+      "source_qid": "Q19827602",
+      "source_role": "BASE",
+      "source_asset_path": "assets/74f4487e51cff6f3c81cfd4f10b71d6255c6314216ed8d3f9a31b26a2a885fb9.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q19827602",
+  "lookup_name": "Net 1",
+  "member_canonical_brand_ids": [
+    "qid:Q19827602"
+  ],
+  "member_qids": [
+    "Q19827602"
+  ],
+  "official_websites": [
+    "http://www.net1.co.id/",
+    "https://net1.dk",
+    "https://net1.ph"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "net1.co.id",
+    "net1.dk",
+    "net1.ph"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

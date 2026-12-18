@@ -1,0 +1,132 @@
+{
+  "aliases": [
+    "Akzo",
+    "Akzo Nobel",
+    "Akzo Nobel N.V.",
+    "Akzo Nobel NV",
+    "AkzoNobel",
+    "AkzoNobel (Netherlands)",
+    "Voorgangers Akzo",
+    "آکزونوبل",
+    "اكزونوبل",
+    "اکزو نوبل",
+    "อักโซโนเบิล",
+    "アクゾノーベル",
+    "アクゾ・ノーベル",
+    "阿克苏诺贝尔",
+    "阿克蘇諾貝爾",
+    "악조노벨"
+  ],
+  "all_legitimate_domains": [
+    "akzonobel.com"
+  ],
+  "direct_domains": [
+    "akzonobel.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "akzonobel.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b111e2885fc04322ffd85056d1f6ec678942a8cb4bb081d859ede094d83b6804.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "b111e2885fc04322ffd85056d1f6ec678942a8cb4bb081d859ede094d83b6804",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "AkzoNobel",
+      "source_name": "legacy",
+      "source_qid": "Q50912",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b111e2885fc04322ffd85056d1f6ec678942a8cb4bb081d859ede094d83b6804.png"
+    },
+    {
+      "asset_path": "logos/b711ce3bc96031ce69e369450bdc66fd13e3e3eaddf387d0d76696d99c1caefd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b711ce3bc96031ce69e369450bdc66fd13e3e3eaddf387d0d76696d99c1caefd",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "AkzoNobel",
+      "source_name": "legacy",
+      "source_qid": "Q50912",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b711ce3bc96031ce69e369450bdc66fd13e3e3eaddf387d0d76696d99c1caefd.svg"
+    },
+    {
+      "asset_path": "logos/eba490fadd19c77d04c00f7513c23de10d5baaed7cfebc1666085891eca105b4.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "eba490fadd19c77d04c00f7513c23de10d5baaed7cfebc1666085891eca105b4",
+      "source_extension": ".gif",
+      "source_file": "logo_02.gif",
+      "source_folder": "AkzoNobel",
+      "source_name": "legacy",
+      "source_qid": "Q50912",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eba490fadd19c77d04c00f7513c23de10d5baaed7cfebc1666085891eca105b4.webp"
+    },
+    {
+      "asset_path": "logos/f17fd627d5373d18d0036e6373315b432a4f9e0057a0a2a8765b93ed5baa105d.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f17fd627d5373d18d0036e6373315b432a4f9e0057a0a2a8765b93ed5baa105d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "AkzoNobel",
+      "source_name": "legacy",
+      "source_qid": "Q50912",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f17fd627d5373d18d0036e6373315b432a4f9e0057a0a2a8765b93ed5baa105d.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q50912",
+  "lookup_name": "AkzoNobel",
+  "member_canonical_brand_ids": [
+    "qid:Q50912"
+  ],
+  "member_qids": [
+    "Q50912"
+  ],
+  "official_websites": [
+    "https://www.akzonobel.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "akzonobel.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

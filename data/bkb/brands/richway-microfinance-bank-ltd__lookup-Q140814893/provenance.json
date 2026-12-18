@@ -1,0 +1,44 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q140814893",
+  "member_canonical_brand_ids": [
+    "qid:Q140814893"
+  ],
+  "member_qids": [
+    "Q140814893"
+  ],
+  "source_assets": [
+    "audit-20261023/1a3672acc9491a7ddc8929af023cadd031b0c876850a7f9644e6075d5f04be55.png",
+    "audit-20261023/d8ec467579af45598c04af63c5376b8f2f429879f62164c7c326d22c5035637d.png",
+    "audit-20261023/f6360252c3416e508fe66ed02a9afcf1594249dacf9f66b94dd9a9ef914c7d5e.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/1a3672acc9491a7ddc8929af023cadd031b0c876850a7f9644e6075d5f04be55.png",
+          "source_url": "https://i0.wp.com/richwaymfb.com/new/wp-content/uploads/2023/05/richwamfb-logo-final.png?fit=532%2C155&ssl=1",
+          "source_page": "https://richwaymfb.com"
+        },
+        {
+          "asset_path": "logos/d8ec467579af45598c04af63c5376b8f2f429879f62164c7c326d22c5035637d.png",
+          "source_url": "https://i0.wp.com/richwaymfb.com/new/wp-content/uploads/2023/06/cropped-richwamfb-icon.png?fit=32%2C32&ssl=1",
+          "source_page": "https://richwaymfb.com"
+        },
+        {
+          "asset_path": "logos/f6360252c3416e508fe66ed02a9afcf1594249dacf9f66b94dd9a9ef914c7d5e.png",
+          "source_url": "https://i0.wp.com/richwaymfb.com/new/wp-content/uploads/2023/06/cropped-richwamfb-icon.png?fit=192%2C192&ssl=1",
+          "source_page": "https://richwaymfb.com"
+        }
+      ]
+    }
+  ]
+}

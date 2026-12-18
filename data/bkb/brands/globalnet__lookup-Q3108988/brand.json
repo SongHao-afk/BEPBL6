@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "GlobalNet",
+    "غلوبالنات",
+    "قلوبالنات"
+  ],
+  "all_legitimate_domains": [
+    "gnet.tn"
+  ],
+  "direct_domains": [
+    "gnet.tn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gnet.tn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0b05b27ed3bffa9dfb3648885d2c122ec985de455abd3aa7db0e78cf46b4123e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "0b05b27ed3bffa9dfb3648885d2c122ec985de455abd3aa7db0e78cf46b4123e",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "GlobalNet",
+      "source_name": "legacy",
+      "source_qid": "Q3108988",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0b05b27ed3bffa9dfb3648885d2c122ec985de455abd3aa7db0e78cf46b4123e.png"
+    },
+    {
+      "asset_path": "logos/a37d59e50a10fa4790e96926945b3f9b8f04d2af4779f844c02f5bcca7848b50.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a37d59e50a10fa4790e96926945b3f9b8f04d2af4779f844c02f5bcca7848b50",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "GlobalNet",
+      "source_name": "legacy",
+      "source_qid": "Q3108988",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a37d59e50a10fa4790e96926945b3f9b8f04d2af4779f844c02f5bcca7848b50.png"
+    },
+    {
+      "asset_path": "logos/ab6505d250984228252ad532ef1b84ff3c6e52e076d676c132da9612a228d5f5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ab6505d250984228252ad532ef1b84ff3c6e52e076d676c132da9612a228d5f5",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "GlobalNet",
+      "source_name": "legacy",
+      "source_qid": "Q3108988",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ab6505d250984228252ad532ef1b84ff3c6e52e076d676c132da9612a228d5f5.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3108988",
+  "lookup_name": "GlobalNet",
+  "member_canonical_brand_ids": [
+    "qid:Q3108988"
+  ],
+  "member_qids": [
+    "Q3108988"
+  ],
+  "official_websites": [
+    "http://www.gnet.tn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gnet.tn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

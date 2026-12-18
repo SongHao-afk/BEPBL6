@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "chosun news press",
+    "صحيفة تشوسون نيوز برس",
+    "조선뉴스프레스"
+  ],
+  "all_legitimate_domains": [
+    "chosunnewspress.chosun.com"
+  ],
+  "direct_domains": [
+    "chosunnewspress.chosun.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "chosunnewspress.chosun.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/f2c7dab45d416c80725f9c31cd27ae7156ec5749317b57934c421f0e9772ec9b.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "f2c7dab45d416c80725f9c31cd27ae7156ec5749317b57934c421f0e9772ec9b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "chosun news press",
+      "source_name": "legacy",
+      "source_qid": "Q12616748",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f2c7dab45d416c80725f9c31cd27ae7156ec5749317b57934c421f0e9772ec9b.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12616748",
+  "lookup_name": "chosun news press",
+  "member_canonical_brand_ids": [
+    "qid:Q12616748"
+  ],
+  "member_qids": [
+    "Q12616748"
+  ],
+  "official_websites": [
+    "http://chosunnewspress.chosun.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "chosun.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

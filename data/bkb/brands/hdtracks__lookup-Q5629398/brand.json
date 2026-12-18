@@ -1,0 +1,117 @@
+{
+  "aliases": [
+    "HDtracks"
+  ],
+  "all_legitimate_domains": [
+    "hdtracks.com"
+  ],
+  "direct_domains": [
+    "hdtracks.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hdtracks.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2a6755dff83ae1604fbdce4a9b36774afc9d5b26a9ac5f00a56fd7cf4b0c0477.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "2a6755dff83ae1604fbdce4a9b36774afc9d5b26a9ac5f00a56fd7cf4b0c0477",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "HDtracks",
+      "source_name": "legacy",
+      "source_qid": "Q5629398",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2a6755dff83ae1604fbdce4a9b36774afc9d5b26a9ac5f00a56fd7cf4b0c0477.png"
+    },
+    {
+      "asset_path": "logos/5d97397e104e663c4dcfb703dce07c4e0b62a02df62b78095c913b95e83a5d68.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5d97397e104e663c4dcfb703dce07c4e0b62a02df62b78095c913b95e83a5d68",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "HDtracks",
+      "source_name": "legacy",
+      "source_qid": "Q5629398",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5d97397e104e663c4dcfb703dce07c4e0b62a02df62b78095c913b95e83a5d68.jpg"
+    },
+    {
+      "asset_path": "logos/7788eec4ba80acd6b5bc5cbc195d6c5b3a40c4db85f5748ba796f25bc11b8509.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7788eec4ba80acd6b5bc5cbc195d6c5b3a40c4db85f5748ba796f25bc11b8509",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "HDtracks",
+      "source_name": "legacy",
+      "source_qid": "Q5629398",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7788eec4ba80acd6b5bc5cbc195d6c5b3a40c4db85f5748ba796f25bc11b8509.png"
+    },
+    {
+      "asset_path": "logos/ddb43277e756dc08b6bd6302520d106c630b7cf6c4c953b6d2a16bf57d2523f2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ddb43277e756dc08b6bd6302520d106c630b7cf6c4c953b6d2a16bf57d2523f2",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "HDtracks",
+      "source_name": "legacy",
+      "source_qid": "Q5629398",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ddb43277e756dc08b6bd6302520d106c630b7cf6c4c953b6d2a16bf57d2523f2.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5629398",
+  "lookup_name": "HDtracks",
+  "member_canonical_brand_ids": [
+    "qid:Q5629398"
+  ],
+  "member_qids": [
+    "Q5629398"
+  ],
+  "official_websites": [
+    "http://HDtracks.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hdtracks.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

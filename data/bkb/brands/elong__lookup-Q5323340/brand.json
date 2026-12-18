@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "eLong",
+    "ئی‌لانگ",
+    "艺龙",
+    "艺龙网",
+    "藝龍",
+    "藝龍網"
+  ],
+  "all_legitimate_domains": [
+    "elong.com"
+  ],
+  "direct_domains": [
+    "elong.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "elong.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4efac19891b66c329facb7837ca42343581f03d54b2b399774677a23d32c07a8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "PNG",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4efac19891b66c329facb7837ca42343581f03d54b2b399774677a23d32c07a8",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "eLong",
+      "source_name": "legacy",
+      "source_qid": "Q5323340",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4efac19891b66c329facb7837ca42343581f03d54b2b399774677a23d32c07a8.png"
+    },
+    {
+      "asset_path": "logos/e0e0bdc53f0fdb62d09f301afb45fec39dace9291772a675d6a3948a9cfb77f1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "PNG",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e0e0bdc53f0fdb62d09f301afb45fec39dace9291772a675d6a3948a9cfb77f1",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "eLong",
+      "source_name": "legacy",
+      "source_qid": "Q5323340",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e0e0bdc53f0fdb62d09f301afb45fec39dace9291772a675d6a3948a9cfb77f1.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5323340",
+  "lookup_name": "eLong",
+  "member_canonical_brand_ids": [
+    "qid:Q5323340"
+  ],
+  "member_qids": [
+    "Q5323340"
+  ],
+  "official_websites": [
+    "http://www.elong.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "elong.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

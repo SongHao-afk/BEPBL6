@@ -1,0 +1,40 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q116698014",
+  "member_canonical_brand_ids": [
+    "qid:Q116698014"
+  ],
+  "member_qids": [
+    "Q116698014"
+  ],
+  "source_assets": [
+    "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q116698014",
+      "revision_id": 2557698810,
+      "languages": [
+        "en",
+        "vi"
+      ]
+    }
+  ],
+  "logo_sources": [
+    {
+      "url": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+      "page": "https://gemini.google.com/"
+    }
+  ],
+  "notes": [
+    "Pending user review; not imported into BKB.",
+    "Only the primary service hostname is included; parent company domains are not blanket-authorized.",
+    "Logo bytes preserved; no feature vectors.",
+    "Bard / Google Bard are historical names. Separate from Gemini crypto exchange (Q22908594, gemini.com).",
+    "Wikidata Q116701909 redirects to Q116698014."
+  ]
+}

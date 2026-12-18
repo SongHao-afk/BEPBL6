@@ -1,0 +1,184 @@
+{
+  "aliases": [
+    "CC-Bank",
+    "Santander",
+    "Santander CC-Bank",
+    "Santander Consumer Bank",
+    "Santander Consumer Bank (Alemanha)",
+    "Santander Consumer Bank AG",
+    "Santander Consumer Bank S.A.",
+    "سانتاندر آلمان"
+  ],
+  "all_legitimate_domains": [
+    "santander.de",
+    "santanderconsumer.it",
+    "santanderconsumer.pl"
+  ],
+  "direct_domains": [
+    "santander.de",
+    "santanderconsumer.it",
+    "santanderconsumer.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "santander.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "santanderconsumer.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "santanderconsumer.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/141493e813e010614a9231db610fa4505e7f3f67d6896aedec93a1042e4ecabb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "141493e813e010614a9231db610fa4505e7f3f67d6896aedec93a1042e4ecabb",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Santander",
+      "source_name": "legacy",
+      "source_qid": "Q875292",
+      "source_role": "BASE",
+      "source_asset_path": "assets/141493e813e010614a9231db610fa4505e7f3f67d6896aedec93a1042e4ecabb.svg"
+    },
+    {
+      "asset_path": "logos/8b1d2013016aaaf351c221131a1f35daf49ff6b2d5763c4e6902f4dfaf8f763f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8b1d2013016aaaf351c221131a1f35daf49ff6b2d5763c4e6902f4dfaf8f763f",
+      "source_extension": ".svg",
+      "source_file": "logo_12.svg",
+      "source_folder": "Santander",
+      "source_name": "legacy",
+      "source_qid": "Q875292",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8b1d2013016aaaf351c221131a1f35daf49ff6b2d5763c4e6902f4dfaf8f763f.svg"
+    },
+    {
+      "asset_path": "logos/9a138079ed02a4f91dbc4d7eaab7e69cbb808a653c56c18d8820760ee25abbac.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "9a138079ed02a4f91dbc4d7eaab7e69cbb808a653c56c18d8820760ee25abbac",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Santander",
+      "source_name": "legacy",
+      "source_qid": "Q875292",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9a138079ed02a4f91dbc4d7eaab7e69cbb808a653c56c18d8820760ee25abbac.svg"
+    },
+    {
+      "asset_path": "logos/bc14a8cdde97d4df626af2ca0b7deb55062017d92ddbcb579dba9af6de2d3549.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "bc14a8cdde97d4df626af2ca0b7deb55062017d92ddbcb579dba9af6de2d3549",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Santander",
+      "source_name": "legacy",
+      "source_qid": "Q875292",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bc14a8cdde97d4df626af2ca0b7deb55062017d92ddbcb579dba9af6de2d3549.svg"
+    },
+    {
+      "asset_path": "logos/c42eb060b69dab9547823f23dacc724317dbec94b10c85bd1f908729e43be35a.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c42eb060b69dab9547823f23dacc724317dbec94b10c85bd1f908729e43be35a",
+      "source_extension": ".jpg",
+      "source_file": "logo_13.jpg",
+      "source_folder": "Santander",
+      "source_name": "legacy",
+      "source_qid": "Q875292",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c42eb060b69dab9547823f23dacc724317dbec94b10c85bd1f908729e43be35a.jpg"
+    },
+    {
+      "asset_path": "logos/f95c83bda7a6c67e4b9c84a1da20f7ce5f469fc068610b7e9e990cae2860cb07.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f95c83bda7a6c67e4b9c84a1da20f7ce5f469fc068610b7e9e990cae2860cb07",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Santander",
+      "source_name": "legacy",
+      "source_qid": "Q875292",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f95c83bda7a6c67e4b9c84a1da20f7ce5f469fc068610b7e9e990cae2860cb07.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q875292",
+  "lookup_name": "Santander",
+  "member_canonical_brand_ids": [
+    "qid:Q875292"
+  ],
+  "member_qids": [
+    "Q875292"
+  ],
+  "official_websites": [
+    "https://www.santander.de/",
+    "https://www.santanderconsumer.it/",
+    "https://www.santanderconsumer.pl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "santander.de",
+    "santanderconsumer.it",
+    "santanderconsumer.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

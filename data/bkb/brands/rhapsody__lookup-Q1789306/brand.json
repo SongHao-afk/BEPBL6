@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "Napster",
+    "Napster Corporation",
+    "RealRhapsody",
+    "Rhapsody",
+    "Rhapsody (オンラインミュージックサービス)",
+    "Rhapsody (オンライン音楽サービス)",
+    "Rhapsody (在线音乐服务)",
+    "Rhapsody (線上音樂服務)",
+    "rhapsody.com",
+    "راپسودی",
+    "納普斯特",
+    "纳普斯特"
+  ],
+  "all_legitimate_domains": [
+    "rhapsody.com"
+  ],
+  "direct_domains": [
+    "rhapsody.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rhapsody.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/603255f91e8c92d2bc658fcf83451f25b824a00debfca68b2fa59916eccd2f95.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "603255f91e8c92d2bc658fcf83451f25b824a00debfca68b2fa59916eccd2f95",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Rhapsody",
+      "source_name": "legacy",
+      "source_qid": "Q1789306",
+      "source_role": "BASE",
+      "source_asset_path": "assets/603255f91e8c92d2bc658fcf83451f25b824a00debfca68b2fa59916eccd2f95.svg"
+    },
+    {
+      "asset_path": "logos/86c7b119acda7cfd01a22e0ef8d01ea6a95d7026c4f88b6c2aa77c2df8e40c3e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "86c7b119acda7cfd01a22e0ef8d01ea6a95d7026c4f88b6c2aa77c2df8e40c3e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Rhapsody",
+      "source_name": "legacy",
+      "source_qid": "Q1789306",
+      "source_role": "BASE",
+      "source_asset_path": "assets/86c7b119acda7cfd01a22e0ef8d01ea6a95d7026c4f88b6c2aa77c2df8e40c3e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1789306",
+  "lookup_name": "Rhapsody",
+  "member_canonical_brand_ids": [
+    "qid:Q1789306"
+  ],
+  "member_qids": [
+    "Q1789306"
+  ],
+  "official_websites": [
+    "http://www.rhapsody.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rhapsody.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

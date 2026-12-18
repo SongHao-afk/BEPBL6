@@ -1,0 +1,52 @@
+{
+  "aliases": [
+    "Guangzhou Daily",
+    "Guangzhou Ribao",
+    "Guangzhous dagblad",
+    "قوانجتشو اليوميه",
+    "广州日报",
+    "広州日報",
+    "廣州日報"
+  ],
+  "all_legitimate_domains": [
+    "gzdaily.dayoo.com"
+  ],
+  "direct_domains": [
+    "gzdaily.dayoo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gzdaily.dayoo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "e192d292045ab110b853425f85987a6627130329906e2838952eb36a85ab0a74"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q842367",
+  "lookup_name": "Guangzhou Daily",
+  "member_canonical_brand_ids": [
+    "qid:Q842367"
+  ],
+  "member_qids": [
+    "Q842367"
+  ],
+  "official_websites": [
+    "https://gzdaily.dayoo.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dayoo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

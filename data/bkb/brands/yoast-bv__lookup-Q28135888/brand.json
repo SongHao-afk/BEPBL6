@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Yoast",
+    "Yoast B.V.",
+    "Yoast BV",
+    "یوست",
+    "യോയ്സ്റ്"
+  ],
+  "all_legitimate_domains": [
+    "yoast.com"
+  ],
+  "direct_domains": [
+    "yoast.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "yoast.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/000a8e3a2bc870347c718646b18036aa259e73b0d01ec67c7ac7920b89454129.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "000a8e3a2bc870347c718646b18036aa259e73b0d01ec67c7ac7920b89454129",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Yoast BV",
+      "source_name": "legacy",
+      "source_qid": "Q28135888",
+      "source_role": "BASE",
+      "source_asset_path": "assets/000a8e3a2bc870347c718646b18036aa259e73b0d01ec67c7ac7920b89454129.svg"
+    },
+    {
+      "asset_path": "logos/054029fea19ca1cf61b01bc0e48f73c3be473f0e4ace91087f7a7ad79b6ab67e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "054029fea19ca1cf61b01bc0e48f73c3be473f0e4ace91087f7a7ad79b6ab67e",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Yoast BV",
+      "source_name": "legacy",
+      "source_qid": "Q28135888",
+      "source_role": "BASE",
+      "source_asset_path": "assets/054029fea19ca1cf61b01bc0e48f73c3be473f0e4ace91087f7a7ad79b6ab67e.svg"
+    },
+    {
+      "asset_path": "logos/311babe9a8aae47217fabd1fda5983b47d4a12fa5abe2991b9250c4fd599653a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "311babe9a8aae47217fabd1fda5983b47d4a12fa5abe2991b9250c4fd599653a",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Yoast BV",
+      "source_name": "legacy",
+      "source_qid": "Q28135888",
+      "source_role": "BASE",
+      "source_asset_path": "assets/311babe9a8aae47217fabd1fda5983b47d4a12fa5abe2991b9250c4fd599653a.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q28135888",
+  "lookup_name": "Yoast BV",
+  "member_canonical_brand_ids": [
+    "qid:Q28135888"
+  ],
+  "member_qids": [
+    "Q28135888"
+  ],
+  "official_websites": [
+    "https://yoast.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "yoast.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

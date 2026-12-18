@@ -1,0 +1,71 @@
+{
+  "aliases": [
+    "Ajman Hotel",
+    "Kempinski Hotel Ajman",
+    "Kempinski Hotels",
+    "Kempinski Hotels S.A.",
+    "Аджман Хотел",
+    "فندق كمبنسكى عجمان",
+    "فندق كمبنسكي عجمان"
+  ],
+  "all_legitimate_domains": [
+    "kempinski.com"
+  ],
+  "direct_domains": [
+    "kempinski.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kempinski.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c2ccf11cdc18ba5ea0e6c4c5f01ac85b0608f4fd6e52fdda2d87ef997fe89655.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "c2ccf11cdc18ba5ea0e6c4c5f01ac85b0608f4fd6e52fdda2d87ef997fe89655",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Kempinski Hotel Ajman",
+      "source_name": "legacy",
+      "source_qid": "Q6387088",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c2ccf11cdc18ba5ea0e6c4c5f01ac85b0608f4fd6e52fdda2d87ef997fe89655.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "610f96b1cd739614ffcfb86f6d01e0e71e1637bd564571691af82171531bd148"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6387088",
+  "lookup_name": "Kempinski Hotel Ajman",
+  "member_canonical_brand_ids": [
+    "qid:Q6387088"
+  ],
+  "member_qids": [
+    "Q6387088"
+  ],
+  "official_websites": [
+    "http://www.kempinski.com/en/ajman/hotel-ajman/welcome/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kempinski.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

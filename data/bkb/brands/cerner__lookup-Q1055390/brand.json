@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Cerner",
+    "Cerner Corporation",
+    "Сърнър",
+    "סרנר",
+    "اوریکل ہیلتھ",
+    "سرنر",
+    "സെർനെർ",
+    "塞納公司"
+  ],
+  "all_legitimate_domains": [
+    "cerner.com"
+  ],
+  "direct_domains": [
+    "cerner.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cerner.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/600afd20426ff2dce56ed35d58110b40b90433af1bd7c98c85c5be887e1d1043.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "600afd20426ff2dce56ed35d58110b40b90433af1bd7c98c85c5be887e1d1043",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Cerner",
+      "source_name": "legacy",
+      "source_qid": "Q1055390",
+      "source_role": "BASE",
+      "source_asset_path": "assets/600afd20426ff2dce56ed35d58110b40b90433af1bd7c98c85c5be887e1d1043.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1055390",
+  "lookup_name": "Cerner",
+  "member_canonical_brand_ids": [
+    "qid:Q1055390"
+  ],
+  "member_qids": [
+    "Q1055390"
+  ],
+  "official_websites": [
+    "http://www.cerner.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cerner.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

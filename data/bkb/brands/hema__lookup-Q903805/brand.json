@@ -1,0 +1,71 @@
+{
+  "aliases": [
+    "H.E.M.A.",
+    "HEMA",
+    "HEMA (零售)",
+    "HEMA B.V.",
+    "Hema BV",
+    "hema, hema nederland, Hollandse Eenheidsprijzen Maatschappij Amsterdam",
+    "Hollandsche Eenheidsprijzenmaatschappij Amsterdam",
+    "Hollandsche Einheitspreisen",
+    "Hollandse Eenheidsprijzen Maatschappij",
+    "Hollandse Eenheidsprijzen Maatschappij Amsterdam",
+    "هيما (متجر)",
+    "هیما استور"
+  ],
+  "all_legitimate_domains": [
+    "hema.nl"
+  ],
+  "direct_domains": [
+    "hema.nl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hema.nl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e526fe97b87bc9385ca1060e6108b97e78096efa5f4923494ac2008930755473.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e526fe97b87bc9385ca1060e6108b97e78096efa5f4923494ac2008930755473",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "HEMA",
+      "source_name": "legacy",
+      "source_qid": "Q903805",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e526fe97b87bc9385ca1060e6108b97e78096efa5f4923494ac2008930755473.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q903805",
+  "lookup_name": "HEMA",
+  "member_canonical_brand_ids": [
+    "qid:Q903805"
+  ],
+  "member_qids": [
+    "Q903805"
+  ],
+  "official_websites": [
+    "https://www.hema.nl"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hema.nl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

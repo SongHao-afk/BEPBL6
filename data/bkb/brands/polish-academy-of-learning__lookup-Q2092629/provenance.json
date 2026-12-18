@@ -1,0 +1,32 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q2092629",
+  "member_canonical_brand_ids": [
+    "qid:Q2092629"
+  ],
+  "member_qids": [
+    "Q2092629"
+  ],
+  "source_assets": [
+    "assets/381a3254ed99c5478a7319aa0e651eb0db4bed40f5c2b94965b21c717e8cf040.svg",
+    "assets/4d061a8fe746b714ea4569a0135e5f3ed7c63f15b61ec125bc9ff57cb1eafa6b.svg",
+    "assets/5726d83ce6584ecd305b2871b5370f679394c1c4322fe07d4aa9e1147fe11189.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://pau.krakow.pl/images/logo.png",
+      "asset_path": "logos/f305da9000782cc8a608af21520eeb5201927e2523247d78f369fc3929bf5752.png"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://pau.krakow.pl/images/PAU.png",
+      "asset_path": "logos/6b673d89f6efc7b95307141d166975a0ddc47c00813dfdd88ccba4215b052b8b.png"
+    }
+  ]
+}

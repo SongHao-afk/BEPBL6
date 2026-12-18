@@ -1,0 +1,70 @@
+{
+  "aliases": [
+    "TomTom",
+    "TomTom (Holandia)",
+    "TomTom (Netherlands)",
+    "TomTom הולנד",
+    "Том Том",
+    "ТомТом",
+    "تام‌تام",
+    "توم توم",
+    "ٹام ٹام",
+    "ทอมทอม",
+    "トムトム"
+  ],
+  "all_legitimate_domains": [
+    "tomtom.com"
+  ],
+  "direct_domains": [
+    "tomtom.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tomtom.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c092a5ef37521d482071c4801b4ecfa38e7e2d293895915ab143aa0c51f1701b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c092a5ef37521d482071c4801b4ecfa38e7e2d293895915ab143aa0c51f1701b",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "TomTom",
+      "source_name": "legacy",
+      "source_qid": "Q682144",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c092a5ef37521d482071c4801b4ecfa38e7e2d293895915ab143aa0c51f1701b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q682144",
+  "lookup_name": "TomTom",
+  "member_canonical_brand_ids": [
+    "qid:Q682144"
+  ],
+  "member_qids": [
+    "Q682144"
+  ],
+  "official_websites": [
+    "https://www.tomtom.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tomtom.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

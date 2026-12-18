@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Repsol",
+    "Repsol Química",
+    "Repsol Química S.A.",
+    "Repsol, S.A."
+  ],
+  "all_legitimate_domains": [
+    "repsol.com"
+  ],
+  "direct_domains": [
+    "repsol.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "repsol.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5d8156cb0365cc25c1d313fde7510fb2f3ab3c17eeb51056ad63e2bbb316dffb.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5d8156cb0365cc25c1d313fde7510fb2f3ab3c17eeb51056ad63e2bbb316dffb",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Repsol Química",
+      "source_name": "legacy",
+      "source_qid": "Q111841289",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5d8156cb0365cc25c1d313fde7510fb2f3ab3c17eeb51056ad63e2bbb316dffb.png"
+    },
+    {
+      "asset_path": "logos/923f03aa994033f1aa044a7b19ec8a094933ebc1eda4efff0fb92b05a551e251.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "HIGH_FREQUENCY_BRAND_LOGO",
+      "sha256": "923f03aa994033f1aa044a7b19ec8a094933ebc1eda4efff0fb92b05a551e251",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Repsol Química",
+      "source_name": "legacy",
+      "source_qid": "Q111841289",
+      "source_role": "BASE",
+      "source_asset_path": "assets/923f03aa994033f1aa044a7b19ec8a094933ebc1eda4efff0fb92b05a551e251.svg"
+    },
+    {
+      "asset_path": "logos/e64950495888ab2a983e888f9d6d2b50f653650fbc3afc40b2b846c8f4bd0b54.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "HIGH_FREQUENCY_BRAND_LOGO",
+      "sha256": "e64950495888ab2a983e888f9d6d2b50f653650fbc3afc40b2b846c8f4bd0b54",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Repsol Química",
+      "source_name": "legacy",
+      "source_qid": "Q111841289",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e64950495888ab2a983e888f9d6d2b50f653650fbc3afc40b2b846c8f4bd0b54.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111841289",
+  "lookup_name": "Repsol Química",
+  "member_canonical_brand_ids": [
+    "qid:Q111841289"
+  ],
+  "member_qids": [
+    "Q111841289"
+  ],
+  "official_websites": [
+    "http://www.repsol.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "repsol.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Roman Originals",
+    "Roman UK"
+  ],
+  "all_legitimate_domains": [
+    "roman.co.uk"
+  ],
+  "direct_domains": [
+    "roman.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "roman.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9d786ad07869d8f87999eb29d064eb68a258287541a0b63c524bd0dc4a0f7889.png",
+      "sha256": "9d786ad07869d8f87999eb29d064eb68a258287541a0b63c524bd0dc4a0f7889",
+      "detected_format": "PNG",
+      "canonical_content_type": "image/png",
+      "declared_content_type": "image/png",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/9d786ad07869d8f87999eb29d064eb68a258287541a0b63c524bd0dc4a0f7889.png",
+      "source_url": "https://www.roman.co.uk/content/img/icons/manifest/favicon.ico",
+      "source_page": "https://www.roman.co.uk/"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "bac66c048cedfcb980e874fcb29d524fc9cb76516e97f070607d101989714cd0"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q94579553",
+  "lookup_name": "Roman Originals",
+  "member_canonical_brand_ids": [
+    "qid:Q94579553"
+  ],
+  "member_qids": [
+    "Q94579553"
+  ],
+  "official_websites": [
+    "https://www.roman.co.uk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "roman.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

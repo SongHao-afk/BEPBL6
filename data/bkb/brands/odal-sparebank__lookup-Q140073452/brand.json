@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Odal Sparebank"
+  ],
+  "all_legitimate_domains": [
+    "odal-sparebank.no"
+  ],
+  "direct_domains": [
+    "odal-sparebank.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "odal-sparebank.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/11ad9a41a30d4549ad45b20b91bf0b649dfc48efb95cdbcf0cf1d39e6b38f3b1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "11ad9a41a30d4549ad45b20b91bf0b649dfc48efb95cdbcf0cf1d39e6b38f3b1",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Odal Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073452",
+      "source_role": "BASE",
+      "source_asset_path": "assets/11ad9a41a30d4549ad45b20b91bf0b649dfc48efb95cdbcf0cf1d39e6b38f3b1.svg"
+    },
+    {
+      "asset_path": "logos/b16d911e72c15180ecec09844a03cd77c11caaf2e7cf702270914ba4f93765ac.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "b16d911e72c15180ecec09844a03cd77c11caaf2e7cf702270914ba4f93765ac",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Odal Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073452",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b16d911e72c15180ecec09844a03cd77c11caaf2e7cf702270914ba4f93765ac.webp"
+    },
+    {
+      "asset_path": "logos/f0ae5e039725372c736e63b16e598be15a1bcb81de2af616e3048c639d8884d2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "f0ae5e039725372c736e63b16e598be15a1bcb81de2af616e3048c639d8884d2",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Odal Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073452",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f0ae5e039725372c736e63b16e598be15a1bcb81de2af616e3048c639d8884d2.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140073452",
+  "lookup_name": "Odal Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q140073452"
+  ],
+  "member_qids": [
+    "Q140073452"
+  ],
+  "official_websites": [
+    "https://www.odal-sparebank.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "odal-sparebank.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,43 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q213660",
+  "member_qids": [
+    "Q213660"
+  ],
+  "member_canonical_brand_ids": [
+    "qid:Q213660"
+  ],
+  "source_assets": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/1f/72/5d1f7261-47b9-65c7-a585-ddf4f0ecd0ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q213660",
+      "revision_id": 2559449252,
+      "languages": [
+        "en",
+        "vi"
+      ]
+    },
+    {
+      "url": "https://apps.apple.com/us/app/linkedin-community-network/id288429040?uo=4",
+      "app_name": "LinkedIn: Community & Network",
+      "publisher": "LinkedIn Corporation"
+    }
+  ],
+  "logo_sources": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/1f/72/5d1f7261-47b9-65c7-a585-ddf4f0ecd0ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "page": "https://apps.apple.com/us/app/linkedin-community-network/id288429040?uo=4"
+    }
+  ],
+  "notes": [
+    "Pending user review; not imported into BKB.",
+    "Original official app icon; not a separate corporate wordmark.",
+    "Domain list is curated and not exhaustive. No feature vectors."
+  ]
+}

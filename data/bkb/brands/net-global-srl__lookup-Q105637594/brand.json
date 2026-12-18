@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "4all",
+    "Net Global srl",
+    "wifi4all"
+  ],
+  "all_legitimate_domains": [
+    "netglobal.it"
+  ],
+  "direct_domains": [
+    "netglobal.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "netglobal.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2e8d31ba6a074a52df2fadb934ca6ed33a49a4f1fca5ee91bdcd56b4c78c4f38.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2e8d31ba6a074a52df2fadb934ca6ed33a49a4f1fca5ee91bdcd56b4c78c4f38",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Net Global srl",
+      "source_name": "legacy",
+      "source_qid": "Q105637594",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2e8d31ba6a074a52df2fadb934ca6ed33a49a4f1fca5ee91bdcd56b4c78c4f38.png"
+    },
+    {
+      "asset_path": "logos/7d2f0f65a73dad78e7383374846a90c14daef35e121e0d0e9ff39fa48f384ca3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7d2f0f65a73dad78e7383374846a90c14daef35e121e0d0e9ff39fa48f384ca3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Net Global srl",
+      "source_name": "legacy",
+      "source_qid": "Q105637594",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7d2f0f65a73dad78e7383374846a90c14daef35e121e0d0e9ff39fa48f384ca3.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q105637594",
+  "lookup_name": "Net Global srl",
+  "member_canonical_brand_ids": [
+    "qid:Q105637594"
+  ],
+  "member_qids": [
+    "Q105637594"
+  ],
+  "official_websites": [
+    "https://netglobal.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "netglobal.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

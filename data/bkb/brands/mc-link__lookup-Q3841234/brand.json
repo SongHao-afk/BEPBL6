@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "MC-link"
+  ],
+  "all_legitimate_domains": [
+    "mclink.it"
+  ],
+  "direct_domains": [
+    "mclink.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mclink.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1036ee0f6aa8018ed280638c758fda7f474f87551b896ce40812c0630eff14ef.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1036ee0f6aa8018ed280638c758fda7f474f87551b896ce40812c0630eff14ef",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "MC-link",
+      "source_name": "legacy",
+      "source_qid": "Q3841234",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1036ee0f6aa8018ed280638c758fda7f474f87551b896ce40812c0630eff14ef.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3841234",
+  "lookup_name": "MC-link",
+  "member_canonical_brand_ids": [
+    "qid:Q3841234"
+  ],
+  "member_qids": [
+    "Q3841234"
+  ],
+  "official_websites": [
+    "https://www.mclink.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mclink.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

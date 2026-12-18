@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "V Inc.",
+    "Vizio",
+    "Vizio Electronics",
+    "Vizio Inc.",
+    "Vizio TV company",
+    "ویزیو",
+    "비지오"
+  ],
+  "all_legitimate_domains": [
+    "vizio.com"
+  ],
+  "direct_domains": [
+    "vizio.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vizio.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/82ef93449f12ba421dc0145a0bca4f667aac59627656ec13c0fccd5870816147.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "82ef93449f12ba421dc0145a0bca4f667aac59627656ec13c0fccd5870816147",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Vizio",
+      "source_name": "legacy",
+      "source_qid": "Q3561692",
+      "source_role": "BASE",
+      "source_asset_path": "assets/82ef93449f12ba421dc0145a0bca4f667aac59627656ec13c0fccd5870816147.svg"
+    },
+    {
+      "asset_path": "logos/eab49fbb73dca93184480c7d404f07f987e656c83f4fc1a3dee11ee7b830daa5.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "eab49fbb73dca93184480c7d404f07f987e656c83f4fc1a3dee11ee7b830daa5",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Vizio",
+      "source_name": "legacy",
+      "source_qid": "Q3561692",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eab49fbb73dca93184480c7d404f07f987e656c83f4fc1a3dee11ee7b830daa5.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3561692",
+  "lookup_name": "Vizio",
+  "member_canonical_brand_ids": [
+    "qid:Q3561692"
+  ],
+  "member_qids": [
+    "Q3561692"
+  ],
+  "official_websites": [
+    "https://www.vizio.com/en/home"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vizio.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

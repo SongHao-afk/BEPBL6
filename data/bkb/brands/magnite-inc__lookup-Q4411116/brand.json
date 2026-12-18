@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Magnite",
+    "Magnite Inc",
+    "Rubicon Project",
+    "ルビコン・プロジェクト"
+  ],
+  "all_legitimate_domains": [
+    "magnite.com"
+  ],
+  "direct_domains": [
+    "magnite.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "magnite.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4d030a925fd17275f7399935086e6d1375d41806f15bedbe1ccaa6062ff1a8cc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "4d030a925fd17275f7399935086e6d1375d41806f15bedbe1ccaa6062ff1a8cc",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Magnite Inc",
+      "source_name": "legacy",
+      "source_qid": "Q4411116",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4d030a925fd17275f7399935086e6d1375d41806f15bedbe1ccaa6062ff1a8cc.png"
+    },
+    {
+      "asset_path": "logos/554d4d049fb394e63d69971b1d23bb81df67241093d0271671a41b500bbb5cee.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "554d4d049fb394e63d69971b1d23bb81df67241093d0271671a41b500bbb5cee",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Magnite Inc",
+      "source_name": "legacy",
+      "source_qid": "Q4411116",
+      "source_role": "BASE",
+      "source_asset_path": "assets/554d4d049fb394e63d69971b1d23bb81df67241093d0271671a41b500bbb5cee.webp"
+    },
+    {
+      "asset_path": "logos/8f0cacb83223687eb550e6acc0f06931bd9a5ce129e0905f3c962d6175d7a7fc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "8f0cacb83223687eb550e6acc0f06931bd9a5ce129e0905f3c962d6175d7a7fc",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Magnite Inc",
+      "source_name": "legacy",
+      "source_qid": "Q4411116",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f0cacb83223687eb550e6acc0f06931bd9a5ce129e0905f3c962d6175d7a7fc.png"
+    },
+    {
+      "asset_path": "logos/ed40173c6d31f79a59940c35b5b25f8f5e6270bac6bb835f1971d83582adf7f5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ed40173c6d31f79a59940c35b5b25f8f5e6270bac6bb835f1971d83582adf7f5",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Magnite Inc",
+      "source_name": "legacy",
+      "source_qid": "Q4411116",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ed40173c6d31f79a59940c35b5b25f8f5e6270bac6bb835f1971d83582adf7f5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4411116",
+  "lookup_name": "Magnite Inc",
+  "member_canonical_brand_ids": [
+    "qid:Q4411116"
+  ],
+  "member_qids": [
+    "Q4411116"
+  ],
+  "official_websites": [
+    "https://www.magnite.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "magnite.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

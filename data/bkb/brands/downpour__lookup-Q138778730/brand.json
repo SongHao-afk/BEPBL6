@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Downpour",
+    "𝑫𝒐𝒘𝒏𝒑𝒐𝒖𝒓 𝑨𝒖𝒅𝒊𝒐𝒃𝒐𝒐𝒌𝒔 📚💙💚"
+  ],
+  "all_legitimate_domains": [
+    "downpour.com"
+  ],
+  "direct_domains": [
+    "downpour.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "downpour.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e6438393df6f86e72f92f6aafc794d29ad0acff47b10b88aac368506e6268aa1.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "e6438393df6f86e72f92f6aafc794d29ad0acff47b10b88aac368506e6268aa1",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Downpour",
+      "source_name": "legacy",
+      "source_qid": "Q138778730",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e6438393df6f86e72f92f6aafc794d29ad0acff47b10b88aac368506e6268aa1.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q138778730",
+  "lookup_name": "Downpour",
+  "member_canonical_brand_ids": [
+    "qid:Q138778730"
+  ],
+  "member_qids": [
+    "Q138778730"
+  ],
+  "official_websites": [
+    "https://www.downpour.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "downpour.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,74 @@
+{
+  "aliases": [
+    "Dieter Schwarz",
+    "Lidel",
+    "Lidl",
+    "Lidl & Schwarz",
+    "Lidl Dienstleistung GmbH & Co. KG",
+    "Lidl Stiftung & Co. KG",
+    "Лидл",
+    "Лидъл",
+    "לידל",
+    "فروشگاه لیدل",
+    "ليدل",
+    "لیدل",
+    "ლიდლი",
+    "リドル",
+    "리들"
+  ],
+  "all_legitimate_domains": [
+    "lidl.de"
+  ],
+  "direct_domains": [
+    "lidl.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lidl.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d49ff220dd6b17ca8660ed574b5664cc1cc7fec1ca0751057659dc10f3f30d54.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "d49ff220dd6b17ca8660ed574b5664cc1cc7fec1ca0751057659dc10f3f30d54",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Lidl",
+      "source_name": "legacy",
+      "source_qid": "Q151954",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d49ff220dd6b17ca8660ed574b5664cc1cc7fec1ca0751057659dc10f3f30d54.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q151954",
+  "lookup_name": "Lidl",
+  "member_canonical_brand_ids": [
+    "qid:Q151954"
+  ],
+  "member_qids": [
+    "Q151954"
+  ],
+  "official_websites": [
+    "https://www.lidl.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lidl.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

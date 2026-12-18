@@ -1,0 +1,70 @@
+{
+  "aliases": [
+    "MYbank",
+    "Zhejiang E-Commerce Bank Co., Ltd.",
+    "浙江網商銀行股份有限公司",
+    "浙江网商银行",
+    "浙江网商银行股份有限公司",
+    "网商银行"
+  ],
+  "all_legitimate_domains": [
+    "mybank.cn"
+  ],
+  "direct_domains": [
+    "mybank.cn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mybank.cn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3240fc90c554145f0ad94398345cf38e17387a9d2af39253d14012b871cfc940.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3240fc90c554145f0ad94398345cf38e17387a9d2af39253d14012b871cfc940",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "MYbank",
+      "source_name": "legacy",
+      "source_qid": "Q22101095",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3240fc90c554145f0ad94398345cf38e17387a9d2af39253d14012b871cfc940.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "58c4353482a87aebbbc84c0d51278bb22fb5bb330b57814775d0faf676995288"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q22101095",
+  "lookup_name": "MYbank",
+  "member_canonical_brand_ids": [
+    "qid:Q22101095"
+  ],
+  "member_qids": [
+    "Q22101095"
+  ],
+  "official_websites": [
+    "http://www.mybank.cn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mybank.cn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

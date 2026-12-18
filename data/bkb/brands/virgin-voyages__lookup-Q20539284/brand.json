@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "V Cruises US",
+    "Virgin Voyages",
+    "فيرجن فوياجيز",
+    "ویرجین وویج",
+    "ヴァージン・クルーゼズ"
+  ],
+  "all_legitimate_domains": [
+    "virginvoyages.com"
+  ],
+  "direct_domains": [
+    "virginvoyages.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "virginvoyages.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/67a99be3a87fd335fb7dc54178b171f150f6301039ade497dc1dd6e7123986ec.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "67a99be3a87fd335fb7dc54178b171f150f6301039ade497dc1dd6e7123986ec",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Virgin Voyages",
+      "source_name": "legacy",
+      "source_qid": "Q20539284",
+      "source_role": "BASE",
+      "source_asset_path": "assets/67a99be3a87fd335fb7dc54178b171f150f6301039ade497dc1dd6e7123986ec.png"
+    },
+    {
+      "asset_path": "logos/e6564e214465a9f3780f88d7d4d4d0b6ebe907c5efac6dc38ba3dd26a5045e9d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e6564e214465a9f3780f88d7d4d4d0b6ebe907c5efac6dc38ba3dd26a5045e9d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Virgin Voyages",
+      "source_name": "legacy",
+      "source_qid": "Q20539284",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e6564e214465a9f3780f88d7d4d4d0b6ebe907c5efac6dc38ba3dd26a5045e9d.svg"
+    },
+    {
+      "asset_path": "logos/f127bf744da0f7f9291e5de6788f76871f09fd9cb80f175c2ba73a8aa9a62d73.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f127bf744da0f7f9291e5de6788f76871f09fd9cb80f175c2ba73a8aa9a62d73",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Virgin Voyages",
+      "source_name": "legacy",
+      "source_qid": "Q20539284",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f127bf744da0f7f9291e5de6788f76871f09fd9cb80f175c2ba73a8aa9a62d73.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20539284",
+  "lookup_name": "Virgin Voyages",
+  "member_canonical_brand_ids": [
+    "qid:Q20539284"
+  ],
+  "member_qids": [
+    "Q20539284"
+  ],
+  "official_websites": [
+    "http://virginvoyages.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "virginvoyages.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

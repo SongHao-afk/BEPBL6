@@ -1,0 +1,78 @@
+{
+  "aliases": [
+    "Playstation network store",
+    "PlayStation Store",
+    "PlayStationStore",
+    "PlayStation商店",
+    "PS denda",
+    "PS store",
+    "PS 스토어",
+    "Psn store",
+    "PSS",
+    "PS商店",
+    "بلاى ستيشن ستور",
+    "بلاي ستيشن ستور",
+    "فروشگاه پلی‌استیشن",
+    "پلےاسٹیشن سٹور",
+    "پلەیستەیشن ستۆر",
+    "เพลย์สเตชันสโตร์",
+    "プレイステーションストア",
+    "プレイステーション・ストア",
+    "플레이스테이션 스토어"
+  ],
+  "all_legitimate_domains": [
+    "store.playstation.com"
+  ],
+  "direct_domains": [
+    "store.playstation.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "store.playstation.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e5ee914d14c550c1564ea987be113b69e7a0f8c2ed2b102ae2cddf0db23dc6f2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e5ee914d14c550c1564ea987be113b69e7a0f8c2ed2b102ae2cddf0db23dc6f2",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "PlayStation Store",
+      "source_name": "legacy",
+      "source_qid": "Q1052025",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e5ee914d14c550c1564ea987be113b69e7a0f8c2ed2b102ae2cddf0db23dc6f2.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1052025",
+  "lookup_name": "PlayStation Store",
+  "member_canonical_brand_ids": [
+    "qid:Q1052025"
+  ],
+  "member_qids": [
+    "Q1052025"
+  ],
+  "official_websites": [
+    "https://store.playstation.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "playstation.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,115 @@
+{
+  "aliases": [
+    "Jagex",
+    "Jagex Games Studio",
+    "Jagex Ltd",
+    "Jagex Ltd.",
+    "Jagex Software",
+    "Java Game Expert",
+    "Just About the Game Experience",
+    "Paul Gower",
+    "ג'גאקס",
+    "جاغيكس",
+    "جگکس",
+    "アンドリュー・ゴーワー",
+    "자겍스"
+  ],
+  "all_legitimate_domains": [
+    "jagex.com"
+  ],
+  "direct_domains": [
+    "jagex.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jagex.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/55ea00c763f7cd6b542de6e566c7cf7d416bf07808553079ce564da14a278311.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "55ea00c763f7cd6b542de6e566c7cf7d416bf07808553079ce564da14a278311",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Jagex",
+      "source_name": "legacy",
+      "source_qid": "Q958101",
+      "source_role": "BASE",
+      "source_asset_path": "assets/55ea00c763f7cd6b542de6e566c7cf7d416bf07808553079ce564da14a278311.avif"
+    },
+    {
+      "asset_path": "logos/5e5440af676a866a7f5ae419d27d1f1a7fb649c7602bf6031a1275a342c64d4f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5e5440af676a866a7f5ae419d27d1f1a7fb649c7602bf6031a1275a342c64d4f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Jagex",
+      "source_name": "legacy",
+      "source_qid": "Q958101",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5e5440af676a866a7f5ae419d27d1f1a7fb649c7602bf6031a1275a342c64d4f.svg"
+    },
+    {
+      "asset_path": "logos/f18a7a7b8374208da2b8e0bfb7b864af5980c6bdd12a9d1f9a55c337c88b34f6.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f18a7a7b8374208da2b8e0bfb7b864af5980c6bdd12a9d1f9a55c337c88b34f6",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Jagex",
+      "source_name": "legacy",
+      "source_qid": "Q958101",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f18a7a7b8374208da2b8e0bfb7b864af5980c6bdd12a9d1f9a55c337c88b34f6.avif"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "bd378a172e4ec4e725456576229b8004ad2ac0a8e4ff4707250dc6d411f780e4"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q958101",
+  "lookup_name": "Jagex",
+  "member_canonical_brand_ids": [
+    "qid:Q958101"
+  ],
+  "member_qids": [
+    "Q958101"
+  ],
+  "official_websites": [
+    "https://www.jagex.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "jagex.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

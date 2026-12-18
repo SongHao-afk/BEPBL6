@@ -1,0 +1,106 @@
+{
+  "aliases": [
+    "Pipal",
+    "Pipal App",
+    "Pipal Nepal",
+    "Pipal Shop"
+  ],
+  "all_legitimate_domains": [
+    "pipalshop.com"
+  ],
+  "direct_domains": [
+    "pipalshop.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pipalshop.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3fa41e585ffa044e33166cf3764f33377e5fb99f9da25c2fd186075fdeab4f5e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3fa41e585ffa044e33166cf3764f33377e5fb99f9da25c2fd186075fdeab4f5e",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Pipal",
+      "source_name": "legacy",
+      "source_qid": "Q141056605",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3fa41e585ffa044e33166cf3764f33377e5fb99f9da25c2fd186075fdeab4f5e.png"
+    },
+    {
+      "asset_path": "logos/9340df61ee980bce4f1e51170e195169c4d438f6292e22aa965fd3a564f4ebe3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9340df61ee980bce4f1e51170e195169c4d438f6292e22aa965fd3a564f4ebe3",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Pipal",
+      "source_name": "legacy",
+      "source_qid": "Q141056605",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9340df61ee980bce4f1e51170e195169c4d438f6292e22aa965fd3a564f4ebe3.png"
+    },
+    {
+      "asset_path": "logos/c268056064b82a5869f8ab50edae4b19c1496d230a148eb7722108f1966ca9fa.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c268056064b82a5869f8ab50edae4b19c1496d230a148eb7722108f1966ca9fa",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Pipal",
+      "source_name": "legacy",
+      "source_qid": "Q141056605",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c268056064b82a5869f8ab50edae4b19c1496d230a148eb7722108f1966ca9fa.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "e5c11cea992a03ee08ea7535032ed62a6242007d00247e26af5d7b53e606d250"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q141056605",
+  "lookup_name": "Pipal",
+  "member_canonical_brand_ids": [
+    "qid:Q141056605"
+  ],
+  "member_qids": [
+    "Q141056605"
+  ],
+  "official_websites": [
+    "https://pipalshop.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pipalshop.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

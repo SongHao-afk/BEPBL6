@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Maplin",
+    "Maplin Electronics",
+    "میپلن (ریٹیلر)"
+  ],
+  "all_legitimate_domains": [
+    "maplin.co.uk"
+  ],
+  "direct_domains": [
+    "maplin.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "maplin.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b26ba9842e385b7acc11b3cf6c981c2a233596139a9fc57b48a0ad39a8650cc6.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b26ba9842e385b7acc11b3cf6c981c2a233596139a9fc57b48a0ad39a8650cc6",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Maplin Electronics",
+      "source_name": "legacy",
+      "source_qid": "Q6754124",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b26ba9842e385b7acc11b3cf6c981c2a233596139a9fc57b48a0ad39a8650cc6.avif"
+    },
+    {
+      "asset_path": "logos/c7946c740466979163b16cdebb963a52de8d9021c834cca2c7fe7ee460f0c6af.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c7946c740466979163b16cdebb963a52de8d9021c834cca2c7fe7ee460f0c6af",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Maplin Electronics",
+      "source_name": "legacy",
+      "source_qid": "Q6754124",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c7946c740466979163b16cdebb963a52de8d9021c834cca2c7fe7ee460f0c6af.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6754124",
+  "lookup_name": "Maplin Electronics",
+  "member_canonical_brand_ids": [
+    "qid:Q6754124"
+  ],
+  "member_qids": [
+    "Q6754124"
+  ],
+  "official_websites": [
+    "https://www.maplin.co.uk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "maplin.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

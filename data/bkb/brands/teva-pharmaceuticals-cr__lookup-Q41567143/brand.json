@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "Teva Pharmaceutical CR sro",
+    "Teva Pharmaceutical Industries Ltd.",
+    "Teva Pharmaceuticals",
+    "Teva Pharmaceuticals CR",
+    "Teva Pharmaceuticals CR, s.r.o.",
+    "טבע תעשיות פרמצבטיות צ'כיה"
+  ],
+  "all_legitimate_domains": [
+    "tevapharm.com"
+  ],
+  "direct_domains": [
+    "tevapharm.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tevapharm.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a2348f0ebdd58ba89d9b6057ead8c96b18b432f86533d98699a37c7ad0fd4c1f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a2348f0ebdd58ba89d9b6057ead8c96b18b432f86533d98699a37c7ad0fd4c1f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Teva Pharmaceuticals CR",
+      "source_name": "legacy",
+      "source_qid": "Q41567143",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a2348f0ebdd58ba89d9b6057ead8c96b18b432f86533d98699a37c7ad0fd4c1f.svg"
+    },
+    {
+      "asset_path": "logos/c4cef7ca8c465d1caeaf4e9f8ae1e1c54da6a2e2e93c0ff36a76f670ad8b1c44.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c4cef7ca8c465d1caeaf4e9f8ae1e1c54da6a2e2e93c0ff36a76f670ad8b1c44",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Teva Pharmaceuticals CR",
+      "source_name": "legacy",
+      "source_qid": "Q41567143",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c4cef7ca8c465d1caeaf4e9f8ae1e1c54da6a2e2e93c0ff36a76f670ad8b1c44.jpg"
+    },
+    {
+      "asset_path": "logos/ff0211ccad521ff640ec9682c556de312a8e6a3fed653bf903c8d7c1a396c283.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ff0211ccad521ff640ec9682c556de312a8e6a3fed653bf903c8d7c1a396c283",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Teva Pharmaceuticals CR",
+      "source_name": "legacy",
+      "source_qid": "Q41567143",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ff0211ccad521ff640ec9682c556de312a8e6a3fed653bf903c8d7c1a396c283.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q41567143",
+  "lookup_name": "Teva Pharmaceuticals CR",
+  "member_canonical_brand_ids": [
+    "qid:Q41567143"
+  ],
+  "member_qids": [
+    "Q41567143"
+  ],
+  "official_websites": [
+    "http://www.tevapharm.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tevapharm.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

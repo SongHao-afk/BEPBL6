@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Appian",
+    "Appian Corp",
+    "Appian Corporation"
+  ],
+  "all_legitimate_domains": [
+    "appian.com"
+  ],
+  "direct_domains": [
+    "appian.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "appian.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6102fc5a79839e069953580c147167f5da2b5d3a447c02e6bcdb35467d19e174.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6102fc5a79839e069953580c147167f5da2b5d3a447c02e6bcdb35467d19e174",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Appian Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q56273983",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6102fc5a79839e069953580c147167f5da2b5d3a447c02e6bcdb35467d19e174.png"
+    },
+    {
+      "asset_path": "logos/9f055a72eacece99c998553a0bfae51815073cc229c885b20da215ffaf4ddb50.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "9f055a72eacece99c998553a0bfae51815073cc229c885b20da215ffaf4ddb50",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Appian Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q56273983",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9f055a72eacece99c998553a0bfae51815073cc229c885b20da215ffaf4ddb50.svg"
+    },
+    {
+      "asset_path": "logos/b23210b79d0cc0684633d072381c16791d84f135e50b827ac4b3b823204e8b0f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b23210b79d0cc0684633d072381c16791d84f135e50b827ac4b3b823204e8b0f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Appian Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q56273983",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b23210b79d0cc0684633d072381c16791d84f135e50b827ac4b3b823204e8b0f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q56273983",
+  "lookup_name": "Appian Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q56273983"
+  ],
+  "member_qids": [
+    "Q56273983"
+  ],
+  "official_websites": [
+    "https://appian.com/why-appian/low-code-4-all-faq.html",
+    "https://www.appian.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "appian.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

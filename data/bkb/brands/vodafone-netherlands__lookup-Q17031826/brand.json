@@ -1,0 +1,88 @@
+{
+  "aliases": [
+    "Libertel",
+    "Libertel Vodafone",
+    "Vodafone Libertel",
+    "Vodafone Nederland",
+    "Vodafone Netherlands",
+    "וודאפון הולנד",
+    "فودافون هولندا",
+    "ودافون هلند",
+    "ووڈا فون نیدرلینڈز",
+    "ڤودافون هولندا"
+  ],
+  "all_legitimate_domains": [
+    "vodafone.nl"
+  ],
+  "direct_domains": [
+    "vodafone.nl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vodafone.nl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/191e85d2891bc0fccc710b8a6179df5b02a02fdf3a781497877f360895b0aa3c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "191e85d2891bc0fccc710b8a6179df5b02a02fdf3a781497877f360895b0aa3c",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Vodafone Netherlands",
+      "source_name": "legacy",
+      "source_qid": "Q17031826",
+      "source_role": "BASE",
+      "source_asset_path": "assets/191e85d2891bc0fccc710b8a6179df5b02a02fdf3a781497877f360895b0aa3c.webp"
+    },
+    {
+      "asset_path": "logos/3dacc0dafd18d81dd27a513477c21592bae7503d91b40da8a48ba0bea502834c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3dacc0dafd18d81dd27a513477c21592bae7503d91b40da8a48ba0bea502834c",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Vodafone Netherlands",
+      "source_name": "legacy",
+      "source_qid": "Q17031826",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3dacc0dafd18d81dd27a513477c21592bae7503d91b40da8a48ba0bea502834c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17031826",
+  "lookup_name": "Vodafone Netherlands",
+  "member_canonical_brand_ids": [
+    "qid:Q17031826"
+  ],
+  "member_qids": [
+    "Q17031826"
+  ],
+  "official_websites": [
+    "https://www.vodafone.nl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vodafone.nl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

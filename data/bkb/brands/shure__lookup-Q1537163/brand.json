@@ -1,0 +1,89 @@
+{
+  "aliases": [
+    "S.N.Shure",
+    "Shure",
+    "Shure Inc.",
+    "Shure Incorporated",
+    "שור",
+    "شور",
+    "شور (شیرکت)",
+    "シュア",
+    "舒尔公司",
+    "舒爾公司",
+    "슈어"
+  ],
+  "all_legitimate_domains": [
+    "shure.com"
+  ],
+  "direct_domains": [
+    "shure.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "shure.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/288a6962fa42137ed49cecf0d1a3bf8cbcb6ca65b219f176b8aa9a4cdfc6be84.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "288a6962fa42137ed49cecf0d1a3bf8cbcb6ca65b219f176b8aa9a4cdfc6be84",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Shure",
+      "source_name": "legacy",
+      "source_qid": "Q1537163",
+      "source_role": "BASE",
+      "source_asset_path": "assets/288a6962fa42137ed49cecf0d1a3bf8cbcb6ca65b219f176b8aa9a4cdfc6be84.png"
+    },
+    {
+      "asset_path": "logos/d9ddfe89cc70a12d681aeb1ba558de5e566fd8348886f430cb1928f1ab4d8871.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d9ddfe89cc70a12d681aeb1ba558de5e566fd8348886f430cb1928f1ab4d8871",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Shure",
+      "source_name": "legacy",
+      "source_qid": "Q1537163",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d9ddfe89cc70a12d681aeb1ba558de5e566fd8348886f430cb1928f1ab4d8871.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1537163",
+  "lookup_name": "Shure",
+  "member_canonical_brand_ids": [
+    "qid:Q1537163"
+  ],
+  "member_qids": [
+    "Q1537163"
+  ],
+  "official_websites": [
+    "https://www.shure.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "shure.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Accord Bank",
+    "Accordbank",
+    "Акорд Банк",
+    "Акордбанк"
+  ],
+  "all_legitimate_domains": [
+    "accordbank.com.ua"
+  ],
+  "direct_domains": [
+    "accordbank.com.ua"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "accordbank.com.ua",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7eb3e6a729a3da85510646a89622d16fd405c0e20412651f4f6d699960e0f845.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7eb3e6a729a3da85510646a89622d16fd405c0e20412651f4f6d699960e0f845",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Accordbank",
+      "source_name": "legacy",
+      "source_qid": "Q116871518",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7eb3e6a729a3da85510646a89622d16fd405c0e20412651f4f6d699960e0f845.svg"
+    },
+    {
+      "asset_path": "logos/956244a1b42112cf7f25b72829149eaa63e8fb522239f263f1131f362e7c7311.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "956244a1b42112cf7f25b72829149eaa63e8fb522239f263f1131f362e7c7311",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Accordbank",
+      "source_name": "legacy",
+      "source_qid": "Q116871518",
+      "source_role": "BASE",
+      "source_asset_path": "assets/956244a1b42112cf7f25b72829149eaa63e8fb522239f263f1131f362e7c7311.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q116871518",
+  "lookup_name": "Accordbank",
+  "member_canonical_brand_ids": [
+    "qid:Q116871518"
+  ],
+  "member_qids": [
+    "Q116871518"
+  ],
+  "official_websites": [
+    "https://accordbank.com.ua/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accordbank.com.ua"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

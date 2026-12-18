@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Edition Blackbox"
+  ],
+  "all_legitimate_domains": [
+    "conaction.noblogs.org"
+  ],
+  "direct_domains": [
+    "conaction.noblogs.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "conaction.noblogs.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7a0fb6283823b661177e51afd572aee09a4ec95de156d18ac3a4ea28273a2f11.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7a0fb6283823b661177e51afd572aee09a4ec95de156d18ac3a4ea28273a2f11",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Edition Blackbox",
+      "source_name": "legacy",
+      "source_qid": "Q130604176",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7a0fb6283823b661177e51afd572aee09a4ec95de156d18ac3a4ea28273a2f11.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "7321769237efdb271a0d07afcd8d12d4eafc5eb3cb928ac901df77d44f38783d"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q130604176",
+  "lookup_name": "Edition Blackbox",
+  "member_canonical_brand_ids": [
+    "qid:Q130604176"
+  ],
+  "member_qids": [
+    "Q130604176"
+  ],
+  "official_websites": [
+    "https://conaction.noblogs.org/edition-blackbox/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "noblogs.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

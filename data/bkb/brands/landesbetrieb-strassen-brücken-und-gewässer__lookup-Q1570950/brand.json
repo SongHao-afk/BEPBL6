@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Landesbetrieb Straßen, Brücken und Gewässer"
+  ],
+  "all_legitimate_domains": [
+    "lsbg.hamburg.de"
+  ],
+  "direct_domains": [
+    "lsbg.hamburg.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lsbg.hamburg.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/13f1a847a0d9f7f340efa3d8f0e90a9335b24def3b71175c935f94be091c5b16.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "13f1a847a0d9f7f340efa3d8f0e90a9335b24def3b71175c935f94be091c5b16",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Landesbetrieb Straßen, Brücken und Gewässer",
+      "source_name": "legacy",
+      "source_qid": "Q1570950",
+      "source_role": "BASE",
+      "source_asset_path": "assets/13f1a847a0d9f7f340efa3d8f0e90a9335b24def3b71175c935f94be091c5b16.png"
+    },
+    {
+      "asset_path": "logos/ecde64f46ef8272175b8a43c0b6d5e60ef5507568f1adf297a3ed40273752b25.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ecde64f46ef8272175b8a43c0b6d5e60ef5507568f1adf297a3ed40273752b25",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Landesbetrieb Straßen, Brücken und Gewässer",
+      "source_name": "legacy",
+      "source_qid": "Q1570950",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ecde64f46ef8272175b8a43c0b6d5e60ef5507568f1adf297a3ed40273752b25.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1570950",
+  "lookup_name": "Landesbetrieb Straßen, Brücken und Gewässer",
+  "member_canonical_brand_ids": [
+    "qid:Q1570950"
+  ],
+  "member_qids": [
+    "Q1570950"
+  ],
+  "official_websites": [
+    "https://lsbg.hamburg.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hamburg.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

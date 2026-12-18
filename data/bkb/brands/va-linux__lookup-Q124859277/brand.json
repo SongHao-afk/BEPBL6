@@ -1,0 +1,52 @@
+{
+  "aliases": [
+    "VA Linux",
+    "VA Software"
+  ],
+  "all_legitimate_domains": [
+    "valinux.com"
+  ],
+  "direct_domains": [
+    "valinux.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "valinux.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image copy.png",
+      "sha256": "3019ae72af406dc9d35cea67911ae658308bc31205cd098a336eaf59b699a2b9"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "c6a8a1d52a99bd83999c9d865886948f2440e057560d76329acb7703238529f3"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124859277",
+  "lookup_name": "VA Linux",
+  "member_canonical_brand_ids": [
+    "qid:Q124859277"
+  ],
+  "member_qids": [
+    "Q124859277"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/20011217181755/http://www.valinux.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

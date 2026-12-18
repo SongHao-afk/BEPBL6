@@ -1,0 +1,89 @@
+{
+  "aliases": [
+    "Dhanalakshmi Bank",
+    "Dhanlaxmi Bank",
+    "بانک دانلاشمی",
+    "دھن لکشمی بینک",
+    "धनलक्ष्मी बँक",
+    "धनलक्ष्मी बैंक",
+    "ধনলক্ষ্মী ব্যাঙ্ক",
+    "தனலட்சுமி வங்கி",
+    "ధనలక్ష్మి బ్యాంక్",
+    "ಧನಲಕ್ಷ್ಮಿ ಬ್ಯಾಂಕ್",
+    "ധനലക്ഷ്മി ബാങ്ക്"
+  ],
+  "all_legitimate_domains": [
+    "dhan.bank.in"
+  ],
+  "direct_domains": [
+    "dhan.bank.in"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dhan.bank.in",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c1795c3eeffd95fa03b656f652f4f512e9b3bab32c8ad03f864073969e9820bb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c1795c3eeffd95fa03b656f652f4f512e9b3bab32c8ad03f864073969e9820bb",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Dhanlaxmi Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2040440",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c1795c3eeffd95fa03b656f652f4f512e9b3bab32c8ad03f864073969e9820bb.svg"
+    },
+    {
+      "asset_path": "logos/ef7e24e1b1b31b8de9e8586bade117eb7f4da1517ed165a7efe81db9efa86764.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ef7e24e1b1b31b8de9e8586bade117eb7f4da1517ed165a7efe81db9efa86764",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Dhanlaxmi Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2040440",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ef7e24e1b1b31b8de9e8586bade117eb7f4da1517ed165a7efe81db9efa86764.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2040440",
+  "lookup_name": "Dhanlaxmi Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q2040440"
+  ],
+  "member_qids": [
+    "Q2040440"
+  ],
+  "official_websites": [
+    "https://www.dhan.bank.in/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bank.in"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

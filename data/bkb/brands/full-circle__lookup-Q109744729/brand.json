@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Full Circle"
+  ],
+  "all_legitimate_domains": [
+    "ea.com"
+  ],
+  "direct_domains": [
+    "ea.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ea.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1770ea38ccb33dd1c8822dd9b37a32d390b38375995bc7ecf04ebad7954c3058.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1770ea38ccb33dd1c8822dd9b37a32d390b38375995bc7ecf04ebad7954c3058",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Full Circle",
+      "source_name": "legacy",
+      "source_qid": "Q109744729",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1770ea38ccb33dd1c8822dd9b37a32d390b38375995bc7ecf04ebad7954c3058.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q109744729",
+  "lookup_name": "Full Circle",
+  "member_canonical_brand_ids": [
+    "qid:Q109744729"
+  ],
+  "member_qids": [
+    "Q109744729"
+  ],
+  "official_websites": [
+    "https://www.ea.com/ea-studios/full-circle"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ea.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

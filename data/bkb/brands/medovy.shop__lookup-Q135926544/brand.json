@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "medovy.shop",
+    "medovyshop, medovy shop, medový shop, Medovinka, Marcel Gregor"
+  ],
+  "all_legitimate_domains": [
+    "medovy.shop"
+  ],
+  "direct_domains": [
+    "medovy.shop"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "medovy.shop",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c9910b11e70b8ae09f286928633877485a72e0534d24a4a08f23c8d94cf0d3be.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c9910b11e70b8ae09f286928633877485a72e0534d24a4a08f23c8d94cf0d3be",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "medovy.shop",
+      "source_name": "legacy",
+      "source_qid": "Q135926544",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c9910b11e70b8ae09f286928633877485a72e0534d24a4a08f23c8d94cf0d3be.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q135926544",
+  "lookup_name": "medovy.shop",
+  "member_canonical_brand_ids": [
+    "qid:Q135926544"
+  ],
+  "member_qids": [
+    "Q135926544"
+  ],
+  "official_websites": [
+    "https://www.medovy.shop"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "medovy.shop"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

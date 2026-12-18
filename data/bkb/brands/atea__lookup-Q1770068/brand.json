@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "Atea",
+    "Atea AS",
+    "Atea ASA",
+    "Ementor",
+    "Merkantildata",
+    "آتیا آسا"
+  ],
+  "all_legitimate_domains": [
+    "atea.com"
+  ],
+  "direct_domains": [
+    "atea.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "atea.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0b0ae64c5e60a6b671a7eda4043e7377f81ad0dee0f9ccbf6a424010513b6650.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0b0ae64c5e60a6b671a7eda4043e7377f81ad0dee0f9ccbf6a424010513b6650",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Atea",
+      "source_name": "legacy",
+      "source_qid": "Q1770068",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0b0ae64c5e60a6b671a7eda4043e7377f81ad0dee0f9ccbf6a424010513b6650.svg"
+    },
+    {
+      "asset_path": "logos/4b97a8f7977e118ced98463160b919ec4254433dded205b80ce1ed4b650b1c8b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "4b97a8f7977e118ced98463160b919ec4254433dded205b80ce1ed4b650b1c8b",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Atea",
+      "source_name": "legacy",
+      "source_qid": "Q1770068",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4b97a8f7977e118ced98463160b919ec4254433dded205b80ce1ed4b650b1c8b.svg"
+    },
+    {
+      "asset_path": "logos/93002eb48f8e09697908ad462522772ce7b7345eb2ceee3e7fbc5445281b8cad.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "93002eb48f8e09697908ad462522772ce7b7345eb2ceee3e7fbc5445281b8cad",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Atea",
+      "source_name": "legacy",
+      "source_qid": "Q1770068",
+      "source_role": "BASE",
+      "source_asset_path": "assets/93002eb48f8e09697908ad462522772ce7b7345eb2ceee3e7fbc5445281b8cad.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1770068",
+  "lookup_name": "Atea",
+  "member_canonical_brand_ids": [
+    "qid:Q1770068"
+  ],
+  "member_qids": [
+    "Q1770068"
+  ],
+  "official_websites": [
+    "https://www.atea.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "atea.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

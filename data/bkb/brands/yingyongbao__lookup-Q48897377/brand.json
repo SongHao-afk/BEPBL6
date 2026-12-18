@@ -1,0 +1,53 @@
+{
+  "aliases": [
+    "Tencent AppStore",
+    "Yingyongbao",
+    "应用宝",
+    "応用宝",
+    "應用寶",
+    "腾讯应用宝",
+    "騰訊應用寶",
+    "텐센트 앱스토어"
+  ],
+  "all_legitimate_domains": [
+    "sj.qq.com"
+  ],
+  "direct_domains": [
+    "sj.qq.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sj.qq.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "093c74361f4cc29ea96ee05f8fa3f6e7888bcbf952ed98d8bf48f3635eee4fcd"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q48897377",
+  "lookup_name": "Yingyongbao",
+  "member_canonical_brand_ids": [
+    "qid:Q48897377"
+  ],
+  "member_qids": [
+    "Q48897377"
+  ],
+  "official_websites": [
+    "https://sj.qq.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "qq.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

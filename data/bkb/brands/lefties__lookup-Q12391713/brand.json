@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Lefties"
+  ],
+  "all_legitimate_domains": [
+    "lefties.com"
+  ],
+  "direct_domains": [
+    "lefties.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lefties.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/14e5e82f43c6ddbb89c2e28f0da24d8c4ef954b2bfdbac29a3e816239ccbf41d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "14e5e82f43c6ddbb89c2e28f0da24d8c4ef954b2bfdbac29a3e816239ccbf41d",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Lefties",
+      "source_name": "legacy",
+      "source_qid": "Q12391713",
+      "source_role": "BASE",
+      "source_asset_path": "assets/14e5e82f43c6ddbb89c2e28f0da24d8c4ef954b2bfdbac29a3e816239ccbf41d.svg"
+    },
+    {
+      "asset_path": "logos/d797cbe8fac84618560bb71216f51641a12a6b992ed235a5a85ca94858d0c0e9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d797cbe8fac84618560bb71216f51641a12a6b992ed235a5a85ca94858d0c0e9",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Lefties",
+      "source_name": "legacy",
+      "source_qid": "Q12391713",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d797cbe8fac84618560bb71216f51641a12a6b992ed235a5a85ca94858d0c0e9.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12391713",
+  "lookup_name": "Lefties",
+  "member_canonical_brand_ids": [
+    "qid:Q12391713"
+  ],
+  "member_qids": [
+    "Q12391713"
+  ],
+  "official_websites": [
+    "https://www.lefties.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lefties.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

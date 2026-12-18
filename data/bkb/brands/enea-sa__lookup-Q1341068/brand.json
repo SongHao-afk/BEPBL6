@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Enea",
+    "Enea S.A.",
+    "Enea SA",
+    "ENEA SPÓŁKA AKCYJNA",
+    "إينيا إس إيه",
+    "اینیا"
+  ],
+  "all_legitimate_domains": [
+    "enea.pl"
+  ],
+  "direct_domains": [
+    "enea.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "enea.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/48b6280db009d184f83c9890ae065c114378bf93f09b85cfa21e6e2ca3ec6629.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "48b6280db009d184f83c9890ae065c114378bf93f09b85cfa21e6e2ca3ec6629",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Enea SA",
+      "source_name": "legacy",
+      "source_qid": "Q1341068",
+      "source_role": "BASE",
+      "source_asset_path": "assets/48b6280db009d184f83c9890ae065c114378bf93f09b85cfa21e6e2ca3ec6629.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1341068",
+  "lookup_name": "Enea SA",
+  "member_canonical_brand_ids": [
+    "qid:Q1341068"
+  ],
+  "member_qids": [
+    "Q1341068"
+  ],
+  "official_websites": [
+    "https://www.enea.pl"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "enea.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

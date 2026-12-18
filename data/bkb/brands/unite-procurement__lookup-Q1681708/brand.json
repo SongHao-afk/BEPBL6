@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Mercateo",
+    "Unite Procurement"
+  ],
+  "all_legitimate_domains": [
+    "mercateo.com"
+  ],
+  "direct_domains": [
+    "mercateo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mercateo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/15c3529aaa09df087a2806b6c7d58b50ff42c851b1e3708278fcb3d6cfd71b15.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "15c3529aaa09df087a2806b6c7d58b50ff42c851b1e3708278fcb3d6cfd71b15",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Unite Procurement",
+      "source_name": "legacy",
+      "source_qid": "Q1681708",
+      "source_role": "BASE",
+      "source_asset_path": "assets/15c3529aaa09df087a2806b6c7d58b50ff42c851b1e3708278fcb3d6cfd71b15.svg"
+    },
+    {
+      "asset_path": "logos/72c6574126a66a4a08fc648e42a64105bbafc0cc9a38ac453c4fe2791aa1cb12.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "72c6574126a66a4a08fc648e42a64105bbafc0cc9a38ac453c4fe2791aa1cb12",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Unite Procurement",
+      "source_name": "legacy",
+      "source_qid": "Q1681708",
+      "source_role": "BASE",
+      "source_asset_path": "assets/72c6574126a66a4a08fc648e42a64105bbafc0cc9a38ac453c4fe2791aa1cb12.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1681708",
+  "lookup_name": "Unite Procurement",
+  "member_canonical_brand_ids": [
+    "qid:Q1681708"
+  ],
+  "member_qids": [
+    "Q1681708"
+  ],
+  "official_websites": [
+    "https://www.mercateo.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mercateo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

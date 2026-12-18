@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Ecobank Ghana",
+    "エコバンク・ガーナ"
+  ],
+  "all_legitimate_domains": [
+    "ecobank.com"
+  ],
+  "direct_domains": [
+    "ecobank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ecobank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/50884cce58a47395ec0d8580197f211ff4c22a6dd4667f65a2d525719c41601d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "50884cce58a47395ec0d8580197f211ff4c22a6dd4667f65a2d525719c41601d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Ecobank Ghana",
+      "source_name": "legacy",
+      "source_qid": "Q5333155",
+      "source_role": "BASE",
+      "source_asset_path": "assets/50884cce58a47395ec0d8580197f211ff4c22a6dd4667f65a2d525719c41601d.svg"
+    },
+    {
+      "asset_path": "logos/ba6370d4c6d6228cbda7b683656cf91d0fda4f6414365eefba70a78f88271d18.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ba6370d4c6d6228cbda7b683656cf91d0fda4f6414365eefba70a78f88271d18",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Ecobank Ghana",
+      "source_name": "legacy",
+      "source_qid": "Q5333155",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ba6370d4c6d6228cbda7b683656cf91d0fda4f6414365eefba70a78f88271d18.svg"
+    },
+    {
+      "asset_path": "logos/ea139fbd67307d9957c0fcf9e4cb4fb55d70e8fc670e14ce8de88f9c4b6aeff0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ea139fbd67307d9957c0fcf9e4cb4fb55d70e8fc670e14ce8de88f9c4b6aeff0",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Ecobank Ghana",
+      "source_name": "legacy",
+      "source_qid": "Q5333155",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ea139fbd67307d9957c0fcf9e4cb4fb55d70e8fc670e14ce8de88f9c4b6aeff0.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5333155",
+  "lookup_name": "Ecobank Ghana",
+  "member_canonical_brand_ids": [
+    "qid:Q5333155"
+  ],
+  "member_qids": [
+    "Q5333155"
+  ],
+  "official_websites": [
+    "http://www.ecobank.com/countryinfo.aspx?cid=74047"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ecobank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

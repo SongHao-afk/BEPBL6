@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Diamond Trust Bank Kenya",
+    "DTB Kenya",
+    "DTBK"
+  ],
+  "all_legitimate_domains": [
+    "dtbk.dtbafrica.com"
+  ],
+  "direct_domains": [
+    "dtbk.dtbafrica.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dtbk.dtbafrica.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/cd88e96d381b8d8e61901f03400491040a3c1f96d5b43d7875e54408b28d24ea.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "cd88e96d381b8d8e61901f03400491040a3c1f96d5b43d7875e54408b28d24ea",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Diamond Trust Bank Kenya",
+      "source_name": "legacy",
+      "source_qid": "Q140811808",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cd88e96d381b8d8e61901f03400491040a3c1f96d5b43d7875e54408b28d24ea.png"
+    },
+    {
+      "asset_path": "logos/faf5479ce5c91583c90de76862313da55dcad088fb53a5ae5bbec77f15266981.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "faf5479ce5c91583c90de76862313da55dcad088fb53a5ae5bbec77f15266981",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Diamond Trust Bank Kenya",
+      "source_name": "legacy",
+      "source_qid": "Q140811808",
+      "source_role": "BASE",
+      "source_asset_path": "assets/faf5479ce5c91583c90de76862313da55dcad088fb53a5ae5bbec77f15266981.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140811808",
+  "lookup_name": "Diamond Trust Bank Kenya",
+  "member_canonical_brand_ids": [
+    "qid:Q140811808"
+  ],
+  "member_qids": [
+    "Q140811808"
+  ],
+  "official_websites": [
+    "https://dtbk.dtbafrica.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dtbafrica.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

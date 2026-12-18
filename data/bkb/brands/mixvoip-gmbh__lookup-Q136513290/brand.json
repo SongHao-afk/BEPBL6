@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Mixvoip",
+    "MIXvoip GmbH"
+  ],
+  "all_legitimate_domains": [
+    "mixvoip.com"
+  ],
+  "direct_domains": [
+    "mixvoip.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mixvoip.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/50228f2e8d3a6c407784d9901ec505ebf31617473a5888f0087e7a31f359700d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "50228f2e8d3a6c407784d9901ec505ebf31617473a5888f0087e7a31f359700d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "MIXvoip GmbH",
+      "source_name": "legacy",
+      "source_qid": "Q136513290",
+      "source_role": "BASE",
+      "source_asset_path": "assets/50228f2e8d3a6c407784d9901ec505ebf31617473a5888f0087e7a31f359700d.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q136513290",
+  "lookup_name": "MIXvoip GmbH",
+  "member_canonical_brand_ids": [
+    "qid:Q136513290"
+  ],
+  "member_qids": [
+    "Q136513290"
+  ],
+  "official_websites": [
+    "https://www.mixvoip.com/de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mixvoip.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

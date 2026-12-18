@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Biedronka",
+    "biedronka.pl",
+    "Багоўка",
+    "Бядронка",
+    "بیدرونکا",
+    "بیدرۆنکا",
+    "비에드론카"
+  ],
+  "all_legitimate_domains": [
+    "biedronka.pl"
+  ],
+  "direct_domains": [
+    "biedronka.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "biedronka.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5c8beafd0e56ad388e60d710ef98a1f519613b41408c19d4756fa62ca4098157.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "5c8beafd0e56ad388e60d710ef98a1f519613b41408c19d4756fa62ca4098157",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Biedronka",
+      "source_name": "legacy",
+      "source_qid": "Q857182",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5c8beafd0e56ad388e60d710ef98a1f519613b41408c19d4756fa62ca4098157.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q857182",
+  "lookup_name": "Biedronka",
+  "member_canonical_brand_ids": [
+    "qid:Q857182"
+  ],
+  "member_qids": [
+    "Q857182"
+  ],
+  "official_websites": [
+    "https://www.biedronka.pl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "biedronka.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

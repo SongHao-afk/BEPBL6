@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "5.11 Tactical",
+    "5.11战术"
+  ],
+  "all_legitimate_domains": [
+    "511tactical.com"
+  ],
+  "direct_domains": [
+    "511tactical.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "511tactical.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/38423f285d78476fc36016b0741a8cf273cd57c3984ca131367b9d44815cabfc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "38423f285d78476fc36016b0741a8cf273cd57c3984ca131367b9d44815cabfc",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "5.11 Tactical",
+      "source_name": "legacy",
+      "source_qid": "Q16158685",
+      "source_role": "BASE",
+      "source_asset_path": "assets/38423f285d78476fc36016b0741a8cf273cd57c3984ca131367b9d44815cabfc.svg"
+    },
+    {
+      "asset_path": "logos/4e17211f33b650d90bf8468cfd67ee2e662ae717b3b7b98178795c403f93852b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "4e17211f33b650d90bf8468cfd67ee2e662ae717b3b7b98178795c403f93852b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "5.11 Tactical",
+      "source_name": "legacy",
+      "source_qid": "Q16158685",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4e17211f33b650d90bf8468cfd67ee2e662ae717b3b7b98178795c403f93852b.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q16158685",
+  "lookup_name": "5.11 Tactical",
+  "member_canonical_brand_ids": [
+    "qid:Q16158685"
+  ],
+  "member_qids": [
+    "Q16158685"
+  ],
+  "official_websites": [
+    "https://www.511tactical.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "511tactical.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,77 @@
+{
+  "aliases": [
+    "Eir",
+    "Eir (telekommunikatsiya)",
+    "eir Ireland",
+    "Eircom",
+    "Eircom Limited",
+    "Eircom Ltd.",
+    "Еирком",
+    "אייר",
+    "איירקום",
+    "ایئر (ٹیلی کمیونیکیشنز)",
+    "ایرکام",
+    "エアコム",
+    "에어컴"
+  ],
+  "all_legitimate_domains": [
+    "eir.ie"
+  ],
+  "direct_domains": [
+    "eir.ie"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "eir.ie",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/94602215199869931494059cd9b9efcd86f2b632b3ba1d606f0f939f4684c2e8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "94602215199869931494059cd9b9efcd86f2b632b3ba1d606f0f939f4684c2e8",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Eir",
+      "source_name": "legacy",
+      "source_qid": "Q3049473",
+      "source_role": "BASE",
+      "source_asset_path": "assets/94602215199869931494059cd9b9efcd86f2b632b3ba1d606f0f939f4684c2e8.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "2c17c465ac168b2871d2fe4e1e96f1066993ddf93a7254f3b1a9e1b86ab8aac4"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3049473",
+  "lookup_name": "Eir",
+  "member_canonical_brand_ids": [
+    "qid:Q3049473"
+  ],
+  "member_qids": [
+    "Q3049473"
+  ],
+  "official_websites": [
+    "https://www.eir.ie"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "eir.ie"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

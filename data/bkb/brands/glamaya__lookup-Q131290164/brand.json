@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Glamaya"
+  ],
+  "all_legitimate_domains": [
+    "glamaya.com"
+  ],
+  "direct_domains": [
+    "glamaya.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "glamaya.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/91ed5b37356186bd0d9d6d4645c943f5e400fec4f8d8c75438c747b135eb193d.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "91ed5b37356186bd0d9d6d4645c943f5e400fec4f8d8c75438c747b135eb193d",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Glamaya",
+      "source_name": "legacy",
+      "source_qid": "Q131290164",
+      "source_role": "BASE",
+      "source_asset_path": "assets/91ed5b37356186bd0d9d6d4645c943f5e400fec4f8d8c75438c747b135eb193d.webp"
+    },
+    {
+      "asset_path": "logos/e9dcce523bc010cf54848d51a6a131597e3c5dd5b716d8233ee382eb615e728c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e9dcce523bc010cf54848d51a6a131597e3c5dd5b716d8233ee382eb615e728c",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Glamaya",
+      "source_name": "legacy",
+      "source_qid": "Q131290164",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e9dcce523bc010cf54848d51a6a131597e3c5dd5b716d8233ee382eb615e728c.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q131290164",
+  "lookup_name": "Glamaya",
+  "member_canonical_brand_ids": [
+    "qid:Q131290164"
+  ],
+  "member_qids": [
+    "Q131290164"
+  ],
+  "official_websites": [
+    "https://www.glamaya.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "glamaya.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

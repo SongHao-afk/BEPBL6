@@ -1,0 +1,105 @@
+{
+  "aliases": [
+    "Lexmark",
+    "لكسمارك",
+    "لکسمارک",
+    "لیکس مارک",
+    "لێکسمارک",
+    "レックスマーク",
+    "利盟",
+    "렉스마크"
+  ],
+  "all_legitimate_domains": [
+    "lexmark.com"
+  ],
+  "direct_domains": [
+    "lexmark.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lexmark.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/49fbec601c38be5bf7aabc21b0dbaa30ce4dabdcadf8d81e00546075cf9fe7c9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "49fbec601c38be5bf7aabc21b0dbaa30ce4dabdcadf8d81e00546075cf9fe7c9",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "Lexmark",
+      "source_name": "legacy",
+      "source_qid": "Q1415501",
+      "source_role": "BASE",
+      "source_asset_path": "assets/49fbec601c38be5bf7aabc21b0dbaa30ce4dabdcadf8d81e00546075cf9fe7c9.svg"
+    },
+    {
+      "asset_path": "logos/85c92e4ce6d68d4799a9d61e14be3f09a4ae397a4f4b8975b0c4be12410306dc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "85c92e4ce6d68d4799a9d61e14be3f09a4ae397a4f4b8975b0c4be12410306dc",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Lexmark",
+      "source_name": "legacy",
+      "source_qid": "Q1415501",
+      "source_role": "BASE",
+      "source_asset_path": "assets/85c92e4ce6d68d4799a9d61e14be3f09a4ae397a4f4b8975b0c4be12410306dc.svg"
+    },
+    {
+      "asset_path": "logos/90585280deee04ffddd45a6273ee5171376fdf9b7c9fe4b86cc28ec844d5f893.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "90585280deee04ffddd45a6273ee5171376fdf9b7c9fe4b86cc28ec844d5f893",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Lexmark",
+      "source_name": "legacy",
+      "source_qid": "Q1415501",
+      "source_role": "BASE",
+      "source_asset_path": "assets/90585280deee04ffddd45a6273ee5171376fdf9b7c9fe4b86cc28ec844d5f893.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1415501",
+  "lookup_name": "Lexmark",
+  "member_canonical_brand_ids": [
+    "qid:Q1415501"
+  ],
+  "member_qids": [
+    "Q1415501"
+  ],
+  "official_websites": [
+    "https://www.lexmark.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lexmark.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

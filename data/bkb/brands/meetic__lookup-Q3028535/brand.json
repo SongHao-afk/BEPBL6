@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Meetic",
+    "Par Perfeito"
+  ],
+  "all_legitimate_domains": [
+    "meetic.fr"
+  ],
+  "direct_domains": [
+    "meetic.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "meetic.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/19c00ac61574ea05b2ab83534dc5065beae2e70f27c88104abb814d56d8bd6af.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "19c00ac61574ea05b2ab83534dc5065beae2e70f27c88104abb814d56d8bd6af",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Meetic",
+      "source_name": "legacy",
+      "source_qid": "Q3028535",
+      "source_role": "BASE",
+      "source_asset_path": "assets/19c00ac61574ea05b2ab83534dc5065beae2e70f27c88104abb814d56d8bd6af.svg"
+    },
+    {
+      "asset_path": "logos/2b9a7ad7a5820ec6af042311c1444555d727790ce6adb6df566188814049386e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2b9a7ad7a5820ec6af042311c1444555d727790ce6adb6df566188814049386e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Meetic",
+      "source_name": "legacy",
+      "source_qid": "Q3028535",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2b9a7ad7a5820ec6af042311c1444555d727790ce6adb6df566188814049386e.svg"
+    },
+    {
+      "asset_path": "logos/af630001c2b18c74589f77983fe1aa8e564959c74c84d20a796847f3f630675b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "af630001c2b18c74589f77983fe1aa8e564959c74c84d20a796847f3f630675b",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Meetic",
+      "source_name": "legacy",
+      "source_qid": "Q3028535",
+      "source_role": "BASE",
+      "source_asset_path": "assets/af630001c2b18c74589f77983fe1aa8e564959c74c84d20a796847f3f630675b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3028535",
+  "lookup_name": "Meetic",
+  "member_canonical_brand_ids": [
+    "qid:Q3028535"
+  ],
+  "member_qids": [
+    "Q3028535"
+  ],
+  "official_websites": [
+    "https://www.meetic.fr"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "meetic.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

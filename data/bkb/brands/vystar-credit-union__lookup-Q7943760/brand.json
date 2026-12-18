@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Jax Navy Federal Credit Union",
+    "VyStar",
+    "VyStar Credit Union"
+  ],
+  "all_legitimate_domains": [
+    "vystarcu.org"
+  ],
+  "direct_domains": [
+    "vystarcu.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vystarcu.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/71d1181db588ae0a56bad2b7933f274955cec34e039dc43f7a29b9632838ccff.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "71d1181db588ae0a56bad2b7933f274955cec34e039dc43f7a29b9632838ccff",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "VyStar Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q7943760",
+      "source_role": "BASE",
+      "source_asset_path": "assets/71d1181db588ae0a56bad2b7933f274955cec34e039dc43f7a29b9632838ccff.svg"
+    },
+    {
+      "asset_path": "logos/be88fafe3fb2547b8bdec8326384df19659fba0cf61d19296a9be0ef07df29f4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "be88fafe3fb2547b8bdec8326384df19659fba0cf61d19296a9be0ef07df29f4",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "VyStar Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q7943760",
+      "source_role": "BASE",
+      "source_asset_path": "assets/be88fafe3fb2547b8bdec8326384df19659fba0cf61d19296a9be0ef07df29f4.png"
+    },
+    {
+      "asset_path": "logos/d13068eec767ac4549769549093068d684a5f3387b76b45a79e7d95df576c371.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d13068eec767ac4549769549093068d684a5f3387b76b45a79e7d95df576c371",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "VyStar Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q7943760",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d13068eec767ac4549769549093068d684a5f3387b76b45a79e7d95df576c371.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7943760",
+  "lookup_name": "VyStar Credit Union",
+  "member_canonical_brand_ids": [
+    "qid:Q7943760"
+  ],
+  "member_qids": [
+    "Q7943760"
+  ],
+  "official_websites": [
+    "https://vystarcu.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vystarcu.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Wings汐留",
+    "WINS Shiodome",
+    "WINS汐留",
+    "WINZ汐留",
+    "ウインズ汐留"
+  ],
+  "all_legitimate_domains": [
+    "jra.go.jp"
+  ],
+  "direct_domains": [
+    "jra.go.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jra.go.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/41fcdb9afe5c8b54de456a6f29f25766284e448b92d996c079949a971a54483c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "41fcdb9afe5c8b54de456a6f29f25766284e448b92d996c079949a971a54483c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "WINS Shiodome",
+      "source_name": "legacy",
+      "source_qid": "Q11288409",
+      "source_role": "BASE",
+      "source_asset_path": "assets/41fcdb9afe5c8b54de456a6f29f25766284e448b92d996c079949a971a54483c.svg"
+    },
+    {
+      "asset_path": "logos/950c052e0bd283f32a063c750add2c4435317aaf3629eb2cd4c52ef34e828434.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "950c052e0bd283f32a063c750add2c4435317aaf3629eb2cd4c52ef34e828434",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "WINS Shiodome",
+      "source_name": "legacy",
+      "source_qid": "Q11288409",
+      "source_role": "BASE",
+      "source_asset_path": "assets/950c052e0bd283f32a063c750add2c4435317aaf3629eb2cd4c52ef34e828434.svg"
+    },
+    {
+      "asset_path": "logos/ed8ea5d599cdeadb5c903ead6f6b92ae706931194d8e3715b54b078360224209.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ed8ea5d599cdeadb5c903ead6f6b92ae706931194d8e3715b54b078360224209",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "WINS Shiodome",
+      "source_name": "legacy",
+      "source_qid": "Q11288409",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ed8ea5d599cdeadb5c903ead6f6b92ae706931194d8e3715b54b078360224209.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11288409",
+  "lookup_name": "WINS Shiodome",
+  "member_canonical_brand_ids": [
+    "qid:Q11288409"
+  ],
+  "member_qids": [
+    "Q11288409"
+  ],
+  "official_websites": [
+    "https://www.jra.go.jp/facilities/wins/shiodome/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "jra.go.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

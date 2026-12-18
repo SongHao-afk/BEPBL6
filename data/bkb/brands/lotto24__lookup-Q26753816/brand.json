@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Lotto24"
+  ],
+  "all_legitimate_domains": [
+    "lotto24.de"
+  ],
+  "direct_domains": [
+    "lotto24.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lotto24.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1d7852e25a49101355ae5f57a15fb706a03bb3d4cb8866739ea3b97d6e6e2571.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1d7852e25a49101355ae5f57a15fb706a03bb3d4cb8866739ea3b97d6e6e2571",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Lotto24",
+      "source_name": "legacy",
+      "source_qid": "Q26753816",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1d7852e25a49101355ae5f57a15fb706a03bb3d4cb8866739ea3b97d6e6e2571.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q26753816",
+  "lookup_name": "Lotto24",
+  "member_canonical_brand_ids": [
+    "qid:Q26753816"
+  ],
+  "member_qids": [
+    "Q26753816"
+  ],
+  "official_websites": [
+    "https://www.lotto24.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lotto24.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

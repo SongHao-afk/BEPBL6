@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Auto Insurance",
+    "Low Cost Auto Insurance Associates"
+  ],
+  "all_legitimate_domains": [
+    "low-cost-auto-insurance-associates.netlify.app"
+  ],
+  "direct_domains": [
+    "low-cost-auto-insurance-associates.netlify.app"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "low-cost-auto-insurance-associates.netlify.app",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8635dd8d607f3516777ac323e7a13c48cdf23c0b73ac6f759e2fc8da5cdbdf6d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8635dd8d607f3516777ac323e7a13c48cdf23c0b73ac6f759e2fc8da5cdbdf6d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Low Cost Auto Insurance Associates",
+      "source_name": "legacy",
+      "source_qid": "Q139763391",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8635dd8d607f3516777ac323e7a13c48cdf23c0b73ac6f759e2fc8da5cdbdf6d.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "8f5be4da8492331cf310663645085abf74ae9e9b7a402c6c1e783c2d3e1ab5cc"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139763391",
+  "lookup_name": "Low Cost Auto Insurance Associates",
+  "member_canonical_brand_ids": [
+    "qid:Q139763391"
+  ],
+  "member_qids": [
+    "Q139763391"
+  ],
+  "official_websites": [
+    "https://low-cost-auto-insurance-associates.netlify.app/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "netlify.app"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

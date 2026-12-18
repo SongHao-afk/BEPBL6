@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "Sports Direct",
+    "SportsDirect.com"
+  ],
+  "all_legitimate_domains": [
+    "sportsdirect.com"
+  ],
+  "direct_domains": [
+    "sportsdirect.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sportsdirect.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "1e9d17975abb0faf5de295c9d55ccd93e9316cad6a04305c9d8fa97e6be4ff9b"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7579661",
+  "lookup_name": "Sports Direct",
+  "member_canonical_brand_ids": [
+    "qid:Q7579661"
+  ],
+  "member_qids": [
+    "Q7579661"
+  ],
+  "official_websites": [
+    "https://www.sportsdirect.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sportsdirect.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

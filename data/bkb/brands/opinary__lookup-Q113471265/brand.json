@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Opinary",
+    "Opinary GmbH",
+    "Pressekompass"
+  ],
+  "all_legitimate_domains": [
+    "opinary.com"
+  ],
+  "direct_domains": [
+    "opinary.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "opinary.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2369082bd3d1b171ee72819fabe3ec2f7f12624f8e141e7a30ab192919f1cc6f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2369082bd3d1b171ee72819fabe3ec2f7f12624f8e141e7a30ab192919f1cc6f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Opinary",
+      "source_name": "legacy",
+      "source_qid": "Q113471265",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2369082bd3d1b171ee72819fabe3ec2f7f12624f8e141e7a30ab192919f1cc6f.png"
+    },
+    {
+      "asset_path": "logos/8b3d316b11b8c5bbd121f921d2aef06c08b6dedaac0bde3d01955860c5111d38.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "8b3d316b11b8c5bbd121f921d2aef06c08b6dedaac0bde3d01955860c5111d38",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Opinary",
+      "source_name": "legacy",
+      "source_qid": "Q113471265",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8b3d316b11b8c5bbd121f921d2aef06c08b6dedaac0bde3d01955860c5111d38.png"
+    },
+    {
+      "asset_path": "logos/c4cdea4967ef1bbf738b76e228ce228b0ccc5b330be928214298f0e3c2491b21.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c4cdea4967ef1bbf738b76e228ce228b0ccc5b330be928214298f0e3c2491b21",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Opinary",
+      "source_name": "legacy",
+      "source_qid": "Q113471265",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c4cdea4967ef1bbf738b76e228ce228b0ccc5b330be928214298f0e3c2491b21.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q113471265",
+  "lookup_name": "Opinary",
+  "member_canonical_brand_ids": [
+    "qid:Q113471265"
+  ],
+  "member_qids": [
+    "Q113471265"
+  ],
+  "official_websites": [
+    "https://opinary.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "opinary.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

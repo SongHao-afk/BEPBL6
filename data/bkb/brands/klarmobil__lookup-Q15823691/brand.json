@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Klarmobil"
+  ],
+  "all_legitimate_domains": [
+    "klarmobil.de"
+  ],
+  "direct_domains": [
+    "klarmobil.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "klarmobil.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/21263c786443fc4271508cbff7747bfefda989929e8b943134c8ac759b99e6f3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "21263c786443fc4271508cbff7747bfefda989929e8b943134c8ac759b99e6f3",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Klarmobil",
+      "source_name": "legacy",
+      "source_qid": "Q15823691",
+      "source_role": "BASE",
+      "source_asset_path": "assets/21263c786443fc4271508cbff7747bfefda989929e8b943134c8ac759b99e6f3.png"
+    },
+    {
+      "asset_path": "logos/7de597a6f09755fd76687549c72302151030af7fd8e483cff82ef9474cd441c3.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7de597a6f09755fd76687549c72302151030af7fd8e483cff82ef9474cd441c3",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Klarmobil",
+      "source_name": "legacy",
+      "source_qid": "Q15823691",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7de597a6f09755fd76687549c72302151030af7fd8e483cff82ef9474cd441c3.svg"
+    },
+    {
+      "asset_path": "logos/feded37b6b191bce126acfc75d9d37d6fc843a6c5d86ab29d4b26a0d82a2deb3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "feded37b6b191bce126acfc75d9d37d6fc843a6c5d86ab29d4b26a0d82a2deb3",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Klarmobil",
+      "source_name": "legacy",
+      "source_qid": "Q15823691",
+      "source_role": "BASE",
+      "source_asset_path": "assets/feded37b6b191bce126acfc75d9d37d6fc843a6c5d86ab29d4b26a0d82a2deb3.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q15823691",
+  "lookup_name": "Klarmobil",
+  "member_canonical_brand_ids": [
+    "qid:Q15823691"
+  ],
+  "member_qids": [
+    "Q15823691"
+  ],
+  "official_websites": [
+    "https://www.klarmobil.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "klarmobil.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

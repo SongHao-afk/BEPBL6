@@ -1,0 +1,55 @@
+{
+  "aliases": [
+    "Maybank",
+    "مايبانك",
+    "مایبانک",
+    "می بینک",
+    "மலாயா வங்கி நிறுவனம்",
+    "メイバンク",
+    "メイ銀行",
+    "馬來亞銀行",
+    "马来亚银行",
+    "메이뱅크"
+  ],
+  "all_legitimate_domains": [
+    "maybank.com"
+  ],
+  "direct_domains": [
+    "maybank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "maybank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "bc41de061abc3944663c6ccd66892f78e8c62b66b15eccca4b77d84e82b88dd0"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1364018",
+  "lookup_name": "Maybank",
+  "member_canonical_brand_ids": [
+    "qid:Q1364018"
+  ],
+  "member_qids": [
+    "Q1364018"
+  ],
+  "official_websites": [
+    "http://www.maybank.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "maybank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

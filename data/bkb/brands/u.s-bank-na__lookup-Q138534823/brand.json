@@ -1,0 +1,88 @@
+{
+  "aliases": [
+    "Firstar Bank, National Association",
+    "Star Bank, National Association",
+    "Star Bank, National Association, Cincinnati",
+    "The First National Bank of Cincinnati",
+    "U.S. Bank",
+    "U.S. Bank N.A.",
+    "U.S. Bank NA",
+    "U.S. Bank National Association",
+    "US Bank",
+    "US Bank NA"
+  ],
+  "all_legitimate_domains": [
+    "usbank.com"
+  ],
+  "direct_domains": [
+    "usbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "usbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0ca91766ca203d70ecead365fce6e6d911f3a01b227cbc2c7583fdd726648a06.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0ca91766ca203d70ecead365fce6e6d911f3a01b227cbc2c7583fdd726648a06",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "U.S. Bank NA",
+      "source_name": "legacy",
+      "source_qid": "Q138534823",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0ca91766ca203d70ecead365fce6e6d911f3a01b227cbc2c7583fdd726648a06.svg"
+    },
+    {
+      "asset_path": "logos/45af6b9ccb8c5611f81cc5f99761b96cf7f12647446c34b8f5069bc50f1b365a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "45af6b9ccb8c5611f81cc5f99761b96cf7f12647446c34b8f5069bc50f1b365a",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "U.S. Bank NA",
+      "source_name": "legacy",
+      "source_qid": "Q138534823",
+      "source_role": "BASE",
+      "source_asset_path": "assets/45af6b9ccb8c5611f81cc5f99761b96cf7f12647446c34b8f5069bc50f1b365a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q138534823",
+  "lookup_name": "U.S. Bank NA",
+  "member_canonical_brand_ids": [
+    "qid:Q138534823"
+  ],
+  "member_qids": [
+    "Q138534823"
+  ],
+  "official_websites": [
+    "https://www.usbank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "usbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

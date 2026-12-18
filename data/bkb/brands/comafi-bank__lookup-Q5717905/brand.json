@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Banco Comafi",
+    "Comafi Bank",
+    "コマフィ銀行"
+  ],
+  "all_legitimate_domains": [
+    "comafi.com.ar"
+  ],
+  "direct_domains": [
+    "comafi.com.ar"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "comafi.com.ar",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3149f083fb7306fd0693e39721c54d6f230b05cdb0a511e3fbb1b0c61f0dfaa8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "3149f083fb7306fd0693e39721c54d6f230b05cdb0a511e3fbb1b0c61f0dfaa8",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Comafi Bank",
+      "source_name": "legacy",
+      "source_qid": "Q5717905",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3149f083fb7306fd0693e39721c54d6f230b05cdb0a511e3fbb1b0c61f0dfaa8.svg"
+    },
+    {
+      "asset_path": "logos/5adcd2a275e4e27e81cf8dd0016c570186429bd4b43c75a41b49e3a1d247583c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5adcd2a275e4e27e81cf8dd0016c570186429bd4b43c75a41b49e3a1d247583c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Comafi Bank",
+      "source_name": "legacy",
+      "source_qid": "Q5717905",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5adcd2a275e4e27e81cf8dd0016c570186429bd4b43c75a41b49e3a1d247583c.svg"
+    },
+    {
+      "asset_path": "logos/e2bee1d5b02cca5141f307a69de7fd4f553bfff14367cc470ed18f64c7446f1b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e2bee1d5b02cca5141f307a69de7fd4f553bfff14367cc470ed18f64c7446f1b",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Comafi Bank",
+      "source_name": "legacy",
+      "source_qid": "Q5717905",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e2bee1d5b02cca5141f307a69de7fd4f553bfff14367cc470ed18f64c7446f1b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5717905",
+  "lookup_name": "Comafi Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q5717905"
+  ],
+  "member_qids": [
+    "Q5717905"
+  ],
+  "official_websites": [
+    "https://www.comafi.com.ar/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "comafi.com.ar"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

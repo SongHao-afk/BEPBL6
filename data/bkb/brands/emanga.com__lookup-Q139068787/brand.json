@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "eManga",
+    "eManga.com"
+  ],
+  "all_legitimate_domains": [
+    "emanga.com"
+  ],
+  "direct_domains": [
+    "emanga.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "emanga.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/fa1ce93f4a7cf94cf3081103b372dbba7ff5bfc2cb92db58c9f1edd49c7ad9ca.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fa1ce93f4a7cf94cf3081103b372dbba7ff5bfc2cb92db58c9f1edd49c7ad9ca",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "eManga.com",
+      "source_name": "legacy",
+      "source_qid": "Q139068787",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fa1ce93f4a7cf94cf3081103b372dbba7ff5bfc2cb92db58c9f1edd49c7ad9ca.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139068787",
+  "lookup_name": "eManga.com",
+  "member_canonical_brand_ids": [
+    "qid:Q139068787"
+  ],
+  "member_qids": [
+    "Q139068787"
+  ],
+  "official_websites": [
+    "https://emanga.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "emanga.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

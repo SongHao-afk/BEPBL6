@@ -1,0 +1,44 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q16523799",
+  "member_canonical_brand_ids": [
+    "qid:Q16523799"
+  ],
+  "member_qids": [
+    "Q16523799"
+  ],
+  "source_assets": [
+    "audit-20261023/e0774861b5b41495a01890f1f04a6c583cb93b7b2bc8370fd7aab1ca93f1c310.webp",
+    "audit-20261023/60430a6bb497624269fe60c87bd1bb5dbd8355fd0e641ea4132bfa5264d74586.webp",
+    "audit-20261023/b66e1fad8b7b035d943641ee67ef1d142d1da53a4f4522f6812436bca78fd4bc.webp"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/e0774861b5b41495a01890f1f04a6c583cb93b7b2bc8370fd7aab1ca93f1c310.webp",
+          "source_url": "https://www.gstatic.com/marketing-cms/assets/images/55/c4/1187aa274f8bb7168fcae473daa5/light-logo.webp=n-w125-h36-fcrop64=1,00000000ffffffff-rw",
+          "source_page": "https://www.waze.com/"
+        },
+        {
+          "asset_path": "logos/60430a6bb497624269fe60c87bd1bb5dbd8355fd0e641ea4132bfa5264d74586.webp",
+          "source_url": "https://www.gstatic.com/marketing-cms/assets/images/40/a7/9e4b394c48e9bbd7890672a8bd93/dark-logo.webp=n-w125-h36-fcrop64=1,00000000ffffffff-rw",
+          "source_page": "https://www.waze.com/"
+        },
+        {
+          "asset_path": "logos/b66e1fad8b7b035d943641ee67ef1d142d1da53a4f4522f6812436bca78fd4bc.webp",
+          "source_url": "https://www.gstatic.com/marketing-cms/assets/images/55/c4/1187aa274f8bb7168fcae473daa5/light-logo.webp=n-w121-h35-fcrop64=1,015f0000fea1ffff-rw",
+          "source_page": "https://www.waze.com/"
+        }
+      ]
+    }
+  ]
+}

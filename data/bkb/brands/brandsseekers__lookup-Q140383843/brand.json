@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Brands Seekers",
+    "BrandsSeekers"
+  ],
+  "all_legitimate_domains": [
+    "brandsseekers.com"
+  ],
+  "direct_domains": [
+    "brandsseekers.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "brandsseekers.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b4f0013fef2bf368cd5f9272718ff5f5299036343197f012449f754f41d745f7.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "b4f0013fef2bf368cd5f9272718ff5f5299036343197f012449f754f41d745f7",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "BrandsSeekers",
+      "source_name": "legacy",
+      "source_qid": "Q140383843",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b4f0013fef2bf368cd5f9272718ff5f5299036343197f012449f754f41d745f7.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140383843",
+  "lookup_name": "BrandsSeekers",
+  "member_canonical_brand_ids": [
+    "qid:Q140383843"
+  ],
+  "member_qids": [
+    "Q140383843"
+  ],
+  "official_websites": [
+    "https://brandsseekers.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "brandsseekers.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

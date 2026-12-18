@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "EHPAD Res Val de Meuse",
+    "EHPAD Résidence Val de Meuse",
+    "EHPAD Val de Meuse"
+  ],
+  "all_legitimate_domains": [
+    "croix-rouge.fr"
+  ],
+  "direct_domains": [
+    "croix-rouge.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "croix-rouge.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "5f2ad2ab4228fb63caa20e125a682441b6d74bd79661b88cc58100ff7114ccba"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112985055",
+  "lookup_name": "EHPAD Résidence Val de Meuse",
+  "member_canonical_brand_ids": [
+    "qid:Q112985055"
+  ],
+  "member_qids": [
+    "Q112985055"
+  ],
+  "official_websites": [
+    "https://www.croix-rouge.fr/etablissement-d-hebergement-pour-personnes-agees-dependantes-val-de-meuse"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "croix-rouge.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

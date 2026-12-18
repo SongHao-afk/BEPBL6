@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Fit Service"
+  ],
+  "all_legitimate_domains": [
+    "fitauto.ru"
+  ],
+  "direct_domains": [
+    "fitauto.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fitauto.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c9fa98e41a5042cea76bff5f0af0ad34cd0eba6469a643202033759b91eaffac.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c9fa98e41a5042cea76bff5f0af0ad34cd0eba6469a643202033759b91eaffac",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Fit Service",
+      "source_name": "legacy",
+      "source_qid": "Q129632037",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c9fa98e41a5042cea76bff5f0af0ad34cd0eba6469a643202033759b91eaffac.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q129632037",
+  "lookup_name": "Fit Service",
+  "member_canonical_brand_ids": [
+    "qid:Q129632037"
+  ],
+  "member_qids": [
+    "Q129632037"
+  ],
+  "official_websites": [
+    "https://fitauto.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fitauto.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

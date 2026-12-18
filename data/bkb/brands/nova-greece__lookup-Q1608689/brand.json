@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Forthnet",
+    "Nova",
+    "Nova (Grækenland)",
+    "Nova Greece",
+    "نووا (یونان)"
+  ],
+  "all_legitimate_domains": [
+    "nova.gr"
+  ],
+  "direct_domains": [
+    "nova.gr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nova.gr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/cbdd079338c085cbae3c720b8d5a6d219e8f9c80ca4c11605ae26c759437845c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "cbdd079338c085cbae3c720b8d5a6d219e8f9c80ca4c11605ae26c759437845c",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Nova Greece",
+      "source_name": "legacy",
+      "source_qid": "Q1608689",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cbdd079338c085cbae3c720b8d5a6d219e8f9c80ca4c11605ae26c759437845c.png"
+    },
+    {
+      "asset_path": "logos/fed7858c8d852a69d4b8f1fa29060e2a0735b993a30e11a9b83b111f40a2db11.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fed7858c8d852a69d4b8f1fa29060e2a0735b993a30e11a9b83b111f40a2db11",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Nova Greece",
+      "source_name": "legacy",
+      "source_qid": "Q1608689",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fed7858c8d852a69d4b8f1fa29060e2a0735b993a30e11a9b83b111f40a2db11.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1608689",
+  "lookup_name": "Nova Greece",
+  "member_canonical_brand_ids": [
+    "qid:Q1608689"
+  ],
+  "member_qids": [
+    "Q1608689"
+  ],
+  "official_websites": [
+    "https://www.nova.gr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nova.gr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

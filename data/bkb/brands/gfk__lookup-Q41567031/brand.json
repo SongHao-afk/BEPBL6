@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "GfK",
+    "GfK Czech, s.r.o.",
+    "NielsenIQ",
+    "NIQ, Nielsen IQ"
+  ],
+  "all_legitimate_domains": [
+    "gfk.com"
+  ],
+  "direct_domains": [
+    "gfk.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gfk.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0708bb872e53a792683c6eb6bf1727712f5a84d7ceed648cc45980d1d6c15bcf.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "0708bb872e53a792683c6eb6bf1727712f5a84d7ceed648cc45980d1d6c15bcf",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "GfK",
+      "source_name": "legacy",
+      "source_qid": "Q41567031",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0708bb872e53a792683c6eb6bf1727712f5a84d7ceed648cc45980d1d6c15bcf.webp"
+    },
+    {
+      "asset_path": "logos/4fc50159b050a734ab3531f81d1ba2535a20e518a19ca856013d666185d769ce.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "4fc50159b050a734ab3531f81d1ba2535a20e518a19ca856013d666185d769ce",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "GfK",
+      "source_name": "legacy",
+      "source_qid": "Q41567031",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4fc50159b050a734ab3531f81d1ba2535a20e518a19ca856013d666185d769ce.webp"
+    },
+    {
+      "asset_path": "logos/e2d688d7226fd62c21d3c4ec607765a1b143af6c489e01190e6d8aab93d084f4.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e2d688d7226fd62c21d3c4ec607765a1b143af6c489e01190e6d8aab93d084f4",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "GfK",
+      "source_name": "legacy",
+      "source_qid": "Q41567031",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e2d688d7226fd62c21d3c4ec607765a1b143af6c489e01190e6d8aab93d084f4.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q41567031",
+  "lookup_name": "GfK",
+  "member_canonical_brand_ids": [
+    "qid:Q41567031"
+  ],
+  "member_qids": [
+    "Q41567031"
+  ],
+  "official_websites": [
+    "http://www.gfk.com/cz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gfk.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

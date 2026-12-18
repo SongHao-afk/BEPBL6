@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "Biblioteca de la Universidad de Chicago",
+    "Biblioteca de la Universitat de Chicago",
+    "Biblioteko de Universitato de Ĉikago",
+    "Bibliothèque de l'Université de Chicago",
+    "Knjižnica Univerze v Chicagu",
+    "Leabharlann Ollscoil Chicago",
+    "Library of the University of Chicago",
+    "The University of Chicago Library",
+    "University of Chicago Library",
+    "Библиотека на Чикашкиот универзитет",
+    "کتابخانه دانشگاه شیکاگو",
+    "シカゴ大学図書館",
+    "芝加哥大学图书馆"
+  ],
+  "all_legitimate_domains": [
+    "lib.uchicago.edu"
+  ],
+  "direct_domains": [
+    "lib.uchicago.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lib.uchicago.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1eed1917bf0949ca895c4962edf126f6d79de51b6123bb60d82cca959c15ac14.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1eed1917bf0949ca895c4962edf126f6d79de51b6123bb60d82cca959c15ac14",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "University of Chicago Library",
+      "source_name": "legacy",
+      "source_qid": "Q7895259",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1eed1917bf0949ca895c4962edf126f6d79de51b6123bb60d82cca959c15ac14.svg"
+    },
+    {
+      "asset_path": "logos/eed895b645df917cd9a4911cee643deafe73fcc83ff52f5524bc9eb692635a2f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "eed895b645df917cd9a4911cee643deafe73fcc83ff52f5524bc9eb692635a2f",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "University of Chicago Library",
+      "source_name": "legacy",
+      "source_qid": "Q7895259",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eed895b645df917cd9a4911cee643deafe73fcc83ff52f5524bc9eb692635a2f.svg"
+    },
+    {
+      "asset_path": "logos/f4bce0dec75070fdb03020a3ff4d36fd10d370a1a75ee9dcc11707ad3f1795dc.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f4bce0dec75070fdb03020a3ff4d36fd10d370a1a75ee9dcc11707ad3f1795dc",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "University of Chicago Library",
+      "source_name": "legacy",
+      "source_qid": "Q7895259",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f4bce0dec75070fdb03020a3ff4d36fd10d370a1a75ee9dcc11707ad3f1795dc.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7895259",
+  "lookup_name": "University of Chicago Library",
+  "member_canonical_brand_ids": [
+    "qid:Q7895259"
+  ],
+  "member_qids": [
+    "Q7895259"
+  ],
+  "official_websites": [
+    "https://lib.uchicago.edu"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "uchicago.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

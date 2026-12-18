@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Manchester",
+    "Manchester United",
+    "Manchester United Ltd.",
+    "Manchester United plc"
+  ],
+  "all_legitimate_domains": [
+    "ir.manutd.com"
+  ],
+  "direct_domains": [
+    "ir.manutd.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ir.manutd.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1d099b6e758e6f3b9de5183cbb89dd1a96a3f9885483f7f2ca0477b3489af05c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1d099b6e758e6f3b9de5183cbb89dd1a96a3f9885483f7f2ca0477b3489af05c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Manchester United plc",
+      "source_name": "legacy",
+      "source_qid": "Q27346385",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1d099b6e758e6f3b9de5183cbb89dd1a96a3f9885483f7f2ca0477b3489af05c.png"
+    },
+    {
+      "asset_path": "logos/313e6d2f660bf206cd6fb99df63888aa279357bb4f111ada755ec0bfff404ea4.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "313e6d2f660bf206cd6fb99df63888aa279357bb4f111ada755ec0bfff404ea4",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Manchester United plc",
+      "source_name": "legacy",
+      "source_qid": "Q27346385",
+      "source_role": "BASE",
+      "source_asset_path": "assets/313e6d2f660bf206cd6fb99df63888aa279357bb4f111ada755ec0bfff404ea4.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27346385",
+  "lookup_name": "Manchester United plc",
+  "member_canonical_brand_ids": [
+    "qid:Q27346385"
+  ],
+  "member_qids": [
+    "Q27346385"
+  ],
+  "official_websites": [
+    "http://ir.manutd.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "manutd.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Silktide"
+  ],
+  "all_legitimate_domains": [
+    "silktide.com"
+  ],
+  "direct_domains": [
+    "silktide.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "silktide.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/18e373a16e9dcef3391d8bf978fc494a72dae903eb9ed671a014fe98f412e4e5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "18e373a16e9dcef3391d8bf978fc494a72dae903eb9ed671a014fe98f412e4e5",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Silktide",
+      "source_name": "legacy",
+      "source_qid": "Q17020771",
+      "source_role": "BASE",
+      "source_asset_path": "assets/18e373a16e9dcef3391d8bf978fc494a72dae903eb9ed671a014fe98f412e4e5.png"
+    },
+    {
+      "asset_path": "logos/aa4c3f236e268dc41ab6b10c7a349423a148ba8a4311dcb22370fa891afa5d6d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "aa4c3f236e268dc41ab6b10c7a349423a148ba8a4311dcb22370fa891afa5d6d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Silktide",
+      "source_name": "legacy",
+      "source_qid": "Q17020771",
+      "source_role": "BASE",
+      "source_asset_path": "assets/aa4c3f236e268dc41ab6b10c7a349423a148ba8a4311dcb22370fa891afa5d6d.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17020771",
+  "lookup_name": "Silktide",
+  "member_canonical_brand_ids": [
+    "qid:Q17020771"
+  ],
+  "member_qids": [
+    "Q17020771"
+  ],
+  "official_websites": [
+    "http://silktide.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "silktide.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

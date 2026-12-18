@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "DGA",
+    "Dietary Guidelines for Americans",
+    "Jagororin Abinci ga Amurkawa",
+    "إرشادات غذائية للأمريكيين",
+    "米国人の食事摂取基準"
+  ],
+  "all_legitimate_domains": [
+    "health.gov"
+  ],
+  "direct_domains": [
+    "health.gov"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "health.gov",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1dc2cd2c9b1015c04977ccfc6e88bf69aefb56cb37d2471d19d742fa07b796ef.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1dc2cd2c9b1015c04977ccfc6e88bf69aefb56cb37d2471d19d742fa07b796ef",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Dietary Guidelines for Americans",
+      "source_name": "legacy",
+      "source_qid": "Q55609558",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1dc2cd2c9b1015c04977ccfc6e88bf69aefb56cb37d2471d19d742fa07b796ef.svg"
+    },
+    {
+      "asset_path": "logos/6172bb6a32ff1eed3ecce68156b3ffa0ada81efd5ee9ae168fd1deac77ffa4be.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6172bb6a32ff1eed3ecce68156b3ffa0ada81efd5ee9ae168fd1deac77ffa4be",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Dietary Guidelines for Americans",
+      "source_name": "legacy",
+      "source_qid": "Q55609558",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6172bb6a32ff1eed3ecce68156b3ffa0ada81efd5ee9ae168fd1deac77ffa4be.png"
+    },
+    {
+      "asset_path": "logos/ae8a53f92e76eef33fdb815a81a49d1266a91a38314f160f939b1f096dff0eb8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ae8a53f92e76eef33fdb815a81a49d1266a91a38314f160f939b1f096dff0eb8",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Dietary Guidelines for Americans",
+      "source_name": "legacy",
+      "source_qid": "Q55609558",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ae8a53f92e76eef33fdb815a81a49d1266a91a38314f160f939b1f096dff0eb8.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q55609558",
+  "lookup_name": "Dietary Guidelines for Americans",
+  "member_canonical_brand_ids": [
+    "qid:Q55609558"
+  ],
+  "member_qids": [
+    "Q55609558"
+  ],
+  "official_websites": [
+    "http://health.gov/dietaryguidelines/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "health.gov"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

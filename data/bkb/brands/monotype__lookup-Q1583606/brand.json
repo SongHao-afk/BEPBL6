@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Agfa Monotype",
+    "Monotyp",
+    "Monotype",
+    "Monotype Corporation",
+    "Monotype Imaging",
+    "Monotype Imaging Holdings",
+    "Monotype Imaging Inc.",
+    "Monotype社",
+    "မိုနိုတိုက်စာစီစက်",
+    "モノタイプイメージング",
+    "モノタイプ・イメージング",
+    "モノタイプ・コーポレーション",
+    "ランストン・モノタイプ・カンパニー",
+    "蒙納公司",
+    "蒙纳公司",
+    "모노타입 이미징"
+  ],
+  "all_legitimate_domains": [
+    "monotype.com"
+  ],
+  "direct_domains": [
+    "monotype.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "monotype.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3187221990d34af7bf2307943b3c5b8c63191baed902b1954d51f6b550194d34.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3187221990d34af7bf2307943b3c5b8c63191baed902b1954d51f6b550194d34",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Monotype",
+      "source_name": "legacy",
+      "source_qid": "Q1583606",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3187221990d34af7bf2307943b3c5b8c63191baed902b1954d51f6b550194d34.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "95585efa3cffb0fcd86ed79c1008067fffba64bc8e2658ffb9123e49fbdb98c0"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1583606",
+  "lookup_name": "Monotype",
+  "member_canonical_brand_ids": [
+    "qid:Q1583606"
+  ],
+  "member_qids": [
+    "Q1583606"
+  ],
+  "official_websites": [
+    "http://www.monotype.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "monotype.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

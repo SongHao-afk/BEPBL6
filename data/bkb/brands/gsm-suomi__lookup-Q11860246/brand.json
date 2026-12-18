@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Catcha.fi",
+    "GSM Suomi"
+  ],
+  "all_legitimate_domains": [
+    "gsm-suomi.fi"
+  ],
+  "direct_domains": [
+    "gsm-suomi.fi"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gsm-suomi.fi",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/003274518df872b14a5af40e990a8bfca1e6e36d0600e88e1589295f1b7ef3c9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "003274518df872b14a5af40e990a8bfca1e6e36d0600e88e1589295f1b7ef3c9",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q11860246",
+      "source_name": "legacy",
+      "source_qid": "Q11860246",
+      "source_role": "BASE",
+      "source_asset_path": "assets/003274518df872b14a5af40e990a8bfca1e6e36d0600e88e1589295f1b7ef3c9.png"
+    },
+    {
+      "asset_path": "logos/0d263c3056d9c92a4fbb3a6e145588141625d1db417d190dd50e8818d17fdaa5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "0d263c3056d9c92a4fbb3a6e145588141625d1db417d190dd50e8818d17fdaa5",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q11860246",
+      "source_name": "legacy",
+      "source_qid": "Q11860246",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0d263c3056d9c92a4fbb3a6e145588141625d1db417d190dd50e8818d17fdaa5.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11860246",
+  "lookup_name": "GSM Suomi",
+  "member_canonical_brand_ids": [
+    "qid:Q11860246"
+  ],
+  "member_qids": [
+    "Q11860246"
+  ],
+  "official_websites": [
+    "http://www.gsm-suomi.fi/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gsm-suomi.fi"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Österreichischen Gesellschaft für Agrarökonomie (ÖGA)"
+  ],
+  "all_legitimate_domains": [
+    "oega.boku.ac.at"
+  ],
+  "direct_domains": [
+    "oega.boku.ac.at"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "oega.boku.ac.at",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a6cd9e5d75f0ea6ebdf2b2e8893f5385530320efb0f099f7ca305913178e0841.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a6cd9e5d75f0ea6ebdf2b2e8893f5385530320efb0f099f7ca305913178e0841",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Österreichischen Gesellschaft für Agrarökonomie (ÖGA)",
+      "source_name": "legacy",
+      "source_qid": "Q124625766",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a6cd9e5d75f0ea6ebdf2b2e8893f5385530320efb0f099f7ca305913178e0841.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124625766",
+  "lookup_name": "Österreichischen Gesellschaft für Agrarökonomie (ÖGA)",
+  "member_canonical_brand_ids": [
+    "qid:Q124625766"
+  ],
+  "member_qids": [
+    "Q124625766"
+  ],
+  "official_websites": [
+    "https://oega.boku.ac.at/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "boku.ac.at"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

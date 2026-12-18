@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "TCS",
+    "Touring Club da la Svizra",
+    "Touring Club Schweiz",
+    "Touring Club Schweiz (TCS)",
+    "Touring Club Suisse",
+    "Touring Club Svizzero",
+    "ٹورنگ کلب سوئس",
+    "スイス旅行クラブ"
+  ],
+  "all_legitimate_domains": [
+    "tcs.ch"
+  ],
+  "direct_domains": [
+    "tcs.ch"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tcs.ch",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1c631e7765f7104d5dc44e89bac6779a28cde98867292443d11c0d972bd860a2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "1c631e7765f7104d5dc44e89bac6779a28cde98867292443d11c0d972bd860a2",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Touring Club Suisse",
+      "source_name": "legacy",
+      "source_qid": "Q692936",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1c631e7765f7104d5dc44e89bac6779a28cde98867292443d11c0d972bd860a2.png"
+    },
+    {
+      "asset_path": "logos/e48f5e6e12fb60aa1740cf429e802ca2ea76d627a10d32e25b355bde696ac46f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e48f5e6e12fb60aa1740cf429e802ca2ea76d627a10d32e25b355bde696ac46f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Touring Club Suisse",
+      "source_name": "legacy",
+      "source_qid": "Q692936",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e48f5e6e12fb60aa1740cf429e802ca2ea76d627a10d32e25b355bde696ac46f.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q692936",
+  "lookup_name": "Touring Club Suisse",
+  "member_canonical_brand_ids": [
+    "qid:Q692936"
+  ],
+  "member_qids": [
+    "Q692936"
+  ],
+  "official_websites": [
+    "https://www.tcs.ch/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tcs.ch"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

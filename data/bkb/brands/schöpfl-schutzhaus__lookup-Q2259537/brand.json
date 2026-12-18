@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Schöpfl-Schutzhaus"
+  ],
+  "all_legitimate_domains": [
+    "outdooractive.com"
+  ],
+  "direct_domains": [
+    "outdooractive.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "outdooractive.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/277d346236ca53efcb1fbf9a12d4b2382fbd042e211f871c06ca9950046e4fe3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "277d346236ca53efcb1fbf9a12d4b2382fbd042e211f871c06ca9950046e4fe3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Schöpfl-Schutzhaus",
+      "source_name": "legacy",
+      "source_qid": "Q2259537",
+      "source_role": "BASE",
+      "source_asset_path": "assets/277d346236ca53efcb1fbf9a12d4b2382fbd042e211f871c06ca9950046e4fe3.png"
+    },
+    {
+      "asset_path": "logos/b118a06e33525640c5b719eaac3bd6be8de136357e3a76a2f1fbe0b913ab8fd0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b118a06e33525640c5b719eaac3bd6be8de136357e3a76a2f1fbe0b913ab8fd0",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Schöpfl-Schutzhaus",
+      "source_name": "legacy",
+      "source_qid": "Q2259537",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b118a06e33525640c5b719eaac3bd6be8de136357e3a76a2f1fbe0b913ab8fd0.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2259537",
+  "lookup_name": "Schöpfl-Schutzhaus",
+  "member_canonical_brand_ids": [
+    "qid:Q2259537"
+  ],
+  "member_qids": [
+    "Q2259537"
+  ],
+  "official_websites": [
+    "http://www.outdooractive.com/de/bewirtschaftete-huette/wienerwald/schoepfl-schutzhaus/13538846/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "outdooractive.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

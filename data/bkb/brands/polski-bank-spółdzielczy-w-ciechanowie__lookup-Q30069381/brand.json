@@ -1,0 +1,56 @@
+{
+  "aliases": [
+    "Polski Bank Spółdzielczy w Ciechanowie"
+  ],
+  "all_legitimate_domains": [
+    "pbsciechanow.pl"
+  ],
+  "direct_domains": [
+    "pbsciechanow.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pbsciechanow.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c62967866022bc094932f21876aa2f71900870d49bddb1d7c70ce0a78ab56c28.png",
+      "sha256": "c62967866022bc094932f21876aa2f71900870d49bddb1d7c70ce0a78ab56c28",
+      "source_url": "https://pbsciechanow.pl/favicon.ico",
+      "source_page": "https://pbsciechanow.pl",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "cb62815141174234075b009df8d2cc44f53606117c75c09d11785041a2051923"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30069381",
+  "lookup_name": "Polski Bank Spółdzielczy w Ciechanowie",
+  "member_canonical_brand_ids": [
+    "qid:Q30069381"
+  ],
+  "member_qids": [
+    "Q30069381"
+  ],
+  "official_websites": [
+    "http://www.pbsciechanow.pl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pbsciechanow.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

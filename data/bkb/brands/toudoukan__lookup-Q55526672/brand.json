@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Toudoukan",
+    "我流事典",
+    "闘道館"
+  ],
+  "all_legitimate_domains": [
+    "toudoukan.com"
+  ],
+  "direct_domains": [
+    "toudoukan.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "toudoukan.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/df2ab75446bbecdac527db13937332d15e83c04d74bc567928593248acfb34e6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "df2ab75446bbecdac527db13937332d15e83c04d74bc567928593248acfb34e6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Toudoukan",
+      "source_name": "legacy",
+      "source_qid": "Q55526672",
+      "source_role": "BASE",
+      "source_asset_path": "assets/df2ab75446bbecdac527db13937332d15e83c04d74bc567928593248acfb34e6.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q55526672",
+  "lookup_name": "Toudoukan",
+  "member_canonical_brand_ids": [
+    "qid:Q55526672"
+  ],
+  "member_qids": [
+    "Q55526672"
+  ],
+  "official_websites": [
+    "https://toudoukan.com/",
+    "https://www.toudoukan.com/@en/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "toudoukan.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

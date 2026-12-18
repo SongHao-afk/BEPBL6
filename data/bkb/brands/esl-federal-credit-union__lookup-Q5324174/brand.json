@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Eastman Savings and Loan",
+    "Eastman Savings and Loan Association",
+    "ESL",
+    "ESL FCU",
+    "ESL Federal Credit Union",
+    "ESL Федеральна кредитна спілка",
+    "ESL Федеральный кредитный союз"
+  ],
+  "all_legitimate_domains": [
+    "esl.org"
+  ],
+  "direct_domains": [
+    "esl.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "esl.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d3dbe8abcebdb88c336fa5c51672431c4feeb90c17b938c4e0c7c0bfc304c971.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d3dbe8abcebdb88c336fa5c51672431c4feeb90c17b938c4e0c7c0bfc304c971",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "ESL Federal Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q5324174",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d3dbe8abcebdb88c336fa5c51672431c4feeb90c17b938c4e0c7c0bfc304c971.png"
+    },
+    {
+      "asset_path": "logos/fcc516d238546c1e24c7697b14b64a3865de8b84f9f1175b14d173f611b03d0e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "fcc516d238546c1e24c7697b14b64a3865de8b84f9f1175b14d173f611b03d0e",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "ESL Federal Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q5324174",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fcc516d238546c1e24c7697b14b64a3865de8b84f9f1175b14d173f611b03d0e.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5324174",
+  "lookup_name": "ESL Federal Credit Union",
+  "member_canonical_brand_ids": [
+    "qid:Q5324174"
+  ],
+  "member_qids": [
+    "Q5324174"
+  ],
+  "official_websites": [
+    "https://www.esl.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "esl.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Central Cooperative Bank",
+    "Централна Кооперативна Банка АД Скопје"
+  ],
+  "all_legitimate_domains": [
+    "ccbank.mk"
+  ],
+  "direct_domains": [
+    "ccbank.mk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ccbank.mk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1f49ba04d903082db9030496fec9183a440986cd06fec6265801494103f2c209.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1f49ba04d903082db9030496fec9183a440986cd06fec6265801494103f2c209",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Central Cooperative Bank",
+      "source_name": "legacy",
+      "source_qid": "Q114290462",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1f49ba04d903082db9030496fec9183a440986cd06fec6265801494103f2c209.png"
+    },
+    {
+      "asset_path": "logos/7c3f9bc2cdb1810426976ae7eae3d81e098c408c53256dd33773545ccdae6ef3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7c3f9bc2cdb1810426976ae7eae3d81e098c408c53256dd33773545ccdae6ef3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Central Cooperative Bank",
+      "source_name": "legacy",
+      "source_qid": "Q114290462",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7c3f9bc2cdb1810426976ae7eae3d81e098c408c53256dd33773545ccdae6ef3.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q114290462",
+  "lookup_name": "Central Cooperative Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q114290462"
+  ],
+  "member_qids": [
+    "Q114290462"
+  ],
+  "official_websites": [
+    "https://www.ccbank.mk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ccbank.mk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

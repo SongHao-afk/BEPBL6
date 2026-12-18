@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Trackman",
+    "Trackman A/S"
+  ],
+  "all_legitimate_domains": [
+    "trackman.com"
+  ],
+  "direct_domains": [
+    "trackman.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "trackman.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4cba7acd4b6acfd3b117a132efbc715a5b0e531283a4932e73b1655221c9cb44.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4cba7acd4b6acfd3b117a132efbc715a5b0e531283a4932e73b1655221c9cb44",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Trackman A_S",
+      "source_name": "legacy",
+      "source_qid": "Q136658514",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4cba7acd4b6acfd3b117a132efbc715a5b0e531283a4932e73b1655221c9cb44.svg"
+    },
+    {
+      "asset_path": "logos/8f6042d9be5845f7450962a5b8c6593e5f5fe04ba4fef7a486cf126fc8fdb922.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "8f6042d9be5845f7450962a5b8c6593e5f5fe04ba4fef7a486cf126fc8fdb922",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Trackman A_S",
+      "source_name": "legacy",
+      "source_qid": "Q136658514",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f6042d9be5845f7450962a5b8c6593e5f5fe04ba4fef7a486cf126fc8fdb922.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q136658514",
+  "lookup_name": "Trackman A/S",
+  "member_canonical_brand_ids": [
+    "qid:Q136658514"
+  ],
+  "member_qids": [
+    "Q136658514"
+  ],
+  "official_websites": [
+    "https://www.trackman.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "trackman.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

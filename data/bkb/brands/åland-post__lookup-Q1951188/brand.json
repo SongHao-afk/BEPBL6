@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Ahvenanmaan posti",
+    "Posten på Åland",
+    "Posten Åland",
+    "Åland Post",
+    "Почта Аландских островов",
+    "奥兰邮政",
+    "奧蘭郵政"
+  ],
+  "all_legitimate_domains": [
+    "alandpost.ax"
+  ],
+  "direct_domains": [
+    "alandpost.ax"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "alandpost.ax",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/66d6ff2b355de5bcfebf6145288657942f0892d2d9db1c594d4bf43f8908fae4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "66d6ff2b355de5bcfebf6145288657942f0892d2d9db1c594d4bf43f8908fae4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Åland Post",
+      "source_name": "legacy",
+      "source_qid": "Q1951188",
+      "source_role": "BASE",
+      "source_asset_path": "assets/66d6ff2b355de5bcfebf6145288657942f0892d2d9db1c594d4bf43f8908fae4.png"
+    },
+    {
+      "asset_path": "logos/d25352f3cec5e822a7c01990e0e0c065d6e0cbf63d03bbe5fb1f9aae6bd58556.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d25352f3cec5e822a7c01990e0e0c065d6e0cbf63d03bbe5fb1f9aae6bd58556",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Åland Post",
+      "source_name": "legacy",
+      "source_qid": "Q1951188",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d25352f3cec5e822a7c01990e0e0c065d6e0cbf63d03bbe5fb1f9aae6bd58556.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1951188",
+  "lookup_name": "Åland Post",
+  "member_canonical_brand_ids": [
+    "qid:Q1951188"
+  ],
+  "member_qids": [
+    "Q1951188"
+  ],
+  "official_websites": [
+    "https://www.alandpost.ax"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "alandpost.ax"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

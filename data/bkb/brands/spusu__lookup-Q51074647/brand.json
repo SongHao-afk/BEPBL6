@@ -1,0 +1,142 @@
+{
+  "aliases": [
+    "spusu"
+  ],
+  "all_legitimate_domains": [
+    "spusu.at",
+    "spusu.ch",
+    "spusu.com",
+    "spusu.de",
+    "spusu.it"
+  ],
+  "direct_domains": [
+    "spusu.at",
+    "spusu.ch",
+    "spusu.com",
+    "spusu.de",
+    "spusu.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "spusu.at",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "spusu.ch",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "spusu.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "spusu.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "spusu.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1939d3bb2f97458f62a0b65933fd5a2f8391cf2bff58bae95bdcf457792bda1f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "1939d3bb2f97458f62a0b65933fd5a2f8391cf2bff58bae95bdcf457792bda1f",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "spusu",
+      "source_name": "legacy",
+      "source_qid": "Q51074647",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1939d3bb2f97458f62a0b65933fd5a2f8391cf2bff58bae95bdcf457792bda1f.svg"
+    },
+    {
+      "asset_path": "logos/89a73b8f7ed075ec198f358347047f7bc4b95f18801472e33dfea72c25b65496.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "89a73b8f7ed075ec198f358347047f7bc4b95f18801472e33dfea72c25b65496",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "spusu",
+      "source_name": "legacy",
+      "source_qid": "Q51074647",
+      "source_role": "BASE",
+      "source_asset_path": "assets/89a73b8f7ed075ec198f358347047f7bc4b95f18801472e33dfea72c25b65496.png"
+    },
+    {
+      "asset_path": "logos/ef310f31d86515313b8611db44a6b97a44d4c7696901e59eff40da10b0d057f8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ef310f31d86515313b8611db44a6b97a44d4c7696901e59eff40da10b0d057f8",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "spusu",
+      "source_name": "legacy",
+      "source_qid": "Q51074647",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ef310f31d86515313b8611db44a6b97a44d4c7696901e59eff40da10b0d057f8.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q51074647",
+  "lookup_name": "spusu",
+  "member_canonical_brand_ids": [
+    "qid:Q51074647"
+  ],
+  "member_qids": [
+    "Q51074647"
+  ],
+  "official_websites": [
+    "https://www.spusu.at/",
+    "https://www.spusu.ch/",
+    "https://www.spusu.com/",
+    "https://www.spusu.de/",
+    "https://www.spusu.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "spusu.at",
+    "spusu.ch",
+    "spusu.com",
+    "spusu.de",
+    "spusu.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

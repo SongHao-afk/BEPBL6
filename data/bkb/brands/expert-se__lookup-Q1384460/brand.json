@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "expert",
+    "expert AG",
+    "Expert SE"
+  ],
+  "all_legitimate_domains": [
+    "expert.de"
+  ],
+  "direct_domains": [
+    "expert.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "expert.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/185f8d60ac05c40c4663513d76f3f93699e869c32d81ee592cf93c6bde13b378.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "185f8d60ac05c40c4663513d76f3f93699e869c32d81ee592cf93c6bde13b378",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Expert SE",
+      "source_name": "legacy",
+      "source_qid": "Q1384460",
+      "source_role": "BASE",
+      "source_asset_path": "assets/185f8d60ac05c40c4663513d76f3f93699e869c32d81ee592cf93c6bde13b378.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1384460",
+  "lookup_name": "Expert SE",
+  "member_canonical_brand_ids": [
+    "qid:Q1384460"
+  ],
+  "member_qids": [
+    "Q1384460"
+  ],
+  "official_websites": [
+    "https://www.expert.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "expert.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

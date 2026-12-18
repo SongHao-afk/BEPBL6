@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Harness",
+    "Harness Inc",
+    "Harness Inc.",
+    "Harness.io"
+  ],
+  "all_legitimate_domains": [
+    "harness.io"
+  ],
+  "direct_domains": [
+    "harness.io"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "harness.io",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/724ecd45dbfbbb2110f62d0d48950f4a68aa984c9599b6aedd9114363a798b73.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "724ecd45dbfbbb2110f62d0d48950f4a68aa984c9599b6aedd9114363a798b73",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Harness",
+      "source_name": "legacy",
+      "source_qid": "Q140898004",
+      "source_role": "BASE",
+      "source_asset_path": "assets/724ecd45dbfbbb2110f62d0d48950f4a68aa984c9599b6aedd9114363a798b73.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140898004",
+  "lookup_name": "Harness",
+  "member_canonical_brand_ids": [
+    "qid:Q140898004"
+  ],
+  "member_qids": [
+    "Q140898004"
+  ],
+  "official_websites": [
+    "https://www.harness.io"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "harness.io"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

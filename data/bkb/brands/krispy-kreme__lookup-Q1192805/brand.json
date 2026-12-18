@@ -1,0 +1,96 @@
+{
+  "aliases": [
+    "Krispy Kreme",
+    "Krispy Kreme Doughnuts",
+    "Krispy Kreme Doughnuts, Inc.",
+    "Krispy Kreme 美國冬甩連鎖店",
+    "Кріспі Крім",
+    "קריספי קרים",
+    "קריספי קרימי",
+    "كرسبى كريم",
+    "كرسبي كريم",
+    "کرسپی کریم",
+    "کریسپی کریم",
+    "คริสปีครีม",
+    "คริสปี้ครีม",
+    "クリスピークリームドーナツ",
+    "クリスピー・クリーム・ドーナツ",
+    "크리스피 크림",
+    "크리스피 크림 도넛",
+    "크리스피크림"
+  ],
+  "all_legitimate_domains": [
+    "krispykreme.com"
+  ],
+  "direct_domains": [
+    "krispykreme.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "krispykreme.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1dec96903791794f37d0f4b0e22e4c05d84f60f2ee231061a3b708bfcd56e6f1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "1dec96903791794f37d0f4b0e22e4c05d84f60f2ee231061a3b708bfcd56e6f1",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Krispy Kreme",
+      "source_name": "legacy",
+      "source_qid": "Q1192805",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1dec96903791794f37d0f4b0e22e4c05d84f60f2ee231061a3b708bfcd56e6f1.svg"
+    },
+    {
+      "asset_path": "logos/af34335b4f8ccde90380d27d36d1c276b87c9b213f203ac0554053259394da74.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "af34335b4f8ccde90380d27d36d1c276b87c9b213f203ac0554053259394da74",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Krispy Kreme",
+      "source_name": "legacy",
+      "source_qid": "Q1192805",
+      "source_role": "BASE",
+      "source_asset_path": "assets/af34335b4f8ccde90380d27d36d1c276b87c9b213f203ac0554053259394da74.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1192805",
+  "lookup_name": "Krispy Kreme",
+  "member_canonical_brand_ids": [
+    "qid:Q1192805"
+  ],
+  "member_qids": [
+    "Q1192805"
+  ],
+  "official_websites": [
+    "https://krispykreme.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "krispykreme.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "NC",
+    "NC Soft",
+    "NC 소프트",
+    "NC-Soft",
+    "NCsoft",
+    "NCsoft Corporation",
+    "NC소프트",
+    "إن سي سوفت",
+    "ان‌سی‌سافت",
+    "恩希软件",
+    "엔씨",
+    "엔씨 소프트",
+    "엔씨소프트"
+  ],
+  "all_legitimate_domains": [
+    "kr.ncsoft.com",
+    "us.ncsoft.com"
+  ],
+  "direct_domains": [
+    "kr.ncsoft.com",
+    "us.ncsoft.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kr.ncsoft.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "us.ncsoft.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/61920a8022419d011c5883051f060696d7b1210272e86eb1e44b714f5027ddea.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "61920a8022419d011c5883051f060696d7b1210272e86eb1e44b714f5027ddea",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "NC",
+      "source_name": "legacy",
+      "source_qid": "Q483036",
+      "source_role": "BASE",
+      "source_asset_path": "assets/61920a8022419d011c5883051f060696d7b1210272e86eb1e44b714f5027ddea.png"
+    },
+    {
+      "asset_path": "logos/97d0bb92130946f299f3ee6c37e486225b36fbd04def8ee1757aa0070773ade4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "97d0bb92130946f299f3ee6c37e486225b36fbd04def8ee1757aa0070773ade4",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "NC",
+      "source_name": "legacy",
+      "source_qid": "Q483036",
+      "source_role": "BASE",
+      "source_asset_path": "assets/97d0bb92130946f299f3ee6c37e486225b36fbd04def8ee1757aa0070773ade4.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q483036",
+  "lookup_name": "NC",
+  "member_canonical_brand_ids": [
+    "qid:Q483036"
+  ],
+  "member_qids": [
+    "Q483036"
+  ],
+  "official_websites": [
+    "https://kr.ncsoft.com/",
+    "https://us.ncsoft.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ncsoft.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

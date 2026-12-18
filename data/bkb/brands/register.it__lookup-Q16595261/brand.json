@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Register.it"
+  ],
+  "all_legitimate_domains": [
+    "register.it"
+  ],
+  "direct_domains": [
+    "register.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "register.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/16119e5b84649ddfae66283c285f5e36fb608b7fd844eb972cea3cd15274d5c4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "16119e5b84649ddfae66283c285f5e36fb608b7fd844eb972cea3cd15274d5c4",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q16595261",
+      "source_name": "legacy",
+      "source_qid": "Q16595261",
+      "source_role": "BASE",
+      "source_asset_path": "assets/16119e5b84649ddfae66283c285f5e36fb608b7fd844eb972cea3cd15274d5c4.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q16595261",
+  "lookup_name": "Register.it",
+  "member_canonical_brand_ids": [
+    "qid:Q16595261"
+  ],
+  "member_qids": [
+    "Q16595261"
+  ],
+  "official_websites": [
+    "http://www.register.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "register.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

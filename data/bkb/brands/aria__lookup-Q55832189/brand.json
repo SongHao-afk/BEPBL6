@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Aria",
+    "AriADSL",
+    "AriaMax"
+  ],
+  "all_legitimate_domains": [
+    "ariamax.it"
+  ],
+  "direct_domains": [
+    "ariamax.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ariamax.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/fff0aef5cb455e14131c16f96f8c612e329e86c0babb8fef4eacbc2b4d19aeff.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "fff0aef5cb455e14131c16f96f8c612e329e86c0babb8fef4eacbc2b4d19aeff",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Aria",
+      "source_name": "legacy",
+      "source_qid": "Q55832189",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fff0aef5cb455e14131c16f96f8c612e329e86c0babb8fef4eacbc2b4d19aeff.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q55832189",
+  "lookup_name": "Aria",
+  "member_canonical_brand_ids": [
+    "qid:Q55832189"
+  ],
+  "member_qids": [
+    "Q55832189"
+  ],
+  "official_websites": [
+    "http://www.ariamax.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ariamax.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

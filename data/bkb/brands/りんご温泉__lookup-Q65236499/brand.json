@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "りんご温泉"
+  ],
+  "all_legitimate_domains": [
+    "ringoonsen.blog.fc2.com"
+  ],
+  "direct_domains": [
+    "ringoonsen.blog.fc2.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ringoonsen.blog.fc2.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/29ba2369a9c85ad59f2b1ccf589c70192f40b8d371988487c2156e35d8312e45.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "29ba2369a9c85ad59f2b1ccf589c70192f40b8d371988487c2156e35d8312e45",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Q65236499",
+      "source_name": "legacy",
+      "source_qid": "Q65236499",
+      "source_role": "BASE",
+      "source_asset_path": "assets/29ba2369a9c85ad59f2b1ccf589c70192f40b8d371988487c2156e35d8312e45.jpg"
+    },
+    {
+      "asset_path": "logos/599cd89dc73617ed2deb33ce9cd107ce234e82dadc89cfcdebdab5a38b2b21b6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "599cd89dc73617ed2deb33ce9cd107ce234e82dadc89cfcdebdab5a38b2b21b6",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q65236499",
+      "source_name": "legacy",
+      "source_qid": "Q65236499",
+      "source_role": "BASE",
+      "source_asset_path": "assets/599cd89dc73617ed2deb33ce9cd107ce234e82dadc89cfcdebdab5a38b2b21b6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65236499",
+  "lookup_name": "りんご温泉",
+  "member_canonical_brand_ids": [
+    "qid:Q65236499"
+  ],
+  "member_qids": [
+    "Q65236499"
+  ],
+  "official_websites": [
+    "http://ringoonsen.blog.fc2.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fc2.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

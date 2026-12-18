@@ -1,0 +1,88 @@
+{
+  "aliases": [
+    "Temirbank",
+    "ОАО «Темирбанк»",
+    "Темiрбанк",
+    "Темирбанк",
+    "Темірбанк"
+  ],
+  "all_legitimate_domains": [
+    "temirbank.kz"
+  ],
+  "direct_domains": [
+    "temirbank.kz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "temirbank.kz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/58413e9329d71abb9d941e0a8e9a0ef63f1ab7eb1a020a579abec6924569fb30.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "58413e9329d71abb9d941e0a8e9a0ef63f1ab7eb1a020a579abec6924569fb30",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Temirbank",
+      "source_name": "legacy",
+      "source_qid": "Q648059",
+      "source_role": "BASE",
+      "source_asset_path": "assets/58413e9329d71abb9d941e0a8e9a0ef63f1ab7eb1a020a579abec6924569fb30.svg"
+    },
+    {
+      "asset_path": "logos/a4bec798ee2c4a8ff5cf8dc41a33998adcaaa25341be3a875fd0f87586f5b931.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a4bec798ee2c4a8ff5cf8dc41a33998adcaaa25341be3a875fd0f87586f5b931",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Temirbank",
+      "source_name": "legacy",
+      "source_qid": "Q648059",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a4bec798ee2c4a8ff5cf8dc41a33998adcaaa25341be3a875fd0f87586f5b931.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b6389b5c2dd85e43c244181127ba3d297d42d92956a908e0f973084227bb6415"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q648059",
+  "lookup_name": "Temirbank",
+  "member_canonical_brand_ids": [
+    "qid:Q648059"
+  ],
+  "member_qids": [
+    "Q648059"
+  ],
+  "official_websites": [
+    "http://www.temirbank.kz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "temirbank.kz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

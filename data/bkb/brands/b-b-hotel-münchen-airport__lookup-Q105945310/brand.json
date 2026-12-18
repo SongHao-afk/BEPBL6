@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "B&B Hotel München-Airport"
+  ],
+  "all_legitimate_domains": [
+    "hotel-bb.com"
+  ],
+  "direct_domains": [
+    "hotel-bb.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hotel-bb.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/560ab34c3b623621c31da3f39a4832b532ae979f3e35f901a62fde763c9e73e7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "560ab34c3b623621c31da3f39a4832b532ae979f3e35f901a62fde763c9e73e7",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "B&B Hotel München-Airport",
+      "source_name": "legacy",
+      "source_qid": "Q105945310",
+      "source_role": "BASE",
+      "source_asset_path": "assets/560ab34c3b623621c31da3f39a4832b532ae979f3e35f901a62fde763c9e73e7.svg"
+    },
+    {
+      "asset_path": "logos/7f304adfddf0037fb9fcb9a0382febbc4a9872507e99430e49be9bb7df3e447c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "7f304adfddf0037fb9fcb9a0382febbc4a9872507e99430e49be9bb7df3e447c",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "B&B Hotel München-Airport",
+      "source_name": "legacy",
+      "source_qid": "Q105945310",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7f304adfddf0037fb9fcb9a0382febbc4a9872507e99430e49be9bb7df3e447c.png"
+    },
+    {
+      "asset_path": "logos/ae7a2918e73b210116a6f7d90dfc1e897b6d49113b23e1c66324ab88aebd4a2c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "ae7a2918e73b210116a6f7d90dfc1e897b6d49113b23e1c66324ab88aebd4a2c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "B&B Hotel München-Airport",
+      "source_name": "legacy",
+      "source_qid": "Q105945310",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ae7a2918e73b210116a6f7d90dfc1e897b6d49113b23e1c66324ab88aebd4a2c.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q105945310",
+  "lookup_name": "B&B Hotel München-Airport",
+  "member_canonical_brand_ids": [
+    "qid:Q105945310"
+  ],
+  "member_qids": [
+    "Q105945310"
+  ],
+  "official_websites": [
+    "https://www.hotel-bb.com/de/hotel/muenchen-airport"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hotel-bb.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

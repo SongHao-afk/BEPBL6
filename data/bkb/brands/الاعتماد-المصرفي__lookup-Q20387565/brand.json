@@ -1,0 +1,56 @@
+{
+  "aliases": [
+    "الاعتماد المصرفي"
+  ],
+  "all_legitimate_domains": [
+    "creditbank.com"
+  ],
+  "direct_domains": [
+    "creditbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "creditbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d66510ee9527917d9503edb2771ba2047617336806d6f784c2941154e22001e4.png",
+      "sha256": "d66510ee9527917d9503edb2771ba2047617336806d6f784c2941154e22001e4",
+      "source_url": "https://www.creditbank.com/Content/images/favicon.ico",
+      "source_page": "https://www.creditbank.com",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "5ccd6769a8469334e0602d4ffd0ccb1f904ebb59432668cb354e0b919387105d"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20387565",
+  "lookup_name": "الاعتماد المصرفي",
+  "member_canonical_brand_ids": [
+    "qid:Q20387565"
+  ],
+  "member_qids": [
+    "Q20387565"
+  ],
+  "official_websites": [
+    "http://www.creditbank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "creditbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

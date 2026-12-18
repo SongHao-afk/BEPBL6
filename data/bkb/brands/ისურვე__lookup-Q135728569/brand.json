@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "ისურვე",
+    "ყიდვა ყველაზე იაფად ან განვადებით"
+  ],
+  "all_legitimate_domains": [
+    "isurve.ge"
+  ],
+  "direct_domains": [
+    "isurve.ge"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "isurve.ge",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1bffb03b68c725a375d45284d36936b2c1ef1d3cad8db6226d171508b34934be.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1bffb03b68c725a375d45284d36936b2c1ef1d3cad8db6226d171508b34934be",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Q135728569",
+      "source_name": "legacy",
+      "source_qid": "Q135728569",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1bffb03b68c725a375d45284d36936b2c1ef1d3cad8db6226d171508b34934be.avif"
+    },
+    {
+      "asset_path": "logos/1df15d5680975d1999ee4af08237ce00e32f399e5c558d638d11b6e62fbcee2b.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1df15d5680975d1999ee4af08237ce00e32f399e5c558d638d11b6e62fbcee2b",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Q135728569",
+      "source_name": "legacy",
+      "source_qid": "Q135728569",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1df15d5680975d1999ee4af08237ce00e32f399e5c558d638d11b6e62fbcee2b.avif"
+    },
+    {
+      "asset_path": "logos/36d3f96c035224d4f4ca63b13ce21e3acdfa40a8679abd56f159a8f93ac266df.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "36d3f96c035224d4f4ca63b13ce21e3acdfa40a8679abd56f159a8f93ac266df",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Q135728569",
+      "source_name": "legacy",
+      "source_qid": "Q135728569",
+      "source_role": "BASE",
+      "source_asset_path": "assets/36d3f96c035224d4f4ca63b13ce21e3acdfa40a8679abd56f159a8f93ac266df.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q135728569",
+  "lookup_name": "ისურვე",
+  "member_canonical_brand_ids": [
+    "qid:Q135728569"
+  ],
+  "member_qids": [
+    "Q135728569"
+  ],
+  "official_websites": [
+    "http://isurve.ge"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "isurve.ge"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

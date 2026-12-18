@@ -1,0 +1,134 @@
+{
+  "aliases": [
+    "Red Hat",
+    "Red Hat Inc",
+    "Red Hat Inc.",
+    "Red Hat, Inc.",
+    "RedHat",
+    "Ред Хат",
+    "Ред Ҳат",
+    "Ред Һат",
+    "רד האט",
+    "رد هات",
+    "رد هت",
+    "ردهات",
+    "ردهت",
+    "ريد هات",
+    "ريدهات",
+    "ريدهات لينوكس",
+    "ڕێد ھات",
+    "रेड हॅट",
+    "रेड हैट",
+    "रेडहॅट",
+    "रेडहॅट लिनक्स",
+    "রেড হ্যাট",
+    "ਰੈੱਡ ਹੈਟ",
+    "ரெட் ஹட்",
+    "రెడ్ హ్యాట్",
+    "ರೆಡ್ ಹ್ಯಾಟ್",
+    "റെഡ് ഹാറ്റ്",
+    "റെഡ്ഹാറ്റ്",
+    "เรดแฮต",
+    "เรดแฮท",
+    "レッドハット",
+    "紅帽",
+    "紅帽公司",
+    "红帽公司",
+    "红帽捷克",
+    "래드햇",
+    "레드햇"
+  ],
+  "all_legitimate_domains": [
+    "redhat.com"
+  ],
+  "direct_domains": [
+    "redhat.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "redhat.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6ed88936ee6738800a0498ef1a4f8b4c2095b6ffe54a0d2578daa68b496d9897.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6ed88936ee6738800a0498ef1a4f8b4c2095b6ffe54a0d2578daa68b496d9897",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Red Hat",
+      "source_name": "legacy",
+      "source_qid": "Q485593",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6ed88936ee6738800a0498ef1a4f8b4c2095b6ffe54a0d2578daa68b496d9897.svg"
+    },
+    {
+      "asset_path": "logos/e66f740c6c3bf501e58d6c30df290c5d20327160d657423cf2f19b56638e0f28.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e66f740c6c3bf501e58d6c30df290c5d20327160d657423cf2f19b56638e0f28",
+      "source_extension": ".svg",
+      "source_file": "logo_12.svg",
+      "source_folder": "Red Hat",
+      "source_name": "legacy",
+      "source_qid": "Q485593",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e66f740c6c3bf501e58d6c30df290c5d20327160d657423cf2f19b56638e0f28.svg"
+    },
+    {
+      "asset_path": "logos/f400e6b14e0ea0f23c7706b185a9d37158618c4c87e910b246fdbe141d00356a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f400e6b14e0ea0f23c7706b185a9d37158618c4c87e910b246fdbe141d00356a",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Red Hat",
+      "source_name": "legacy",
+      "source_qid": "Q485593",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f400e6b14e0ea0f23c7706b185a9d37158618c4c87e910b246fdbe141d00356a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q485593",
+  "lookup_name": "Red Hat",
+  "member_canonical_brand_ids": [
+    "qid:Q485593"
+  ],
+  "member_qids": [
+    "Q485593"
+  ],
+  "official_websites": [
+    "https://www.redhat.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "redhat.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

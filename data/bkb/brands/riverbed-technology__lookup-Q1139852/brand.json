@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Riverbed",
+    "Riverbed Technology",
+    "ریور بیڈ ٹیکنالوجی",
+    "リバーベッド・テクノロジー",
+    "河床科技公司"
+  ],
+  "all_legitimate_domains": [
+    "riverbed.com"
+  ],
+  "direct_domains": [
+    "riverbed.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "riverbed.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/17be795ca890557b2201324fc4eea4120d77fd1025af1a56b4fdc06931563aad.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "17be795ca890557b2201324fc4eea4120d77fd1025af1a56b4fdc06931563aad",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Riverbed Technology",
+      "source_name": "legacy",
+      "source_qid": "Q1139852",
+      "source_role": "BASE",
+      "source_asset_path": "assets/17be795ca890557b2201324fc4eea4120d77fd1025af1a56b4fdc06931563aad.avif"
+    },
+    {
+      "asset_path": "logos/679bb820525183736f59ba17c16988c651326170acd862b1c868f3827fd0735d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "679bb820525183736f59ba17c16988c651326170acd862b1c868f3827fd0735d",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Riverbed Technology",
+      "source_name": "legacy",
+      "source_qid": "Q1139852",
+      "source_role": "BASE",
+      "source_asset_path": "assets/679bb820525183736f59ba17c16988c651326170acd862b1c868f3827fd0735d.svg"
+    },
+    {
+      "asset_path": "logos/ce947c471fcc61ad4e0bc72363c9875e6f3f228cc7a092bc602629fcd461cdcc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ce947c471fcc61ad4e0bc72363c9875e6f3f228cc7a092bc602629fcd461cdcc",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Riverbed Technology",
+      "source_name": "legacy",
+      "source_qid": "Q1139852",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ce947c471fcc61ad4e0bc72363c9875e6f3f228cc7a092bc602629fcd461cdcc.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1139852",
+  "lookup_name": "Riverbed Technology",
+  "member_canonical_brand_ids": [
+    "qid:Q1139852"
+  ],
+  "member_qids": [
+    "Q1139852"
+  ],
+  "official_websites": [
+    "https://www.riverbed.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "riverbed.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

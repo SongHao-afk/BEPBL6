@@ -1,0 +1,105 @@
+{
+  "aliases": [
+    "TD Bank",
+    "TD Bank (USA)",
+    "TD Bank, N.A.",
+    "بانک تی‌دی",
+    "ٹی ڈی بینک (ریاستہائے متحدہ)",
+    "美国道明银行",
+    "美国零售银行",
+    "美國道明銀行"
+  ],
+  "all_legitimate_domains": [
+    "td.com"
+  ],
+  "direct_domains": [
+    "td.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "td.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/65bc536eeffc16faaea22b52980471f0febc6b3edc056b17dd9282a0b78e5379.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "65bc536eeffc16faaea22b52980471f0febc6b3edc056b17dd9282a0b78e5379",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "TD Bank",
+      "source_name": "legacy",
+      "source_qid": "Q7669891",
+      "source_role": "BASE",
+      "source_asset_path": "assets/65bc536eeffc16faaea22b52980471f0febc6b3edc056b17dd9282a0b78e5379.png"
+    },
+    {
+      "asset_path": "logos/cde2ee102c6413b7f3ce798d122d697ab24d04bd4895e9f480aa82eeb1bc3a77.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "cde2ee102c6413b7f3ce798d122d697ab24d04bd4895e9f480aa82eeb1bc3a77",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "TD Bank",
+      "source_name": "legacy",
+      "source_qid": "Q7669891",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cde2ee102c6413b7f3ce798d122d697ab24d04bd4895e9f480aa82eeb1bc3a77.png"
+    },
+    {
+      "asset_path": "logos/d74651af16d456c2ddd5aa1434a013a7dcdf3b444f21d334e456ce623aa6ac27.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d74651af16d456c2ddd5aa1434a013a7dcdf3b444f21d334e456ce623aa6ac27",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "TD Bank",
+      "source_name": "legacy",
+      "source_qid": "Q7669891",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d74651af16d456c2ddd5aa1434a013a7dcdf3b444f21d334e456ce623aa6ac27.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7669891",
+  "lookup_name": "TD Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q7669891"
+  ],
+  "member_qids": [
+    "Q7669891"
+  ],
+  "official_websites": [
+    "https://www.td.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "td.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

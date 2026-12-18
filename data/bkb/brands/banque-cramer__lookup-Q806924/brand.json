@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Banque Cramer",
+    "Banque Cramer & Cie",
+    "Банк Cramer"
+  ],
+  "all_legitimate_domains": [
+    "banquecramer.ch"
+  ],
+  "direct_domains": [
+    "banquecramer.ch"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "banquecramer.ch",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3d938b284beab29466343ba4c2960dd9e06e2f1d3963aa840364cc9ad2386d32.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3d938b284beab29466343ba4c2960dd9e06e2f1d3963aa840364cc9ad2386d32",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q806924",
+      "source_name": "legacy",
+      "source_qid": "Q806924",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3d938b284beab29466343ba4c2960dd9e06e2f1d3963aa840364cc9ad2386d32.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q806924",
+  "lookup_name": "Banque Cramer",
+  "member_canonical_brand_ids": [
+    "qid:Q806924"
+  ],
+  "member_qids": [
+    "Q806924"
+  ],
+  "official_websites": [
+    "http://www.banquecramer.ch/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "banquecramer.ch"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "EDF",
+    "Espace EDF Bazacle",
+    "Société Toulousaine du Bazacle",
+    "エスパス・EDF・バザクル"
+  ],
+  "all_legitimate_domains": [
+    "edf.fr"
+  ],
+  "direct_domains": [
+    "edf.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "edf.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1388656f805a2db06f63a96ab9ca9abe8613c70ca18db2eea738116b33106da2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "1388656f805a2db06f63a96ab9ca9abe8613c70ca18db2eea738116b33106da2",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Espace EDF Bazacle",
+      "source_name": "legacy",
+      "source_qid": "Q30140515",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1388656f805a2db06f63a96ab9ca9abe8613c70ca18db2eea738116b33106da2.svg"
+    },
+    {
+      "asset_path": "logos/67908206a17397af3c215656695c34aa592b12a3015af44e57833fc4eb5a22b8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "67908206a17397af3c215656695c34aa592b12a3015af44e57833fc4eb5a22b8",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Espace EDF Bazacle",
+      "source_name": "legacy",
+      "source_qid": "Q30140515",
+      "source_role": "BASE",
+      "source_asset_path": "assets/67908206a17397af3c215656695c34aa592b12a3015af44e57833fc4eb5a22b8.svg"
+    },
+    {
+      "asset_path": "logos/d86839ed4f5ba1dbd8ac9cc7fefab1f8a768299d46c64b5bf23236d0ed3e2dc8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d86839ed4f5ba1dbd8ac9cc7fefab1f8a768299d46c64b5bf23236d0ed3e2dc8",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Espace EDF Bazacle",
+      "source_name": "legacy",
+      "source_qid": "Q30140515",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d86839ed4f5ba1dbd8ac9cc7fefab1f8a768299d46c64b5bf23236d0ed3e2dc8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30140515",
+  "lookup_name": "Espace EDF Bazacle",
+  "member_canonical_brand_ids": [
+    "qid:Q30140515"
+  ],
+  "member_qids": [
+    "Q30140515"
+  ],
+  "official_websites": [
+    "https://www.edf.fr/groupe-edf/producteur-industriel/energies-renouvelables/hydraulique/espace-edf-bazacle/presentation"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "edf.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

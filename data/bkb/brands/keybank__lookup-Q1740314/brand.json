@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "KeyBank",
+    "KeyCorp",
+    "KeyCorporation",
+    "کی بینک",
+    "کی‌بانک",
+    "キー銀行",
+    "科凯银行",
+    "科凱銀行",
+    "鑰匙銀行"
+  ],
+  "all_legitimate_domains": [
+    "key.com"
+  ],
+  "direct_domains": [
+    "key.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "key.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/fb8c75586a1f914bb0039638faf2594f35ee5e808395727d057abccede05e857.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "fb8c75586a1f914bb0039638faf2594f35ee5e808395727d057abccede05e857",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "KeyBank",
+      "source_name": "legacy",
+      "source_qid": "Q1740314",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fb8c75586a1f914bb0039638faf2594f35ee5e808395727d057abccede05e857.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1740314",
+  "lookup_name": "KeyBank",
+  "member_canonical_brand_ids": [
+    "qid:Q1740314"
+  ],
+  "member_qids": [
+    "Q1740314"
+  ],
+  "official_websites": [
+    "https://www.key.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "key.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

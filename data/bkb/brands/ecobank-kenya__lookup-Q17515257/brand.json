@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Ecobank Kenya"
+  ],
+  "all_legitimate_domains": [
+    "ecobank.com"
+  ],
+  "direct_domains": [
+    "ecobank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ecobank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0289ba0df2eb1a3546158ad0de6d4ca6eaa349dff99103c28a74ad9fc2a68193.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0289ba0df2eb1a3546158ad0de6d4ca6eaa349dff99103c28a74ad9fc2a68193",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Ecobank Kenya",
+      "source_name": "legacy",
+      "source_qid": "Q17515257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0289ba0df2eb1a3546158ad0de6d4ca6eaa349dff99103c28a74ad9fc2a68193.png"
+    },
+    {
+      "asset_path": "logos/50884cce58a47395ec0d8580197f211ff4c22a6dd4667f65a2d525719c41601d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "50884cce58a47395ec0d8580197f211ff4c22a6dd4667f65a2d525719c41601d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Ecobank Kenya",
+      "source_name": "legacy",
+      "source_qid": "Q17515257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/50884cce58a47395ec0d8580197f211ff4c22a6dd4667f65a2d525719c41601d.svg"
+    },
+    {
+      "asset_path": "logos/ea139fbd67307d9957c0fcf9e4cb4fb55d70e8fc670e14ce8de88f9c4b6aeff0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ea139fbd67307d9957c0fcf9e4cb4fb55d70e8fc670e14ce8de88f9c4b6aeff0",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Ecobank Kenya",
+      "source_name": "legacy",
+      "source_qid": "Q17515257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ea139fbd67307d9957c0fcf9e4cb4fb55d70e8fc670e14ce8de88f9c4b6aeff0.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17515257",
+  "lookup_name": "Ecobank Kenya",
+  "member_canonical_brand_ids": [
+    "qid:Q17515257"
+  ],
+  "member_qids": [
+    "Q17515257"
+  ],
+  "official_websites": [
+    "http://www.ecobank.com/keyfigures.aspx?cid=74052"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ecobank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

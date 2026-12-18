@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "Fairfield by Marriott",
+    "Fairfield by Marriott | Fairfield Inn & Suites",
+    "Fairfield Inn & Suites",
+    "Фэрфилд бай Марриотт",
+    "Фэрфилд Инн & Сьютс",
+    "فندق وأجنحة فيرفيلد إن آند سويتس",
+    "فيرفيلد باي ماريوت",
+    "フェアフィールド・イン＆スイート",
+    "フェアフィールド・バイ・マリオット",
+    "万豪费尔菲尔德酒店",
+    "费尔菲尔德套房酒店",
+    "페어필드 바이 메리어트",
+    "페어필드 인 & 스위트"
+  ],
+  "all_legitimate_domains": [
+    "marriott.com"
+  ],
+  "direct_domains": [
+    "marriott.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "marriott.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/24dc9ebcc3c85e2dd543dd5f2cc6f1a42a483c8ae2d49beb0830606e98105211.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "24dc9ebcc3c85e2dd543dd5f2cc6f1a42a483c8ae2d49beb0830606e98105211",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Fairfield by Marriott",
+      "source_name": "legacy",
+      "source_qid": "Q5430314",
+      "source_role": "BASE",
+      "source_asset_path": "assets/24dc9ebcc3c85e2dd543dd5f2cc6f1a42a483c8ae2d49beb0830606e98105211.svg"
+    },
+    {
+      "asset_path": "logos/f6852fafb18a1137b08ff192e5fb9ef63d675af433d7d1f9ff5efbab784fc6ff.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f6852fafb18a1137b08ff192e5fb9ef63d675af433d7d1f9ff5efbab784fc6ff",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Fairfield by Marriott",
+      "source_name": "legacy",
+      "source_qid": "Q5430314",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f6852fafb18a1137b08ff192e5fb9ef63d675af433d7d1f9ff5efbab784fc6ff.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5430314",
+  "lookup_name": "Fairfield by Marriott",
+  "member_canonical_brand_ids": [
+    "qid:Q5430314"
+  ],
+  "member_qids": [
+    "Q5430314"
+  ],
+  "official_websites": [
+    "https://www.marriott.com/brands/fairfield-by-marriott.mi"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "marriott.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

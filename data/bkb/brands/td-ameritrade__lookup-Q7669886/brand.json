@@ -1,0 +1,124 @@
+{
+  "aliases": [
+    "TD Ameritrade",
+    "TD·美国交易公司",
+    "TD·美國交易公司",
+    "TDアメリトレード・ホールディング",
+    "تی‌دی امریترید",
+    "ٹی ڈی امیری ٹریڈ",
+    "德美利證券",
+    "德美利证券"
+  ],
+  "all_legitimate_domains": [
+    "financialplanners.td.com"
+  ],
+  "direct_domains": [
+    "financialplanners.td.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "financialplanners.td.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0cc4e809180ad575c04a2132480a5b5d89a5fff9ec226dc6d260abcda741dcb4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0cc4e809180ad575c04a2132480a5b5d89a5fff9ec226dc6d260abcda741dcb4",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "TD Ameritrade",
+      "source_name": "legacy",
+      "source_qid": "Q7669886",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0cc4e809180ad575c04a2132480a5b5d89a5fff9ec226dc6d260abcda741dcb4.png"
+    },
+    {
+      "asset_path": "logos/133d3362caafa8e1c90ff88c0d2e4c477a467353ef0b268e40376c9dac0561a5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "133d3362caafa8e1c90ff88c0d2e4c477a467353ef0b268e40376c9dac0561a5",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "TD Ameritrade",
+      "source_name": "legacy",
+      "source_qid": "Q7669886",
+      "source_role": "BASE",
+      "source_asset_path": "assets/133d3362caafa8e1c90ff88c0d2e4c477a467353ef0b268e40376c9dac0561a5.svg"
+    },
+    {
+      "asset_path": "logos/65bc536eeffc16faaea22b52980471f0febc6b3edc056b17dd9282a0b78e5379.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "65bc536eeffc16faaea22b52980471f0febc6b3edc056b17dd9282a0b78e5379",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "TD Ameritrade",
+      "source_name": "legacy",
+      "source_qid": "Q7669886",
+      "source_role": "BASE",
+      "source_asset_path": "assets/65bc536eeffc16faaea22b52980471f0febc6b3edc056b17dd9282a0b78e5379.png"
+    },
+    {
+      "asset_path": "logos/cde2ee102c6413b7f3ce798d122d697ab24d04bd4895e9f480aa82eeb1bc3a77.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "cde2ee102c6413b7f3ce798d122d697ab24d04bd4895e9f480aa82eeb1bc3a77",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "TD Ameritrade",
+      "source_name": "legacy",
+      "source_qid": "Q7669886",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cde2ee102c6413b7f3ce798d122d697ab24d04bd4895e9f480aa82eeb1bc3a77.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7669886",
+  "lookup_name": "TD Ameritrade",
+  "member_canonical_brand_ids": [
+    "qid:Q7669886"
+  ],
+  "member_qids": [
+    "Q7669886"
+  ],
+  "official_websites": [
+    "https://financialplanners.td.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "td.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

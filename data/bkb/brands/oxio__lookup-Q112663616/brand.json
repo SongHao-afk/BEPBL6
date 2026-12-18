@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Accès",
+    "Accès Télécom",
+    "Oxio"
+  ],
+  "all_legitimate_domains": [
+    "oxio.ca"
+  ],
+  "direct_domains": [
+    "oxio.ca"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "oxio.ca",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6f1b46c364d54fc701674044222a15d6244045c6536397dcd65416daeca1a1c9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6f1b46c364d54fc701674044222a15d6244045c6536397dcd65416daeca1a1c9",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Oxio",
+      "source_name": "legacy",
+      "source_qid": "Q112663616",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6f1b46c364d54fc701674044222a15d6244045c6536397dcd65416daeca1a1c9.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112663616",
+  "lookup_name": "Oxio",
+  "member_canonical_brand_ids": [
+    "qid:Q112663616"
+  ],
+  "member_qids": [
+    "Q112663616"
+  ],
+  "official_websites": [
+    "https://oxio.ca/en/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "oxio.ca"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

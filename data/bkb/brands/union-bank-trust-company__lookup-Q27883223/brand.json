@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Union Bank & Trust Company"
+  ],
+  "all_legitimate_domains": [
+    "unionbnk.com"
+  ],
+  "direct_domains": [
+    "unionbnk.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "unionbnk.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c080b25e7975499e3f4a213be7e578b8715b92580c0a606cb9555daac4948888.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c080b25e7975499e3f4a213be7e578b8715b92580c0a606cb9555daac4948888",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Union Bank & Trust Company",
+      "source_name": "legacy",
+      "source_qid": "Q27883223",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c080b25e7975499e3f4a213be7e578b8715b92580c0a606cb9555daac4948888.png"
+    },
+    {
+      "asset_path": "logos/d7e930e25fa76fd5553222c742fc8144e0e814771641c8cc1092af7505e5877c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d7e930e25fa76fd5553222c742fc8144e0e814771641c8cc1092af7505e5877c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Union Bank & Trust Company",
+      "source_name": "legacy",
+      "source_qid": "Q27883223",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d7e930e25fa76fd5553222c742fc8144e0e814771641c8cc1092af7505e5877c.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27883223",
+  "lookup_name": "Union Bank & Trust Company",
+  "member_canonical_brand_ids": [
+    "qid:Q27883223"
+  ],
+  "member_qids": [
+    "Q27883223"
+  ],
+  "official_websites": [
+    "https://www.unionbnk.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "unionbnk.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

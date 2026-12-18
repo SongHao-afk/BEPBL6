@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Phulay Bay, A Ritz-Carlton Reserve",
+    "Phulay Bay, A Ritz-Carlton Reserve - SHA Extra Plus"
+  ],
+  "all_legitimate_domains": [
+    "ritzcarlton.com"
+  ],
+  "direct_domains": [
+    "ritzcarlton.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ritzcarlton.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/05d007a63b6f2dcb490177c7fa337dd172fa74ec01c8d353927cc9773fbf5920.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "05d007a63b6f2dcb490177c7fa337dd172fa74ec01c8d353927cc9773fbf5920",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Phulay Bay, A Ritz-Carlton Reserve",
+      "source_name": "legacy",
+      "source_qid": "Q111403609",
+      "source_role": "BASE",
+      "source_asset_path": "assets/05d007a63b6f2dcb490177c7fa337dd172fa74ec01c8d353927cc9773fbf5920.png"
+    },
+    {
+      "asset_path": "logos/91f641994ca45fea501a09ed5e07b51843fd0af0a28f59224c0fa884a1707e2e.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "91f641994ca45fea501a09ed5e07b51843fd0af0a28f59224c0fa884a1707e2e",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Phulay Bay, A Ritz-Carlton Reserve",
+      "source_name": "legacy",
+      "source_qid": "Q111403609",
+      "source_role": "BASE",
+      "source_asset_path": "assets/91f641994ca45fea501a09ed5e07b51843fd0af0a28f59224c0fa884a1707e2e.webp"
+    },
+    {
+      "asset_path": "logos/ba2ceeb5a9af9c534bb9642b317c4d8c7a17a362796bd6adf663c55f7ed95037.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ba2ceeb5a9af9c534bb9642b317c4d8c7a17a362796bd6adf663c55f7ed95037",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Phulay Bay, A Ritz-Carlton Reserve",
+      "source_name": "legacy",
+      "source_qid": "Q111403609",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ba2ceeb5a9af9c534bb9642b317c4d8c7a17a362796bd6adf663c55f7ed95037.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111403609",
+  "lookup_name": "Phulay Bay, A Ritz-Carlton Reserve",
+  "member_canonical_brand_ids": [
+    "qid:Q111403609"
+  ],
+  "member_qids": [
+    "Q111403609"
+  ],
+  "official_websites": [
+    "https://www.ritzcarlton.com/en/hotels/kbvrz-phulay-bay-a-ritz-carlton-reserve/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ritzcarlton.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,38 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q136807818",
+  "member_canonical_brand_ids": [
+    "qid:Q136807818"
+  ],
+  "member_qids": [
+    "Q136807818"
+  ],
+  "source_assets": [
+    "audit-20261023/11612b7ec90ed3b7314c8673c27c081d2d8e49b9773f1cac5cc8f1563992f57e.png",
+    "audit-20261023/ba7a69b108de1bf8fdb457aa8748d91f9ad1f43c8073f8c41be6b7c2c717c1f6.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/11612b7ec90ed3b7314c8673c27c081d2d8e49b9773f1cac5cc8f1563992f57e.png",
+          "source_url": "https://cdn.wtzw.com/bookimg/free/images/pc/v2.0/logo-top-20221125.png",
+          "source_page": "https://xiaoshuo.wtzw.com"
+        },
+        {
+          "asset_path": "logos/ba7a69b108de1bf8fdb457aa8748d91f9ad1f43c8073f8c41be6b7c2c717c1f6.png",
+          "source_url": "https://xiaoshuo.wtzw.com/frontend/web/favicon.ico",
+          "source_page": "https://xiaoshuo.wtzw.com"
+        }
+      ]
+    }
+  ]
+}

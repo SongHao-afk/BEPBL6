@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Goân-tāi Siong-gia̍p Gîn-hâng",
+    "Yuanta Commercial Bank",
+    "亞太商業銀行",
+    "亞太銀行",
+    "元大商業銀行",
+    "元大銀行",
+    "復華商業銀行",
+    "復華銀行"
+  ],
+  "all_legitimate_domains": [
+    "yuantabank.com.tw"
+  ],
+  "direct_domains": [
+    "yuantabank.com.tw"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "yuantabank.com.tw",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8e2cf9f70f53f7ebb335e88767b648f894263ab66cd79fc900bef01fd5b9f86d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8e2cf9f70f53f7ebb335e88767b648f894263ab66cd79fc900bef01fd5b9f86d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Yuanta Commercial Bank",
+      "source_name": "legacy",
+      "source_qid": "Q10889602",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8e2cf9f70f53f7ebb335e88767b648f894263ab66cd79fc900bef01fd5b9f86d.png"
+    },
+    {
+      "asset_path": "logos/cc3f7b586cdf5c1ac598e342110f6b62481bec89f190d62c31ac22d16d9a3715.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "cc3f7b586cdf5c1ac598e342110f6b62481bec89f190d62c31ac22d16d9a3715",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Yuanta Commercial Bank",
+      "source_name": "legacy",
+      "source_qid": "Q10889602",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cc3f7b586cdf5c1ac598e342110f6b62481bec89f190d62c31ac22d16d9a3715.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10889602",
+  "lookup_name": "Yuanta Commercial Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q10889602"
+  ],
+  "member_qids": [
+    "Q10889602"
+  ],
+  "official_websites": [
+    "https://www.yuantabank.com.tw/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "yuantabank.com.tw"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

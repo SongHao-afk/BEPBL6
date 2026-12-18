@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Motel One",
+    "Motel One (Prague)",
+    "Motel One Czech s.r.o.",
+    "Motel One Prague",
+    "Motel One Prague - Florentinum"
+  ],
+  "all_legitimate_domains": [
+    "motel-one.com"
+  ],
+  "direct_domains": [
+    "motel-one.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "motel-one.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/65876cfe1f36feb79303ec55dbf0b8a4cac7552da186f11041d5979d1b28e0f1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "65876cfe1f36feb79303ec55dbf0b8a4cac7552da186f11041d5979d1b28e0f1",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Motel One (Prague)",
+      "source_name": "legacy",
+      "source_qid": "Q63965378",
+      "source_role": "BASE",
+      "source_asset_path": "assets/65876cfe1f36feb79303ec55dbf0b8a4cac7552da186f11041d5979d1b28e0f1.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "6e94051f146fbf485f6711d870cb3d62f8d1b5491e69c5d69a3b96318b0acb4e"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q63965378",
+  "lookup_name": "Motel One (Prague)",
+  "member_canonical_brand_ids": [
+    "qid:Q63965378"
+  ],
+  "member_qids": [
+    "Q63965378"
+  ],
+  "official_websites": [
+    "https://www.motel-one.com/cs/hotely/praha/hotel-praha-florentinum/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "motel-one.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

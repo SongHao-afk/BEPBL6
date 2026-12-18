@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Bergfreunde",
+    "Bergfreunde GmbH",
+    "Bergfreunde.de"
+  ],
+  "all_legitimate_domains": [
+    "bergfreunde.de"
+  ],
+  "direct_domains": [
+    "bergfreunde.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bergfreunde.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/630dd1e40ba9bf3eeb5adebb20d699b2f7fccba7768d6f936c74baeae8ed756c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "630dd1e40ba9bf3eeb5adebb20d699b2f7fccba7768d6f936c74baeae8ed756c",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Q114436956",
+      "source_name": "legacy",
+      "source_qid": "Q114436956",
+      "source_role": "BASE",
+      "source_asset_path": "assets/630dd1e40ba9bf3eeb5adebb20d699b2f7fccba7768d6f936c74baeae8ed756c.png"
+    },
+    {
+      "asset_path": "logos/76e3a2fdb8ad32a2dc55ad0ea892c3d4d157730acb89aea8633be1a54e133c34.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "76e3a2fdb8ad32a2dc55ad0ea892c3d4d157730acb89aea8633be1a54e133c34",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Q114436956",
+      "source_name": "legacy",
+      "source_qid": "Q114436956",
+      "source_role": "BASE",
+      "source_asset_path": "assets/76e3a2fdb8ad32a2dc55ad0ea892c3d4d157730acb89aea8633be1a54e133c34.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q114436956",
+  "lookup_name": "Bergfreunde",
+  "member_canonical_brand_ids": [
+    "qid:Q114436956"
+  ],
+  "member_qids": [
+    "Q114436956"
+  ],
+  "official_websites": [
+    "https://www.bergfreunde.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bergfreunde.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

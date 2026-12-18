@@ -1,0 +1,51 @@
+{
+  "aliases": [
+    "Western Bank"
+  ],
+  "all_legitimate_domains": [
+    "bootheelbank.com"
+  ],
+  "direct_domains": [
+    "bootheelbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bootheelbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image copy.png",
+      "sha256": "6c4ac282755ab4bcbccf2547fe9039bb6aaa32d218b08801ae54d466cc5d803b"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "598f1a205a9fe4d3ea4643528a96bf932817b4149afeb961965d42b8c5f4b0ee"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q125435360",
+  "lookup_name": "Western Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q125435360"
+  ],
+  "member_qids": [
+    "Q125435360"
+  ],
+  "official_websites": [
+    "https://www.bootheelbank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bootheelbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

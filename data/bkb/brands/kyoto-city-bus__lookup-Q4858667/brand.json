@@ -1,0 +1,73 @@
+{
+  "aliases": [
+    "bus de la ville de Kyoto",
+    "Kyoto City Bus",
+    "Kyoto Municipal Bus",
+    "京都市バス",
+    "京都市営バス",
+    "京都市營巴士",
+    "京都市营巴士",
+    "교토 시영 버스",
+    "교토시버스"
+  ],
+  "all_legitimate_domains": [
+    "city.kyoto.lg.jp"
+  ],
+  "direct_domains": [
+    "city.kyoto.lg.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "city.kyoto.lg.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4d24ebb3549f4a0e94e82d196f561f53d59f7ca538377df28ff22c2270a5b00c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4d24ebb3549f4a0e94e82d196f561f53d59f7ca538377df28ff22c2270a5b00c",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Kyoto City Bus",
+      "source_name": "legacy",
+      "source_qid": "Q4858667",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4d24ebb3549f4a0e94e82d196f561f53d59f7ca538377df28ff22c2270a5b00c.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "29ad3f1719281251356a7e57fa2801fb33844eda9720cdf94d63ee4685aca3d9"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4858667",
+  "lookup_name": "Kyoto City Bus",
+  "member_canonical_brand_ids": [
+    "qid:Q4858667"
+  ],
+  "member_qids": [
+    "Q4858667"
+  ],
+  "official_websites": [
+    "https://www.city.kyoto.lg.jp/kotsu/category/165-0-0-0-0-0-0-0-0-0.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kyoto.lg.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

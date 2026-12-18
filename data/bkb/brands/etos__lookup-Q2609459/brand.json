@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Etos"
+  ],
+  "all_legitimate_domains": [
+    "etos.nl"
+  ],
+  "direct_domains": [
+    "etos.nl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "etos.nl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0b05e44caa1ae8a1632933d548bf2a78a35c86ae390faefd4d42c0dddd8ce5ba.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0b05e44caa1ae8a1632933d548bf2a78a35c86ae390faefd4d42c0dddd8ce5ba",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Etos",
+      "source_name": "legacy",
+      "source_qid": "Q2609459",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0b05e44caa1ae8a1632933d548bf2a78a35c86ae390faefd4d42c0dddd8ce5ba.svg"
+    },
+    {
+      "asset_path": "logos/7c3e489d42c59fb6acfdaa6f7d6fb727caa1760d4a28d97f7ab18c57194cf0a3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7c3e489d42c59fb6acfdaa6f7d6fb727caa1760d4a28d97f7ab18c57194cf0a3",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Etos",
+      "source_name": "legacy",
+      "source_qid": "Q2609459",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7c3e489d42c59fb6acfdaa6f7d6fb727caa1760d4a28d97f7ab18c57194cf0a3.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2609459",
+  "lookup_name": "Etos",
+  "member_canonical_brand_ids": [
+    "qid:Q2609459"
+  ],
+  "member_qids": [
+    "Q2609459"
+  ],
+  "official_websites": [
+    "https://www.etos.nl"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "etos.nl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Wayne State University Libraries",
+    "Wayne State University Library",
+    "Wayne State University Library System"
+  ],
+  "all_legitimate_domains": [
+    "library.wayne.edu"
+  ],
+  "direct_domains": [
+    "library.wayne.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "library.wayne.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2c0addd7ccbcad0a046ab006f29395c350fd5925b42ba8d9847d125bb58b3ccd.png",
+      "sha256": "2c0addd7ccbcad0a046ab006f29395c350fd5925b42ba8d9847d125bb58b3ccd",
+      "detected_format": "PNG",
+      "canonical_content_type": "image/png",
+      "declared_content_type": "image/png",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/2c0addd7ccbcad0a046ab006f29395c350fd5925b42ba8d9847d125bb58b3ccd.png",
+      "source_url": "https://wayne.edu/favicon.ico",
+      "source_page": "https://library.wayne.edu"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q57931591",
+  "lookup_name": "Wayne State University Library System",
+  "member_canonical_brand_ids": [
+    "qid:Q57931591"
+  ],
+  "member_qids": [
+    "Q57931591"
+  ],
+  "official_websites": [
+    "https://library.wayne.edu/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wayne.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

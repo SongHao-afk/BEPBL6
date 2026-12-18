@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Craphound Shop",
+    "Craphound Store",
+    "shop.craphound.com"
+  ],
+  "all_legitimate_domains": [
+    "shop.craphound.com"
+  ],
+  "direct_domains": [
+    "shop.craphound.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "shop.craphound.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1339c5fed0a0b6f10e9358b6b993aee451baf1ba875108cb19fd3efa67e2b6f5.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1339c5fed0a0b6f10e9358b6b993aee451baf1ba875108cb19fd3efa67e2b6f5",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Craphound Shop",
+      "source_name": "legacy",
+      "source_qid": "Q139588417",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1339c5fed0a0b6f10e9358b6b993aee451baf1ba875108cb19fd3efa67e2b6f5.webp"
+    },
+    {
+      "asset_path": "logos/a2e8c48a0718c24c1a2e0c93c105e4cd10312a5b984382e0dc0e3772d5345c4f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a2e8c48a0718c24c1a2e0c93c105e4cd10312a5b984382e0dc0e3772d5345c4f",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Craphound Shop",
+      "source_name": "legacy",
+      "source_qid": "Q139588417",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a2e8c48a0718c24c1a2e0c93c105e4cd10312a5b984382e0dc0e3772d5345c4f.png"
+    },
+    {
+      "asset_path": "logos/eb3b559076cb6ea8b27d9d52af50d567e65f4bfdc52797ffdc75a9f359df8f8b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "eb3b559076cb6ea8b27d9d52af50d567e65f4bfdc52797ffdc75a9f359df8f8b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Craphound Shop",
+      "source_name": "legacy",
+      "source_qid": "Q139588417",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eb3b559076cb6ea8b27d9d52af50d567e65f4bfdc52797ffdc75a9f359df8f8b.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139588417",
+  "lookup_name": "Craphound Shop",
+  "member_canonical_brand_ids": [
+    "qid:Q139588417"
+  ],
+  "member_qids": [
+    "Q139588417"
+  ],
+  "official_websites": [
+    "https://shop.craphound.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "craphound.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

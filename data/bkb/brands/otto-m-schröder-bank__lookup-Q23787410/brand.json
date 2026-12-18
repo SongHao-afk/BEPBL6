@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Otto M. Schröder Bank"
+  ],
+  "all_legitimate_domains": [
+    "schroederbank.de"
+  ],
+  "direct_domains": [
+    "schroederbank.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "schroederbank.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/946e4a1030ae93b4956ea4f53bfd288be581e2e36449f4233278bef88c220a2e.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "946e4a1030ae93b4956ea4f53bfd288be581e2e36449f4233278bef88c220a2e",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Q23787410",
+      "source_name": "legacy",
+      "source_qid": "Q23787410",
+      "source_role": "BASE",
+      "source_asset_path": "assets/946e4a1030ae93b4956ea4f53bfd288be581e2e36449f4233278bef88c220a2e.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q23787410",
+  "lookup_name": "Otto M. Schröder Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q23787410"
+  ],
+  "member_qids": [
+    "Q23787410"
+  ],
+  "official_websites": [
+    "http://www.schroederbank.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "schroederbank.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

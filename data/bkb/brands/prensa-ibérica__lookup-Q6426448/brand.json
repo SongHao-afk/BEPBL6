@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Editorial Prensa Iberica",
+    "Editorial Prensa Ibérica",
+    "Prensa Iberica",
+    "Prensa Ibérica"
+  ],
+  "all_legitimate_domains": [
+    "prensaiberica.es"
+  ],
+  "direct_domains": [
+    "prensaiberica.es"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "prensaiberica.es",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7cd3520b8287ebe71816e4077fc26121efa96ac9b64d229be0ab47c293df2f58.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7cd3520b8287ebe71816e4077fc26121efa96ac9b64d229be0ab47c293df2f58",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Prensa Ibérica",
+      "source_name": "legacy",
+      "source_qid": "Q6426448",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7cd3520b8287ebe71816e4077fc26121efa96ac9b64d229be0ab47c293df2f58.png"
+    },
+    {
+      "asset_path": "logos/9504e9f03e7c7adb9dff1d25cb48fa9e26080bfe15acf752303a04d497ff2283.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "9504e9f03e7c7adb9dff1d25cb48fa9e26080bfe15acf752303a04d497ff2283",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Prensa Ibérica",
+      "source_name": "legacy",
+      "source_qid": "Q6426448",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9504e9f03e7c7adb9dff1d25cb48fa9e26080bfe15acf752303a04d497ff2283.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6426448",
+  "lookup_name": "Prensa Ibérica",
+  "member_canonical_brand_ids": [
+    "qid:Q6426448"
+  ],
+  "member_qids": [
+    "Q6426448"
+  ],
+  "official_websites": [
+    "https://www.prensaiberica.es/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "prensaiberica.es"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "周口银行"
+  ],
+  "all_legitimate_domains": [
+    "zhoukoubank.com"
+  ],
+  "direct_domains": [
+    "zhoukoubank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "zhoukoubank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b34d760b05b9feed3ad81253b96b4425d4af9c4f0e1a6f9c6faffe8e5e0cb512"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10920242",
+  "lookup_name": "周口银行",
+  "member_canonical_brand_ids": [
+    "qid:Q10920242"
+  ],
+  "member_qids": [
+    "Q10920242"
+  ],
+  "official_websites": [
+    "http://zhoukoubank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "zhoukoubank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

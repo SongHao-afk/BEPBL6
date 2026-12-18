@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "GetApps",
+    "Mi App Store",
+    "Mi Picks",
+    "Xiaomi App Mall",
+    "Xiaomi App Store",
+    "Xiaomi Application Store",
+    "Xiaomi Apps",
+    "Xiaomi GetApps",
+    "Xiaomi Mi App Store",
+    "магазин приложений Xiaomi",
+    "شاومي غت آبز",
+    "小米应用商店"
+  ],
+  "all_legitimate_domains": [
+    "app.mi.com",
+    "global.app.mi.com"
+  ],
+  "direct_domains": [
+    "app.mi.com",
+    "global.app.mi.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "app.mi.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "global.app.mi.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4e1f832af14ad8140676c3dad223f9906c13c6c0c6180cd951cfa6ed2cf41293.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4e1f832af14ad8140676c3dad223f9906c13c6c0c6180cd951cfa6ed2cf41293",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Xiaomi GetApps",
+      "source_name": "legacy",
+      "source_qid": "Q47115651",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4e1f832af14ad8140676c3dad223f9906c13c6c0c6180cd951cfa6ed2cf41293.png"
+    },
+    {
+      "asset_path": "logos/ff46392c9f703222f78dd517d8e6059764483503652c5bcaa0730c40e8f965ac.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ff46392c9f703222f78dd517d8e6059764483503652c5bcaa0730c40e8f965ac",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Xiaomi GetApps",
+      "source_name": "legacy",
+      "source_qid": "Q47115651",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ff46392c9f703222f78dd517d8e6059764483503652c5bcaa0730c40e8f965ac.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q47115651",
+  "lookup_name": "Xiaomi GetApps",
+  "member_canonical_brand_ids": [
+    "qid:Q47115651"
+  ],
+  "member_qids": [
+    "Q47115651"
+  ],
+  "official_websites": [
+    "https://app.mi.com/",
+    "https://global.app.mi.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mi.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

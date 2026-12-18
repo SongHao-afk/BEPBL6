@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Nova",
+    "TELESTET Hellas",
+    "TIM Hellas",
+    "Wind Hellas",
+    "وینڈ ہیلس"
+  ],
+  "all_legitimate_domains": [
+    "wind.gr"
+  ],
+  "direct_domains": [
+    "wind.gr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wind.gr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d46544c82e71613aeb006cc8bf0e4b281153a4792e23905c479f7e00a693ce95.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d46544c82e71613aeb006cc8bf0e4b281153a4792e23905c479f7e00a693ce95",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Wind Hellas",
+      "source_name": "legacy",
+      "source_qid": "Q10711016",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d46544c82e71613aeb006cc8bf0e4b281153a4792e23905c479f7e00a693ce95.svg"
+    },
+    {
+      "asset_path": "logos/d7566fa434238600b996e124f83c4c3ec64a2bc2cce8a86d0eb11802b9769544.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d7566fa434238600b996e124f83c4c3ec64a2bc2cce8a86d0eb11802b9769544",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Wind Hellas",
+      "source_name": "legacy",
+      "source_qid": "Q10711016",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d7566fa434238600b996e124f83c4c3ec64a2bc2cce8a86d0eb11802b9769544.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10711016",
+  "lookup_name": "Wind Hellas",
+  "member_canonical_brand_ids": [
+    "qid:Q10711016"
+  ],
+  "member_qids": [
+    "Q10711016"
+  ],
+  "official_websites": [
+    "https://www.wind.gr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wind.gr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

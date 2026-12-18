@@ -1,0 +1,111 @@
+{
+  "aliases": [
+    "Banc de la Reserva Federal de Cleveland",
+    "Cleveland Fed",
+    "Federal Reserve Bank of Cleveland",
+    "FRB Cleveland",
+    "Ngân hàng dự trữ liên bang Cleveland",
+    "Ngân hàng FED Cleveland",
+    "Федеральний резервний банк Клівленда",
+    "Федеральный резервный банк Кливленда",
+    "بانک فدرال رزرو کلیولند",
+    "クリーブランド連邦準備銀行",
+    "クリーブランド連銀",
+    "克利夫兰联邦储备银行",
+    "克利夫蘭聯邦儲備銀行",
+    "클리블랜드 연방준비은행"
+  ],
+  "all_legitimate_domains": [
+    "clevelandfed.org"
+  ],
+  "direct_domains": [
+    "clevelandfed.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "clevelandfed.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7318bb6e39b2184db5d280d66d014a37fd25b0c44a0137a0173dbd740ca18a63.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7318bb6e39b2184db5d280d66d014a37fd25b0c44a0137a0173dbd740ca18a63",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Federal Reserve Bank of Cleveland",
+      "source_name": "legacy",
+      "source_qid": "Q4384538",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7318bb6e39b2184db5d280d66d014a37fd25b0c44a0137a0173dbd740ca18a63.png"
+    },
+    {
+      "asset_path": "logos/82cf549aa72718db3846f4a918fe6d60e86eb8fbbcbec4e5e9084174d46d6630.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "82cf549aa72718db3846f4a918fe6d60e86eb8fbbcbec4e5e9084174d46d6630",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Federal Reserve Bank of Cleveland",
+      "source_name": "legacy",
+      "source_qid": "Q4384538",
+      "source_role": "BASE",
+      "source_asset_path": "assets/82cf549aa72718db3846f4a918fe6d60e86eb8fbbcbec4e5e9084174d46d6630.svg"
+    },
+    {
+      "asset_path": "logos/8c0dc69eb29c0e4ad1532e204d9e8081a840eed192fe38750578bba94af0928b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "8c0dc69eb29c0e4ad1532e204d9e8081a840eed192fe38750578bba94af0928b",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Federal Reserve Bank of Cleveland",
+      "source_name": "legacy",
+      "source_qid": "Q4384538",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8c0dc69eb29c0e4ad1532e204d9e8081a840eed192fe38750578bba94af0928b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4384538",
+  "lookup_name": "Federal Reserve Bank of Cleveland",
+  "member_canonical_brand_ids": [
+    "qid:Q4384538"
+  ],
+  "member_qids": [
+    "Q4384538"
+  ],
+  "official_websites": [
+    "https://www.clevelandfed.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "clevelandfed.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,116 @@
+{
+  "aliases": [
+    "Baden Aniline and Soda Factory",
+    "Badische Anilin und Soda Fabriken AG",
+    "Badische Anilin- & Soda-Fabrik",
+    "Badische Anilin- & Soda-Fabrik (BASF)",
+    "Badische Anilin- und Soda-Fabrik",
+    "BASF",
+    "BASF SE",
+    "ب آ اس اف",
+    "باسف",
+    "بی اے ایس ایف",
+    "बी.ए.एस.एफ.",
+    "বিএএসএফ",
+    "பி.எ.எசு.எப்",
+    "บีเอเอสเอฟ",
+    "巴斯夫",
+    "巴斯夫欧洲公司",
+    "巴斯夫股份公司",
+    "바디셰 아닐린 운트 소다 파브리크",
+    "바스프"
+  ],
+  "all_legitimate_domains": [
+    "basf.com"
+  ],
+  "direct_domains": [
+    "basf.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "basf.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0e5b248f1e54665dc5d71e18eb0572520a46c5c818c26309498ae7467275fc58.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0e5b248f1e54665dc5d71e18eb0572520a46c5c818c26309498ae7467275fc58",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "BASF",
+      "source_name": "legacy",
+      "source_qid": "Q9401",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0e5b248f1e54665dc5d71e18eb0572520a46c5c818c26309498ae7467275fc58.svg"
+    },
+    {
+      "asset_path": "logos/5b124bb1914161abb3220751e5bcd34c6f61e2b34b9f707ac48e6130e8e3c26a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5b124bb1914161abb3220751e5bcd34c6f61e2b34b9f707ac48e6130e8e3c26a",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "BASF",
+      "source_name": "legacy",
+      "source_qid": "Q9401",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5b124bb1914161abb3220751e5bcd34c6f61e2b34b9f707ac48e6130e8e3c26a.png"
+    },
+    {
+      "asset_path": "logos/72244247499ea6699be2fdf3f397a65202b01d3d6cc27b1b672332fd7dab7e16.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/webp",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "72244247499ea6699be2fdf3f397a65202b01d3d6cc27b1b672332fd7dab7e16",
+      "source_extension": ".jpg",
+      "source_file": "logo_08.jpg",
+      "source_folder": "BASF",
+      "source_name": "legacy",
+      "source_qid": "Q9401",
+      "source_role": "BASE",
+      "source_asset_path": "assets/72244247499ea6699be2fdf3f397a65202b01d3d6cc27b1b672332fd7dab7e16.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q9401",
+  "lookup_name": "BASF",
+  "member_canonical_brand_ids": [
+    "qid:Q9401"
+  ],
+  "member_qids": [
+    "Q9401"
+  ],
+  "official_websites": [
+    "https://www.basf.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "basf.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "DMS Bank & Trust",
+    "DMS Bank and Trust"
+  ],
+  "all_legitimate_domains": [
+    "dmsbank.com"
+  ],
+  "direct_domains": [
+    "dmsbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dmsbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e4892bc96663c1129d0004d80b72ce2603fa2565fc3c3f331f8bcc71b6a75614.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e4892bc96663c1129d0004d80b72ce2603fa2565fc3c3f331f8bcc71b6a75614",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "DMS Bank and Trust",
+      "source_name": "legacy",
+      "source_qid": "Q110125408",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e4892bc96663c1129d0004d80b72ce2603fa2565fc3c3f331f8bcc71b6a75614.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q110125408",
+  "lookup_name": "DMS Bank and Trust",
+  "member_canonical_brand_ids": [
+    "qid:Q110125408"
+  ],
+  "member_qids": [
+    "Q110125408"
+  ],
+  "official_websites": [
+    "https://dmsbank.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dmsbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Saga plc"
+  ],
+  "all_legitimate_domains": [
+    "saga.co.uk"
+  ],
+  "direct_domains": [
+    "saga.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "saga.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/622774d850d9e22b8fe9218e639674963c12aca4667972f73b6bf6ceb2b15365.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "622774d850d9e22b8fe9218e639674963c12aca4667972f73b6bf6ceb2b15365",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Saga plc",
+      "source_name": "legacy",
+      "source_qid": "Q140882587",
+      "source_role": "BASE",
+      "source_asset_path": "assets/622774d850d9e22b8fe9218e639674963c12aca4667972f73b6bf6ceb2b15365.webp"
+    },
+    {
+      "asset_path": "logos/c86c1304694b6d029cb8adb78b15c2bc1d025f205d8afac6990d023a7fdf91be.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c86c1304694b6d029cb8adb78b15c2bc1d025f205d8afac6990d023a7fdf91be",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Saga plc",
+      "source_name": "legacy",
+      "source_qid": "Q140882587",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c86c1304694b6d029cb8adb78b15c2bc1d025f205d8afac6990d023a7fdf91be.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140882587",
+  "lookup_name": "Saga plc",
+  "member_canonical_brand_ids": [
+    "qid:Q140882587"
+  ],
+  "member_qids": [
+    "Q140882587"
+  ],
+  "official_websites": [
+    "https://www.saga.co.uk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "saga.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

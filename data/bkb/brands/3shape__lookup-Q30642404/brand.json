@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "3Shape",
+    "3Shape A/S"
+  ],
+  "all_legitimate_domains": [
+    "3shape.com"
+  ],
+  "direct_domains": [
+    "3shape.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "3shape.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0e73ab3428b48f582d13499db15f721449785e69c60b3fdf0925347df4987c26.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "0e73ab3428b48f582d13499db15f721449785e69c60b3fdf0925347df4987c26",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "3Shape",
+      "source_name": "legacy",
+      "source_qid": "Q30642404",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0e73ab3428b48f582d13499db15f721449785e69c60b3fdf0925347df4987c26.webp"
+    },
+    {
+      "asset_path": "logos/95ab9aa5db0d1017e5813cc832c54f430932b12fd810679d36e64ef281927a5c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "95ab9aa5db0d1017e5813cc832c54f430932b12fd810679d36e64ef281927a5c",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "3Shape",
+      "source_name": "legacy",
+      "source_qid": "Q30642404",
+      "source_role": "BASE",
+      "source_asset_path": "assets/95ab9aa5db0d1017e5813cc832c54f430932b12fd810679d36e64ef281927a5c.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30642404",
+  "lookup_name": "3Shape",
+  "member_canonical_brand_ids": [
+    "qid:Q30642404"
+  ],
+  "member_qids": [
+    "Q30642404"
+  ],
+  "official_websites": [
+    "https://www.3shape.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "3shape.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

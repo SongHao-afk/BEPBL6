@@ -1,0 +1,114 @@
+{
+  "aliases": [
+    "aŋkaa",
+    "Aŋkaa SA",
+    "Dutchtone",
+    "France Télécom",
+    "Groupe Orange",
+    "Itineris",
+    "Mobilix",
+    "Orange",
+    "Orange (enpresa)",
+    "Orange (Entreprise)",
+    "Orange (mobilselskab)",
+    "Orange (電信)",
+    "Orange Group",
+    "Orange S.A.",
+    "Orange SA",
+    "Orange Télécom",
+    "Аранж",
+    "Оранж",
+    "Օրանժ",
+    "אורנג",
+    "أورانج",
+    "أورانج غروب",
+    "أورنج",
+    "أورنج غروب",
+    "اورانج",
+    "اورانژ اس.ای.",
+    "اورنج",
+    "اورنج گروپ",
+    "ออเรนจ์ (การสื่อสาร)",
+    "オランジ",
+    "オレンジュ",
+    "フランステレコム",
+    "フランス・テレコム",
+    "フランス・テレコムS.A.",
+    "通信会社Orange",
+    "오렌지"
+  ],
+  "all_legitimate_domains": [
+    "orange.com"
+  ],
+  "direct_domains": [
+    "orange.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "orange.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/440b7323befd0ad65605af950c80cd123074d3e99b58216c9026e1a037f8564b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "440b7323befd0ad65605af950c80cd123074d3e99b58216c9026e1a037f8564b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Orange",
+      "source_name": "legacy",
+      "source_qid": "Q1431486",
+      "source_role": "BASE",
+      "source_asset_path": "assets/440b7323befd0ad65605af950c80cd123074d3e99b58216c9026e1a037f8564b.png"
+    },
+    {
+      "asset_path": "logos/c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Orange",
+      "source_name": "legacy",
+      "source_qid": "Q1431486",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1431486",
+  "lookup_name": "Orange",
+  "member_canonical_brand_ids": [
+    "qid:Q1431486"
+  ],
+  "member_qids": [
+    "Q1431486"
+  ],
+  "official_websites": [
+    "https://www.orange.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "orange.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

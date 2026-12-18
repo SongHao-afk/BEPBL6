@@ -1,0 +1,38 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q115564437",
+  "member_canonical_brand_ids": [
+    "qid:Q115564437"
+  ],
+  "member_qids": [
+    "Q115564437"
+  ],
+  "source_assets": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/3b/1d/423b1d61-1b55-0bca-d3b9-1ce597c7b4b0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q115564437",
+      "revision_id": 2558115984,
+      "languages": [
+        "en",
+        "vi"
+      ]
+    }
+  ],
+  "logo_sources": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/3b/1d/423b1d61-1b55-0bca-d3b9-1ce597c7b4b0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+      "page": "https://apps.apple.com/us/app/chatgpt/id6448311069"
+    }
+  ],
+  "notes": [
+    "Pending user review; not imported into BKB.",
+    "Only the primary service hostname is included; parent company domains are not blanket-authorized.",
+    "Logo bytes preserved; no feature vectors."
+  ]
+}

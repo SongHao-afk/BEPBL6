@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "金壽堂",
+    "金寿堂"
+  ],
+  "all_legitimate_domains": [
+    "kinjudo.jp"
+  ],
+  "direct_domains": [
+    "kinjudo.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kinjudo.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5d1bfdea90923de6aad54974b195b59aea9327da8e9ad91abca4734bf23e1d3c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5d1bfdea90923de6aad54974b195b59aea9327da8e9ad91abca4734bf23e1d3c",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q137459129",
+      "source_name": "legacy",
+      "source_qid": "Q137459129",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5d1bfdea90923de6aad54974b195b59aea9327da8e9ad91abca4734bf23e1d3c.png"
+    },
+    {
+      "asset_path": "logos/debbd4c159c2d1128c57684f45c91d7cef63d12d225f862a429c2139ec12ce05.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "debbd4c159c2d1128c57684f45c91d7cef63d12d225f862a429c2139ec12ce05",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Q137459129",
+      "source_name": "legacy",
+      "source_qid": "Q137459129",
+      "source_role": "BASE",
+      "source_asset_path": "assets/debbd4c159c2d1128c57684f45c91d7cef63d12d225f862a429c2139ec12ce05.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q137459129",
+  "lookup_name": "金壽堂",
+  "member_canonical_brand_ids": [
+    "qid:Q137459129"
+  ],
+  "member_qids": [
+    "Q137459129"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/20221206012210/http://www.kinjudo.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

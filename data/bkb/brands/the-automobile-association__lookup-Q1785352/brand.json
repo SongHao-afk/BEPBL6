@@ -1,0 +1,108 @@
+{
+  "aliases": [
+    "Automobile Association",
+    "Automobile Association (United Kingdom)",
+    "Gatũndũ ka AA",
+    "The AA",
+    "The Automobile Association",
+    "The Automobile Association Limited",
+    "התאחדות כלי הרכב הבריטית",
+    "دی اے اے",
+    "イギリス自動車協会",
+    "汽车协会",
+    "英國汽車協會"
+  ],
+  "all_legitimate_domains": [
+    "theaa.com"
+  ],
+  "direct_domains": [
+    "theaa.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "theaa.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a21f26c1403683721a07dbe3c0404bf4feb413cee2da6b056c5f710a41ce5591.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a21f26c1403683721a07dbe3c0404bf4feb413cee2da6b056c5f710a41ce5591",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "The Automobile Association",
+      "source_name": "legacy",
+      "source_qid": "Q1785352",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a21f26c1403683721a07dbe3c0404bf4feb413cee2da6b056c5f710a41ce5591.svg"
+    },
+    {
+      "asset_path": "logos/aa5a8ba5507f8fc782d4f46162df26b8516756c9297c2ff4842da04f83c47742.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "aa5a8ba5507f8fc782d4f46162df26b8516756c9297c2ff4842da04f83c47742",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "The Automobile Association",
+      "source_name": "legacy",
+      "source_qid": "Q1785352",
+      "source_role": "BASE",
+      "source_asset_path": "assets/aa5a8ba5507f8fc782d4f46162df26b8516756c9297c2ff4842da04f83c47742.png"
+    },
+    {
+      "asset_path": "logos/d06a15162d197f8ceb21e53e2a976df477660be33e4233c95df96bb155bad39d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d06a15162d197f8ceb21e53e2a976df477660be33e4233c95df96bb155bad39d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "The Automobile Association",
+      "source_name": "legacy",
+      "source_qid": "Q1785352",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d06a15162d197f8ceb21e53e2a976df477660be33e4233c95df96bb155bad39d.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1785352",
+  "lookup_name": "The Automobile Association",
+  "member_canonical_brand_ids": [
+    "qid:Q1785352"
+  ],
+  "member_qids": [
+    "Q1785352"
+  ],
+  "official_websites": [
+    "https://www.theaa.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "theaa.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,107 @@
+{
+  "aliases": [
+    "Banorte",
+    "GF Norte",
+    "GFNorte",
+    "Grupo Financiero Banorte",
+    "بانورته",
+    "بانورتے",
+    "グルポ・フィナンシエロ・バノルテ",
+    "北方銀行",
+    "北方银行"
+  ],
+  "all_legitimate_domains": [
+    "investors.banorte.com"
+  ],
+  "direct_domains": [
+    "investors.banorte.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "investors.banorte.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/344c2b0a21596412ad2a2d285db1263e47d85e523e9bd44e3531f9242f2d5b6a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "344c2b0a21596412ad2a2d285db1263e47d85e523e9bd44e3531f9242f2d5b6a",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Banorte",
+      "source_name": "legacy",
+      "source_qid": "Q806914",
+      "source_role": "BASE",
+      "source_asset_path": "assets/344c2b0a21596412ad2a2d285db1263e47d85e523e9bd44e3531f9242f2d5b6a.png"
+    },
+    {
+      "asset_path": "logos/3d4ed695436b38cc7442853fc72f1eed91bbd521b865259893c4cdc2d6db384e.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "3d4ed695436b38cc7442853fc72f1eed91bbd521b865259893c4cdc2d6db384e",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Banorte",
+      "source_name": "legacy",
+      "source_qid": "Q806914",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3d4ed695436b38cc7442853fc72f1eed91bbd521b865259893c4cdc2d6db384e.jpg"
+    },
+    {
+      "asset_path": "logos/5e8969616df0398a2155747933bb9187b587ab853d5259e9d0d0628ae31241ea.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5e8969616df0398a2155747933bb9187b587ab853d5259e9d0d0628ae31241ea",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Banorte",
+      "source_name": "legacy",
+      "source_qid": "Q806914",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5e8969616df0398a2155747933bb9187b587ab853d5259e9d0d0628ae31241ea.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q806914",
+  "lookup_name": "Banorte",
+  "member_canonical_brand_ids": [
+    "qid:Q806914"
+  ],
+  "member_qids": [
+    "Q806914"
+  ],
+  "official_websites": [
+    "https://investors.banorte.com/en",
+    "https://investors.banorte.com/es"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "banorte.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

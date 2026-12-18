@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Esprit du Japon",
+    "esprit-du-japon.fr",
+    "esprit-du-japon.fr` · `EDJ` · `Esprit du Japon (boutique en ligne)"
+  ],
+  "all_legitimate_domains": [
+    "esprit-du-japon.fr"
+  ],
+  "direct_domains": [
+    "esprit-du-japon.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "esprit-du-japon.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a08a39280d0865acab58294300d06882b09a9a517106c2650138c05ebe2eab95.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a08a39280d0865acab58294300d06882b09a9a517106c2650138c05ebe2eab95",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Esprit du Japon",
+      "source_name": "legacy",
+      "source_qid": "Q140077196",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a08a39280d0865acab58294300d06882b09a9a517106c2650138c05ebe2eab95.webp"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "1006a5418f289406ff9d994414f7d339093ec4ee0dd9ad57d0294d17de7823e8"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140077196",
+  "lookup_name": "Esprit du Japon",
+  "member_canonical_brand_ids": [
+    "qid:Q140077196"
+  ],
+  "member_qids": [
+    "Q140077196"
+  ],
+  "official_websites": [
+    "https://esprit-du-japon.fr"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "esprit-du-japon.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

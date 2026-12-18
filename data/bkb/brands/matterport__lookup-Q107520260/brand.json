@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Matterport",
+    "Matterport Inc",
+    "Matterport Inc.",
+    "Matterport, Inc.",
+    "MTTR"
+  ],
+  "all_legitimate_domains": [
+    "matterport.com"
+  ],
+  "direct_domains": [
+    "matterport.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "matterport.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6495e6a0fbeefdaf94b2f09c1f05d4112f8576d423fb6573144a23c5ab4c4574.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "6495e6a0fbeefdaf94b2f09c1f05d4112f8576d423fb6573144a23c5ab4c4574",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Matterport",
+      "source_name": "legacy",
+      "source_qid": "Q107520260",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6495e6a0fbeefdaf94b2f09c1f05d4112f8576d423fb6573144a23c5ab4c4574.svg"
+    },
+    {
+      "asset_path": "logos/790856459af69eceff2630b033e9c02676565746d9f7248214e3a024ccec9d39.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "790856459af69eceff2630b033e9c02676565746d9f7248214e3a024ccec9d39",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Matterport",
+      "source_name": "legacy",
+      "source_qid": "Q107520260",
+      "source_role": "BASE",
+      "source_asset_path": "assets/790856459af69eceff2630b033e9c02676565746d9f7248214e3a024ccec9d39.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q107520260",
+  "lookup_name": "Matterport",
+  "member_canonical_brand_ids": [
+    "qid:Q107520260"
+  ],
+  "member_qids": [
+    "Q107520260"
+  ],
+  "official_websites": [
+    "https://matterport.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "matterport.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

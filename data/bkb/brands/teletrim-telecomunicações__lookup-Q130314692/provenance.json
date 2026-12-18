@@ -1,0 +1,41 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q130314692",
+  "member_canonical_brand_ids": [
+    "qid:Q130314692"
+  ],
+  "member_qids": [
+    "Q130314692"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [
+        "logos/c417dc1cf27e6b75ba04c31798f7b4243a1d151989d6636bbec2468596977a5d.png"
+      ],
+      "added_sources": []
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://teletrim.com.br/assets/images/home/hardware-logo.png",
+      "asset_path": "logos/6985fe5e2c6896cc81f1a97004ee6c03d7a6080623ea4b1f3f7c57bc244c11ac.png"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://teletrim.com.br/assets/images/home/solucoes-logo.svg",
+      "asset_path": "logos/fc3a04c50b89552d39ae5827841cc5d21e863b546d20f4f5e1b8d21478f06d58.svg"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://teletrim.com.br/assets/icons/apple-touch-icon.png",
+      "asset_path": "logos/d7426978c8183256ccf8964136816c7377459d2020de4d1dc9929197d920c4ab.png"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "JICC",
+    "JICC出版",
+    "JICC出版局",
+    "Takaradžimaša",
+    "Takarajimasha",
+    "Takarajimasha Inc.",
+    "Takarajimasha, Inc.",
+    "تکاراجیمشا",
+    "شرکت تاکاراجیما",
+    "ทาคาระจิมะชะ",
+    "ジェー・アイ・シー・シー",
+    "宝岛社",
+    "宝島社",
+    "宝島社文庫",
+    "寶島社"
+  ],
+  "all_legitimate_domains": [
+    "tkj.jp"
+  ],
+  "direct_domains": [
+    "tkj.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tkj.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6d1e157eab13b6a4fb9d22f09e23afb87ae0e03009a6fdf1e7c87f7cc00327de.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6d1e157eab13b6a4fb9d22f09e23afb87ae0e03009a6fdf1e7c87f7cc00327de",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Takarajimasha",
+      "source_name": "legacy",
+      "source_qid": "Q11452544",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6d1e157eab13b6a4fb9d22f09e23afb87ae0e03009a6fdf1e7c87f7cc00327de.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "310e28204828adf9c48deb74df454ac7db6d5d568c81de4e6ceef79141ff8ea6"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11452544",
+  "lookup_name": "Takarajimasha",
+  "member_canonical_brand_ids": [
+    "qid:Q11452544"
+  ],
+  "member_qids": [
+    "Q11452544"
+  ],
+  "official_websites": [
+    "https://tkj.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tkj.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

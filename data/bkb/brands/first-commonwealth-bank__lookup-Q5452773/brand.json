@@ -1,0 +1,107 @@
+{
+  "aliases": [
+    "FCB",
+    "FCBanking",
+    "First Commonwealth Bank",
+    "First Commonwealth Financial Corporation",
+    "ファースト・コモンウェルス・ファイナンシャル"
+  ],
+  "all_legitimate_domains": [
+    "fcbanking.com"
+  ],
+  "direct_domains": [
+    "fcbanking.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fcbanking.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/056133d0f127b12f7f4dfdeda926319164dfac900a116031610332a7959ba7ea.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "056133d0f127b12f7f4dfdeda926319164dfac900a116031610332a7959ba7ea",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "First Commonwealth Bank",
+      "source_name": "legacy",
+      "source_qid": "Q5452773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/056133d0f127b12f7f4dfdeda926319164dfac900a116031610332a7959ba7ea.png"
+    },
+    {
+      "asset_path": "logos/ca30cfadc471b0267c54ad4d56a1d670600a7fb2f3180b7bd12d5a820d031548.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ca30cfadc471b0267c54ad4d56a1d670600a7fb2f3180b7bd12d5a820d031548",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "First Commonwealth Bank",
+      "source_name": "legacy",
+      "source_qid": "Q5452773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ca30cfadc471b0267c54ad4d56a1d670600a7fb2f3180b7bd12d5a820d031548.png"
+    },
+    {
+      "asset_path": "logos/d90b5ac71fb55512b3955f871038bcc52e71c041e50ba53a47206f179e0931e3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d90b5ac71fb55512b3955f871038bcc52e71c041e50ba53a47206f179e0931e3",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "First Commonwealth Bank",
+      "source_name": "legacy",
+      "source_qid": "Q5452773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d90b5ac71fb55512b3955f871038bcc52e71c041e50ba53a47206f179e0931e3.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "0cf1f8d06ebd4c1565f4cdc64c31e84a65d292ed276469bdb8fae673f8c0c8ee"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5452773",
+  "lookup_name": "First Commonwealth Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q5452773"
+  ],
+  "member_qids": [
+    "Q5452773"
+  ],
+  "official_websites": [
+    "http://www.fcbanking.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fcbanking.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Bank Saderat Tashkent",
+    "Банк Садерат Ташкент"
+  ],
+  "all_legitimate_domains": [
+    "saderatbank.uz"
+  ],
+  "direct_domains": [
+    "saderatbank.uz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "saderatbank.uz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/60717cfdf6e34602be219bcb1f7ef2d08dcf8cf8d02180751ec47e772c6130c4.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "60717cfdf6e34602be219bcb1f7ef2d08dcf8cf8d02180751ec47e772c6130c4",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Bank Saderat Tashkent",
+      "source_name": "legacy",
+      "source_qid": "Q125490384",
+      "source_role": "BASE",
+      "source_asset_path": "assets/60717cfdf6e34602be219bcb1f7ef2d08dcf8cf8d02180751ec47e772c6130c4.webp"
+    },
+    {
+      "asset_path": "logos/7184227d0ae1c6ba1712592717aad5b0b4dbfc7c3cbf4a7be02c7e94542a6b84.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7184227d0ae1c6ba1712592717aad5b0b4dbfc7c3cbf4a7be02c7e94542a6b84",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Bank Saderat Tashkent",
+      "source_name": "legacy",
+      "source_qid": "Q125490384",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7184227d0ae1c6ba1712592717aad5b0b4dbfc7c3cbf4a7be02c7e94542a6b84.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q125490384",
+  "lookup_name": "Bank Saderat Tashkent",
+  "member_canonical_brand_ids": [
+    "qid:Q125490384"
+  ],
+  "member_qids": [
+    "Q125490384"
+  ],
+  "official_websites": [
+    "http://saderatbank.uz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "saderatbank.uz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

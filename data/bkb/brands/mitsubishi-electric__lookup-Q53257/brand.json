@@ -1,0 +1,128 @@
+{
+  "aliases": [
+    "MELCO",
+    "Mitsubishi Denki",
+    "Mitsubishi Denki K.K.",
+    "Mitsubishi Denki Kabushiki-gaisha",
+    "Mitsubishi Electric",
+    "Mitsubishi Electric Corporation",
+    "Mitsubishi Electric Corporation (Tokyo)",
+    "Мицубиши Електрик",
+    "מיצובישי אלקטריק",
+    "متسوبشی الیکٹرک",
+    "ميتسوبيشى الكتريك",
+    "ميتسوبيشي إلكتريك",
+    "میتسوبیشی الکتریک",
+    "मित्सुबिशी इलेक्ट्रिक",
+    "মিত্সুবিশি ইলেকট্রিক",
+    "มิตซูบิชิ อิเล็กทริค",
+    "三菱电机",
+    "三菱電機",
+    "三菱電機株式会社",
+    "미쓰비시 전기"
+  ],
+  "all_legitimate_domains": [
+    "mitsubishielectric.co.jp",
+    "mitsubishielectric.com"
+  ],
+  "direct_domains": [
+    "mitsubishielectric.co.jp",
+    "mitsubishielectric.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mitsubishielectric.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "mitsubishielectric.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3ca3a47eba6a8efc1b63ab666bdbf0b4ae415ddd03aa0444eaf0f873f0bc4d6a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3ca3a47eba6a8efc1b63ab666bdbf0b4ae415ddd03aa0444eaf0f873f0bc4d6a",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Mitsubishi Electric",
+      "source_name": "legacy",
+      "source_qid": "Q53257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3ca3a47eba6a8efc1b63ab666bdbf0b4ae415ddd03aa0444eaf0f873f0bc4d6a.svg"
+    },
+    {
+      "asset_path": "logos/4f86b0c1f80e0af1ea96a313fb47d19519d1bd8c9c52b40ebc345b4fc0ee74bb.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "4f86b0c1f80e0af1ea96a313fb47d19519d1bd8c9c52b40ebc345b4fc0ee74bb",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Mitsubishi Electric",
+      "source_name": "legacy",
+      "source_qid": "Q53257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4f86b0c1f80e0af1ea96a313fb47d19519d1bd8c9c52b40ebc345b4fc0ee74bb.png"
+    },
+    {
+      "asset_path": "logos/7fa9f162f66f9e9f75ac1fc571c53ab1c8bc1c392d08e5dfe1190de25204603c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7fa9f162f66f9e9f75ac1fc571c53ab1c8bc1c392d08e5dfe1190de25204603c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Mitsubishi Electric",
+      "source_name": "legacy",
+      "source_qid": "Q53257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7fa9f162f66f9e9f75ac1fc571c53ab1c8bc1c392d08e5dfe1190de25204603c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q53257",
+  "lookup_name": "Mitsubishi Electric",
+  "member_canonical_brand_ids": [
+    "qid:Q53257"
+  ],
+  "member_qids": [
+    "Q53257"
+  ],
+  "official_websites": [
+    "https://www.mitsubishielectric.co.jp/",
+    "https://www.mitsubishielectric.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mitsubishielectric.co.jp",
+    "mitsubishielectric.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

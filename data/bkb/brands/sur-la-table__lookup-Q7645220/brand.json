@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Sur La Table",
+    "سور لا ٹیبل"
+  ],
+  "all_legitimate_domains": [
+    "surlatable.com"
+  ],
+  "direct_domains": [
+    "surlatable.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "surlatable.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/371c964661eecd7fa6f74d2009b6479d31e874e612749516592a1301f534aba4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "371c964661eecd7fa6f74d2009b6479d31e874e612749516592a1301f534aba4",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Sur La Table",
+      "source_name": "legacy",
+      "source_qid": "Q7645220",
+      "source_role": "BASE",
+      "source_asset_path": "assets/371c964661eecd7fa6f74d2009b6479d31e874e612749516592a1301f534aba4.png"
+    },
+    {
+      "asset_path": "logos/5aa475eea8cbf48147cf36bf235389a241081dfe94e509aad8fbb2cbacff4990.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5aa475eea8cbf48147cf36bf235389a241081dfe94e509aad8fbb2cbacff4990",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Sur La Table",
+      "source_name": "legacy",
+      "source_qid": "Q7645220",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5aa475eea8cbf48147cf36bf235389a241081dfe94e509aad8fbb2cbacff4990.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7645220",
+  "lookup_name": "Sur La Table",
+  "member_canonical_brand_ids": [
+    "qid:Q7645220"
+  ],
+  "member_qids": [
+    "Q7645220"
+  ],
+  "official_websites": [
+    "https://www.surlatable.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "surlatable.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

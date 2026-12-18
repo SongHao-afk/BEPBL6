@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Compass",
+    "Compass Banca",
+    "Compass Banca S.p.A."
+  ],
+  "all_legitimate_domains": [
+    "compass.it"
+  ],
+  "direct_domains": [
+    "compass.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "compass.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/42c43dca9fb43720d168679df091503e2ad6568ec8f5c516ccd30ca34570ec4c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "42c43dca9fb43720d168679df091503e2ad6568ec8f5c516ccd30ca34570ec4c",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Compass Banca",
+      "source_name": "legacy",
+      "source_qid": "Q127513540",
+      "source_role": "BASE",
+      "source_asset_path": "assets/42c43dca9fb43720d168679df091503e2ad6568ec8f5c516ccd30ca34570ec4c.webp"
+    },
+    {
+      "asset_path": "logos/de04451625b9440a860fd74f4448de034ae6bc29e1af950247c5ca55b715d88a.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "de04451625b9440a860fd74f4448de034ae6bc29e1af950247c5ca55b715d88a",
+      "source_extension": ".webp",
+      "source_file": "logo_03.webp",
+      "source_folder": "Compass Banca",
+      "source_name": "legacy",
+      "source_qid": "Q127513540",
+      "source_role": "BASE",
+      "source_asset_path": "assets/de04451625b9440a860fd74f4448de034ae6bc29e1af950247c5ca55b715d88a.webp"
+    },
+    {
+      "asset_path": "logos/fa98a0aa2438abf9ad73cb38140228700e9699a32759652148b14ace5916c6fe.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "fa98a0aa2438abf9ad73cb38140228700e9699a32759652148b14ace5916c6fe",
+      "source_extension": ".webp",
+      "source_file": "logo_05.webp",
+      "source_folder": "Compass Banca",
+      "source_name": "legacy",
+      "source_qid": "Q127513540",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fa98a0aa2438abf9ad73cb38140228700e9699a32759652148b14ace5916c6fe.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q127513540",
+  "lookup_name": "Compass Banca",
+  "member_canonical_brand_ids": [
+    "qid:Q127513540"
+  ],
+  "member_qids": [
+    "Q127513540"
+  ],
+  "official_websites": [
+    "https://www.compass.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "compass.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

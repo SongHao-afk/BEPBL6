@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Kaltura",
+    "Kaltura.com",
+    "קאלטורא",
+    "קלטורה",
+    "کالتورا"
+  ],
+  "all_legitimate_domains": [
+    "kaltura.com"
+  ],
+  "direct_domains": [
+    "kaltura.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kaltura.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ffb2675a7bfd8b90c28a2004f4cbbc3fdd0ce5a7af634f47a55c0c83154726fb.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ffb2675a7bfd8b90c28a2004f4cbbc3fdd0ce5a7af634f47a55c0c83154726fb",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Kaltura",
+      "source_name": "legacy",
+      "source_qid": "Q2573511",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ffb2675a7bfd8b90c28a2004f4cbbc3fdd0ce5a7af634f47a55c0c83154726fb.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2573511",
+  "lookup_name": "Kaltura",
+  "member_canonical_brand_ids": [
+    "qid:Q2573511"
+  ],
+  "member_qids": [
+    "Q2573511"
+  ],
+  "official_websites": [
+    "http://www.kaltura.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kaltura.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "DCB Bank",
+    "بانک دی‌سی‌بی",
+    "டிசிபி வங்கி",
+    "డిసిబి బ్యాంక్",
+    "ಡಿಸಿಬಿ ಬ್ಯಾಂಕ್",
+    "ಡೆವಲಪ್ಮೆಂಟ್ ಕ್ರೆಡಿಟ್ ಬ್ಯಾಂಕ್"
+  ],
+  "all_legitimate_domains": [
+    "dcbbank.com"
+  ],
+  "direct_domains": [
+    "dcbbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dcbbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4240c9d2eadf08fa6d3370f4aafc05961ad53de7a8659e8ba019e9af2d34326c.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4240c9d2eadf08fa6d3370f4aafc05961ad53de7a8659e8ba019e9af2d34326c",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "DCB Bank",
+      "source_name": "legacy",
+      "source_qid": "Q5266685",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4240c9d2eadf08fa6d3370f4aafc05961ad53de7a8659e8ba019e9af2d34326c.jpg"
+    },
+    {
+      "asset_path": "logos/730553bc7f187c625f7e50b3ea648786fa969c8575365e043ec1ebd819288e5c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "730553bc7f187c625f7e50b3ea648786fa969c8575365e043ec1ebd819288e5c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "DCB Bank",
+      "source_name": "legacy",
+      "source_qid": "Q5266685",
+      "source_role": "BASE",
+      "source_asset_path": "assets/730553bc7f187c625f7e50b3ea648786fa969c8575365e043ec1ebd819288e5c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5266685",
+  "lookup_name": "DCB Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q5266685"
+  ],
+  "member_qids": [
+    "Q5266685"
+  ],
+  "official_websites": [
+    "https://www.dcbbank.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dcbbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

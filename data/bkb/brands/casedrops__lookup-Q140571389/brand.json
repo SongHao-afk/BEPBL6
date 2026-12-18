@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Banquist Ltd",
+    "Casedrops",
+    "Casedrops Club"
+  ],
+  "all_legitimate_domains": [
+    "casedrops.com"
+  ],
+  "direct_domains": [
+    "casedrops.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "casedrops.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/78f979da19c3ec74faed83cb267523f357d9e79b934b60701bbdf21640f8bbd4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "78f979da19c3ec74faed83cb267523f357d9e79b934b60701bbdf21640f8bbd4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Casedrops",
+      "source_name": "legacy",
+      "source_qid": "Q140571389",
+      "source_role": "BASE",
+      "source_asset_path": "assets/78f979da19c3ec74faed83cb267523f357d9e79b934b60701bbdf21640f8bbd4.png"
+    },
+    {
+      "asset_path": "logos/f7f4c96223db55322ee2e4aff338a58a626cbbe5fd9f247dbb02fb38237f7137.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f7f4c96223db55322ee2e4aff338a58a626cbbe5fd9f247dbb02fb38237f7137",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Casedrops",
+      "source_name": "legacy",
+      "source_qid": "Q140571389",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f7f4c96223db55322ee2e4aff338a58a626cbbe5fd9f247dbb02fb38237f7137.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140571389",
+  "lookup_name": "Casedrops",
+  "member_canonical_brand_ids": [
+    "qid:Q140571389"
+  ],
+  "member_qids": [
+    "Q140571389"
+  ],
+  "official_websites": [
+    "https://casedrops.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "casedrops.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

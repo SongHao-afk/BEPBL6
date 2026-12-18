@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "OpenEdition Press",
+    "オープンエディション・プレス",
+    "オープンエディション出版社"
+  ],
+  "all_legitimate_domains": [
+    "books.openedition.org"
+  ],
+  "direct_domains": [
+    "books.openedition.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "books.openedition.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7673348962c783768d7657dafa0c9f0e7a3ffe6496225018a634b50074040d2b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "HIGH_FREQUENCY_SHARED_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_CROSS_QID",
+      "sha256": "7673348962c783768d7657dafa0c9f0e7a3ffe6496225018a634b50074040d2b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "OpenEdition Press",
+      "source_name": "legacy",
+      "source_qid": "Q27612534",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7673348962c783768d7657dafa0c9f0e7a3ffe6496225018a634b50074040d2b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27612534",
+  "lookup_name": "OpenEdition Press",
+  "member_canonical_brand_ids": [
+    "qid:Q27612534"
+  ],
+  "member_qids": [
+    "Q27612534"
+  ],
+  "official_websites": [
+    "https://books.openedition.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "openedition.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

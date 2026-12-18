@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "DB Regio AG, Regio Südwest"
+  ],
+  "all_legitimate_domains": [
+    "bahn.de"
+  ],
+  "direct_domains": [
+    "bahn.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bahn.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7c502ad5cb9b0f960f328578d7e88d292c01b2036b3aeb53bdd7f19998d569b2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7c502ad5cb9b0f960f328578d7e88d292c01b2036b3aeb53bdd7f19998d569b2",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "DB Regio AG, Regio Südwest",
+      "source_name": "legacy",
+      "source_qid": "Q19962170",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7c502ad5cb9b0f960f328578d7e88d292c01b2036b3aeb53bdd7f19998d569b2.svg"
+    },
+    {
+      "asset_path": "logos/c2f002b0143e70fb04ded24840f0678508c26416832e482f0a60f1f35ad69852.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c2f002b0143e70fb04ded24840f0678508c26416832e482f0a60f1f35ad69852",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "DB Regio AG, Regio Südwest",
+      "source_name": "legacy",
+      "source_qid": "Q19962170",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c2f002b0143e70fb04ded24840f0678508c26416832e482f0a60f1f35ad69852.svg"
+    },
+    {
+      "asset_path": "logos/da1617a9a8adfeacee06c6271bcc53eb9017109ad3e1125488d676190dc5affe.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "da1617a9a8adfeacee06c6271bcc53eb9017109ad3e1125488d676190dc5affe",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "DB Regio AG, Regio Südwest",
+      "source_name": "legacy",
+      "source_qid": "Q19962170",
+      "source_role": "BASE",
+      "source_asset_path": "assets/da1617a9a8adfeacee06c6271bcc53eb9017109ad3e1125488d676190dc5affe.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q19962170",
+  "lookup_name": "DB Regio AG, Regio Südwest",
+  "member_canonical_brand_ids": [
+    "qid:Q19962170"
+  ],
+  "member_qids": [
+    "Q19962170"
+  ],
+  "official_websites": [
+    "https://www.bahn.de/s_rheinneckar/view/index.shtml"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bahn.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

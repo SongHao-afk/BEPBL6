@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Nordstrom Rack",
+    "ノードストローム・ラック"
+  ],
+  "all_legitimate_domains": [
+    "nordstromrack.com"
+  ],
+  "direct_domains": [
+    "nordstromrack.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nordstromrack.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/10492cc3b2d0f9af70a3ac5e5c1764f55208f802c982f669d56a03dee17cd57e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "10492cc3b2d0f9af70a3ac5e5c1764f55208f802c982f669d56a03dee17cd57e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Nordstrom Rack",
+      "source_name": "legacy",
+      "source_qid": "Q21463374",
+      "source_role": "BASE",
+      "source_asset_path": "assets/10492cc3b2d0f9af70a3ac5e5c1764f55208f802c982f669d56a03dee17cd57e.svg"
+    },
+    {
+      "asset_path": "logos/9bf0fc7ccea82eaf360e1d1baebc03e70faadddfee76134d1880d20d9351e20c.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "9bf0fc7ccea82eaf360e1d1baebc03e70faadddfee76134d1880d20d9351e20c",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Nordstrom Rack",
+      "source_name": "legacy",
+      "source_qid": "Q21463374",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9bf0fc7ccea82eaf360e1d1baebc03e70faadddfee76134d1880d20d9351e20c.jpg"
+    },
+    {
+      "asset_path": "logos/b4be94f900b80caf6faa664ac7f36cc7693fe5c39d0500ecd04db3af13f2112c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b4be94f900b80caf6faa664ac7f36cc7693fe5c39d0500ecd04db3af13f2112c",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Nordstrom Rack",
+      "source_name": "legacy",
+      "source_qid": "Q21463374",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b4be94f900b80caf6faa664ac7f36cc7693fe5c39d0500ecd04db3af13f2112c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q21463374",
+  "lookup_name": "Nordstrom Rack",
+  "member_canonical_brand_ids": [
+    "qid:Q21463374"
+  ],
+  "member_qids": [
+    "Q21463374"
+  ],
+  "official_websites": [
+    "https://www.nordstromrack.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nordstromrack.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

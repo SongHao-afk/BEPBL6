@@ -1,0 +1,70 @@
+{
+  "aliases": [
+    "A2 Pas",
+    "A2PAS",
+    "My Auchan",
+    "MY AUCHAN (FREDI)",
+    "MyAuchan",
+    "Simply Market"
+  ],
+  "all_legitimate_domains": [
+    "auchan.fr"
+  ],
+  "direct_domains": [
+    "auchan.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "auchan.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/cf02335d852a6a8f7cc93d702f20a850e231db623b3318a1ffca0920005015da.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "cf02335d852a6a8f7cc93d702f20a850e231db623b3318a1ffca0920005015da",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "MyAuchan",
+      "source_name": "legacy",
+      "source_qid": "Q115800307",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cf02335d852a6a8f7cc93d702f20a850e231db623b3318a1ffca0920005015da.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "6d4c88a8532a73f8a78a7e24d25a3316321e91aefbbbbaee0ca151842a5d3bad"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q115800307",
+  "lookup_name": "MyAuchan",
+  "member_canonical_brand_ids": [
+    "qid:Q115800307"
+  ],
+  "member_qids": [
+    "Q115800307"
+  ],
+  "official_websites": [
+    "https://www.auchan.fr/nos-magasins?types=PROXY"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "auchan.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "surfshop.fr"
+  ],
+  "all_legitimate_domains": [
+    "surfshop.fr"
+  ],
+  "direct_domains": [
+    "surfshop.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "surfshop.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2601eb1ace6803c8cb1a7bbcf3618100f28e6526aced094b4580814798c9bea3.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "2601eb1ace6803c8cb1a7bbcf3618100f28e6526aced094b4580814798c9bea3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "surfshop.fr",
+      "source_name": "legacy",
+      "source_qid": "Q131850937",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2601eb1ace6803c8cb1a7bbcf3618100f28e6526aced094b4580814798c9bea3.webp"
+    },
+    {
+      "asset_path": "logos/51593fa69824870b0eb012f1f31ab95b6d272b20f9afcaba4ff61ba407407e2a.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "51593fa69824870b0eb012f1f31ab95b6d272b20f9afcaba4ff61ba407407e2a",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "surfshop.fr",
+      "source_name": "legacy",
+      "source_qid": "Q131850937",
+      "source_role": "BASE",
+      "source_asset_path": "assets/51593fa69824870b0eb012f1f31ab95b6d272b20f9afcaba4ff61ba407407e2a.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q131850937",
+  "lookup_name": "surfshop.fr",
+  "member_canonical_brand_ids": [
+    "qid:Q131850937"
+  ],
+  "member_qids": [
+    "Q131850937"
+  ],
+  "official_websites": [
+    "https://www.surfshop.fr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "surfshop.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

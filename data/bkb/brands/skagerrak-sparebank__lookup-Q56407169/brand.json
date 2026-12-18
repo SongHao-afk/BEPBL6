@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Skagerrak Sparebank"
+  ],
+  "all_legitimate_domains": [
+    "skagerraksparebank.no"
+  ],
+  "direct_domains": [
+    "skagerraksparebank.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "skagerraksparebank.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/39eef3f04ebd8253dd85dfc695fc07c0124597c186664c19881d7b1b779d94dd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "39eef3f04ebd8253dd85dfc695fc07c0124597c186664c19881d7b1b779d94dd",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Skagerrak Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q56407169",
+      "source_role": "BASE",
+      "source_asset_path": "assets/39eef3f04ebd8253dd85dfc695fc07c0124597c186664c19881d7b1b779d94dd.svg"
+    },
+    {
+      "asset_path": "logos/65f9b591783e85e3e57c2bb6cc25cf1e9aa83708325e6a1e06a209d750dc92a2.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "65f9b591783e85e3e57c2bb6cc25cf1e9aa83708325e6a1e06a209d750dc92a2",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Skagerrak Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q56407169",
+      "source_role": "BASE",
+      "source_asset_path": "assets/65f9b591783e85e3e57c2bb6cc25cf1e9aa83708325e6a1e06a209d750dc92a2.webp"
+    },
+    {
+      "asset_path": "logos/d75e7e2cf0e76187c80b1872896e3960b0233edbe94461e02fe0b9a86a771383.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d75e7e2cf0e76187c80b1872896e3960b0233edbe94461e02fe0b9a86a771383",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Skagerrak Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q56407169",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d75e7e2cf0e76187c80b1872896e3960b0233edbe94461e02fe0b9a86a771383.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q56407169",
+  "lookup_name": "Skagerrak Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q56407169"
+  ],
+  "member_qids": [
+    "Q56407169"
+  ],
+  "official_websites": [
+    "https://www.skagerraksparebank.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "skagerraksparebank.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Drillisch Online GmbH"
+  ],
+  "all_legitimate_domains": [
+    "drillisch-online.de"
+  ],
+  "direct_domains": [
+    "drillisch-online.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "drillisch-online.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c46e166cb86a931ef590898180b11658ca39a3ac87cce9f0a7cb5b3dcd3f5f85.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c46e166cb86a931ef590898180b11658ca39a3ac87cce9f0a7cb5b3dcd3f5f85",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Drillisch Online GmbH",
+      "source_name": "legacy",
+      "source_qid": "Q139906238",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c46e166cb86a931ef590898180b11658ca39a3ac87cce9f0a7cb5b3dcd3f5f85.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139906238",
+  "lookup_name": "Drillisch Online GmbH",
+  "member_canonical_brand_ids": [
+    "qid:Q139906238"
+  ],
+  "member_qids": [
+    "Q139906238"
+  ],
+  "official_websites": [
+    "https://www.drillisch-online.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "drillisch-online.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

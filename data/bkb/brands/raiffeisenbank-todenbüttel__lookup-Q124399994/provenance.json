@@ -1,0 +1,28 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q124399994",
+  "member_canonical_brand_ids": [
+    "qid:Q124399994"
+  ],
+  "member_qids": [
+    "Q124399994"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://atruvia.scene7.com/is/image/atruvia/vr-banklogoVP",
+      "asset_path": "logos/342f7ad5261bbd89f6759fcc454074d84ae19489020b63b873ea4f3f8493fc3e.jpg"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://atruvia.scene7.com/is/image/atruvia/Favicon-13",
+      "asset_path": "logos/7386f7637f15c9a28ea9e046476a4e18125a609007e170b5458efab15f0e6942.jpg"
+    }
+  ]
+}

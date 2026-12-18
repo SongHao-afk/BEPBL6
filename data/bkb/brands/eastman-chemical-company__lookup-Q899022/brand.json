@@ -1,0 +1,89 @@
+{
+  "aliases": [
+    "Eastman",
+    "Eastman Chemical",
+    "Eastman Chemical Company",
+    "إيستمان للكيماويات",
+    "ایستمن کمیکال",
+    "ایسٹ مین کیمیکل کمپنی",
+    "イーストマン・ケミカル",
+    "イーストマン・ケミカル・カンパニー",
+    "伊士曼化学公司",
+    "伊士曼化學公司",
+    "田纳西伊士曼"
+  ],
+  "all_legitimate_domains": [
+    "eastman.com"
+  ],
+  "direct_domains": [
+    "eastman.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "eastman.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/81f0fa04c622c9104ee405aa4d85a3a6820c53536325bd42e065168007cda403.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "81f0fa04c622c9104ee405aa4d85a3a6820c53536325bd42e065168007cda403",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Eastman Chemical Company",
+      "source_name": "legacy",
+      "source_qid": "Q899022",
+      "source_role": "BASE",
+      "source_asset_path": "assets/81f0fa04c622c9104ee405aa4d85a3a6820c53536325bd42e065168007cda403.png"
+    },
+    {
+      "asset_path": "logos/cd1c577e259e851fdf6b97bb1b4b6283c11d92004ec91b34e9e786fb4d145983.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "cd1c577e259e851fdf6b97bb1b4b6283c11d92004ec91b34e9e786fb4d145983",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "Eastman Chemical Company",
+      "source_name": "legacy",
+      "source_qid": "Q899022",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cd1c577e259e851fdf6b97bb1b4b6283c11d92004ec91b34e9e786fb4d145983.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q899022",
+  "lookup_name": "Eastman Chemical Company",
+  "member_canonical_brand_ids": [
+    "qid:Q899022"
+  ],
+  "member_qids": [
+    "Q899022"
+  ],
+  "official_websites": [
+    "http://www.eastman.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "eastman.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

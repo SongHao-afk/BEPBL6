@@ -1,0 +1,89 @@
+{
+  "aliases": [
+    "Aviation Week",
+    "Aviation Week Network",
+    "AWST Network",
+    "アビエーション・ウィーク",
+    "航空周刊",
+    "航空週刊"
+  ],
+  "all_legitimate_domains": [
+    "aviationweek.com"
+  ],
+  "direct_domains": [
+    "aviationweek.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aviationweek.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e719da518f8d24ec3f54da34d6fec20c5ae2200c2a283a920f65eafe8a59b90e.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e719da518f8d24ec3f54da34d6fec20c5ae2200c2a283a920f65eafe8a59b90e",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Aviation Week Network",
+      "source_name": "legacy",
+      "source_qid": "Q28208683",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e719da518f8d24ec3f54da34d6fec20c5ae2200c2a283a920f65eafe8a59b90e.webp"
+    },
+    {
+      "asset_path": "logos/fe8cdcf4152a9ab919caaf0eac95912b63106537c35291dfe42b8fe2de33f1f9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fe8cdcf4152a9ab919caaf0eac95912b63106537c35291dfe42b8fe2de33f1f9",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Aviation Week Network",
+      "source_name": "legacy",
+      "source_qid": "Q28208683",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fe8cdcf4152a9ab919caaf0eac95912b63106537c35291dfe42b8fe2de33f1f9.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/Screenshot 2026-11-04 095334.png",
+      "sha256": "a61ddea7a91609ae409107232fe5efddee46beb1aba7306ac0a070dead1c2c47"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q28208683",
+  "lookup_name": "Aviation Week Network",
+  "member_canonical_brand_ids": [
+    "qid:Q28208683"
+  ],
+  "member_qids": [
+    "Q28208683"
+  ],
+  "official_websites": [
+    "http://aviationweek.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "aviationweek.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

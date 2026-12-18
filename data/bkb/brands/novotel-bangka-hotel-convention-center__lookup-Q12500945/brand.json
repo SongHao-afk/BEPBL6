@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Accor Live Limitless",
+    "Hotel Novotel Bangka",
+    "Novotel Bangka Golf & Convention",
+    "Novotel Bangka Hotel & Convention Center"
+  ],
+  "all_legitimate_domains": [
+    "all.accor.com"
+  ],
+  "direct_domains": [
+    "all.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "all.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9585d1ab5247122b7561a7f3d839531bf570e63ce85ecb728b06967eb476f63e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "9585d1ab5247122b7561a7f3d839531bf570e63ce85ecb728b06967eb476f63e",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Novotel Bangka Hotel & Convention Center",
+      "source_name": "legacy",
+      "source_qid": "Q12500945",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9585d1ab5247122b7561a7f3d839531bf570e63ce85ecb728b06967eb476f63e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12500945",
+  "lookup_name": "Novotel Bangka Hotel & Convention Center",
+  "member_canonical_brand_ids": [
+    "qid:Q12500945"
+  ],
+  "member_qids": [
+    "Q12500945"
+  ],
+  "official_websites": [
+    "https://all.accor.com/hotel/7297/index.en.shtml"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

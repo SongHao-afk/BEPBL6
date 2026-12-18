@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Verve",
+    "Verve Group",
+    "Verve Group SE",
+    "Verve Group SE / Verve Group, Inc.",
+    "Verve Group, Inc."
+  ],
+  "all_legitimate_domains": [
+    "verve.com"
+  ],
+  "direct_domains": [
+    "verve.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "verve.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ce13ccf3e033699a3445455fb098edb4d01fe72bfe1eabc8ded2d872c482d838.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ce13ccf3e033699a3445455fb098edb4d01fe72bfe1eabc8ded2d872c482d838",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Verve Group",
+      "source_name": "legacy",
+      "source_qid": "Q136764101",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ce13ccf3e033699a3445455fb098edb4d01fe72bfe1eabc8ded2d872c482d838.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "ca8a2307477868c6bc643b0cd69facd7c6a810dcd2f25b8828bade9f749df444"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q136764101",
+  "lookup_name": "Verve Group",
+  "member_canonical_brand_ids": [
+    "qid:Q136764101"
+  ],
+  "member_qids": [
+    "Q136764101"
+  ],
+  "official_websites": [
+    "https://verve.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "verve.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

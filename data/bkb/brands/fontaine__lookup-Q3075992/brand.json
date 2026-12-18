@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Fontaine",
+    "フォンテーヌ"
+  ],
+  "all_legitimate_domains": [
+    "gallicaintramuros.bnf.fr"
+  ],
+  "direct_domains": [
+    "gallicaintramuros.bnf.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gallicaintramuros.bnf.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3180e57129414bfac1cb8b94b5fcf1ccb726654489f9901a04475352b1d731a5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3180e57129414bfac1cb8b94b5fcf1ccb726654489f9901a04475352b1d731a5",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Fontaine",
+      "source_name": "legacy",
+      "source_qid": "Q3075992",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3180e57129414bfac1cb8b94b5fcf1ccb726654489f9901a04475352b1d731a5.svg"
+    },
+    {
+      "asset_path": "logos/ac67ffa67b713a9d8ff5981f58d15f5b474a0c6871712088bf8b41f418c3e2f8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ac67ffa67b713a9d8ff5981f58d15f5b474a0c6871712088bf8b41f418c3e2f8",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Fontaine",
+      "source_name": "legacy",
+      "source_qid": "Q3075992",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ac67ffa67b713a9d8ff5981f58d15f5b474a0c6871712088bf8b41f418c3e2f8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3075992",
+  "lookup_name": "Fontaine",
+  "member_canonical_brand_ids": [
+    "qid:Q3075992"
+  ],
+  "member_qids": [
+    "Q3075992"
+  ],
+  "official_websites": [
+    "http://gallicaintramuros.bnf.fr/ark:/12148/cb32776331v/date"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bnf.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

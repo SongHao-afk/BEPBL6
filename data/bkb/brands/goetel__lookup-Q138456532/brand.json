@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Goetel"
+  ],
+  "all_legitimate_domains": [
+    "goetel.de"
+  ],
+  "direct_domains": [
+    "goetel.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "goetel.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/deb4ce027f45461cc591685987b784db0b55e71aea455a1d68a67d2422144e4f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "deb4ce027f45461cc591685987b784db0b55e71aea455a1d68a67d2422144e4f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Goetel",
+      "source_name": "legacy",
+      "source_qid": "Q138456532",
+      "source_role": "BASE",
+      "source_asset_path": "assets/deb4ce027f45461cc591685987b784db0b55e71aea455a1d68a67d2422144e4f.svg"
+    },
+    {
+      "asset_path": "logos/f1932c1aa0bd3ec0e91bf470c4d689af4eac921d3bbbdec8b172c5f178cfd792.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f1932c1aa0bd3ec0e91bf470c4d689af4eac921d3bbbdec8b172c5f178cfd792",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Goetel",
+      "source_name": "legacy",
+      "source_qid": "Q138456532",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f1932c1aa0bd3ec0e91bf470c4d689af4eac921d3bbbdec8b172c5f178cfd792.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q138456532",
+  "lookup_name": "Goetel",
+  "member_canonical_brand_ids": [
+    "qid:Q138456532"
+  ],
+  "member_qids": [
+    "Q138456532"
+  ],
+  "official_websites": [
+    "https://www.goetel.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "goetel.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

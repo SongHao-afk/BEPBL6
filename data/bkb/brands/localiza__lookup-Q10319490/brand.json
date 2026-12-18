@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "L&Co",
+    "Localiza",
+    "Localiza Aluguel de Carros",
+    "Localiza Hertz",
+    "Localiza&Co",
+    "لوکالیزا"
+  ],
+  "all_legitimate_domains": [
+    "localiza.com"
+  ],
+  "direct_domains": [
+    "localiza.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "localiza.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/19d8bd5584410620cc3380aa8c50a8fc410598eb98f0240112a8d3a81a5362bc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "19d8bd5584410620cc3380aa8c50a8fc410598eb98f0240112a8d3a81a5362bc",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Localiza",
+      "source_name": "legacy",
+      "source_qid": "Q10319490",
+      "source_role": "BASE",
+      "source_asset_path": "assets/19d8bd5584410620cc3380aa8c50a8fc410598eb98f0240112a8d3a81a5362bc.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10319490",
+  "lookup_name": "Localiza",
+  "member_canonical_brand_ids": [
+    "qid:Q10319490"
+  ],
+  "member_qids": [
+    "Q10319490"
+  ],
+  "official_websites": [
+    "https://www.localiza.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "localiza.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

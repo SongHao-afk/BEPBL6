@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Iomega",
+    "lenovo EMC²",
+    "LenovoEMC",
+    "آئیومیگا",
+    "یومگا",
+    "アイオメガ",
+    "아이오메가"
+  ],
+  "all_legitimate_domains": [
+    "lenovo.com"
+  ],
+  "direct_domains": [
+    "lenovo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lenovo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/422f42f97bc8d3d17313dff4781262115246e060b385b6f53ece2ac1ee99a68a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "422f42f97bc8d3d17313dff4781262115246e060b385b6f53ece2ac1ee99a68a",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "LenovoEMC",
+      "source_name": "legacy",
+      "source_qid": "Q1327887",
+      "source_role": "BASE",
+      "source_asset_path": "assets/422f42f97bc8d3d17313dff4781262115246e060b385b6f53ece2ac1ee99a68a.svg"
+    },
+    {
+      "asset_path": "logos/d2b932928b813b76c3f3e3ff80b38900cc6693146486e0b64e609643dc8fa062.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d2b932928b813b76c3f3e3ff80b38900cc6693146486e0b64e609643dc8fa062",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "LenovoEMC",
+      "source_name": "legacy",
+      "source_qid": "Q1327887",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d2b932928b813b76c3f3e3ff80b38900cc6693146486e0b64e609643dc8fa062.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1327887",
+  "lookup_name": "LenovoEMC",
+  "member_canonical_brand_ids": [
+    "qid:Q1327887"
+  ],
+  "member_qids": [
+    "Q1327887"
+  ],
+  "official_websites": [
+    "https://www.lenovo.com/es/es/data-center/storage/",
+    "https://www.lenovo.com/fr/fr/servers-storage/storage/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lenovo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

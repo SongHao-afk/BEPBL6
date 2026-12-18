@@ -1,0 +1,117 @@
+{
+  "aliases": [
+    "Bell Bank"
+  ],
+  "all_legitimate_domains": [
+    "bellbanks.com"
+  ],
+  "direct_domains": [
+    "bellbanks.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bellbanks.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/88a8770ebd2430b8abf1c63b57c8feab5f07350f026d020f64607dab01881472.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "88a8770ebd2430b8abf1c63b57c8feab5f07350f026d020f64607dab01881472",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Bell Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27983577",
+      "source_role": "BASE",
+      "source_asset_path": "assets/88a8770ebd2430b8abf1c63b57c8feab5f07350f026d020f64607dab01881472.svg"
+    },
+    {
+      "asset_path": "logos/9621a748f930f66a538a386f1c36a3b376d620308850195a6ecb5afcfe5713f6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9621a748f930f66a538a386f1c36a3b376d620308850195a6ecb5afcfe5713f6",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Bell Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27983577",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9621a748f930f66a538a386f1c36a3b376d620308850195a6ecb5afcfe5713f6.png"
+    },
+    {
+      "asset_path": "logos/cc13c19d0d50b65c4ffb89cd33431bcf750e78e959d619b1bfb4594fff11ed92.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "cc13c19d0d50b65c4ffb89cd33431bcf750e78e959d619b1bfb4594fff11ed92",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "Bell Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27983577",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cc13c19d0d50b65c4ffb89cd33431bcf750e78e959d619b1bfb4594fff11ed92.webp"
+    },
+    {
+      "asset_path": "logos/eb6871e762d9c9b14deea5904787e332b6ce62f440f0bf0afd5d1cf678d548ef.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "eb6871e762d9c9b14deea5904787e332b6ce62f440f0bf0afd5d1cf678d548ef",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Bell Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27983577",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eb6871e762d9c9b14deea5904787e332b6ce62f440f0bf0afd5d1cf678d548ef.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27983577",
+  "lookup_name": "Bell Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q27983577"
+  ],
+  "member_qids": [
+    "Q27983577"
+  ],
+  "official_websites": [
+    "https://bellbanks.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bellbanks.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

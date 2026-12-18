@@ -1,0 +1,70 @@
+{
+  "aliases": [
+    "Garantia Data",
+    "Redis",
+    "Redis (company)",
+    "Redis (entreprise)",
+    "Redis Inc.",
+    "Redis Labs",
+    "Redis, Inc.",
+    "Redis, Ltd.",
+    "redislabs",
+    "רדיס לאבס",
+    "레디스"
+  ],
+  "all_legitimate_domains": [
+    "redislabs.com"
+  ],
+  "direct_domains": [
+    "redislabs.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "redislabs.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7d79c5971430cc0344c10e647a3dc4cc1ea48639033cef85e2ab0f7387796048.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7d79c5971430cc0344c10e647a3dc4cc1ea48639033cef85e2ab0f7387796048",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Redis",
+      "source_name": "legacy",
+      "source_qid": "Q17086822",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7d79c5971430cc0344c10e647a3dc4cc1ea48639033cef85e2ab0f7387796048.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17086822",
+  "lookup_name": "Redis",
+  "member_canonical_brand_ids": [
+    "qid:Q17086822"
+  ],
+  "member_qids": [
+    "Q17086822"
+  ],
+  "official_websites": [
+    "http://www.redislabs.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "redislabs.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,56 @@
+{
+  "aliases": [
+    "Panafacom",
+    "PFU",
+    "PFU Limited",
+    "ウノケ電子工業",
+    "パナファコム",
+    "ユーザック電子工業"
+  ],
+  "all_legitimate_domains": [
+    "pfu.fujitsu.com"
+  ],
+  "direct_domains": [
+    "pfu.fujitsu.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pfu.fujitsu.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/788ffa351b740436ff36fbc08982908e2c7b1213ba79c04719937e0a4429863e.png",
+      "sha256": "788ffa351b740436ff36fbc08982908e2c7b1213ba79c04719937e0a4429863e",
+      "source_url": "https://www.pfu.ricoh.com/favicon.ico",
+      "source_page": "https://www.pfu.ricoh.com/",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7129795",
+  "lookup_name": "Panafacom",
+  "member_canonical_brand_ids": [
+    "qid:Q7129795"
+  ],
+  "member_qids": [
+    "Q7129795"
+  ],
+  "official_websites": [
+    "https://www.pfu.fujitsu.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fujitsu.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "CheBanca!",
+    "Mediobanca Premier"
+  ],
+  "all_legitimate_domains": [
+    "mediobancapremier.com"
+  ],
+  "direct_domains": [
+    "mediobancapremier.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mediobancapremier.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ebcbebbeba246e77d3964b5880da7a875191bea78fb27432dcdf25b7a9213bdc.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ebcbebbeba246e77d3964b5880da7a875191bea78fb27432dcdf25b7a9213bdc",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Mediobanca Premier",
+      "source_name": "legacy",
+      "source_qid": "Q3127318",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ebcbebbeba246e77d3964b5880da7a875191bea78fb27432dcdf25b7a9213bdc.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3127318",
+  "lookup_name": "Mediobanca Premier",
+  "member_canonical_brand_ids": [
+    "qid:Q3127318"
+  ],
+  "member_qids": [
+    "Q3127318"
+  ],
+  "official_websites": [
+    "https://www.mediobancapremier.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mediobancapremier.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

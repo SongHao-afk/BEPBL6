@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Magisto",
+    "مجیستو"
+  ],
+  "all_legitimate_domains": [
+    "magisto.com"
+  ],
+  "direct_domains": [
+    "magisto.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "magisto.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0098f8c67af44762059cf4a377362639e2cd1170d070df4bb25d06ee47fb1ad9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0098f8c67af44762059cf4a377362639e2cd1170d070df4bb25d06ee47fb1ad9",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Magisto",
+      "source_name": "legacy",
+      "source_qid": "Q6731136",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0098f8c67af44762059cf4a377362639e2cd1170d070df4bb25d06ee47fb1ad9.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6731136",
+  "lookup_name": "Magisto",
+  "member_canonical_brand_ids": [
+    "qid:Q6731136"
+  ],
+  "member_qids": [
+    "Q6731136"
+  ],
+  "official_websites": [
+    "http://www.magisto.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "magisto.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

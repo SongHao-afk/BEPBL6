@@ -1,0 +1,118 @@
+{
+  "aliases": [
+    "JBF Sparebank",
+    "Jernbanepersonalets Sparebank"
+  ],
+  "all_legitimate_domains": [
+    "jbf.no"
+  ],
+  "direct_domains": [
+    "jbf.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jbf.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0bd6a95f64ad45153249fee8d4644fa144bd85bcd525d5bcfaaea07c1cceae52.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "0bd6a95f64ad45153249fee8d4644fa144bd85bcd525d5bcfaaea07c1cceae52",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "JBF Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q97192186",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0bd6a95f64ad45153249fee8d4644fa144bd85bcd525d5bcfaaea07c1cceae52.webp"
+    },
+    {
+      "asset_path": "logos/268d75fd1f0bb6ff171927d276f984ed357a52cb6d705196d51cfb835cc4aded.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "268d75fd1f0bb6ff171927d276f984ed357a52cb6d705196d51cfb835cc4aded",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "JBF Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q97192186",
+      "source_role": "BASE",
+      "source_asset_path": "assets/268d75fd1f0bb6ff171927d276f984ed357a52cb6d705196d51cfb835cc4aded.svg"
+    },
+    {
+      "asset_path": "logos/355853781c4df7565e0b696f3d4436f8ee4e20f9c59c052016b46d0a8f36fbfc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "355853781c4df7565e0b696f3d4436f8ee4e20f9c59c052016b46d0a8f36fbfc",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "JBF Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q97192186",
+      "source_role": "BASE",
+      "source_asset_path": "assets/355853781c4df7565e0b696f3d4436f8ee4e20f9c59c052016b46d0a8f36fbfc.svg"
+    },
+    {
+      "asset_path": "logos/d03eaadf12b92016ace1e2c959b35fc797a606684dbcbfde5c1256b042beacaa.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d03eaadf12b92016ace1e2c959b35fc797a606684dbcbfde5c1256b042beacaa",
+      "source_extension": ".jpg",
+      "source_file": "logo_05.jpg",
+      "source_folder": "JBF Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q97192186",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d03eaadf12b92016ace1e2c959b35fc797a606684dbcbfde5c1256b042beacaa.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q97192186",
+  "lookup_name": "JBF Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q97192186"
+  ],
+  "member_qids": [
+    "Q97192186"
+  ],
+  "official_websites": [
+    "https://www.jbf.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "jbf.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

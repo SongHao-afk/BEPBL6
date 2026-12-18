@@ -1,0 +1,32 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q57942810",
+  "member_canonical_brand_ids": [
+    "qid:Q57942810"
+  ],
+  "member_qids": [
+    "Q57942810"
+  ],
+  "source_assets": [
+    "audit-20261023/27ee3e10dc5ead0060ce0063e1fee8b3477e883dde67c8795630cf6e96d2e471.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/27ee3e10dc5ead0060ce0063e1fee8b3477e883dde67c8795630cf6e96d2e471.png",
+          "source_url": "https://webcore.unm.edu/v1/images/unm.ico",
+          "source_page": "https://elibrary.unm.edu"
+        }
+      ]
+    }
+  ]
+}

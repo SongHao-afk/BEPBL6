@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "MAFRA",
+    "Mafra (Czechy)",
+    "MAFRA, a.s.",
+    "مافرا"
+  ],
+  "all_legitimate_domains": [
+    "mafra.cz"
+  ],
+  "direct_domains": [
+    "mafra.cz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mafra.cz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/11c18e64a998b92c13ee29faa0e0ca5feb6488fc65f60135fb6a04728a1a93dc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "11c18e64a998b92c13ee29faa0e0ca5feb6488fc65f60135fb6a04728a1a93dc",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "MAFRA",
+      "source_name": "legacy",
+      "source_qid": "Q6714157",
+      "source_role": "BASE",
+      "source_asset_path": "assets/11c18e64a998b92c13ee29faa0e0ca5feb6488fc65f60135fb6a04728a1a93dc.png"
+    },
+    {
+      "asset_path": "logos/8b2cfb228105c804954810f8dba812e1bdc5a672d4ad4effd1f3146636a579fb.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8b2cfb228105c804954810f8dba812e1bdc5a672d4ad4effd1f3146636a579fb",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "MAFRA",
+      "source_name": "legacy",
+      "source_qid": "Q6714157",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8b2cfb228105c804954810f8dba812e1bdc5a672d4ad4effd1f3146636a579fb.png"
+    },
+    {
+      "asset_path": "logos/be86d7ceadf9e66c51247e6443473c49179e76c49934beb77531f05e82259994.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "be86d7ceadf9e66c51247e6443473c49179e76c49934beb77531f05e82259994",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "MAFRA",
+      "source_name": "legacy",
+      "source_qid": "Q6714157",
+      "source_role": "BASE",
+      "source_asset_path": "assets/be86d7ceadf9e66c51247e6443473c49179e76c49934beb77531f05e82259994.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6714157",
+  "lookup_name": "MAFRA",
+  "member_canonical_brand_ids": [
+    "qid:Q6714157"
+  ],
+  "member_qids": [
+    "Q6714157"
+  ],
+  "official_websites": [
+    "http://www.mafra.cz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mafra.cz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

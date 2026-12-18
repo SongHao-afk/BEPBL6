@@ -1,0 +1,128 @@
+{
+  "aliases": [
+    "Publix",
+    "Publix Super Markets",
+    "Publix Super Markets Inc.",
+    "Publix超市",
+    "פבליקס",
+    "פבליקס סופרמרקטים",
+    "פובליקס",
+    "ببليكس",
+    "پابلیکس",
+    "پبلکس",
+    "大眾超市",
+    "퍼블릭스"
+  ],
+  "all_legitimate_domains": [
+    "corporate.publix.com"
+  ],
+  "direct_domains": [
+    "corporate.publix.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "corporate.publix.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/178b920e48333f0f57c4790e3aa248ab31515140da8cc2ea129b8e13bd8fde41.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "178b920e48333f0f57c4790e3aa248ab31515140da8cc2ea129b8e13bd8fde41",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Publix",
+      "source_name": "legacy",
+      "source_qid": "Q672170",
+      "source_role": "BASE",
+      "source_asset_path": "assets/178b920e48333f0f57c4790e3aa248ab31515140da8cc2ea129b8e13bd8fde41.svg"
+    },
+    {
+      "asset_path": "logos/216a5a1235eb0c3a25277d1d4f43ad2d51313836bd4e2fcb79ecf2ee41a37b81.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "216a5a1235eb0c3a25277d1d4f43ad2d51313836bd4e2fcb79ecf2ee41a37b81",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Publix",
+      "source_name": "legacy",
+      "source_qid": "Q672170",
+      "source_role": "BASE",
+      "source_asset_path": "assets/216a5a1235eb0c3a25277d1d4f43ad2d51313836bd4e2fcb79ecf2ee41a37b81.png"
+    },
+    {
+      "asset_path": "logos/e1a0f0863b2d8dfcb10a4a7233ce9e8f206a74ae147b4d56b5777d19381fe113.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e1a0f0863b2d8dfcb10a4a7233ce9e8f206a74ae147b4d56b5777d19381fe113",
+      "source_extension": ".svg",
+      "source_file": "logo_12.svg",
+      "source_folder": "Publix",
+      "source_name": "legacy",
+      "source_qid": "Q672170",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e1a0f0863b2d8dfcb10a4a7233ce9e8f206a74ae147b4d56b5777d19381fe113.svg"
+    },
+    {
+      "asset_path": "logos/e4774e98a30e9b935a981468d081b640e4daf08f6125892c73e1535e81127a46.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e4774e98a30e9b935a981468d081b640e4daf08f6125892c73e1535e81127a46",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Publix",
+      "source_name": "legacy",
+      "source_qid": "Q672170",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e4774e98a30e9b935a981468d081b640e4daf08f6125892c73e1535e81127a46.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q672170",
+  "lookup_name": "Publix",
+  "member_canonical_brand_ids": [
+    "qid:Q672170"
+  ],
+  "member_qids": [
+    "Q672170"
+  ],
+  "official_websites": [
+    "https://corporate.publix.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "publix.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

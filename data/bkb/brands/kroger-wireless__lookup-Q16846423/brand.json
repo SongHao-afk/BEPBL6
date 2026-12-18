@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "I-wireless",
+    "Kroger Wireless"
+  ],
+  "all_legitimate_domains": [
+    "krogerwireless.com"
+  ],
+  "direct_domains": [
+    "krogerwireless.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "krogerwireless.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b0b2895dd6e5245cda80619e6f4a178c2733e3f768ca93a0d6cee265c84965f3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b0b2895dd6e5245cda80619e6f4a178c2733e3f768ca93a0d6cee265c84965f3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Kroger Wireless",
+      "source_name": "legacy",
+      "source_qid": "Q16846423",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b0b2895dd6e5245cda80619e6f4a178c2733e3f768ca93a0d6cee265c84965f3.png"
+    },
+    {
+      "asset_path": "logos/bd6f2d26587f73646cded83bacc13c6c7f80ed45e48458cf8b124a3c4b6643df.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "bd6f2d26587f73646cded83bacc13c6c7f80ed45e48458cf8b124a3c4b6643df",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Kroger Wireless",
+      "source_name": "legacy",
+      "source_qid": "Q16846423",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bd6f2d26587f73646cded83bacc13c6c7f80ed45e48458cf8b124a3c4b6643df.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q16846423",
+  "lookup_name": "Kroger Wireless",
+  "member_canonical_brand_ids": [
+    "qid:Q16846423"
+  ],
+  "member_qids": [
+    "Q16846423"
+  ],
+  "official_websites": [
+    "https://www.krogerwireless.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "krogerwireless.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,31 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q110999039",
+  "member_canonical_brand_ids": [
+    "qid:Q110999039"
+  ],
+  "member_qids": [
+    "Q110999039"
+  ],
+  "source_assets": [
+    "assets/9df0f6eed06d6e8cbddf1f3b4b8c208a4796a3b87e4fee5d67bbcf08ba2c86d2.webp",
+    "assets/b0d9ba9e9bb4e0c1ebd32266eba505d0d6b277eae7cdb30b3a03b1afc7c01152.webp",
+    "assets/e998e60d5b1c4c7943fa62ee4124ea881088779d011c7def02803268bffd8f67.webp",
+    "assets/fc78250893ae574631ff5a0f3a37f68f00546f1710b918593cef79f59c255d0c.webp"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [
+        "logos/aae6faef25dd11f8119b8f4a84b9811291f201e969652fde6ec0f5a558c68479.png"
+      ],
+      "added_sources": []
+    }
+  ]
+}

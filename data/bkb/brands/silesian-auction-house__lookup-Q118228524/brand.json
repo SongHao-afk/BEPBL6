@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Silesian Auction House",
+    "Śląski Dom Aukcyjny"
+  ],
+  "all_legitimate_domains": [
+    "sda.art.pl"
+  ],
+  "direct_domains": [
+    "sda.art.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sda.art.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2bcee810671dc27644a96da2f5e3a6b5cdd6b77653faf077cadda743c85c3202.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2bcee810671dc27644a96da2f5e3a6b5cdd6b77653faf077cadda743c85c3202",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Silesian Auction House",
+      "source_name": "legacy",
+      "source_qid": "Q118228524",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2bcee810671dc27644a96da2f5e3a6b5cdd6b77653faf077cadda743c85c3202.svg"
+    },
+    {
+      "asset_path": "logos/d34e22ee6683183bf824071bef909135e7fc1c670d92b9b1972e03b0a38fcb80.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d34e22ee6683183bf824071bef909135e7fc1c670d92b9b1972e03b0a38fcb80",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Silesian Auction House",
+      "source_name": "legacy",
+      "source_qid": "Q118228524",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d34e22ee6683183bf824071bef909135e7fc1c670d92b9b1972e03b0a38fcb80.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q118228524",
+  "lookup_name": "Silesian Auction House",
+  "member_canonical_brand_ids": [
+    "qid:Q118228524"
+  ],
+  "member_qids": [
+    "Q118228524"
+  ],
+  "official_websites": [
+    "http://www.sda.art.pl"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "art.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

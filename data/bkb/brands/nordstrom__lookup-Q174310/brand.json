@@ -1,0 +1,89 @@
+{
+  "aliases": [
+    "Nordstrom",
+    "شركة نوردستروم",
+    "نورداستروم",
+    "نوردستروم",
+    "نورڈ اسٹرم",
+    "نۆرد سترۆم",
+    "นอร์ดสตรึม",
+    "ノードストローム",
+    "諾德斯特倫",
+    "诺德斯特龙百货公司",
+    "노드스트롬"
+  ],
+  "all_legitimate_domains": [
+    "nordstrom.com"
+  ],
+  "direct_domains": [
+    "nordstrom.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nordstrom.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/bc2ad649e52943366da2a5a38f99625b1b71b01f7e553b39706a4d12dfe1578c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "bc2ad649e52943366da2a5a38f99625b1b71b01f7e553b39706a4d12dfe1578c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Nordstrom",
+      "source_name": "legacy",
+      "source_qid": "Q174310",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bc2ad649e52943366da2a5a38f99625b1b71b01f7e553b39706a4d12dfe1578c.svg"
+    },
+    {
+      "asset_path": "logos/edfde8ff9f3a11a76ad841195f2d7ff3b5ff9a73a28814928bdb47434abb117b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "edfde8ff9f3a11a76ad841195f2d7ff3b5ff9a73a28814928bdb47434abb117b",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Nordstrom",
+      "source_name": "legacy",
+      "source_qid": "Q174310",
+      "source_role": "BASE",
+      "source_asset_path": "assets/edfde8ff9f3a11a76ad841195f2d7ff3b5ff9a73a28814928bdb47434abb117b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q174310",
+  "lookup_name": "Nordstrom",
+  "member_canonical_brand_ids": [
+    "qid:Q174310"
+  ],
+  "member_qids": [
+    "Q174310"
+  ],
+  "official_websites": [
+    "http://www.nordstrom.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nordstrom.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

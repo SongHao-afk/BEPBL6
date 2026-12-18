@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "OARnet",
+    "Ohio Academic Resources Network",
+    "شبکه منابع آکادمیک اوهایو"
+  ],
+  "all_legitimate_domains": [
+    "oar.net"
+  ],
+  "direct_domains": [
+    "oar.net"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "oar.net",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/cf99c20bd80ad43f9b42cb6b2ce283d16c66f4eb428bd52947c7154a87350811.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "cf99c20bd80ad43f9b42cb6b2ce283d16c66f4eb428bd52947c7154a87350811",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "OARnet",
+      "source_name": "legacy",
+      "source_qid": "Q7072288",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cf99c20bd80ad43f9b42cb6b2ce283d16c66f4eb428bd52947c7154a87350811.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7072288",
+  "lookup_name": "OARnet",
+  "member_canonical_brand_ids": [
+    "qid:Q7072288"
+  ],
+  "member_qids": [
+    "Q7072288"
+  ],
+  "official_websites": [
+    "https://www.oar.net/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "oar.net"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

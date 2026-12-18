@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "National Grand Bank"
+  ],
+  "all_legitimate_domains": [
+    "ngbank.com"
+  ],
+  "direct_domains": [
+    "ngbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ngbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/118f71a12814d60fec627c5330516a2d6987f2acc086fad04f42084436996291.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "118f71a12814d60fec627c5330516a2d6987f2acc086fad04f42084436996291",
+      "source_extension": ".jpg",
+      "source_file": "logo_10.jpg",
+      "source_folder": "National Grand Bank",
+      "source_name": "legacy",
+      "source_qid": "Q29094168",
+      "source_role": "BASE",
+      "source_asset_path": "assets/118f71a12814d60fec627c5330516a2d6987f2acc086fad04f42084436996291.jpg"
+    },
+    {
+      "asset_path": "logos/8e2806cdd6071dfc7bd174ccfed0429fc090a78b1f95f889259eedff6cadcb19.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "8e2806cdd6071dfc7bd174ccfed0429fc090a78b1f95f889259eedff6cadcb19",
+      "source_extension": ".jpg",
+      "source_file": "logo_09.jpg",
+      "source_folder": "National Grand Bank",
+      "source_name": "legacy",
+      "source_qid": "Q29094168",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8e2806cdd6071dfc7bd174ccfed0429fc090a78b1f95f889259eedff6cadcb19.jpg"
+    },
+    {
+      "asset_path": "logos/fc189dcb53831a000e203902151a80dd16c6b42f3204fd54cfb18e7880623c77.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fc189dcb53831a000e203902151a80dd16c6b42f3204fd54cfb18e7880623c77",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "National Grand Bank",
+      "source_name": "legacy",
+      "source_qid": "Q29094168",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fc189dcb53831a000e203902151a80dd16c6b42f3204fd54cfb18e7880623c77.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q29094168",
+  "lookup_name": "National Grand Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q29094168"
+  ],
+  "member_qids": [
+    "Q29094168"
+  ],
+  "official_websites": [
+    "https://www.ngbank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ngbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

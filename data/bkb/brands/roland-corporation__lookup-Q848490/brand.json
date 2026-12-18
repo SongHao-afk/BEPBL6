@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Cakewalk Sonar",
+    "Edirol",
+    "HP-Sarja",
+    "Roland",
+    "Roland Brasil",
+    "Roland Corp.",
+    "Roland Corporation",
+    "Roland Korporasie",
+    "תאגיד רולנד",
+    "رولند",
+    "رولینڈ کارپوریشن",
+    "شركة رولاند",
+    "โรแลนด์คอร์ปอเรชัน",
+    "ローランド",
+    "乐兰",
+    "乐兰公司",
+    "樂蘭",
+    "樂蘭公司",
+    "罗兰",
+    "罗兰公司",
+    "롤랜드"
+  ],
+  "all_legitimate_domains": [
+    "roland.com"
+  ],
+  "direct_domains": [
+    "roland.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "roland.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/087e7fd64e818134c89b6665b24ed9bc52f9505df78a978fda5d2a32d1c2396e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "087e7fd64e818134c89b6665b24ed9bc52f9505df78a978fda5d2a32d1c2396e",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Roland Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q848490",
+      "source_role": "BASE",
+      "source_asset_path": "assets/087e7fd64e818134c89b6665b24ed9bc52f9505df78a978fda5d2a32d1c2396e.png"
+    },
+    {
+      "asset_path": "logos/fb6b204e8906fde6ffec5e226695467f999c3a4d0af67a9098b7175097394916.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "fb6b204e8906fde6ffec5e226695467f999c3a4d0af67a9098b7175097394916",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Roland Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q848490",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fb6b204e8906fde6ffec5e226695467f999c3a4d0af67a9098b7175097394916.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q848490",
+  "lookup_name": "Roland Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q848490"
+  ],
+  "member_qids": [
+    "Q848490"
+  ],
+  "official_websites": [
+    "http://www.roland.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "roland.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

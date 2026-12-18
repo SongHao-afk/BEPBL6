@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Afghan National Bank",
+    "Afghanische Nationalbank",
+    "Ashami",
+    "Bank-e-Millie Afghan",
+    "Banka Millie Afghan",
+    "Banque Nationale d'Afghanistan",
+    "BMA",
+    "Shirkat-i-Ashami Milli Afghan",
+    "بانک ملی افغانستان",
+    "بنك ملي أفغاني"
+  ],
+  "all_legitimate_domains": [
+    "bma.com.af"
+  ],
+  "direct_domains": [
+    "bma.com.af"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bma.com.af",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c3c0d4854672579336d5455e5b3ffae8c6633aee7b59806d58bb192f1bbb51a4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c3c0d4854672579336d5455e5b3ffae8c6633aee7b59806d58bb192f1bbb51a4",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Bank-e-Millie_Afghan",
+      "source_name": "person_filtered",
+      "source_qid": "Q4856250",
+      "source_role": "FILTERED",
+      "source_asset_path": "assets/c3c0d4854672579336d5455e5b3ffae8c6633aee7b59806d58bb192f1bbb51a4.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4856250",
+  "lookup_name": "Bank-e-Millie Afghan",
+  "member_canonical_brand_ids": [
+    "qid:Q4856250"
+  ],
+  "member_qids": [
+    "Q4856250"
+  ],
+  "official_websites": [
+    "https://www.bma.com.af/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bma.com.af"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,59 @@
+{
+  "aliases": [
+    "Neftmagistral",
+    "Братья Караваевы",
+    "Магбургер",
+    "Нефтьмагистраль"
+  ],
+  "all_legitimate_domains": [
+    "neftm.ru"
+  ],
+  "direct_domains": [
+    "neftm.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "neftm.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5b0c3e95bcd7f3ebaf18eedb3479901bd6410cb96edf4a07b38e8fc86378a7de.png",
+      "sha256": "5b0c3e95bcd7f3ebaf18eedb3479901bd6410cb96edf4a07b38e8fc86378a7de",
+      "source_url": "https://neftm.ru/favicon.ico",
+      "source_page": "https://neftm.ru",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "fbc71c4047010f5273b769e87af4d505ebe581da48a3857383b85b1d783620a7"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q62544323",
+  "lookup_name": "Neftmagistral",
+  "member_canonical_brand_ids": [
+    "qid:Q62544323"
+  ],
+  "member_qids": [
+    "Q62544323"
+  ],
+  "official_websites": [
+    "https://neftm.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "neftm.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

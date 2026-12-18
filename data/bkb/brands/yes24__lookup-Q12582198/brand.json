@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Yes24",
+    "예스24",
+    "예스이십사",
+    "와우북"
+  ],
+  "all_legitimate_domains": [
+    "yes24.com"
+  ],
+  "direct_domains": [
+    "yes24.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "yes24.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/f2381b3c467918ca28258c720fe74ae8769d6b4fc07130b2ebd532f5cff80a72.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "f2381b3c467918ca28258c720fe74ae8769d6b4fc07130b2ebd532f5cff80a72",
+      "source_extension": ".gif",
+      "source_file": "logo_07.gif",
+      "source_folder": "Yes24",
+      "source_name": "legacy",
+      "source_qid": "Q12582198",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f2381b3c467918ca28258c720fe74ae8769d6b4fc07130b2ebd532f5cff80a72.gif"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "c677b7a3c6e76e49b4d57d29d962e8c28f58148f3f65c67440fe6973129e90d7"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12582198",
+  "lookup_name": "Yes24",
+  "member_canonical_brand_ids": [
+    "qid:Q12582198"
+  ],
+  "member_qids": [
+    "Q12582198"
+  ],
+  "official_websites": [
+    "http://www.yes24.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "yes24.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

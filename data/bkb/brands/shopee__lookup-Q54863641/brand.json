@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Shopee",
+    "Shopee Philippines",
+    "shopee.cl",
+    "shopee.co.id",
+    "shopee.co.th",
+    "shopee.com.ar",
+    "shopee.com.br",
+    "shopee.com.co",
+    "shopee.com.hk",
+    "shopee.com.mx",
+    "shopee.com.my",
+    "shopee.ph",
+    "shopee.sg",
+    "shopee.tw",
+    "shopee.vn",
+    "شاپی",
+    "ช้อปปี้",
+    "ຊອບປີ",
+    "蝦皮購物",
+    "쇼피"
+  ],
+  "all_legitimate_domains": [
+    "shopee.com"
+  ],
+  "direct_domains": [
+    "shopee.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "shopee.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d762f6b1a60683aed8bd0732cca82a5341e64cf7d25354103861bec7ca4438c6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d762f6b1a60683aed8bd0732cca82a5341e64cf7d25354103861bec7ca4438c6",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Shopee",
+      "source_name": "legacy",
+      "source_qid": "Q54863641",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d762f6b1a60683aed8bd0732cca82a5341e64cf7d25354103861bec7ca4438c6.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q54863641",
+  "lookup_name": "Shopee",
+  "member_canonical_brand_ids": [
+    "qid:Q54863641"
+  ],
+  "member_qids": [
+    "Q54863641"
+  ],
+  "official_websites": [
+    "https://shopee.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "shopee.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

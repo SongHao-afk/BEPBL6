@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "JA Bank",
+    "JAバンク",
+    "JA銀行",
+    "JA银行",
+    "JA은행",
+    "信連"
+  ],
+  "all_legitimate_domains": [
+    "jabank.org"
+  ],
+  "direct_domains": [
+    "jabank.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jabank.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/bec79e09aa1db1bb69b14c704bd3e23b85173d707c120eae91ce850e1f0d45ab.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "bec79e09aa1db1bb69b14c704bd3e23b85173d707c120eae91ce850e1f0d45ab",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "JA Bank",
+      "source_name": "legacy",
+      "source_qid": "Q10854594",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bec79e09aa1db1bb69b14c704bd3e23b85173d707c120eae91ce850e1f0d45ab.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10854594",
+  "lookup_name": "JA Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q10854594"
+  ],
+  "member_qids": [
+    "Q10854594"
+  ],
+  "official_websites": [
+    "https://www.jabank.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "jabank.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

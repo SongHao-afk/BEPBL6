@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "Ngân hàng quốc tế Taishin",
+    "Taishin International Bank",
+    "TSBank",
+    "TSIB",
+    "Tâi-sin Gîn-hâng",
+    "Tâi-sin Kok-chè Siong-gia̍p Gîn-hâng",
+    "台新商銀",
+    "台新国際商業銀行",
+    "台新國際商業銀行",
+    "台新國際商業銀行股份有限公司",
+    "台新銀",
+    "台新銀行"
+  ],
+  "all_legitimate_domains": [
+    "taishinbank.com.tw"
+  ],
+  "direct_domains": [
+    "taishinbank.com.tw"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "taishinbank.com.tw",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/10d58725b0e2e16da7318ed3b216d8311f893e788276db0e0971b0228f5ad69f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "10d58725b0e2e16da7318ed3b216d8311f893e788276db0e0971b0228f5ad69f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Taishin International Bank",
+      "source_name": "legacy",
+      "source_qid": "Q7676420",
+      "source_role": "BASE",
+      "source_asset_path": "assets/10d58725b0e2e16da7318ed3b216d8311f893e788276db0e0971b0228f5ad69f.png"
+    },
+    {
+      "asset_path": "logos/dcb512f7c01dd953835c23176dd438b1f2856808e4f2c88b238b9a8ca20c2462.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "dcb512f7c01dd953835c23176dd438b1f2856808e4f2c88b238b9a8ca20c2462",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Taishin International Bank",
+      "source_name": "legacy",
+      "source_qid": "Q7676420",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dcb512f7c01dd953835c23176dd438b1f2856808e4f2c88b238b9a8ca20c2462.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7676420",
+  "lookup_name": "Taishin International Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q7676420"
+  ],
+  "member_qids": [
+    "Q7676420"
+  ],
+  "official_websites": [
+    "https://www.taishinbank.com.tw"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "taishinbank.com.tw"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

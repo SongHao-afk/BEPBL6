@@ -1,0 +1,44 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q209330",
+  "member_qids": [
+    "Q209330"
+  ],
+  "member_canonical_brand_ids": [
+    "qid:Q209330"
+  ],
+  "source_assets": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/2d/b1/012db1a7-249a-86e8-f025-72491c2a6475/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q209330",
+      "revision_id": 2558541585,
+      "languages": [
+        "en",
+        "vi"
+      ]
+    },
+    {
+      "url": "https://apps.apple.com/us/app/instagram/id389801252?uo=4",
+      "app_name": "Instagram",
+      "publisher": "Instagram, Inc."
+    }
+  ],
+  "logo_sources": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/2d/b1/012db1a7-249a-86e8-f025-72491c2a6475/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "page": "https://apps.apple.com/us/app/instagram/id389801252?uo=4"
+    }
+  ],
+  "notes": [
+    "Pending user review; not imported into BKB.",
+    "Original official app icon; not a separate corporate wordmark.",
+    "Domain list is curated and not exhaustive. No feature vectors.",
+    "Separate from the incorrect existing Baga Beach Cottage record; that BKB record was not modified."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Register of financial platform operators",
+    "Реестр операторов финансовых платформ"
+  ],
+  "all_legitimate_domains": [
+    "cbr.ru"
+  ],
+  "direct_domains": [
+    "cbr.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cbr.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1c8988f227a84c465061d6dd41c3f72eaf3602bbe52bb0822636c2441dbf6363.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1c8988f227a84c465061d6dd41c3f72eaf3602bbe52bb0822636c2441dbf6363",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Register of financial platform operators",
+      "source_name": "legacy",
+      "source_qid": "Q138838679",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1c8988f227a84c465061d6dd41c3f72eaf3602bbe52bb0822636c2441dbf6363.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "dfa41d6d68cb7614c00aeca09ec67e11446e6911e71181b89de3c0b4e4f6f506"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q138838679",
+  "lookup_name": "Register of financial platform operators",
+  "member_canonical_brand_ids": [
+    "qid:Q138838679"
+  ],
+  "member_qids": [
+    "Q138838679"
+  ],
+  "official_websites": [
+    "https://www.cbr.ru/fintech/market_place/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cbr.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

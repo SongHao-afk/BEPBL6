@@ -1,0 +1,77 @@
+{
+  "aliases": [
+    "StarHub",
+    "StarHub Limited",
+    "StarHub Ltd",
+    "استارهاب",
+    "اسٹار ہب",
+    "ایستارهاب",
+    "स्टारहब",
+    "স্টারহাব",
+    "スターハブ",
+    "新加坡",
+    "星和",
+    "星和电信",
+    "星和電信"
+  ],
+  "all_legitimate_domains": [
+    "starhub.com"
+  ],
+  "direct_domains": [
+    "starhub.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "starhub.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d0718f7dff9cfd5ea03ae61ffdff694fb0a2da1e422d890be313cdb76bf52ce3.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d0718f7dff9cfd5ea03ae61ffdff694fb0a2da1e422d890be313cdb76bf52ce3",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "StarHub",
+      "source_name": "legacy",
+      "source_qid": "Q7440544",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d0718f7dff9cfd5ea03ae61ffdff694fb0a2da1e422d890be313cdb76bf52ce3.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "0875f334af1e40beda177ed4a5ef7240e6fbc4856362f7443131b09e06a35c6f"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7440544",
+  "lookup_name": "StarHub",
+  "member_canonical_brand_ids": [
+    "qid:Q7440544"
+  ],
+  "member_qids": [
+    "Q7440544"
+  ],
+  "official_websites": [
+    "https://www.starhub.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "starhub.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

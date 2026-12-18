@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Viveport"
+  ],
+  "all_legitimate_domains": [
+    "viveport.com"
+  ],
+  "direct_domains": [
+    "viveport.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "viveport.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1b0d82f1fc09e7928313e4e7b273e4e74b4bd249c89d783806fa3fc30d1414b8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1b0d82f1fc09e7928313e4e7b273e4e74b4bd249c89d783806fa3fc30d1414b8",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Viveport",
+      "source_name": "legacy",
+      "source_qid": "Q113691064",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1b0d82f1fc09e7928313e4e7b273e4e74b4bd249c89d783806fa3fc30d1414b8.svg"
+    },
+    {
+      "asset_path": "logos/969a723fbb53a11d2e4571356892cf4f16a50561b0b62f9fa2d3a64650856858.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "969a723fbb53a11d2e4571356892cf4f16a50561b0b62f9fa2d3a64650856858",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Viveport",
+      "source_name": "legacy",
+      "source_qid": "Q113691064",
+      "source_role": "BASE",
+      "source_asset_path": "assets/969a723fbb53a11d2e4571356892cf4f16a50561b0b62f9fa2d3a64650856858.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q113691064",
+  "lookup_name": "Viveport",
+  "member_canonical_brand_ids": [
+    "qid:Q113691064"
+  ],
+  "member_qids": [
+    "Q113691064"
+  ],
+  "official_websites": [
+    "https://www.viveport.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "viveport.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

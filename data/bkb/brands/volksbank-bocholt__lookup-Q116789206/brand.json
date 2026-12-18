@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Volksbank Bocholt",
+    "Volksbank Bocholt eG"
+  ],
+  "all_legitimate_domains": [
+    "vb-bocholt.de"
+  ],
+  "direct_domains": [
+    "vb-bocholt.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vb-bocholt.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/57625ab5bb0fae1f1ce070574422abf0a93eedae2839b39ae97d5f92b14037cb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "57625ab5bb0fae1f1ce070574422abf0a93eedae2839b39ae97d5f92b14037cb",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Q116789206",
+      "source_name": "legacy",
+      "source_qid": "Q116789206",
+      "source_role": "BASE",
+      "source_asset_path": "assets/57625ab5bb0fae1f1ce070574422abf0a93eedae2839b39ae97d5f92b14037cb.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "61c92591b436a5a6f697cc245db0e2ce4c2aede19a4d6ec46215959f85c70c45"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q116789206",
+  "lookup_name": "Volksbank Bocholt",
+  "member_canonical_brand_ids": [
+    "qid:Q116789206"
+  ],
+  "member_qids": [
+    "Q116789206"
+  ],
+  "official_websites": [
+    "https://www.vb-bocholt.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vb-bocholt.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

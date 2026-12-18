@@ -1,0 +1,135 @@
+{
+  "aliases": [
+    "Galaxy Store",
+    "Gedung Galaxy",
+    "Samsung Application Store",
+    "Samsung Apps",
+    "Samsung Galaxy Apps",
+    "Samsung Galaxy Store",
+    "Siopa Galaxy",
+    "חנות סמסונג גלקסי",
+    "تطبيقات سامسونج",
+    "جالاكسي ستور",
+    "سامسونگ اپس",
+    "متجر تطبيقات سامسونج",
+    "کۆگای بەرنامەکانی سامسۆنگ",
+    "গেলেক্সি ষ্টোৰ",
+    "ছেমছাং গেলেক্সি ষ্টোৰ",
+    "ซัมซุงแอพ",
+    "三星Galaxy Store",
+    "삼성 앱스",
+    "삼성앱스"
+  ],
+  "all_legitimate_domains": [
+    "galaxystore.samsung.com"
+  ],
+  "direct_domains": [
+    "galaxystore.samsung.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "galaxystore.samsung.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1a43acdf5a1f95dd4bbf2274aaec030161a0a30fd0259ba4850b0a202cec1258.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1a43acdf5a1f95dd4bbf2274aaec030161a0a30fd0259ba4850b0a202cec1258",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Galaxy Store",
+      "source_name": "legacy",
+      "source_qid": "Q484531",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1a43acdf5a1f95dd4bbf2274aaec030161a0a30fd0259ba4850b0a202cec1258.svg"
+    },
+    {
+      "asset_path": "logos/466bfa1802115d9a8ef53ab62278f0df859b9f4586a2bddb0e3d1f5e5da0eca2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "466bfa1802115d9a8ef53ab62278f0df859b9f4586a2bddb0e3d1f5e5da0eca2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Galaxy Store",
+      "source_name": "legacy",
+      "source_qid": "Q484531",
+      "source_role": "BASE",
+      "source_asset_path": "assets/466bfa1802115d9a8ef53ab62278f0df859b9f4586a2bddb0e3d1f5e5da0eca2.png"
+    },
+    {
+      "asset_path": "logos/a4622f6aa49ba4c7c49bf72afbe8c0951ced7bd3e8c79093163c9d0df9eda076.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "a4622f6aa49ba4c7c49bf72afbe8c0951ced7bd3e8c79093163c9d0df9eda076",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Galaxy Store",
+      "source_name": "legacy",
+      "source_qid": "Q484531",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a4622f6aa49ba4c7c49bf72afbe8c0951ced7bd3e8c79093163c9d0df9eda076.png"
+    },
+    {
+      "asset_path": "logos/bd67e186bbb0e83748385c50d427911990e0956104a745b1933b9e6e9359e49a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "bd67e186bbb0e83748385c50d427911990e0956104a745b1933b9e6e9359e49a",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Galaxy Store",
+      "source_name": "legacy",
+      "source_qid": "Q484531",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bd67e186bbb0e83748385c50d427911990e0956104a745b1933b9e6e9359e49a.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q484531",
+  "lookup_name": "Galaxy Store",
+  "member_canonical_brand_ids": [
+    "qid:Q484531"
+  ],
+  "member_qids": [
+    "Q484531"
+  ],
+  "official_websites": [
+    "https://galaxystore.samsung.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "samsung.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Vitacost"
+  ],
+  "all_legitimate_domains": [
+    "vitacost.com"
+  ],
+  "direct_domains": [
+    "vitacost.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vitacost.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d067aa536f3123868ed34eba9d47d66391df357b209aa39d21aa4c26d5c7e974.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d067aa536f3123868ed34eba9d47d66391df357b209aa39d21aa4c26d5c7e974",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Vitacost",
+      "source_name": "legacy",
+      "source_qid": "Q7936709",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d067aa536f3123868ed34eba9d47d66391df357b209aa39d21aa4c26d5c7e974.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7936709",
+  "lookup_name": "Vitacost",
+  "member_canonical_brand_ids": [
+    "qid:Q7936709"
+  ],
+  "member_qids": [
+    "Q7936709"
+  ],
+  "official_websites": [
+    "http://www.vitacost.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vitacost.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

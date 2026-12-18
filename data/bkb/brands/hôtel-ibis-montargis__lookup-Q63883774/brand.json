@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Accor Live Limitless",
+    "Hôtel de la Poste",
+    "hôtel Ibis de Montargis",
+    "Hôtel Ibis Montargis"
+  ],
+  "all_legitimate_domains": [
+    "accorhotels.com"
+  ],
+  "direct_domains": [
+    "accorhotels.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "accorhotels.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/63a4362fe72ebe2f4954bbabe6403bc673276f0f9d9a91281af1aa7e9ab88b2f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "63a4362fe72ebe2f4954bbabe6403bc673276f0f9d9a91281af1aa7e9ab88b2f",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Hôtel Ibis Montargis",
+      "source_name": "legacy",
+      "source_qid": "Q63883774",
+      "source_role": "BASE",
+      "source_asset_path": "assets/63a4362fe72ebe2f4954bbabe6403bc673276f0f9d9a91281af1aa7e9ab88b2f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q63883774",
+  "lookup_name": "Hôtel Ibis Montargis",
+  "member_canonical_brand_ids": [
+    "qid:Q63883774"
+  ],
+  "member_qids": [
+    "Q63883774"
+  ],
+  "official_websites": [
+    "https://www.accorhotels.com/gb/hotel-0861-ibis-montargis/index.shtml"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accorhotels.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

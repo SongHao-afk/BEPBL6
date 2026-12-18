@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Ayres",
+    "L. S. Ayres",
+    "L. S. Ayres and Company",
+    "L.S. Ayres",
+    "L.S. Ayres and Company"
+  ],
+  "all_legitimate_domains": [
+    "web.archive.org"
+  ],
+  "direct_domains": [
+    "web.archive.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "web.archive.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/328ef77a3385ea575120039ec7c3d847f20eb910f413e5282d8a045ea301b836.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "328ef77a3385ea575120039ec7c3d847f20eb910f413e5282d8a045ea301b836",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "L. S. Ayres",
+      "source_name": "legacy",
+      "source_qid": "Q16959488",
+      "source_role": "BASE",
+      "source_asset_path": "assets/328ef77a3385ea575120039ec7c3d847f20eb910f413e5282d8a045ea301b836.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q16959488",
+  "lookup_name": "L. S. Ayres",
+  "member_canonical_brand_ids": [
+    "qid:Q16959488"
+  ],
+  "member_qids": [
+    "Q16959488"
+  ],
+  "official_websites": [
+    "https://web.archive.org/*/www.lsayres.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

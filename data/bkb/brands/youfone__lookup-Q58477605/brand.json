@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Youfone"
+  ],
+  "all_legitimate_domains": [
+    "youfone.nl"
+  ],
+  "direct_domains": [
+    "youfone.nl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "youfone.nl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/49cb9580d666d52a4a2fddddfd2ac174b6c442f1ca187acf30fd8dfc9316b77e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "49cb9580d666d52a4a2fddddfd2ac174b6c442f1ca187acf30fd8dfc9316b77e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Youfone",
+      "source_name": "legacy",
+      "source_qid": "Q58477605",
+      "source_role": "BASE",
+      "source_asset_path": "assets/49cb9580d666d52a4a2fddddfd2ac174b6c442f1ca187acf30fd8dfc9316b77e.svg"
+    },
+    {
+      "asset_path": "logos/63efa71c0235d36f229e87b17be9ff93a7b4ea9024dc93fbc4c9f49163147374.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "63efa71c0235d36f229e87b17be9ff93a7b4ea9024dc93fbc4c9f49163147374",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Youfone",
+      "source_name": "legacy",
+      "source_qid": "Q58477605",
+      "source_role": "BASE",
+      "source_asset_path": "assets/63efa71c0235d36f229e87b17be9ff93a7b4ea9024dc93fbc4c9f49163147374.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q58477605",
+  "lookup_name": "Youfone",
+  "member_canonical_brand_ids": [
+    "qid:Q58477605"
+  ],
+  "member_qids": [
+    "Q58477605"
+  ],
+  "official_websites": [
+    "https://www.youfone.nl"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "youfone.nl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,50 @@
+{
+  "aliases": [
+    "Google Trust Services",
+    "Google Trust Services CA",
+    "GTS",
+    "GTS CA",
+    "pki.goog"
+  ],
+  "all_legitimate_domains": [
+    "pki.goog"
+  ],
+  "direct_domains": [
+    "pki.goog"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pki.goog",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "a17a2430518944f3de782d2385829a591c37d9d52a652aac6f18ff1ff53daa17"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140459892",
+  "lookup_name": "Google Trust Services",
+  "member_canonical_brand_ids": [
+    "qid:Q140459892"
+  ],
+  "member_qids": [
+    "Q140459892"
+  ],
+  "official_websites": [
+    "https://pki.goog/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pki.goog"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

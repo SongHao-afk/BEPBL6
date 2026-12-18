@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Yealink",
+    "Yealink Network Technology",
+    "Yealink Network Technology Co., Ltd.",
+    "亿联网络",
+    "亿联网络技术股份有限公司"
+  ],
+  "all_legitimate_domains": [
+    "yealink.com"
+  ],
+  "direct_domains": [
+    "yealink.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "yealink.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/48506bab601da15fcdc95aae6d1f12def9bf2f976f37e505b02f2436d628579b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "48506bab601da15fcdc95aae6d1f12def9bf2f976f37e505b02f2436d628579b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Yealink",
+      "source_name": "legacy",
+      "source_qid": "Q65261814",
+      "source_role": "BASE",
+      "source_asset_path": "assets/48506bab601da15fcdc95aae6d1f12def9bf2f976f37e505b02f2436d628579b.webp"
+    },
+    {
+      "asset_path": "logos/ac02c6d0843b9a275e864cad25cb8077a1596e9a2c08e68686f34dad68a89845.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ac02c6d0843b9a275e864cad25cb8077a1596e9a2c08e68686f34dad68a89845",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Yealink",
+      "source_name": "legacy",
+      "source_qid": "Q65261814",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ac02c6d0843b9a275e864cad25cb8077a1596e9a2c08e68686f34dad68a89845.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65261814",
+  "lookup_name": "Yealink",
+  "member_canonical_brand_ids": [
+    "qid:Q65261814"
+  ],
+  "member_qids": [
+    "Q65261814"
+  ],
+  "official_websites": [
+    "https://www.yealink.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "yealink.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

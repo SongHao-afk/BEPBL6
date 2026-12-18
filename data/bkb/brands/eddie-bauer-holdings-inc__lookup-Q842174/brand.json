@@ -1,0 +1,73 @@
+{
+  "aliases": [
+    "Eddie Bauer",
+    "Eddie Bauer Holdings, Inc.",
+    "Эдди Бауэр",
+    "ئێدی باوەر",
+    "ادی بائر",
+    "ایڈی باؤر",
+    "エディバウアー",
+    "エディー・バウアー",
+    "에디바우어"
+  ],
+  "all_legitimate_domains": [
+    "eddiebauer.com"
+  ],
+  "direct_domains": [
+    "eddiebauer.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "eddiebauer.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/149edd68fbbc5e70e76a3b31075ceda9cd3d8f609ce40178a25dc8b1c323d571.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "149edd68fbbc5e70e76a3b31075ceda9cd3d8f609ce40178a25dc8b1c323d571",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Eddie Bauer Holdings, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q842174",
+      "source_role": "BASE",
+      "source_asset_path": "assets/149edd68fbbc5e70e76a3b31075ceda9cd3d8f609ce40178a25dc8b1c323d571.webp"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "247a52b3c430b39d44b45366bf024b18a195cf3d94eb1e3b93bc14de25b0e8d8"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q842174",
+  "lookup_name": "Eddie Bauer Holdings, Inc.",
+  "member_canonical_brand_ids": [
+    "qid:Q842174"
+  ],
+  "member_qids": [
+    "Q842174"
+  ],
+  "official_websites": [
+    "https://www.eddiebauer.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "eddiebauer.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

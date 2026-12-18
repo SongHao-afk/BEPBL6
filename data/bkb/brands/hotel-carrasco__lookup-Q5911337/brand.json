@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Hotel Carrasco",
+    "Hotel Casino Carrasco",
+    "Sofitel Montevideo Casino Carrasco & Spa",
+    "فندق كاراسكو"
+  ],
+  "all_legitimate_domains": [
+    "sofitel.accor.com"
+  ],
+  "direct_domains": [
+    "sofitel.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sofitel.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4e0c366b5e929e4517b9fb87e128e020a36dd55e2ef29bc2d34e7acab8870207.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4e0c366b5e929e4517b9fb87e128e020a36dd55e2ef29bc2d34e7acab8870207",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Hotel Carrasco",
+      "source_name": "legacy",
+      "source_qid": "Q5911337",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4e0c366b5e929e4517b9fb87e128e020a36dd55e2ef29bc2d34e7acab8870207.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "c4b41bab701f34160245b593a333ac4264487c9ecb1833ca8cbd3fe649a9382e"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5911337",
+  "lookup_name": "Hotel Carrasco",
+  "member_canonical_brand_ids": [
+    "qid:Q5911337"
+  ],
+  "member_qids": [
+    "Q5911337"
+  ],
+  "official_websites": [
+    "https://sofitel.accor.com/en/hotels/7969.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

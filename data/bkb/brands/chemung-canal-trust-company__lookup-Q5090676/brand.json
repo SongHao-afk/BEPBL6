@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "CCTC",
+    "Chemung Canal Trust Company",
+    "کیمونگ کینال ٹرسٹ کمپنی"
+  ],
+  "all_legitimate_domains": [
+    "chemungcanal.com"
+  ],
+  "direct_domains": [
+    "chemungcanal.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "chemungcanal.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1bbff1804ad9e8091134f2171ff815f1604e8bfbe5c3f7f6e4b1bf7b622cebda.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "1bbff1804ad9e8091134f2171ff815f1604e8bfbe5c3f7f6e4b1bf7b622cebda",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Chemung Canal Trust Company",
+      "source_name": "legacy",
+      "source_qid": "Q5090676",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1bbff1804ad9e8091134f2171ff815f1604e8bfbe5c3f7f6e4b1bf7b622cebda.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5090676",
+  "lookup_name": "Chemung Canal Trust Company",
+  "member_canonical_brand_ids": [
+    "qid:Q5090676"
+  ],
+  "member_qids": [
+    "Q5090676"
+  ],
+  "official_websites": [
+    "https://www.chemungcanal.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "chemungcanal.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

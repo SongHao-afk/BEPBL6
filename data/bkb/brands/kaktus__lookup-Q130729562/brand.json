@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Kaktus"
+  ],
+  "all_legitimate_domains": [
+    "mujkaktus.cz"
+  ],
+  "direct_domains": [
+    "mujkaktus.cz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mujkaktus.cz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/533a5b86b2542707a7c2c730dc89ee0cbffd5c9d03bf81a03f35891790e3d7b5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "533a5b86b2542707a7c2c730dc89ee0cbffd5c9d03bf81a03f35891790e3d7b5",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Kaktus",
+      "source_name": "legacy",
+      "source_qid": "Q130729562",
+      "source_role": "BASE",
+      "source_asset_path": "assets/533a5b86b2542707a7c2c730dc89ee0cbffd5c9d03bf81a03f35891790e3d7b5.svg"
+    },
+    {
+      "asset_path": "logos/b5fce0dc49ef9e8ea000bc47f487dfdd570131627d8ba8863241caabaf129522.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b5fce0dc49ef9e8ea000bc47f487dfdd570131627d8ba8863241caabaf129522",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Kaktus",
+      "source_name": "legacy",
+      "source_qid": "Q130729562",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b5fce0dc49ef9e8ea000bc47f487dfdd570131627d8ba8863241caabaf129522.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q130729562",
+  "lookup_name": "Kaktus",
+  "member_canonical_brand_ids": [
+    "qid:Q130729562"
+  ],
+  "member_qids": [
+    "Q130729562"
+  ],
+  "official_websites": [
+    "https://www.mujkaktus.cz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mujkaktus.cz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

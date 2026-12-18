@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "RAKBANK",
+    "بانک ملی راس‌الخیمه",
+    "بنك رأس الخيمة الوطني"
+  ],
+  "all_legitimate_domains": [
+    "rakbank.ae"
+  ],
+  "direct_domains": [
+    "rakbank.ae"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rakbank.ae",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "090717072dea6724b7b559d2777b5e4f78367edfec891dc7c695c637c4c770f2"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7275733",
+  "lookup_name": "RAKBANK",
+  "member_canonical_brand_ids": [
+    "qid:Q7275733"
+  ],
+  "member_qids": [
+    "Q7275733"
+  ],
+  "official_websites": [
+    "https://www.rakbank.ae/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rakbank.ae"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

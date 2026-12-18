@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "Bershka",
+    "Bershka tienda de ropa",
+    "Berska",
+    "Бершка",
+    "Բերշկա",
+    "Պըրշքա",
+    "ברשקה",
+    "برشکا",
+    "بيرشكا",
+    "بێرشکا",
+    "ベルシュカ",
+    "波丝可",
+    "버쉬카"
+  ],
+  "all_legitimate_domains": [
+    "bershka.com"
+  ],
+  "direct_domains": [
+    "bershka.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bershka.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/632b5d41f7bac15ecc8eb4b0bbb6f9519418cc50cc3bc4f6edcfd0c9736dbe8f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "632b5d41f7bac15ecc8eb4b0bbb6f9519418cc50cc3bc4f6edcfd0c9736dbe8f",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Bershka",
+      "source_name": "legacy",
+      "source_qid": "Q827258",
+      "source_role": "BASE",
+      "source_asset_path": "assets/632b5d41f7bac15ecc8eb4b0bbb6f9519418cc50cc3bc4f6edcfd0c9736dbe8f.svg"
+    },
+    {
+      "asset_path": "logos/99f8d47e375de9f04d80b901eb88cf1bb7f5762867e5240f6252624866d079f8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "99f8d47e375de9f04d80b901eb88cf1bb7f5762867e5240f6252624866d079f8",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Bershka",
+      "source_name": "legacy",
+      "source_qid": "Q827258",
+      "source_role": "BASE",
+      "source_asset_path": "assets/99f8d47e375de9f04d80b901eb88cf1bb7f5762867e5240f6252624866d079f8.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q827258",
+  "lookup_name": "Bershka",
+  "member_canonical_brand_ids": [
+    "qid:Q827258"
+  ],
+  "member_qids": [
+    "Q827258"
+  ],
+  "official_websites": [
+    "https://www.bershka.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bershka.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

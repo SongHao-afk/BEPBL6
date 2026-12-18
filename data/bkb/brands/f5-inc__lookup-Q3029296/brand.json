@@ -1,0 +1,58 @@
+{
+  "aliases": [
+    "BIG-IP",
+    "BigIP",
+    "F5",
+    "F5 (yritys)",
+    "F5 Labs",
+    "F5 Networks",
+    "F5 Networks, Inc.",
+    "F5 내트워크",
+    "F5, Inc.",
+    "F5ネットワークス",
+    "אף 5",
+    "ایف 5 کارپوریشن",
+    "एफ़5 नेटवर्क्स"
+  ],
+  "all_legitimate_domains": [
+    "f5.com"
+  ],
+  "direct_domains": [
+    "f5.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "f5.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "1bdeac63183d5e36c13196f6d3dff19f940e45560043c5cd525acce34604cff7"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3029296",
+  "lookup_name": "F5, Inc.",
+  "member_canonical_brand_ids": [
+    "qid:Q3029296"
+  ],
+  "member_qids": [
+    "Q3029296"
+  ],
+  "official_websites": [
+    "https://www.f5.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "f5.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

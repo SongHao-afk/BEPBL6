@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Glasgow Student Housing Co-operative",
+    "GSHC"
+  ],
+  "all_legitimate_domains": [
+    "glasgowstudenthousingcoop.wordpress.com"
+  ],
+  "direct_domains": [
+    "glasgowstudenthousingcoop.wordpress.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "glasgowstudenthousingcoop.wordpress.com",
+      "is_legitimate_domain": true,
+      "platform": "wordpress.com",
+      "role": "HOSTED_TENANT",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c418d30a0a8ba4ce394fd8ab689f7abb4cdfeeffe55d1abc5feb76046442b4a0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c418d30a0a8ba4ce394fd8ab689f7abb4cdfeeffe55d1abc5feb76046442b4a0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Glasgow Student Housing Co-operative",
+      "source_name": "legacy",
+      "source_qid": "Q111551681",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c418d30a0a8ba4ce394fd8ab689f7abb4cdfeeffe55d1abc5feb76046442b4a0.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111551681",
+  "lookup_name": "Glasgow Student Housing Co-operative",
+  "member_canonical_brand_ids": [
+    "qid:Q111551681"
+  ],
+  "member_qids": [
+    "Q111551681"
+  ],
+  "official_websites": [
+    "https://glasgowstudenthousingcoop.wordpress.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wordpress.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

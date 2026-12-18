@@ -1,0 +1,34 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q138855498",
+  "member_canonical_brand_ids": [
+    "qid:Q138855498"
+  ],
+  "member_qids": [
+    "Q138855498"
+  ],
+  "source_assets": [
+    "assets/14b367a9f38956e3ed7c59adfe40396212c470dab1b42f0b0cd3823836ac1d2b.webp",
+    "assets/19b19f2ba390fcf79c4e686ec7d89a828f746260c486de1986a5328af8e4f20a.svg",
+    "assets/2d1a6c618df5e8f651ecfa60f0cdaa3ae5943cc5e8bb694d0da1a564bb16f822.webp",
+    "assets/49cab2d80912a0e12a42bda9e8e6f903e03277b35ba91c2c99e67edcd10a6adb.svg",
+    "assets/4a025ea78d280c3208de7f4e4c48a34e06e68c6311776991acb02d9a088d5a6d.webp",
+    "assets/7e7e87d96463ba6e2e1ebb9de2b4782119bd40abe46dba773fa5fabbda72f471.svg",
+    "assets/8abce060bdd1b42547996f127966401029987e3eb5f77c3d4ae306d60d925589.svg",
+    "assets/8c434c8ad6795ac4fc9e7740e49325a3489163f193d8d3ef054dd3acb2553e16.webp",
+    "assets/afe54bce22e6dc1fbb5018dd3a92b11d45d33b178384989029d3ce9b68c22213.webp",
+    "assets/d68fd191431f46d98a65ee05869445ec427b9436a4ed71c852f78601dafabb8e.svg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://radiators.in.ua/catalog/view/theme/topshop/image/logo.svg",
+      "asset_path": "logos/cdc65040b559d0e4ee616b3682858a7ce7acc2c99cae4c69fa6ff57b9c156355.svg"
+    }
+  ]
+}

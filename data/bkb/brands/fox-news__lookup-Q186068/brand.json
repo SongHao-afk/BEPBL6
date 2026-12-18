@@ -1,0 +1,122 @@
+{
+  "aliases": [
+    "FNC",
+    "Fox News",
+    "Fox News Channel",
+    "Fox TV",
+    "Fox Warka",
+    "FOX 뉴스",
+    "FoxNews",
+    "foxnews.com",
+    "FOXニュース",
+    "FOXニュースチャンネル",
+    "Kênh Fox News",
+    "MAGA propaganda",
+    "State regime media",
+    "Tülki xabarları",
+    "Đài Fox News",
+    "Түлкі хабарлары",
+    "Фокс Ньюс",
+    "Фокс њуз канал",
+    "ФоксНьюс",
+    "חדשות פוקס",
+    "פאקס טעלעוויזשען",
+    "פאקס ניוז",
+    "פוקס ניוז",
+    "تۇلكى حابارلارى",
+    "شبکه فاکس نیوز",
+    "شبکهٔ فاکس نیوز",
+    "فاکس نوز",
+    "فاکس نیوز",
+    "فاکس‌نیوز",
+    "فوكس نيوز",
+    "فۆکس نیوز",
+    "फॉक्स न्यूज चैनल",
+    "ফক্স নিউজ",
+    "ఫాక్స్ న్యూస్ ఛానెల్",
+    "ฟ็อกซ์นิวส์",
+    "ဖောက်စ်သတင်း",
+    "フォックス・ニューズ",
+    "福克斯新聞頻道",
+    "福克斯新闻",
+    "福克斯新闻频道",
+    "福斯新聞頻道",
+    "霍士新聞",
+    "霍士新聞頻道",
+    "폭스 뉴스"
+  ],
+  "all_legitimate_domains": [
+    "foxnews.com"
+  ],
+  "direct_domains": [
+    "foxnews.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "foxnews.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/38c558981a926f2e9bc3d10b833cfdf243ff7fd6e77f5de04d95646329c61207.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "38c558981a926f2e9bc3d10b833cfdf243ff7fd6e77f5de04d95646329c61207",
+      "source_extension": ".gif",
+      "source_file": "logo_11.gif",
+      "source_folder": "Fox News",
+      "source_name": "legacy",
+      "source_qid": "Q186068",
+      "source_role": "BASE",
+      "source_asset_path": "assets/38c558981a926f2e9bc3d10b833cfdf243ff7fd6e77f5de04d95646329c61207.gif"
+    },
+    {
+      "asset_path": "logos/7a9870b3fa649dde9ab123686c0c02f9e6b08c0c0d19598cceee871fb71f49df.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7a9870b3fa649dde9ab123686c0c02f9e6b08c0c0d19598cceee871fb71f49df",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Fox News",
+      "source_name": "legacy",
+      "source_qid": "Q186068",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7a9870b3fa649dde9ab123686c0c02f9e6b08c0c0d19598cceee871fb71f49df.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q186068",
+  "lookup_name": "Fox News",
+  "member_canonical_brand_ids": [
+    "qid:Q186068"
+  ],
+  "member_qids": [
+    "Q186068"
+  ],
+  "official_websites": [
+    "https://foxnews.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "foxnews.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

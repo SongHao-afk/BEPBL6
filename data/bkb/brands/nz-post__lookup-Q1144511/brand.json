@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "New Zealand Post",
+    "New Zealand Post Group",
+    "New Zealand Post Limited",
+    "NZ Post",
+    "NZPost",
+    "Tukurau Aotearoa",
+    "البريد النيوزيلندي",
+    "البريد النيوزيلندي NZ",
+    "بريد NZ",
+    "نیوزیلند پست",
+    "ニュージーランド・ポスト",
+    "新西兰邮政有限公司",
+    "紐西蘭郵政"
+  ],
+  "all_legitimate_domains": [
+    "nzpost.co.nz"
+  ],
+  "direct_domains": [
+    "nzpost.co.nz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nzpost.co.nz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6d936d64051cfd7f1d519d1e98197463e5955c3735f4fe7ac2446c0652c0cf24.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6d936d64051cfd7f1d519d1e98197463e5955c3735f4fe7ac2446c0652c0cf24",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "NZ Post",
+      "source_name": "legacy",
+      "source_qid": "Q1144511",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6d936d64051cfd7f1d519d1e98197463e5955c3735f4fe7ac2446c0652c0cf24.png"
+    },
+    {
+      "asset_path": "logos/bd8263afe82c75e56eaae9fc83a25e46267d1712874aa53e2443b93bc25f1d5c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "bd8263afe82c75e56eaae9fc83a25e46267d1712874aa53e2443b93bc25f1d5c",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "NZ Post",
+      "source_name": "legacy",
+      "source_qid": "Q1144511",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bd8263afe82c75e56eaae9fc83a25e46267d1712874aa53e2443b93bc25f1d5c.svg"
+    },
+    {
+      "asset_path": "logos/e68c6089e466e6cdb552f925aa67512864c5773752cf7bd81ec65c8f6c5a392c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e68c6089e466e6cdb552f925aa67512864c5773752cf7bd81ec65c8f6c5a392c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "NZ Post",
+      "source_name": "legacy",
+      "source_qid": "Q1144511",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e68c6089e466e6cdb552f925aa67512864c5773752cf7bd81ec65c8f6c5a392c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1144511",
+  "lookup_name": "NZ Post",
+  "member_canonical_brand_ids": [
+    "qid:Q1144511"
+  ],
+  "member_qids": [
+    "Q1144511"
+  ],
+  "official_websites": [
+    "https://www.nzpost.co.nz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nzpost.co.nz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

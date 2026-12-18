@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Radio Shack",
+    "Radio Shack Corporation",
+    "RadioShack",
+    "RadioShack Corporation",
+    "Tandy",
+    "Tandy Corporation",
+    "Tandy Radio Shack",
+    "רדיושק",
+    "راديو شاك",
+    "ریدیوشک",
+    "ریڈیو شیک",
+    "タンディ",
+    "タンディラジオシャック",
+    "タンディ・ラジオシャック",
+    "ラジオシャック",
+    "睿侠品牌店",
+    "睿俠",
+    "睿俠品牌店",
+    "芮尚",
+    "라디오 셱",
+    "라디오셱"
+  ],
+  "all_legitimate_domains": [
+    "radioshack.com"
+  ],
+  "direct_domains": [
+    "radioshack.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "radioshack.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/827b0aaaa65e69f081046fcf7650a9d9500f00306f1b30bba67419ac93eb1895.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "827b0aaaa65e69f081046fcf7650a9d9500f00306f1b30bba67419ac93eb1895",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "RadioShack",
+      "source_name": "legacy",
+      "source_qid": "Q1195490",
+      "source_role": "BASE",
+      "source_asset_path": "assets/827b0aaaa65e69f081046fcf7650a9d9500f00306f1b30bba67419ac93eb1895.svg"
+    },
+    {
+      "asset_path": "logos/9ee9dd4c98823dc731d1d7276f3258837036d813a5372309c52521d61a00b733.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "9ee9dd4c98823dc731d1d7276f3258837036d813a5372309c52521d61a00b733",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "RadioShack",
+      "source_name": "legacy",
+      "source_qid": "Q1195490",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9ee9dd4c98823dc731d1d7276f3258837036d813a5372309c52521d61a00b733.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1195490",
+  "lookup_name": "RadioShack",
+  "member_canonical_brand_ids": [
+    "qid:Q1195490"
+  ],
+  "member_qids": [
+    "Q1195490"
+  ],
+  "official_websites": [
+    "https://www.radioshack.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "radioshack.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

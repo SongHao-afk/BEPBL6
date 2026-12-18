@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Comptel",
+    "Comptel Corporation",
+    "Comptel Oy",
+    "Comptel Oyj",
+    "Комптел"
+  ],
+  "all_legitimate_domains": [
+    "comptel.com"
+  ],
+  "direct_domains": [
+    "comptel.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "comptel.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3118629eb18f5f194eeffd6a9b13991952d78ada7bba8aa7a7529756e092e30b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3118629eb18f5f194eeffd6a9b13991952d78ada7bba8aa7a7529756e092e30b",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Comptel Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q5157121",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3118629eb18f5f194eeffd6a9b13991952d78ada7bba8aa7a7529756e092e30b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5157121",
+  "lookup_name": "Comptel Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q5157121"
+  ],
+  "member_qids": [
+    "Q5157121"
+  ],
+  "official_websites": [
+    "http://www.comptel.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "comptel.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

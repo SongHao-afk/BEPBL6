@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Asahi Net",
+    "ASAHIネット"
+  ],
+  "all_legitimate_domains": [
+    "asahi-net.jp"
+  ],
+  "direct_domains": [
+    "asahi-net.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "asahi-net.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/172e5c0796e6d4cccea4f087d6550df42230f608856f019e852f7f6e860a10ab.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "172e5c0796e6d4cccea4f087d6550df42230f608856f019e852f7f6e860a10ab",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Asahi Net",
+      "source_name": "legacy",
+      "source_qid": "Q11189624",
+      "source_role": "BASE",
+      "source_asset_path": "assets/172e5c0796e6d4cccea4f087d6550df42230f608856f019e852f7f6e860a10ab.png"
+    },
+    {
+      "asset_path": "logos/9aa94eac9a8eb5aca14198cfe5de7a9149d83453df4f22642a2b55fe4c5cf76b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "9aa94eac9a8eb5aca14198cfe5de7a9149d83453df4f22642a2b55fe4c5cf76b",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "Asahi Net",
+      "source_name": "legacy",
+      "source_qid": "Q11189624",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9aa94eac9a8eb5aca14198cfe5de7a9149d83453df4f22642a2b55fe4c5cf76b.webp"
+    },
+    {
+      "asset_path": "logos/a53675fb9255b105aec5a401670bc9fbcd31c718826dc08d090b80b3c61b7e96.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a53675fb9255b105aec5a401670bc9fbcd31c718826dc08d090b80b3c61b7e96",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Asahi Net",
+      "source_name": "legacy",
+      "source_qid": "Q11189624",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a53675fb9255b105aec5a401670bc9fbcd31c718826dc08d090b80b3c61b7e96.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11189624",
+  "lookup_name": "Asahi Net",
+  "member_canonical_brand_ids": [
+    "qid:Q11189624"
+  ],
+  "member_qids": [
+    "Q11189624"
+  ],
+  "official_websites": [
+    "https://asahi-net.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "asahi-net.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

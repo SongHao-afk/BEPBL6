@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "Bank Zachodni",
+    "Bank Zachodni WBK",
+    "Bank Zachodni WBK S.A.",
+    "BZ WBK",
+    "Erste Bank",
+    "Erste Bank Polska",
+    "Erste Bank Polska S.A.",
+    "Santander Bank Polska",
+    "Wielkopolski Bank Kredytowy",
+    "ایرسٹے بینک پولسکا",
+    "سانتاندر بانک پولسکا",
+    "ザホドニWBK銀行",
+    "商業銀行"
+  ],
+  "all_legitimate_domains": [
+    "erste.pl"
+  ],
+  "direct_domains": [
+    "erste.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "erste.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5c563b6828e9988daf6dca2c9da1e9cec6b5e12a22f18561be6fec8f96e7472c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "5c563b6828e9988daf6dca2c9da1e9cec6b5e12a22f18561be6fec8f96e7472c",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Erste Bank Polska",
+      "source_name": "legacy",
+      "source_qid": "Q806653",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5c563b6828e9988daf6dca2c9da1e9cec6b5e12a22f18561be6fec8f96e7472c.svg"
+    },
+    {
+      "asset_path": "logos/acd5641234332160cb042b0565a7e152368e5e70bfb6fd18cc472c9f0e624835.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "acd5641234332160cb042b0565a7e152368e5e70bfb6fd18cc472c9f0e624835",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Erste Bank Polska",
+      "source_name": "legacy",
+      "source_qid": "Q806653",
+      "source_role": "BASE",
+      "source_asset_path": "assets/acd5641234332160cb042b0565a7e152368e5e70bfb6fd18cc472c9f0e624835.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q806653",
+  "lookup_name": "Erste Bank Polska",
+  "member_canonical_brand_ids": [
+    "qid:Q806653"
+  ],
+  "member_qids": [
+    "Q806653"
+  ],
+  "official_websites": [
+    "https://www.erste.pl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "erste.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

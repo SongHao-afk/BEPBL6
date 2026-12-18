@@ -1,0 +1,87 @@
+{
+  "aliases": [
+    "Flying Tiger",
+    "Flying Tiger Copenhagen",
+    "Tgr",
+    "Tiger",
+    "Tiger (butikskedja)",
+    "Tiger (Unternehmen)",
+    "פליינג טייגר קופנהגן",
+    "フライングタイガーコペンハーゲン",
+    "플라잉 타이거 코펜하겐"
+  ],
+  "all_legitimate_domains": [
+    "flyingtiger.com"
+  ],
+  "direct_domains": [
+    "flyingtiger.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "flyingtiger.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0b3eb390c77253bef76474a2d8a375fefd58b613c5dbe41cb2f4c0907ec5c6d2.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0b3eb390c77253bef76474a2d8a375fefd58b613c5dbe41cb2f4c0907ec5c6d2",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Flying Tiger Copenhagen",
+      "source_name": "legacy",
+      "source_qid": "Q2786319",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0b3eb390c77253bef76474a2d8a375fefd58b613c5dbe41cb2f4c0907ec5c6d2.avif"
+    },
+    {
+      "asset_path": "logos/f19e8bcb4c557184a31d865dbcf16b210c8c9e92069197f568671e285de9a8ce.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f19e8bcb4c557184a31d865dbcf16b210c8c9e92069197f568671e285de9a8ce",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Flying Tiger Copenhagen",
+      "source_name": "legacy",
+      "source_qid": "Q2786319",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f19e8bcb4c557184a31d865dbcf16b210c8c9e92069197f568671e285de9a8ce.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2786319",
+  "lookup_name": "Flying Tiger Copenhagen",
+  "member_canonical_brand_ids": [
+    "qid:Q2786319"
+  ],
+  "member_qids": [
+    "Q2786319"
+  ],
+  "official_websites": [
+    "https://flyingtiger.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "flyingtiger.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

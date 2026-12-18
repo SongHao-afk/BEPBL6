@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Cortefiel"
+  ],
+  "all_legitimate_domains": [
+    "cortefiel.com"
+  ],
+  "direct_domains": [
+    "cortefiel.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cortefiel.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/42362894a7c532ae9ca97ee9b315ccbbe9a0b662b54a1407e243929a00364d30.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "42362894a7c532ae9ca97ee9b315ccbbe9a0b662b54a1407e243929a00364d30",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Cortefiel",
+      "source_name": "legacy",
+      "source_qid": "Q117351825",
+      "source_role": "BASE",
+      "source_asset_path": "assets/42362894a7c532ae9ca97ee9b315ccbbe9a0b662b54a1407e243929a00364d30.svg"
+    },
+    {
+      "asset_path": "logos/95695772bce9aae67d78ae9dc313dceb878987f76891a8ec266159b9a0455ac0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "95695772bce9aae67d78ae9dc313dceb878987f76891a8ec266159b9a0455ac0",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Cortefiel",
+      "source_name": "legacy",
+      "source_qid": "Q117351825",
+      "source_role": "BASE",
+      "source_asset_path": "assets/95695772bce9aae67d78ae9dc313dceb878987f76891a8ec266159b9a0455ac0.svg"
+    },
+    {
+      "asset_path": "logos/c81724736c3b2f33c850cb84f368aede98e35bc66625476534a0dac9547eeaee.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c81724736c3b2f33c850cb84f368aede98e35bc66625476534a0dac9547eeaee",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Cortefiel",
+      "source_name": "legacy",
+      "source_qid": "Q117351825",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c81724736c3b2f33c850cb84f368aede98e35bc66625476534a0dac9547eeaee.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q117351825",
+  "lookup_name": "Cortefiel",
+  "member_canonical_brand_ids": [
+    "qid:Q117351825"
+  ],
+  "member_qids": [
+    "Q117351825"
+  ],
+  "official_websites": [
+    "https://cortefiel.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cortefiel.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

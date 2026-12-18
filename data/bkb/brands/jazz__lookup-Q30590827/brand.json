@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "Jazz",
+    "Mobilink",
+    "Warid",
+    "ارتباطات سیار پاکستان",
+    "جاز",
+    "جاز پاڪستان",
+    "جیز",
+    "موبی لنک",
+    "موبیلنک",
+    "وارد",
+    "जज् (मोबाइल नेटवर्क सञ्चालक)",
+    "জাজ (মোবাইল নেটওয়ার্ক অপারেটর)"
+  ],
+  "all_legitimate_domains": [
+    "jazz.com.pk"
+  ],
+  "direct_domains": [
+    "jazz.com.pk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jazz.com.pk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4f81b817c9c8ec2090bfceca8c130b6e471fa39d3b1328264211700305ef93d4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "4f81b817c9c8ec2090bfceca8c130b6e471fa39d3b1328264211700305ef93d4",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Jazz",
+      "source_name": "legacy",
+      "source_qid": "Q30590827",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4f81b817c9c8ec2090bfceca8c130b6e471fa39d3b1328264211700305ef93d4.png"
+    },
+    {
+      "asset_path": "logos/5de7f8c09e25e5c6dbdb15a22aee2a0db7ee57892cfdcf594d85a395aa49274d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5de7f8c09e25e5c6dbdb15a22aee2a0db7ee57892cfdcf594d85a395aa49274d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Jazz",
+      "source_name": "legacy",
+      "source_qid": "Q30590827",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5de7f8c09e25e5c6dbdb15a22aee2a0db7ee57892cfdcf594d85a395aa49274d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30590827",
+  "lookup_name": "Jazz",
+  "member_canonical_brand_ids": [
+    "qid:Q30590827"
+  ],
+  "member_qids": [
+    "Q30590827"
+  ],
+  "official_websites": [
+    "http://www.jazz.com.pk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "jazz.com.pk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "QooApp"
+  ],
+  "all_legitimate_domains": [
+    "qoo-app.com"
+  ],
+  "direct_domains": [
+    "qoo-app.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "qoo-app.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9089c3fda948d4ffa76c164fe7bdfb1b0ece8d88e1b000b2862ff8f2bbd04650.webp",
+      "sha256": "9089c3fda948d4ffa76c164fe7bdfb1b0ece8d88e1b000b2862ff8f2bbd04650",
+      "source_url": "https://o.qoo-img.com/statics.qoo-app.com/cdn/img/mobile-logo.v-97a85f.png",
+      "source_page": "https://www.qoo-app.com/",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "WEBP"
+    },
+    {
+      "asset_path": "logos/2010bdc4a779d363f72aa76f59861baf269fab8ed0995758ab7a9b9ae181ed56.webp",
+      "sha256": "2010bdc4a779d363f72aa76f59861baf269fab8ed0995758ab7a9b9ae181ed56",
+      "source_url": "https://o.qoo-img.com/storage.qoo-app.com/brand/v3/icons/icon-192.png",
+      "source_page": "https://www.qoo-app.com/",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "WEBP"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q128452637",
+  "lookup_name": "QooApp",
+  "member_canonical_brand_ids": [
+    "qid:Q128452637"
+  ],
+  "member_qids": [
+    "Q128452637"
+  ],
+  "official_websites": [
+    "https://www.qoo-app.com/",
+    "https://www.qoo-app.com/en",
+    "https://www.qoo-app.com/ko"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "qoo-app.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

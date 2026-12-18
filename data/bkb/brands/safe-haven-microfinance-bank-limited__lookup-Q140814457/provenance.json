@@ -1,0 +1,23 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q140814457",
+  "member_canonical_brand_ids": [
+    "qid:Q140814457"
+  ],
+  "member_qids": [
+    "Q140814457"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://safehavenmfb.com/assets/images/favicon.ico",
+      "asset_path": "logos/ace58df0e9f5553e2d90ea056bd1dbdafec1f39d2d923caa69028b8e08bc8595.png"
+    }
+  ]
+}

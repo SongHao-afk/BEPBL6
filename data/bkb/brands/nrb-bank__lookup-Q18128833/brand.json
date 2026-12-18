@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "NRB Bank",
+    "এনআরবি ব্যাংক লিমিটেড"
+  ],
+  "all_legitimate_domains": [
+    "nrbbankbd.com"
+  ],
+  "direct_domains": [
+    "nrbbankbd.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nrbbankbd.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/cde61735d5ce23b09db32c664b565d71d822549e215c31c2a9658093725031ef.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "cde61735d5ce23b09db32c664b565d71d822549e215c31c2a9658093725031ef",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "NRB Bank",
+      "source_name": "legacy",
+      "source_qid": "Q18128833",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cde61735d5ce23b09db32c664b565d71d822549e215c31c2a9658093725031ef.svg"
+    },
+    {
+      "asset_path": "logos/e2ec78849f10df7d5ecc2e2b62aa058ee4ecdeca116f2ef72f10c6ffd097474e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e2ec78849f10df7d5ecc2e2b62aa058ee4ecdeca116f2ef72f10c6ffd097474e",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "NRB Bank",
+      "source_name": "legacy",
+      "source_qid": "Q18128833",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e2ec78849f10df7d5ecc2e2b62aa058ee4ecdeca116f2ef72f10c6ffd097474e.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q18128833",
+  "lookup_name": "NRB Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q18128833"
+  ],
+  "member_qids": [
+    "Q18128833"
+  ],
+  "official_websites": [
+    "http://www.nrbbankbd.com/index.php"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nrbbankbd.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

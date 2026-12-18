@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Renault",
+    "Renault SAS",
+    "رونو",
+    "رينو"
+  ],
+  "all_legitimate_domains": [
+    "renault.fr"
+  ],
+  "direct_domains": [
+    "renault.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "renault.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/97e59d55f970bd15f9cf40026093aaee9763ed9d965a46e7fde9fd4f84df2277.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "97e59d55f970bd15f9cf40026093aaee9763ed9d965a46e7fde9fd4f84df2277",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Renault",
+      "source_name": "legacy",
+      "source_qid": "Q98584518",
+      "source_role": "BASE",
+      "source_asset_path": "assets/97e59d55f970bd15f9cf40026093aaee9763ed9d965a46e7fde9fd4f84df2277.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q98584518",
+  "lookup_name": "Renault",
+  "member_canonical_brand_ids": [
+    "qid:Q98584518"
+  ],
+  "member_qids": [
+    "Q98584518"
+  ],
+  "official_websites": [
+    "https://www.renault.fr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "renault.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

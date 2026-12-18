@@ -1,0 +1,117 @@
+{
+  "aliases": [
+    "Sohonet"
+  ],
+  "all_legitimate_domains": [
+    "sohonet.com"
+  ],
+  "direct_domains": [
+    "sohonet.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sohonet.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7c562bd0826d278b3e8a14333d2161cbb4a372aa237177b73b095becd4a1dae8.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7c562bd0826d278b3e8a14333d2161cbb4a372aa237177b73b095becd4a1dae8",
+      "source_extension": ".webp",
+      "source_file": "logo_03.webp",
+      "source_folder": "Sohonet",
+      "source_name": "legacy",
+      "source_qid": "Q2297911",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7c562bd0826d278b3e8a14333d2161cbb4a372aa237177b73b095becd4a1dae8.webp"
+    },
+    {
+      "asset_path": "logos/975a8f5459f6994815b067d311e29024297cc350bff40b896a15d5e487d2bd09.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "975a8f5459f6994815b067d311e29024297cc350bff40b896a15d5e487d2bd09",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Sohonet",
+      "source_name": "legacy",
+      "source_qid": "Q2297911",
+      "source_role": "BASE",
+      "source_asset_path": "assets/975a8f5459f6994815b067d311e29024297cc350bff40b896a15d5e487d2bd09.png"
+    },
+    {
+      "asset_path": "logos/988cf08a846e04bab7a014b172a72db2ea5df6c95f5b991d97b69cc295ad0ad0.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "988cf08a846e04bab7a014b172a72db2ea5df6c95f5b991d97b69cc295ad0ad0",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Sohonet",
+      "source_name": "legacy",
+      "source_qid": "Q2297911",
+      "source_role": "BASE",
+      "source_asset_path": "assets/988cf08a846e04bab7a014b172a72db2ea5df6c95f5b991d97b69cc295ad0ad0.webp"
+    },
+    {
+      "asset_path": "logos/a9136412e48998584a52c5282d23c3a6469d7dd9b8be4240242fe57a273930ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a9136412e48998584a52c5282d23c3a6469d7dd9b8be4240242fe57a273930ed",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Sohonet",
+      "source_name": "legacy",
+      "source_qid": "Q2297911",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a9136412e48998584a52c5282d23c3a6469d7dd9b8be4240242fe57a273930ed.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2297911",
+  "lookup_name": "Sohonet",
+  "member_canonical_brand_ids": [
+    "qid:Q2297911"
+  ],
+  "member_qids": [
+    "Q2297911"
+  ],
+  "official_websites": [
+    "https://www.sohonet.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sohonet.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

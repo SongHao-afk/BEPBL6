@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "SPWN",
+    "スポーン"
+  ],
+  "all_legitimate_domains": [
+    "spwn.jp"
+  ],
+  "direct_domains": [
+    "spwn.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "spwn.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a017cee906db3ee2072e8d7f6d47711d9f63d26e96b9dece24616427e9f3adc0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "a017cee906db3ee2072e8d7f6d47711d9f63d26e96b9dece24616427e9f3adc0",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "SPWN",
+      "source_name": "legacy",
+      "source_qid": "Q116457859",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a017cee906db3ee2072e8d7f6d47711d9f63d26e96b9dece24616427e9f3adc0.png"
+    },
+    {
+      "asset_path": "logos/ef91390cb7fd210f8a457c0003777a596edf6bc7af2426bdd697a1ac0a07b7da.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "ef91390cb7fd210f8a457c0003777a596edf6bc7af2426bdd697a1ac0a07b7da",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "SPWN",
+      "source_name": "legacy",
+      "source_qid": "Q116457859",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ef91390cb7fd210f8a457c0003777a596edf6bc7af2426bdd697a1ac0a07b7da.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "27e6b0726d7d9d5217e878e43faa743017b2b4b89c15b702b069611e6d6c9419"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q116457859",
+  "lookup_name": "SPWN",
+  "member_canonical_brand_ids": [
+    "qid:Q116457859"
+  ],
+  "member_qids": [
+    "Q116457859"
+  ],
+  "official_websites": [
+    "https://spwn.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "spwn.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

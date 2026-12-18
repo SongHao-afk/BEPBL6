@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Hokkaido Shinkin Bank",
+    "しんきん北海道",
+    "北海道信用金庫",
+    "北海道信金"
+  ],
+  "all_legitimate_domains": [
+    "shinkin.co.jp"
+  ],
+  "direct_domains": [
+    "shinkin.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "shinkin.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6d74c9d3bc513e5e13563c335113bd3286ce7baea197d0cb5494b7403cbad3d2.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6d74c9d3bc513e5e13563c335113bd3286ce7baea197d0cb5494b7403cbad3d2",
+      "source_extension": ".gif",
+      "source_file": "logo_01.gif",
+      "source_folder": "Hokkaido Shinkin Bank",
+      "source_name": "legacy",
+      "source_qid": "Q28691716",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6d74c9d3bc513e5e13563c335113bd3286ce7baea197d0cb5494b7403cbad3d2.gif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q28691716",
+  "lookup_name": "Hokkaido Shinkin Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q28691716"
+  ],
+  "member_qids": [
+    "Q28691716"
+  ],
+  "official_websites": [
+    "http://www.shinkin.co.jp/hokkaido/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "shinkin.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

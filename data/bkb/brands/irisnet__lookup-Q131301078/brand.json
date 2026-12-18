@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "IRISnet"
+  ],
+  "all_legitimate_domains": [
+    "irisnet.brussels"
+  ],
+  "direct_domains": [
+    "irisnet.brussels"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "irisnet.brussels",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0399b2de5e43150664e76b4272b65c8a96c8439545d76e29e7ecaaa76fe8e8c3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "0399b2de5e43150664e76b4272b65c8a96c8439545d76e29e7ecaaa76fe8e8c3",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "IRISnet",
+      "source_name": "legacy",
+      "source_qid": "Q131301078",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0399b2de5e43150664e76b4272b65c8a96c8439545d76e29e7ecaaa76fe8e8c3.png"
+    },
+    {
+      "asset_path": "logos/8c0a9c2a595082fe412873ffe6dc433da0658f3351bb4d2b285591a53f652db5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "8c0a9c2a595082fe412873ffe6dc433da0658f3351bb4d2b285591a53f652db5",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "IRISnet",
+      "source_name": "legacy",
+      "source_qid": "Q131301078",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8c0a9c2a595082fe412873ffe6dc433da0658f3351bb4d2b285591a53f652db5.png"
+    },
+    {
+      "asset_path": "logos/e1b1190c5bf520652873185812488e3d147b885d988ced305f13e28056949a1e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e1b1190c5bf520652873185812488e3d147b885d988ced305f13e28056949a1e",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "IRISnet",
+      "source_name": "legacy",
+      "source_qid": "Q131301078",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e1b1190c5bf520652873185812488e3d147b885d988ced305f13e28056949a1e.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b4f33b40671cda0d05a2c9cff4c12e730777aa9fa6b19d963c323f7a7bc922fd"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q131301078",
+  "lookup_name": "IRISnet",
+  "member_canonical_brand_ids": [
+    "qid:Q131301078"
+  ],
+  "member_qids": [
+    "Q131301078"
+  ],
+  "official_websites": [
+    "https://irisnet.brussels/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "irisnet.brussels"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

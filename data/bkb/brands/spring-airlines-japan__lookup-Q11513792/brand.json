@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Spring Airlines Japan",
+    "اسپرینگ ایرلاینز ژاپن",
+    "スプリング・ジャパン",
+    "春秋航空日本",
+    "일본춘추항공"
+  ],
+  "all_legitimate_domains": [
+    "jp.ch.com"
+  ],
+  "direct_domains": [
+    "jp.ch.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jp.ch.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7090636dfc1912bae5cc3ec276abfb34032c2ec036b593763e4c46c1c12459ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7090636dfc1912bae5cc3ec276abfb34032c2ec036b593763e4c46c1c12459ed",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Spring Airlines Japan",
+      "source_name": "legacy",
+      "source_qid": "Q11513792",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7090636dfc1912bae5cc3ec276abfb34032c2ec036b593763e4c46c1c12459ed.png"
+    },
+    {
+      "asset_path": "logos/f38ba170826ce46bb90ee4713a6a065df2cbd3fde7adb28f137436201f9ae601.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f38ba170826ce46bb90ee4713a6a065df2cbd3fde7adb28f137436201f9ae601",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Spring Airlines Japan",
+      "source_name": "legacy",
+      "source_qid": "Q11513792",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f38ba170826ce46bb90ee4713a6a065df2cbd3fde7adb28f137436201f9ae601.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11513792",
+  "lookup_name": "Spring Airlines Japan",
+  "member_canonical_brand_ids": [
+    "qid:Q11513792"
+  ],
+  "member_qids": [
+    "Q11513792"
+  ],
+  "official_websites": [
+    "http://jp.ch.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ch.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,72 @@
+{
+  "aliases": [
+    "Berita Nasional Malaysia",
+    "Bernama",
+    "Malaysian National News Agency",
+    "Pertubuhan Berita Nasional Malaysia",
+    "برناما",
+    "বেরনামা",
+    "பெர்னாமா",
+    "ブルナマ通信",
+    "ベルナマ",
+    "報南亞",
+    "馬來西亞國家通訊社",
+    "马新社",
+    "马来西亚国家新闻社"
+  ],
+  "all_legitimate_domains": [
+    "bernama.com"
+  ],
+  "direct_domains": [
+    "bernama.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bernama.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c376f848a65ef08e4135f1636a6983d0763a41dbd9605c44a2e73a536ab214f9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "c376f848a65ef08e4135f1636a6983d0763a41dbd9605c44a2e73a536ab214f9",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Bernama",
+      "source_name": "legacy",
+      "source_qid": "Q822202",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c376f848a65ef08e4135f1636a6983d0763a41dbd9605c44a2e73a536ab214f9.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q822202",
+  "lookup_name": "Bernama",
+  "member_canonical_brand_ids": [
+    "qid:Q822202"
+  ],
+  "member_qids": [
+    "Q822202"
+  ],
+  "official_websites": [
+    "https://www.bernama.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bernama.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

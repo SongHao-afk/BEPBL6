@@ -1,0 +1,89 @@
+{
+  "aliases": [
+    "AEP",
+    "American Electric Power",
+    "American Electric Power Company, Inc.",
+    "American Electric Power Corporation",
+    "American Electric Power Corporation (of Delaware)",
+    "آمریکن الکتریک پاور",
+    "امریکن الیکٹرک پاور",
+    "アメリカン・エリクトリック・パワー",
+    "アメリカン・エレクトリック・パワー",
+    "美國電力公司",
+    "아메리칸 일렉트릭 파워"
+  ],
+  "all_legitimate_domains": [
+    "aep.com"
+  ],
+  "direct_domains": [
+    "aep.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aep.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4c7d38d963a3839c5e779ee5d2dd69173d79c91657544dc6ec10ffb1a9009deb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4c7d38d963a3839c5e779ee5d2dd69173d79c91657544dc6ec10ffb1a9009deb",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "American Electric Power",
+      "source_name": "legacy",
+      "source_qid": "Q464092",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4c7d38d963a3839c5e779ee5d2dd69173d79c91657544dc6ec10ffb1a9009deb.svg"
+    },
+    {
+      "asset_path": "logos/87a690ce5ddc9c1d0e6b02c161120a68b55f363ad2e35065fbd1c0340a960117.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "87a690ce5ddc9c1d0e6b02c161120a68b55f363ad2e35065fbd1c0340a960117",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "American Electric Power",
+      "source_name": "legacy",
+      "source_qid": "Q464092",
+      "source_role": "BASE",
+      "source_asset_path": "assets/87a690ce5ddc9c1d0e6b02c161120a68b55f363ad2e35065fbd1c0340a960117.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q464092",
+  "lookup_name": "American Electric Power",
+  "member_canonical_brand_ids": [
+    "qid:Q464092"
+  ],
+  "member_qids": [
+    "Q464092"
+  ],
+  "official_websites": [
+    "https://www.aep.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "aep.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

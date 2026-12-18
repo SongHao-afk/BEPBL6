@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Jiangsu Su Merchants Bank",
+    "Jiangsu Suning Bank",
+    "Su Merchants Bank",
+    "Suning Bank",
+    "江苏苏商银行",
+    "江苏苏宁银行",
+    "苏商银行",
+    "苏宁银行"
+  ],
+  "all_legitimate_domains": [
+    "smb956101.com"
+  ],
+  "direct_domains": [
+    "smb956101.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "smb956101.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/149600bc37dbcb9f14c40f31c37687522adb02a2b58c15ab6377b04aef07ef44.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "149600bc37dbcb9f14c40f31c37687522adb02a2b58c15ab6377b04aef07ef44",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Jiangsu Su Merchants Bank",
+      "source_name": "legacy",
+      "source_qid": "Q48901916",
+      "source_role": "BASE",
+      "source_asset_path": "assets/149600bc37dbcb9f14c40f31c37687522adb02a2b58c15ab6377b04aef07ef44.png"
+    },
+    {
+      "asset_path": "logos/3198f2c5b7e129f697b5988e861911b19099fed80f9bffa593634f33c056bb94.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3198f2c5b7e129f697b5988e861911b19099fed80f9bffa593634f33c056bb94",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Jiangsu Su Merchants Bank",
+      "source_name": "legacy",
+      "source_qid": "Q48901916",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3198f2c5b7e129f697b5988e861911b19099fed80f9bffa593634f33c056bb94.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q48901916",
+  "lookup_name": "Jiangsu Su Merchants Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q48901916"
+  ],
+  "member_qids": [
+    "Q48901916"
+  ],
+  "official_websites": [
+    "https://www.smb956101.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "smb956101.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

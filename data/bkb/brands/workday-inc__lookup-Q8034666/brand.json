@@ -1,0 +1,108 @@
+{
+  "aliases": [
+    "Workday",
+    "Workday France",
+    "Workday Inc.",
+    "Workday, Inc.",
+    "workday.com",
+    "Workday公司",
+    "ورک ڈے، انک",
+    "ورک‌دی",
+    "ワークデイ",
+    "워크데이"
+  ],
+  "all_legitimate_domains": [
+    "workday.com"
+  ],
+  "direct_domains": [
+    "workday.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "workday.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5db4d29d281ebf91b08878e01a4ba2786271f2729231f30adb327eea4862a337.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5db4d29d281ebf91b08878e01a4ba2786271f2729231f30adb327eea4862a337",
+      "source_extension": ".webp",
+      "source_file": "logo_03.webp",
+      "source_folder": "Workday, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q8034666",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5db4d29d281ebf91b08878e01a4ba2786271f2729231f30adb327eea4862a337.webp"
+    },
+    {
+      "asset_path": "logos/6152abbb8f59aa358a26d5e56b22b5b1ca3a04329397c13972acdb953b27748c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "6152abbb8f59aa358a26d5e56b22b5b1ca3a04329397c13972acdb953b27748c",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Workday, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q8034666",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6152abbb8f59aa358a26d5e56b22b5b1ca3a04329397c13972acdb953b27748c.webp"
+    },
+    {
+      "asset_path": "logos/ba58470585b81e697253b27d2a3f2c7106d71600e170c8aeaa44cd51199a5790.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ba58470585b81e697253b27d2a3f2c7106d71600e170c8aeaa44cd51199a5790",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Workday, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q8034666",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ba58470585b81e697253b27d2a3f2c7106d71600e170c8aeaa44cd51199a5790.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q8034666",
+  "lookup_name": "Workday, Inc.",
+  "member_canonical_brand_ids": [
+    "qid:Q8034666"
+  ],
+  "member_qids": [
+    "Q8034666"
+  ],
+  "official_websites": [
+    "https://www.workday.com/",
+    "https://www.workday.com/fr-fr/homepage.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "workday.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

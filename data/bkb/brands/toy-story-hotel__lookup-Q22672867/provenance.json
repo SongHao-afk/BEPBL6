@@ -1,0 +1,28 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q22672867",
+  "member_canonical_brand_ids": [
+    "qid:Q22672867"
+  ],
+  "member_qids": [
+    "Q22672867"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://static.shanghaidisneyresort.com/tridion/prod/en/system/images/new-shdr-logo-glimmer-final_tcm1871-287127.png",
+      "asset_path": "logos/1beba1268811fdca35a64a69b62658acf317775e27e871eeb426a491b463c027.png"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://static.shanghaidisneyresort.com/pep/media/pep/live/media/site/img/content/970cb2-favicon.ico",
+      "asset_path": "logos/05576dcd7f272ad76c2220e69e09f444188988d0b84629c038f1e87295ed4ce2.png"
+    }
+  ]
+}

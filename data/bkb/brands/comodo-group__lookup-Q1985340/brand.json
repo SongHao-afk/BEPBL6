@@ -1,0 +1,112 @@
+{
+  "aliases": [
+    "Comodo",
+    "Comodo Cybersecurity",
+    "Comodo Group",
+    "Comodo Group, Inc",
+    "Comodo Group, Inc.",
+    "Comodo Security Solutions, Inc.",
+    "Comodo: Cloud Native Cyber Security Platform",
+    "hayren",
+    "Sectigo",
+    "ایکسائیٹیم",
+    "كومودو سايبرسكيورتي",
+    "کومودو قروپ",
+    "کومودو گروپ",
+    "科摩多集团",
+    "코모도 그룹"
+  ],
+  "all_legitimate_domains": [
+    "comodo.com"
+  ],
+  "direct_domains": [
+    "comodo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "comodo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3e8c8cc1790df7064740882dec9bc9a382ddb3b78e5569f46ea0a472f45e4fee.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3e8c8cc1790df7064740882dec9bc9a382ddb3b78e5569f46ea0a472f45e4fee",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Comodo Group",
+      "source_name": "legacy",
+      "source_qid": "Q1985340",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3e8c8cc1790df7064740882dec9bc9a382ddb3b78e5569f46ea0a472f45e4fee.svg"
+    },
+    {
+      "asset_path": "logos/a97446ace43282bdd319605e91932f42f8d0372cf523f3a9fa44d58ad9c50077.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a97446ace43282bdd319605e91932f42f8d0372cf523f3a9fa44d58ad9c50077",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Comodo Group",
+      "source_name": "legacy",
+      "source_qid": "Q1985340",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a97446ace43282bdd319605e91932f42f8d0372cf523f3a9fa44d58ad9c50077.png"
+    },
+    {
+      "asset_path": "logos/ed72b602e46e8449c12ae37ff5e137f3cc3f15a64e64b59f09d69fad010ce0e3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ed72b602e46e8449c12ae37ff5e137f3cc3f15a64e64b59f09d69fad010ce0e3",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Comodo Group",
+      "source_name": "legacy",
+      "source_qid": "Q1985340",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ed72b602e46e8449c12ae37ff5e137f3cc3f15a64e64b59f09d69fad010ce0e3.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1985340",
+  "lookup_name": "Comodo Group",
+  "member_canonical_brand_ids": [
+    "qid:Q1985340"
+  ],
+  "member_qids": [
+    "Q1985340"
+  ],
+  "official_websites": [
+    "https://www.comodo.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "comodo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

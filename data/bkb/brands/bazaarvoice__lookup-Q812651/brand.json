@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Bazaarvoice"
+  ],
+  "all_legitimate_domains": [
+    "bazaarvoice.com"
+  ],
+  "direct_domains": [
+    "bazaarvoice.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bazaarvoice.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/Screenshot 2026-10-17 173259.png",
+      "sha256": "2d864bb31a78bf9d1153a469d3492b854788a8997c99de5a843959eb683b5f55"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q812651",
+  "lookup_name": "Bazaarvoice",
+  "member_canonical_brand_ids": [
+    "qid:Q812651"
+  ],
+  "member_qids": [
+    "Q812651"
+  ],
+  "official_websites": [
+    "http://www.bazaarvoice.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bazaarvoice.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

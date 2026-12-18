@@ -1,0 +1,56 @@
+{
+  "aliases": [
+    "Shinkin Central Bank"
+  ],
+  "all_legitimate_domains": [
+    "shinkin-central-bank.jp"
+  ],
+  "direct_domains": [
+    "shinkin-central-bank.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "shinkin-central-bank.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a40edbb013c50b9d7a88275b661852622fe5ac25e414cc20b56a271840168abd.png",
+      "sha256": "a40edbb013c50b9d7a88275b661852622fe5ac25e414cc20b56a271840168abd",
+      "source_url": "https://www.shinkin-central-bank.jp/common/img/favicon.ico",
+      "source_page": "https://www.shinkin-central-bank.jp",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b4617566190b00ecdd4e9f88579b0e8a99710e0803bdc8d89e65596c476cc57d"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112682994",
+  "lookup_name": "Shinkin Central Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q112682994"
+  ],
+  "member_qids": [
+    "Q112682994"
+  ],
+  "official_websites": [
+    "https://www.shinkin-central-bank.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "shinkin-central-bank.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

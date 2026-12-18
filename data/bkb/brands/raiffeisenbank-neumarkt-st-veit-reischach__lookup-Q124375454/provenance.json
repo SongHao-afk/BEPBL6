@@ -1,0 +1,28 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q124375454",
+  "member_canonical_brand_ids": [
+    "qid:Q124375454"
+  ],
+  "member_qids": [
+    "Q124375454"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://atruvia.scene7.com/is/image/atruvia/VR-Logo%20100x68-1",
+      "asset_path": "logos/568885f1581be959f3960d83bf2cab7bd64a0375307edfc424c7761892f745bb.jpg"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://atruvia.scene7.com/is/image/atruvia/Favicon-28",
+      "asset_path": "logos/f369b785fb7016d71ef56bf36202921bdc978c70e3d46ba2441b5d8a2a116af8.jpg"
+    }
+  ]
+}

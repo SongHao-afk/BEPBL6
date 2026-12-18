@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Grab",
+    "Grab (kong-si)",
+    "Grab (компанія)",
+    "Grab Car",
+    "Grab Holdings",
+    "Grab Holdings Inc",
+    "Grab Singapore",
+    "Grab Taxi",
+    "GrabBike",
+    "GrabCar",
+    "GrabPay",
+    "GrabTaxi",
+    "GrabTaxi Holdings Pte Ltd",
+    "MyTeksi",
+    "Такси Grab",
+    "חברת גראב",
+    "جراب",
+    "گرب",
+    "แกร็บ",
+    "グラブ",
+    "グラブ・ホールディングス",
+    "그랩"
+  ],
+  "all_legitimate_domains": [
+    "grab.com"
+  ],
+  "direct_domains": [
+    "grab.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "grab.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/83aa4befb3cef94d2824aead86a7de0794be0f58794fae887b25cf8da19482c5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "83aa4befb3cef94d2824aead86a7de0794be0f58794fae887b25cf8da19482c5",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Grab",
+      "source_name": "legacy",
+      "source_qid": "Q20873932",
+      "source_role": "BASE",
+      "source_asset_path": "assets/83aa4befb3cef94d2824aead86a7de0794be0f58794fae887b25cf8da19482c5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20873932",
+  "lookup_name": "Grab",
+  "member_canonical_brand_ids": [
+    "qid:Q20873932"
+  ],
+  "member_qids": [
+    "Q20873932"
+  ],
+  "official_websites": [
+    "https://www.grab.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "grab.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Community Bank of the Chesapeake",
+    "Shore United",
+    "Shore United Bank"
+  ],
+  "all_legitimate_domains": [
+    "cbtc.com"
+  ],
+  "direct_domains": [
+    "cbtc.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cbtc.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/22f1d86f4613dcc3e588514031e4b7ce5e93d9cecba83663d5eb012c5c12b144.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "22f1d86f4613dcc3e588514031e4b7ce5e93d9cecba83663d5eb012c5c12b144",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Community Bank of the Chesapeake",
+      "source_name": "legacy",
+      "source_qid": "Q110588647",
+      "source_role": "BASE",
+      "source_asset_path": "assets/22f1d86f4613dcc3e588514031e4b7ce5e93d9cecba83663d5eb012c5c12b144.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q110588647",
+  "lookup_name": "Community Bank of the Chesapeake",
+  "member_canonical_brand_ids": [
+    "qid:Q110588647"
+  ],
+  "member_qids": [
+    "Q110588647"
+  ],
+  "official_websites": [
+    "https://www.cbtc.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cbtc.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

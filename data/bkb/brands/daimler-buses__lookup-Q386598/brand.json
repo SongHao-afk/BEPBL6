@@ -1,0 +1,125 @@
+{
+  "aliases": [
+    "Daimler Buses",
+    "Daimler Buses GmbH",
+    "EvoBus",
+    "EvoBus GmbH",
+    "إيفو للحافلات",
+    "إيفوباص",
+    "ڈائملر بسز",
+    "エボバス",
+    "이보버스"
+  ],
+  "all_legitimate_domains": [
+    "daimlertruck.com"
+  ],
+  "direct_domains": [
+    "daimlertruck.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "daimlertruck.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/24dc17cb054aeb9abc0e3bb3ce214652d30e23fe7f1fed517c61d3fae4b4b219.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "24dc17cb054aeb9abc0e3bb3ce214652d30e23fe7f1fed517c61d3fae4b4b219",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "Daimler Buses",
+      "source_name": "legacy",
+      "source_qid": "Q386598",
+      "source_role": "BASE",
+      "source_asset_path": "assets/24dc17cb054aeb9abc0e3bb3ce214652d30e23fe7f1fed517c61d3fae4b4b219.png"
+    },
+    {
+      "asset_path": "logos/420983d82fb6a190652b029ac24b4b825a581e988e806e2d164b773a8732a887.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "420983d82fb6a190652b029ac24b4b825a581e988e806e2d164b773a8732a887",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Daimler Buses",
+      "source_name": "legacy",
+      "source_qid": "Q386598",
+      "source_role": "BASE",
+      "source_asset_path": "assets/420983d82fb6a190652b029ac24b4b825a581e988e806e2d164b773a8732a887.svg"
+    },
+    {
+      "asset_path": "logos/a2813409a99cda9c9170bc07f8012142b6b285c539b4c18713066ef20e6f137b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a2813409a99cda9c9170bc07f8012142b6b285c539b4c18713066ef20e6f137b",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Daimler Buses",
+      "source_name": "legacy",
+      "source_qid": "Q386598",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a2813409a99cda9c9170bc07f8012142b6b285c539b4c18713066ef20e6f137b.png"
+    },
+    {
+      "asset_path": "logos/efa621783db478e39d4423ed924926fa866e5834b5f216f8ab306e7f71f5df8e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "efa621783db478e39d4423ed924926fa866e5834b5f216f8ab306e7f71f5df8e",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Daimler Buses",
+      "source_name": "legacy",
+      "source_qid": "Q386598",
+      "source_role": "BASE",
+      "source_asset_path": "assets/efa621783db478e39d4423ed924926fa866e5834b5f216f8ab306e7f71f5df8e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q386598",
+  "lookup_name": "Daimler Buses",
+  "member_canonical_brand_ids": [
+    "qid:Q386598"
+  ],
+  "member_qids": [
+    "Q386598"
+  ],
+  "official_websites": [
+    "https://www.daimlertruck.com/unternehmen/daimler-buses"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "daimlertruck.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "New York City Bar"
+  ],
+  "all_legitimate_domains": [
+    "disneylandparis.com"
+  ],
+  "direct_domains": [
+    "disneylandparis.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "disneylandparis.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "33c6afc7b6477f4ae38c59513ed909969c206aa2b0dd6b746721c0e4f9ce2b40"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q46949964",
+  "lookup_name": "New York City Bar",
+  "member_canonical_brand_ids": [
+    "qid:Q46949964"
+  ],
+  "member_qids": [
+    "Q46949964"
+  ],
+  "official_websites": [
+    "https://disneylandparis.com/de-de/restaurants/disneys-hotel-new-york/new-york-city-bar"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "disneylandparis.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

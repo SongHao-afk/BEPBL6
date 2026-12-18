@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Orkla Sparebank"
+  ],
+  "all_legitimate_domains": [
+    "orklasparebank.no"
+  ],
+  "direct_domains": [
+    "orklasparebank.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "orklasparebank.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/77e5764f3bf873616ec98e812624c1864066c84c170a20c8590aa067b5654b75.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "77e5764f3bf873616ec98e812624c1864066c84c170a20c8590aa067b5654b75",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Orkla Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073525",
+      "source_role": "BASE",
+      "source_asset_path": "assets/77e5764f3bf873616ec98e812624c1864066c84c170a20c8590aa067b5654b75.svg"
+    },
+    {
+      "asset_path": "logos/c13f02c12ccdc9fce619b800e4610a6d9901aa61e478d8eef922100ad1e749db.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c13f02c12ccdc9fce619b800e4610a6d9901aa61e478d8eef922100ad1e749db",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Orkla Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073525",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c13f02c12ccdc9fce619b800e4610a6d9901aa61e478d8eef922100ad1e749db.svg"
+    },
+    {
+      "asset_path": "logos/d0ec21fc5cfdc1fef5e27a25f368e98a647f466651484a00183aa9a753184f48.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d0ec21fc5cfdc1fef5e27a25f368e98a647f466651484a00183aa9a753184f48",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Orkla Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073525",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d0ec21fc5cfdc1fef5e27a25f368e98a647f466651484a00183aa9a753184f48.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140073525",
+  "lookup_name": "Orkla Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q140073525"
+  ],
+  "member_qids": [
+    "Q140073525"
+  ],
+  "official_websites": [
+    "https://www.orklasparebank.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "orklasparebank.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

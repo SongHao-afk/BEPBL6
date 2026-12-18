@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Delight Mobile"
+  ],
+  "all_legitimate_domains": [
+    "delightmobile.co.uk"
+  ],
+  "direct_domains": [
+    "delightmobile.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "delightmobile.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/56a3fce2d1e06f8b428ba1dde3cd56ea8e7c1fe0e647ed1a061b27f1465083b9.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "56a3fce2d1e06f8b428ba1dde3cd56ea8e7c1fe0e647ed1a061b27f1465083b9",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Delight Mobile",
+      "source_name": "legacy",
+      "source_qid": "Q5253953",
+      "source_role": "BASE",
+      "source_asset_path": "assets/56a3fce2d1e06f8b428ba1dde3cd56ea8e7c1fe0e647ed1a061b27f1465083b9.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5253953",
+  "lookup_name": "Delight Mobile",
+  "member_canonical_brand_ids": [
+    "qid:Q5253953"
+  ],
+  "member_qids": [
+    "Q5253953"
+  ],
+  "official_websites": [
+    "http://delightmobile.co.uk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "delightmobile.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

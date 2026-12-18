@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Gontard & MetallBank"
+  ],
+  "all_legitimate_domains": [
+    "metallbank.de"
+  ],
+  "direct_domains": [
+    "metallbank.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "metallbank.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "48c98938496737aaaa9f2baf83d7343e6b45496c2220d9cf27927c0e10f1d8df"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q122871897",
+  "lookup_name": "Gontard & MetallBank",
+  "member_canonical_brand_ids": [
+    "qid:Q122871897"
+  ],
+  "member_qids": [
+    "Q122871897"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/20020525140145/http://www.metallbank.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

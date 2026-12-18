@@ -1,0 +1,107 @@
+{
+  "aliases": [
+    "Lusha",
+    "Lusha Systems",
+    "Lusha Systems Inc.",
+    "Lusha, lusha",
+    "לושה מערכות"
+  ],
+  "all_legitimate_domains": [
+    "lusha.com"
+  ],
+  "direct_domains": [
+    "lusha.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lusha.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/14c7bbfdb679efbe5b119437401ebb37a0f51e418a0a69d72b88b4e58e1118fc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "14c7bbfdb679efbe5b119437401ebb37a0f51e418a0a69d72b88b4e58e1118fc",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Lusha Systems",
+      "source_name": "legacy",
+      "source_qid": "Q109567777",
+      "source_role": "BASE",
+      "source_asset_path": "assets/14c7bbfdb679efbe5b119437401ebb37a0f51e418a0a69d72b88b4e58e1118fc.png"
+    },
+    {
+      "asset_path": "logos/337baf390a5108da3cd143ec39c4faf8c16e39c9e137a225ac335a817f87acad.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "337baf390a5108da3cd143ec39c4faf8c16e39c9e137a225ac335a817f87acad",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Lusha Systems",
+      "source_name": "legacy",
+      "source_qid": "Q109567777",
+      "source_role": "BASE",
+      "source_asset_path": "assets/337baf390a5108da3cd143ec39c4faf8c16e39c9e137a225ac335a817f87acad.png"
+    },
+    {
+      "asset_path": "logos/abfcc650341dbabde991847df56c7b297922256fcc2980cce21ef282a53704c2.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "abfcc650341dbabde991847df56c7b297922256fcc2980cce21ef282a53704c2",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Lusha Systems",
+      "source_name": "legacy",
+      "source_qid": "Q109567777",
+      "source_role": "BASE",
+      "source_asset_path": "assets/abfcc650341dbabde991847df56c7b297922256fcc2980cce21ef282a53704c2.webp"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "187c501105f17591bee423d7f8ee50ebab753267d058344f71e6360e85179db9"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q109567777",
+  "lookup_name": "Lusha Systems",
+  "member_canonical_brand_ids": [
+    "qid:Q109567777"
+  ],
+  "member_qids": [
+    "Q109567777"
+  ],
+  "official_websites": [
+    "https://www.lusha.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lusha.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

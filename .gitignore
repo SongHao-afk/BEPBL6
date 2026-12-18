@@ -5,4 +5,6 @@ __pycache__/
 *.ckpt
 *.log
 # BKB (brand folders, index, proposals): large, kept out of git. See tools/import_bkb.py
-data/
+data/*
+!data/bkb/
+data/bkb/proposals/

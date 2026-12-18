@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Bankhaus Denzel"
+  ],
+  "all_legitimate_domains": [
+    "denzelbank.at"
+  ],
+  "direct_domains": [
+    "denzelbank.at"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "denzelbank.at",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b2071de3f92db6212974e38bf16bd1ad1b8a769564bbf6cc06db0b0b9819e993.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b2071de3f92db6212974e38bf16bd1ad1b8a769564bbf6cc06db0b0b9819e993",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Bankhaus Denzel",
+      "source_name": "legacy",
+      "source_qid": "Q15785458",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b2071de3f92db6212974e38bf16bd1ad1b8a769564bbf6cc06db0b0b9819e993.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q15785458",
+  "lookup_name": "Bankhaus Denzel",
+  "member_canonical_brand_ids": [
+    "qid:Q15785458"
+  ],
+  "member_qids": [
+    "Q15785458"
+  ],
+  "official_websites": [
+    "https://www.denzelbank.at/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "denzelbank.at"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

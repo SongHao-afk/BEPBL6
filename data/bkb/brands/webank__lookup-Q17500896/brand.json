@@ -1,0 +1,51 @@
+{
+  "aliases": [
+    "WeBank",
+    "WeBank Co., Ltd.",
+    "微众银行",
+    "微眾銀行",
+    "深圳前海微众银行",
+    "深圳前海微眾銀行"
+  ],
+  "all_legitimate_domains": [
+    "webank.com"
+  ],
+  "direct_domains": [
+    "webank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "webank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "1a424d15cec3c2bd2dc2f20c20729575386d422034b844e1a7d146f9a9ec936a"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17500896",
+  "lookup_name": "WeBank",
+  "member_canonical_brand_ids": [
+    "qid:Q17500896"
+  ],
+  "member_qids": [
+    "Q17500896"
+  ],
+  "official_websites": [
+    "https://webank.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "webank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

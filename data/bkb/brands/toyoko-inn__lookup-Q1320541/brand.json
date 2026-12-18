@@ -1,0 +1,115 @@
+{
+  "aliases": [
+    "Toyoko Inn",
+    "Toyoko Inn Co.",
+    "Тоёко Ин",
+    "تویوکو این",
+    "ٹو یوکو ان",
+    "โทโยโกะอิน",
+    "东横INN",
+    "東横INN",
+    "東横イン",
+    "東橫 Inn",
+    "東橫INN",
+    "東橫旅館",
+    "東橫酒店",
+    "東橫飯店",
+    "도요코인",
+    "토요코 인",
+    "토요코인"
+  ],
+  "all_legitimate_domains": [
+    "toyoko-inn.com"
+  ],
+  "direct_domains": [
+    "toyoko-inn.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "toyoko-inn.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/00c66800226d84a74b18f57dc45627dd05b29f0ff03cd7bb44e81bbe68949af1.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "00c66800226d84a74b18f57dc45627dd05b29f0ff03cd7bb44e81bbe68949af1",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Toyoko Inn",
+      "source_name": "legacy",
+      "source_qid": "Q1320541",
+      "source_role": "BASE",
+      "source_asset_path": "assets/00c66800226d84a74b18f57dc45627dd05b29f0ff03cd7bb44e81bbe68949af1.webp"
+    },
+    {
+      "asset_path": "logos/32fab771de3a1a1d591d01ca27ed9b2b3b44820c8c047e4b4b1f8f945f8b57d7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "32fab771de3a1a1d591d01ca27ed9b2b3b44820c8c047e4b4b1f8f945f8b57d7",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Toyoko Inn",
+      "source_name": "legacy",
+      "source_qid": "Q1320541",
+      "source_role": "BASE",
+      "source_asset_path": "assets/32fab771de3a1a1d591d01ca27ed9b2b3b44820c8c047e4b4b1f8f945f8b57d7.png"
+    },
+    {
+      "asset_path": "logos/74070f630594cae95c05a94f5eca4209379cd81437d0c6be093ec042ca3dda53.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "74070f630594cae95c05a94f5eca4209379cd81437d0c6be093ec042ca3dda53",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Toyoko Inn",
+      "source_name": "legacy",
+      "source_qid": "Q1320541",
+      "source_role": "BASE",
+      "source_asset_path": "assets/74070f630594cae95c05a94f5eca4209379cd81437d0c6be093ec042ca3dda53.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1320541",
+  "lookup_name": "Toyoko Inn",
+  "member_canonical_brand_ids": [
+    "qid:Q1320541"
+  ],
+  "member_qids": [
+    "Q1320541"
+  ],
+  "official_websites": [
+    "https://www.toyoko-inn.com",
+    "https://www.toyoko-inn.com/eng/index"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "toyoko-inn.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

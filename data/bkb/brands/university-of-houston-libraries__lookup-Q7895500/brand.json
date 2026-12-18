@@ -1,0 +1,129 @@
+{
+  "aliases": [
+    "University of Houston Libraries",
+    "ヒューストン大学図書館"
+  ],
+  "all_legitimate_domains": [
+    "info.lib.uh.edu",
+    "uhlibraries.pressbooks.pub"
+  ],
+  "direct_domains": [
+    "info.lib.uh.edu",
+    "uhlibraries.pressbooks.pub"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "info.lib.uh.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "uhlibraries.pressbooks.pub",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6ae51015494a66cfe3bb044f09b89d05632e3fcea043b6339d70593f6234e3a9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "6ae51015494a66cfe3bb044f09b89d05632e3fcea043b6339d70593f6234e3a9",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "University of Houston Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q7895500",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6ae51015494a66cfe3bb044f09b89d05632e3fcea043b6339d70593f6234e3a9.svg"
+    },
+    {
+      "asset_path": "logos/87d3b7974c4c45808658499fe4036b2623300d79664de9dce95f589c9f07a4cd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "87d3b7974c4c45808658499fe4036b2623300d79664de9dce95f589c9f07a4cd",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "University of Houston Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q7895500",
+      "source_role": "BASE",
+      "source_asset_path": "assets/87d3b7974c4c45808658499fe4036b2623300d79664de9dce95f589c9f07a4cd.png"
+    },
+    {
+      "asset_path": "logos/94e3c78d43a94011f57d07d9a8b723bd703ae6c097475a33d1bf1ef4a4241e3e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "94e3c78d43a94011f57d07d9a8b723bd703ae6c097475a33d1bf1ef4a4241e3e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "University of Houston Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q7895500",
+      "source_role": "BASE",
+      "source_asset_path": "assets/94e3c78d43a94011f57d07d9a8b723bd703ae6c097475a33d1bf1ef4a4241e3e.svg"
+    },
+    {
+      "asset_path": "logos/d3a10a52dba385c97aed357cc67926335d55803117bcf5ab7d58aef79cf997dd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d3a10a52dba385c97aed357cc67926335d55803117bcf5ab7d58aef79cf997dd",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "University of Houston Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q7895500",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d3a10a52dba385c97aed357cc67926335d55803117bcf5ab7d58aef79cf997dd.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7895500",
+  "lookup_name": "University of Houston Libraries",
+  "member_canonical_brand_ids": [
+    "qid:Q7895500"
+  ],
+  "member_qids": [
+    "Q7895500"
+  ],
+  "official_websites": [
+    "http://info.lib.uh.edu",
+    "https://uhlibraries.pressbooks.pub/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pressbooks.pub",
+    "uh.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,59 @@
+{
+  "aliases": [
+    "ABC Bank",
+    "Alliance Bank",
+    "Forte Bank",
+    "ForteBank",
+    "Temirbank",
+    "Альянс Банк",
+    "Темирбанк",
+    "Форте банк",
+    "Фортебанк"
+  ],
+  "all_legitimate_domains": [
+    "forte.kz"
+  ],
+  "direct_domains": [
+    "forte.kz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "forte.kz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image copy.png",
+      "sha256": "16a485ae518e1e1586de585169bea4bf7720dd1dca9c1a5e03ad5de01a373afd"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "341b77c0f36ee190cfcef806073595f247d4a43e60ce34098a1afd7f95eda918"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1336498",
+  "lookup_name": "ForteBank",
+  "member_canonical_brand_ids": [
+    "qid:Q1336498"
+  ],
+  "member_qids": [
+    "Q1336498"
+  ],
+  "official_websites": [
+    "http://forte.kz"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "forte.kz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

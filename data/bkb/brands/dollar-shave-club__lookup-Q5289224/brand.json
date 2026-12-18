@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Dollar Shave Club",
+    "Dollar Shave Club, Inc"
+  ],
+  "all_legitimate_domains": [
+    "dollarshaveclub.com"
+  ],
+  "direct_domains": [
+    "dollarshaveclub.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dollarshaveclub.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1355e094d43c8d9d23d8eb01f56ddf74146222a7a3e64788bcaec687032ae69a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1355e094d43c8d9d23d8eb01f56ddf74146222a7a3e64788bcaec687032ae69a",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Dollar Shave Club",
+      "source_name": "legacy",
+      "source_qid": "Q5289224",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1355e094d43c8d9d23d8eb01f56ddf74146222a7a3e64788bcaec687032ae69a.svg"
+    },
+    {
+      "asset_path": "logos/6be6b3e231741972857b09e5043ae25441561c23008f8d2938c4e2c44d1cdb27.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6be6b3e231741972857b09e5043ae25441561c23008f8d2938c4e2c44d1cdb27",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Dollar Shave Club",
+      "source_name": "legacy",
+      "source_qid": "Q5289224",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6be6b3e231741972857b09e5043ae25441561c23008f8d2938c4e2c44d1cdb27.avif"
+    },
+    {
+      "asset_path": "logos/6c9c99d99014b84f8ad0e931b2ab46036bc765f249814df02b5d95d10bfe58ab.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6c9c99d99014b84f8ad0e931b2ab46036bc765f249814df02b5d95d10bfe58ab",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Dollar Shave Club",
+      "source_name": "legacy",
+      "source_qid": "Q5289224",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6c9c99d99014b84f8ad0e931b2ab46036bc765f249814df02b5d95d10bfe58ab.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5289224",
+  "lookup_name": "Dollar Shave Club",
+  "member_canonical_brand_ids": [
+    "qid:Q5289224"
+  ],
+  "member_qids": [
+    "Q5289224"
+  ],
+  "official_websites": [
+    "http://dollarshaveclub.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dollarshaveclub.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

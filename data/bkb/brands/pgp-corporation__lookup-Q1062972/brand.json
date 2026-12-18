@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "PGP Corporation",
+    "PGPコーポレーション",
+    "PGP公司",
+    "پی جی پی کارپوریشن",
+    "پی‌جی‌پی کورپوریشن"
+  ],
+  "all_legitimate_domains": [
+    "pgp.com"
+  ],
+  "direct_domains": [
+    "pgp.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pgp.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6e9246b59844969f848ec9feb98ae133c84b1514f1d5ca34bd54ebc856a0cce6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6e9246b59844969f848ec9feb98ae133c84b1514f1d5ca34bd54ebc856a0cce6",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "PGP Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q1062972",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6e9246b59844969f848ec9feb98ae133c84b1514f1d5ca34bd54ebc856a0cce6.svg"
+    },
+    {
+      "asset_path": "logos/b985840d70886df3c50f9ea21e31a8756f7843337f4c065e7f9a9c97f7031c1b.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b985840d70886df3c50f9ea21e31a8756f7843337f4c065e7f9a9c97f7031c1b",
+      "source_extension": ".gif",
+      "source_file": "logo_01.gif",
+      "source_folder": "PGP Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q1062972",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b985840d70886df3c50f9ea21e31a8756f7843337f4c065e7f9a9c97f7031c1b.gif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1062972",
+  "lookup_name": "PGP Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q1062972"
+  ],
+  "member_qids": [
+    "Q1062972"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/20041230152556/http://www.pgp.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

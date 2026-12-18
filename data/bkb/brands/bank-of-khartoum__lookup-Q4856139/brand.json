@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "0243024716520001",
+    "Bank of Khartoum",
+    "IBAN-SD5704024716520001",
+    "Банк Хартума",
+    "بنك الخرطوم",
+    "بنكك",
+    "حبيب الشيخ لبوزيد محمد"
+  ],
+  "all_legitimate_domains": [
+    "bankofkhartoum.com"
+  ],
+  "direct_domains": [
+    "bankofkhartoum.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bankofkhartoum.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2fa094bfd9fc6b753dd5e728593392b8b76d5e47eecb00b8b7f5927363b33cc2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2fa094bfd9fc6b753dd5e728593392b8b76d5e47eecb00b8b7f5927363b33cc2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Bank of Khartoum",
+      "source_name": "legacy",
+      "source_qid": "Q4856139",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2fa094bfd9fc6b753dd5e728593392b8b76d5e47eecb00b8b7f5927363b33cc2.png"
+    },
+    {
+      "asset_path": "logos/d3b72ed27f9aff544133f8a4f5b739e508725d82ab465bccc97dba180633179c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d3b72ed27f9aff544133f8a4f5b739e508725d82ab465bccc97dba180633179c",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Bank of Khartoum",
+      "source_name": "legacy",
+      "source_qid": "Q4856139",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d3b72ed27f9aff544133f8a4f5b739e508725d82ab465bccc97dba180633179c.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4856139",
+  "lookup_name": "Bank of Khartoum",
+  "member_canonical_brand_ids": [
+    "qid:Q4856139"
+  ],
+  "member_qids": [
+    "Q4856139"
+  ],
+  "official_websites": [
+    "http://bankofkhartoum.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bankofkhartoum.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

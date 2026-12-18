@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Volksbank Kärnten",
+    "Volksbank Kärnten eG"
+  ],
+  "all_legitimate_domains": [
+    "volksbank-kaernten.at"
+  ],
+  "direct_domains": [
+    "volksbank-kaernten.at"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "volksbank-kaernten.at",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0dcd7487442ef72f93210351a05813dcea81449fe2310d6dcf5e39735befc917.png",
+      "sha256": "0dcd7487442ef72f93210351a05813dcea81449fe2310d6dcf5e39735befc917",
+      "detected_format": "PNG",
+      "canonical_content_type": "image/png",
+      "declared_content_type": "image/png",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/0dcd7487442ef72f93210351a05813dcea81449fe2310d6dcf5e39735befc917.png",
+      "source_url": "https://www.volksbank-kaernten.at/medien/zib/images/Icons/favicon.ico",
+      "source_page": "https://www.volksbank-kaernten.at/"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "e41335dd73b64073836ae3027eebf58c4845914941232a95eaccea3b7baf8eee"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124491683",
+  "lookup_name": "Volksbank Kärnten",
+  "member_canonical_brand_ids": [
+    "qid:Q124491683"
+  ],
+  "member_qids": [
+    "Q124491683"
+  ],
+  "official_websites": [
+    "https://www.volksbank-kaernten.at/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "volksbank-kaernten.at"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

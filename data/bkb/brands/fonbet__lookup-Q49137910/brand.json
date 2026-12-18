@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Fonbet",
+    "Фонбет",
+    "Фонбэт",
+    "فون بت"
+  ],
+  "all_legitimate_domains": [
+    "fon.bet"
+  ],
+  "direct_domains": [
+    "fon.bet"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fon.bet",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c24276ba4c80b5ec6f98b802e805999e0b0ae913cad3f6a7245bd2b5ca277e1f.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c24276ba4c80b5ec6f98b802e805999e0b0ae913cad3f6a7245bd2b5ca277e1f",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Fonbet",
+      "source_name": "legacy",
+      "source_qid": "Q49137910",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c24276ba4c80b5ec6f98b802e805999e0b0ae913cad3f6a7245bd2b5ca277e1f.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q49137910",
+  "lookup_name": "Fonbet",
+  "member_canonical_brand_ids": [
+    "qid:Q49137910"
+  ],
+  "member_qids": [
+    "Q49137910"
+  ],
+  "official_websites": [
+    "https://fon.bet/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fon.bet"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

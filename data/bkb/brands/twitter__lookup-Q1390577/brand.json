@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "lipu Tuwita",
+    "Twitter",
+    "Twitter Inc.",
+    "Twitter, Inc.",
+    "Twitter企业",
+    "Twitter公司",
+    "Twitter社",
+    "TWT Inc.",
+    "TWTR",
+    "Twttr",
+    "توییتر",
+    "شركة تويتر",
+    "شرکت توییتر",
+    "ټویټر Inc.",
+    "کۆمپانیای تویتەر",
+    "টুইটার",
+    "টুইটার ইনক",
+    "টুইটার, ইনক.",
+    "ツイッター",
+    "ツイッター社",
+    "推特",
+    "推特企业",
+    "推特公司",
+    "주식회사 트위터"
+  ],
+  "all_legitimate_domains": [
+    "x.com"
+  ],
+  "direct_domains": [
+    "x.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "x.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a83542eb0563242949d7dbde720014fb7ab48ae14ed59f43eec34907cb90c477.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a83542eb0563242949d7dbde720014fb7ab48ae14ed59f43eec34907cb90c477",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Twitter",
+      "source_name": "legacy",
+      "source_qid": "Q1390577",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a83542eb0563242949d7dbde720014fb7ab48ae14ed59f43eec34907cb90c477.png"
+    },
+    {
+      "asset_path": "logos/ea690e04a925ed22560349527214e75b0936daf76022f70ad480cd15242c5bdd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ea690e04a925ed22560349527214e75b0936daf76022f70ad480cd15242c5bdd",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Twitter",
+      "source_name": "legacy",
+      "source_qid": "Q1390577",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ea690e04a925ed22560349527214e75b0936daf76022f70ad480cd15242c5bdd.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1390577",
+  "lookup_name": "Twitter",
+  "member_canonical_brand_ids": [
+    "qid:Q1390577"
+  ],
+  "member_qids": [
+    "Q1390577"
+  ],
+  "official_websites": [
+    "https://x.com/home"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "x.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

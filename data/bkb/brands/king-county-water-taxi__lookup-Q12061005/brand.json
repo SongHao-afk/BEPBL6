@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "King County Water Taxi",
+    "Taxi fluvial du comté de King",
+    "國王縣水上的士",
+    "金县水上计程车",
+    "金縣水上計程車"
+  ],
+  "all_legitimate_domains": [
+    "kingcounty.gov"
+  ],
+  "direct_domains": [
+    "kingcounty.gov"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kingcounty.gov",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0ec871e0b68d7a9f2817d11131b12dc59cbd6f8f50a32b9efa2b13b433aacca5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "0ec871e0b68d7a9f2817d11131b12dc59cbd6f8f50a32b9efa2b13b433aacca5",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "King County Water Taxi",
+      "source_name": "legacy",
+      "source_qid": "Q12061005",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0ec871e0b68d7a9f2817d11131b12dc59cbd6f8f50a32b9efa2b13b433aacca5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12061005",
+  "lookup_name": "King County Water Taxi",
+  "member_canonical_brand_ids": [
+    "qid:Q12061005"
+  ],
+  "member_qids": [
+    "Q12061005"
+  ],
+  "official_websites": [
+    "http://www.kingcounty.gov/transportation/kcdot/WaterTaxi.aspx"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kingcounty.gov"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

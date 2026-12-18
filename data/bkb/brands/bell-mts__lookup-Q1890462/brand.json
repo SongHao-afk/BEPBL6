@@ -1,0 +1,92 @@
+{
+  "aliases": [
+    "Allstream",
+    "AT&T Canada",
+    "Bell MTS",
+    "Manitoba Telecom Services",
+    "Manitoba Telephone Systems",
+    "MTS",
+    "MTS Allstream",
+    "MTS TV",
+    "Unitel",
+    "بیل ایم ٹی ایس",
+    "ベルMTS",
+    "マニトバ・テレコム・サービス",
+    "貝爾MTS",
+    "贝尔MTS"
+  ],
+  "all_legitimate_domains": [
+    "bellmts.ca"
+  ],
+  "direct_domains": [
+    "bellmts.ca"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bellmts.ca",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/675a333df897f73c0d60270be8683ed1bb235c14818ea96cf4531ee0e3194128.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "675a333df897f73c0d60270be8683ed1bb235c14818ea96cf4531ee0e3194128",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Bell MTS",
+      "source_name": "legacy",
+      "source_qid": "Q1890462",
+      "source_role": "BASE",
+      "source_asset_path": "assets/675a333df897f73c0d60270be8683ed1bb235c14818ea96cf4531ee0e3194128.jpg"
+    },
+    {
+      "asset_path": "logos/a94cf781f91e48c75b373938d087b0bbe1d7f8c2cc6c51ecb59fa8f77a490c34.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a94cf781f91e48c75b373938d087b0bbe1d7f8c2cc6c51ecb59fa8f77a490c34",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Bell MTS",
+      "source_name": "legacy",
+      "source_qid": "Q1890462",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a94cf781f91e48c75b373938d087b0bbe1d7f8c2cc6c51ecb59fa8f77a490c34.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1890462",
+  "lookup_name": "Bell MTS",
+  "member_canonical_brand_ids": [
+    "qid:Q1890462"
+  ],
+  "member_qids": [
+    "Q1890462"
+  ],
+  "official_websites": [
+    "https://www.bellmts.ca/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bellmts.ca"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

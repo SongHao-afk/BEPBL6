@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Outlier"
+  ],
+  "all_legitimate_domains": [
+    "outlier.ai"
+  ],
+  "direct_domains": [
+    "outlier.ai"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "outlier.ai",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/f304ed2ea9d031559d491d76854036a4a4a6985399001a7d4b6008f21b5afcca.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f304ed2ea9d031559d491d76854036a4a4a6985399001a7d4b6008f21b5afcca",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Outlier",
+      "source_name": "legacy",
+      "source_qid": "Q126045517",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f304ed2ea9d031559d491d76854036a4a4a6985399001a7d4b6008f21b5afcca.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "366d97e19df789c8943845947be77823c4656f9c84af3bd776bbe82388dc2df9"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q126045517",
+  "lookup_name": "Outlier",
+  "member_canonical_brand_ids": [
+    "qid:Q126045517"
+  ],
+  "member_qids": [
+    "Q126045517"
+  ],
+  "official_websites": [
+    "https://www.outlier.ai"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "outlier.ai"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

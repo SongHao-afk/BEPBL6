@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "GO Internet",
+    "Wave-Max"
+  ],
+  "all_legitimate_domains": [
+    "gointernet.it"
+  ],
+  "direct_domains": [
+    "gointernet.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gointernet.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7079fddf92ed34e013942423529f426785c7c5795785834ee69e569fd6f8e1d3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7079fddf92ed34e013942423529f426785c7c5795785834ee69e569fd6f8e1d3",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "GO Internet",
+      "source_name": "legacy",
+      "source_qid": "Q139661841",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7079fddf92ed34e013942423529f426785c7c5795785834ee69e569fd6f8e1d3.png"
+    },
+    {
+      "asset_path": "logos/e6e18db019587ee8eab83bdb39aded4a3a523df338730853648ccd114e5f8b18.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e6e18db019587ee8eab83bdb39aded4a3a523df338730853648ccd114e5f8b18",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "GO Internet",
+      "source_name": "legacy",
+      "source_qid": "Q139661841",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e6e18db019587ee8eab83bdb39aded4a3a523df338730853648ccd114e5f8b18.png"
+    },
+    {
+      "asset_path": "logos/f9d3296104dab01cf35fbdee539cd49845860aef2e2f98ab6786fe36c34d9334.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f9d3296104dab01cf35fbdee539cd49845860aef2e2f98ab6786fe36c34d9334",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "GO Internet",
+      "source_name": "legacy",
+      "source_qid": "Q139661841",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f9d3296104dab01cf35fbdee539cd49845860aef2e2f98ab6786fe36c34d9334.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139661841",
+  "lookup_name": "GO Internet",
+  "member_canonical_brand_ids": [
+    "qid:Q139661841"
+  ],
+  "member_qids": [
+    "Q139661841"
+  ],
+  "official_websites": [
+    "https://www.gointernet.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gointernet.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

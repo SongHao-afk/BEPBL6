@@ -1,0 +1,107 @@
+{
+  "aliases": [
+    "Diadora",
+    "Диадора",
+    "Դիադոռա",
+    "דיאדורה",
+    "ديادورا",
+    "دیادورا",
+    "ڈیاڈورا",
+    "ディアドラ",
+    "迪亚多纳",
+    "디아도라"
+  ],
+  "all_legitimate_domains": [
+    "diadora.com"
+  ],
+  "direct_domains": [
+    "diadora.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "diadora.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7f69a222dd75836a9aca21d6c39e8075c1cf1859a92738b0929c39f60b928bcc.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7f69a222dd75836a9aca21d6c39e8075c1cf1859a92738b0929c39f60b928bcc",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Diadora",
+      "source_name": "legacy",
+      "source_qid": "Q1208130",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7f69a222dd75836a9aca21d6c39e8075c1cf1859a92738b0929c39f60b928bcc.webp"
+    },
+    {
+      "asset_path": "logos/85357f4787d3f390a4c2ac0bf1a2ecc49c0c3385ed3c48311e6098b926151e4b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "85357f4787d3f390a4c2ac0bf1a2ecc49c0c3385ed3c48311e6098b926151e4b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Diadora",
+      "source_name": "legacy",
+      "source_qid": "Q1208130",
+      "source_role": "BASE",
+      "source_asset_path": "assets/85357f4787d3f390a4c2ac0bf1a2ecc49c0c3385ed3c48311e6098b926151e4b.webp"
+    },
+    {
+      "asset_path": "logos/e755b59b89d75dd07a00d2bb8850e539e1a7d735c7768c9d563d02eebd877dbc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e755b59b89d75dd07a00d2bb8850e539e1a7d735c7768c9d563d02eebd877dbc",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Diadora",
+      "source_name": "legacy",
+      "source_qid": "Q1208130",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e755b59b89d75dd07a00d2bb8850e539e1a7d735c7768c9d563d02eebd877dbc.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1208130",
+  "lookup_name": "Diadora",
+  "member_canonical_brand_ids": [
+    "qid:Q1208130"
+  ],
+  "member_qids": [
+    "Q1208130"
+  ],
+  "official_websites": [
+    "https://www.diadora.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "diadora.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Bankgesellschaft Berlin",
+    "Bankgesellschaft Berlin AG",
+    "Landesbank Berlin",
+    "Landesbank Berlin Holding",
+    "Landesbank Berlin Holding AG",
+    "LBB",
+    "ال‌بی‌بی",
+    "カイザース・テンゲルマン",
+    "ベルリン州立銀行"
+  ],
+  "all_legitimate_domains": [
+    "lbb.de"
+  ],
+  "direct_domains": [
+    "lbb.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lbb.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9ccce60ce972d23b007daa827f61034240c9c90f6d4e8602b304b1bb62dd6254.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "9ccce60ce972d23b007daa827f61034240c9c90f6d4e8602b304b1bb62dd6254",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "Landesbank Berlin Holding",
+      "source_name": "legacy",
+      "source_qid": "Q319888",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9ccce60ce972d23b007daa827f61034240c9c90f6d4e8602b304b1bb62dd6254.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q319888",
+  "lookup_name": "Landesbank Berlin Holding",
+  "member_canonical_brand_ids": [
+    "qid:Q319888"
+  ],
+  "member_qids": [
+    "Q319888"
+  ],
+  "official_websites": [
+    "https://www.lbb.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lbb.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

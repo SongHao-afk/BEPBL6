@@ -1,0 +1,71 @@
+{
+  "aliases": [
+    "Fubon Bank",
+    "Taipei Fubon Bank",
+    "Tâi-pak Hù-pang Siong-gia̍p Gîn-hâng",
+    "بانک تایپه فوبون",
+    "台北富邦商业银行",
+    "台北富邦商業銀行",
+    "台北富邦商業銀行股份有限公司",
+    "台北富邦銀行",
+    "台北市銀行",
+    "台北銀行",
+    "富邦商業銀行",
+    "臺北富邦商業銀行",
+    "臺北富邦商業銀行股份有限公司",
+    "臺北富邦銀行",
+    "臺北市銀行",
+    "臺北銀行"
+  ],
+  "all_legitimate_domains": [
+    "fubon.com"
+  ],
+  "direct_domains": [
+    "fubon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fubon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/365ee55f4c3264b5bc0a373c1534a63c380a26b16791b7814d62eb5560de23d7.png",
+      "sha256": "365ee55f4c3264b5bc0a373c1534a63c380a26b16791b7814d62eb5560de23d7",
+      "source_url": "https://www.fubon.com/financialholdings/Content/img/common/favicon.ico",
+      "source_page": "https://www.fubon.com/financialholdings/home/index.html",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "798e8a7f21187601a314fb90adaecd863cd56277e02163ba902c1f78fa256df4"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q697293",
+  "lookup_name": "Taipei Fubon Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q697293"
+  ],
+  "member_qids": [
+    "Q697293"
+  ],
+  "official_websites": [
+    "https://www.fubon.com/bank"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fubon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

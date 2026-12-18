@@ -1,0 +1,26 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q13538661",
+  "member_canonical_brand_ids": [
+    "qid:Q13538661"
+  ],
+  "member_qids": [
+    "Q13538661"
+  ],
+  "source_assets": [
+    "assets/c9e5d7bf40cbecd662b7ac27f1091d104f1ca3975c1426b5162b03bdd143c9b4.jpg",
+    "assets/f81e2edcf2c4636413cc82969dcf59206b0773508c90b8e8508c9e1763732de8.jpg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.primabanka.sk:443/favicon.ico",
+      "asset_path": "logos/f17118607653fef3cdeccdd9989042204d6fdefe49b99662c6f9615da347c29e.png"
+    }
+  ]
+}

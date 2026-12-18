@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "Steam",
+    "Steam Mobile"
+  ],
+  "all_legitimate_domains": [
+    "steampowered.com",
+    "steamcommunity.com"
+  ],
+  "direct_domains": [
+    "steampowered.com",
+    "steamcommunity.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "steampowered.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE",
+      "source_url": "https://steampowered.com/",
+      "verification_sources": [
+        "https://www.wikidata.org/wiki/Q337535",
+        "https://store.steampowered.com/mobile"
+      ]
+    },
+    {
+      "hostname": "steamcommunity.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE",
+      "source_url": "https://steamcommunity.com/",
+      "verification_sources": [
+        "https://help.steampowered.com/en/wizard/HelpWithSteamIssue/?issueid=801",
+        "https://steamcommunity.com/"
+      ]
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/steam-official-app.jpg",
+      "sha256": "cf661c568649006105d0237008d9dbefac78c7c886bd4759314c44a33618486e",
+      "canonical_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "format_status": "VERIFIED",
+      "extension_mismatch": false,
+      "quality_class": "LOGO",
+      "quality_reason": "OFFICIAL_APP_STORE_ICON",
+      "source_extension": ".jpg",
+      "source_file": "steam-official-app.jpg",
+      "source_folder": "https://apps.apple.com/us/app/steam-mobile/id495369748?uo=4",
+      "source_name": "official_app_store",
+      "source_qid": "Q337535",
+      "source_role": "BASE",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/e1/8d/1de18df0-9f13-4bdb-728a-ddc7ecaf9849/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/steam-mobile/id495369748?uo=4",
+      "source_asset_path": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/e1/8d/1de18df0-9f13-4bdb-728a-ddc7ecaf9849/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "width": 512,
+      "height": 512,
+      "app_name": "Steam Mobile",
+      "publisher": "Valve Corporation"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "9bd7f699f7c000c2274f853cbb9d00fec4bef382cc10f267eb6771d925608630"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q337535",
+  "lookup_name": "Steam",
+  "member_canonical_brand_ids": [
+    "qid:Q337535"
+  ],
+  "member_qids": [
+    "Q337535"
+  ],
+  "official_websites": [
+    "https://steampowered.com/",
+    "https://steamcommunity.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "steampowered.com",
+    "steamcommunity.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "manual_review_20261025"
+}

@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Banco de Desarrollo de Uganda",
+    "UCB",
+    "UDB",
+    "Uganda Development Bank"
+  ],
+  "all_legitimate_domains": [
+    "udbl.co.ug"
+  ],
+  "direct_domains": [
+    "udbl.co.ug"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "udbl.co.ug",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a7ef9a637568ec9ad618680b9cb4dcb96bff715397d50cc1a28c00165f81047f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a7ef9a637568ec9ad618680b9cb4dcb96bff715397d50cc1a28c00165f81047f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Uganda Development Bank",
+      "source_name": "legacy",
+      "source_qid": "Q7877590",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a7ef9a637568ec9ad618680b9cb4dcb96bff715397d50cc1a28c00165f81047f.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image copy.png",
+      "sha256": "6fe3058a7086a1e4d491a8ea0fa58fded1d0b2ee1f1822d841ee051abd4d9216"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7877590",
+  "lookup_name": "Uganda Development Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q7877590"
+  ],
+  "member_qids": [
+    "Q7877590"
+  ],
+  "official_websites": [
+    "http://www.udbl.co.ug/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "udbl.co.ug"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

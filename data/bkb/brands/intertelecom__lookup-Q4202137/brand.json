@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Intertelecom",
+    "Интертелеком",
+    "ТОВ «ІНТЕРТЕЛЕКОМ»",
+    "Інтертелеком"
+  ],
+  "all_legitimate_domains": [
+    "intertelecom.ua"
+  ],
+  "direct_domains": [
+    "intertelecom.ua"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "intertelecom.ua",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/121402c513a2d6ca51f8e776685166463b8424b6ca17ef2c2a83d25022ae3cd8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "121402c513a2d6ca51f8e776685166463b8424b6ca17ef2c2a83d25022ae3cd8",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Intertelecom",
+      "source_name": "legacy",
+      "source_qid": "Q4202137",
+      "source_role": "BASE",
+      "source_asset_path": "assets/121402c513a2d6ca51f8e776685166463b8424b6ca17ef2c2a83d25022ae3cd8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4202137",
+  "lookup_name": "Intertelecom",
+  "member_canonical_brand_ids": [
+    "qid:Q4202137"
+  ],
+  "member_qids": [
+    "Q4202137"
+  ],
+  "official_websites": [
+    "http://intertelecom.ua"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "intertelecom.ua"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

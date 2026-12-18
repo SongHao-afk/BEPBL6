@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "KenHut",
+    "KenTaco",
+    "KenTacoHut",
+    "Taco Bell/KFC Yum!",
+    "TacoHut",
+    "Tricon Global Restaurants",
+    "Tricon Restaurants Inc.",
+    "Yum Brands",
+    "Yum!",
+    "Yum! Brands",
+    "Yum! Brands, Inc.",
+    "YUM! Restaurants (China) Investment Company Limited",
+    "يم!",
+    "يوم! براندز",
+    "یام! برندز",
+    "یم! برانڈز",
+    "ヤム! ブランズ",
+    "ヤム・ブランズ",
+    "中国百胜",
+    "中国百胜餐饮集团",
+    "百胜",
+    "百胜咨询（上海）有限公司",
+    "百胜餐饮集团",
+    "百胜（中国）投资有限公司",
+    "美国百胜餐饮集团",
+    "얌! 브랜드"
+  ],
+  "all_legitimate_domains": [
+    "yum.com"
+  ],
+  "direct_domains": [
+    "yum.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "yum.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/95854fa767aa67eaf6c76725b3dc709120988a070c6a0644833c9519c1ccb287.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "95854fa767aa67eaf6c76725b3dc709120988a070c6a0644833c9519c1ccb287",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Yum! Brands",
+      "source_name": "legacy",
+      "source_qid": "Q668737",
+      "source_role": "BASE",
+      "source_asset_path": "assets/95854fa767aa67eaf6c76725b3dc709120988a070c6a0644833c9519c1ccb287.svg"
+    },
+    {
+      "asset_path": "logos/dd40512c01babafcbe8644ea9001cd46368891793ac14bbf3e1740b0641525a6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "dd40512c01babafcbe8644ea9001cd46368891793ac14bbf3e1740b0641525a6",
+      "source_extension": ".svg",
+      "source_file": "logo_12.svg",
+      "source_folder": "Yum! Brands",
+      "source_name": "legacy",
+      "source_qid": "Q668737",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dd40512c01babafcbe8644ea9001cd46368891793ac14bbf3e1740b0641525a6.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q668737",
+  "lookup_name": "Yum! Brands",
+  "member_canonical_brand_ids": [
+    "qid:Q668737"
+  ],
+  "member_qids": [
+    "Q668737"
+  ],
+  "official_websites": [
+    "https://yum.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "yum.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

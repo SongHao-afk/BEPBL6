@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "TDC NET",
+    "TDC NET A/S"
+  ],
+  "all_legitimate_domains": [
+    "tdcnet.com",
+    "tdcnet.dk"
+  ],
+  "direct_domains": [
+    "tdcnet.com",
+    "tdcnet.dk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tdcnet.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "tdcnet.dk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/64204acedf718816180b7e9802b52665f95bfbcd8d27316e7b101907d586dc3f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "64204acedf718816180b7e9802b52665f95bfbcd8d27316e7b101907d586dc3f",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "TDC NET",
+      "source_name": "legacy",
+      "source_qid": "Q110892227",
+      "source_role": "BASE",
+      "source_asset_path": "assets/64204acedf718816180b7e9802b52665f95bfbcd8d27316e7b101907d586dc3f.svg"
+    },
+    {
+      "asset_path": "logos/746b8dd72886d95537645608171e6e1cb711bef28a7f5c69b81881d5228c1023.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "746b8dd72886d95537645608171e6e1cb711bef28a7f5c69b81881d5228c1023",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "TDC NET",
+      "source_name": "legacy",
+      "source_qid": "Q110892227",
+      "source_role": "BASE",
+      "source_asset_path": "assets/746b8dd72886d95537645608171e6e1cb711bef28a7f5c69b81881d5228c1023.svg"
+    },
+    {
+      "asset_path": "logos/f9b0c0055f4fa2381dc47f99a0b03af075cd3aacc7ce2adb67144ad81f4c09d6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f9b0c0055f4fa2381dc47f99a0b03af075cd3aacc7ce2adb67144ad81f4c09d6",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "TDC NET",
+      "source_name": "legacy",
+      "source_qid": "Q110892227",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f9b0c0055f4fa2381dc47f99a0b03af075cd3aacc7ce2adb67144ad81f4c09d6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q110892227",
+  "lookup_name": "TDC NET",
+  "member_canonical_brand_ids": [
+    "qid:Q110892227"
+  ],
+  "member_qids": [
+    "Q110892227"
+  ],
+  "official_websites": [
+    "https://tdcnet.com",
+    "https://tdcnet.dk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tdcnet.com",
+    "tdcnet.dk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Intelcom San Marino",
+    "Telecom Italia San Marino",
+    "TIM San Marino",
+    "TISM"
+  ],
+  "all_legitimate_domains": [
+    "tim.sm"
+  ],
+  "direct_domains": [
+    "tim.sm"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tim.sm",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4f8ecd7a99ae341d5a499b41de85be11484676508268395858f37a157ce6f998.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "4f8ecd7a99ae341d5a499b41de85be11484676508268395858f37a157ce6f998",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "TIM San Marino",
+      "source_name": "legacy",
+      "source_qid": "Q3982795",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4f8ecd7a99ae341d5a499b41de85be11484676508268395858f37a157ce6f998.svg"
+    },
+    {
+      "asset_path": "logos/5059c243a237e5dc42538c9f5f59ce77e9d809f01cfe41fee182d80dc40adf69.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "5059c243a237e5dc42538c9f5f59ce77e9d809f01cfe41fee182d80dc40adf69",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "TIM San Marino",
+      "source_name": "legacy",
+      "source_qid": "Q3982795",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5059c243a237e5dc42538c9f5f59ce77e9d809f01cfe41fee182d80dc40adf69.svg"
+    },
+    {
+      "asset_path": "logos/a7a0b8ff4036797ce80b15be13e590b4792dc57a8304317da0b4441bacd0345a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a7a0b8ff4036797ce80b15be13e590b4792dc57a8304317da0b4441bacd0345a",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "TIM San Marino",
+      "source_name": "legacy",
+      "source_qid": "Q3982795",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a7a0b8ff4036797ce80b15be13e590b4792dc57a8304317da0b4441bacd0345a.png"
+    },
+    {
+      "asset_path": "logos/dd20decd7c62f6acb9629dc686a7197d4a5020350ee8f65bd754635ab4df58ca.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "dd20decd7c62f6acb9629dc686a7197d4a5020350ee8f65bd754635ab4df58ca",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "TIM San Marino",
+      "source_name": "legacy",
+      "source_qid": "Q3982795",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dd20decd7c62f6acb9629dc686a7197d4a5020350ee8f65bd754635ab4df58ca.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3982795",
+  "lookup_name": "TIM San Marino",
+  "member_canonical_brand_ids": [
+    "qid:Q3982795"
+  ],
+  "member_qids": [
+    "Q3982795"
+  ],
+  "official_websites": [
+    "https://www.tim.sm/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tim.sm"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

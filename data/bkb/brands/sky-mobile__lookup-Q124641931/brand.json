@@ -1,0 +1,109 @@
+{
+  "aliases": [
+    "Sky Mobile"
+  ],
+  "all_legitimate_domains": [
+    "sky.com",
+    "sky.it"
+  ],
+  "direct_domains": [
+    "sky.com",
+    "sky.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sky.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "sky.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/71233de6274a17d75e39c000594c6777e88202fbd806c1fafa4c6fc7196e76c5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "71233de6274a17d75e39c000594c6777e88202fbd806c1fafa4c6fc7196e76c5",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Sky Mobile",
+      "source_name": "legacy",
+      "source_qid": "Q124641931",
+      "source_role": "BASE",
+      "source_asset_path": "assets/71233de6274a17d75e39c000594c6777e88202fbd806c1fafa4c6fc7196e76c5.svg"
+    },
+    {
+      "asset_path": "logos/9d55237a8fe9398a9dbef00e57d15f1e283917a8ae9c92390b6dce1fb3804976.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9d55237a8fe9398a9dbef00e57d15f1e283917a8ae9c92390b6dce1fb3804976",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Sky Mobile",
+      "source_name": "legacy",
+      "source_qid": "Q124641931",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9d55237a8fe9398a9dbef00e57d15f1e283917a8ae9c92390b6dce1fb3804976.png"
+    },
+    {
+      "asset_path": "logos/d9ce045cf3258bbd1b161861847dbab0d8391a99f8eda9d713cd412088440998.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d9ce045cf3258bbd1b161861847dbab0d8391a99f8eda9d713cd412088440998",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Sky Mobile",
+      "source_name": "legacy",
+      "source_qid": "Q124641931",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d9ce045cf3258bbd1b161861847dbab0d8391a99f8eda9d713cd412088440998.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124641931",
+  "lookup_name": "Sky Mobile",
+  "member_canonical_brand_ids": [
+    "qid:Q124641931"
+  ],
+  "member_qids": [
+    "Q124641931"
+  ],
+  "official_websites": [
+    "https://www.sky.com/mobile",
+    "https://www.sky.it/mobile"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sky.com",
+    "sky.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

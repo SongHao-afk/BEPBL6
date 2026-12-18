@@ -1,0 +1,174 @@
+{
+  "aliases": [
+    "ABC Listen"
+  ],
+  "all_legitimate_domains": [
+    "abc.net.au"
+  ],
+  "direct_domains": [
+    "abc.net.au"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "abc.net.au",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/43d5a2b86f6f2fd4c581f0793371e690d113d24478f5e3803c9b24f9f66ddc4d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "43d5a2b86f6f2fd4c581f0793371e690d113d24478f5e3803c9b24f9f66ddc4d",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "ABC Listen",
+      "source_name": "legacy",
+      "source_qid": "Q135746171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/43d5a2b86f6f2fd4c581f0793371e690d113d24478f5e3803c9b24f9f66ddc4d.png"
+    },
+    {
+      "asset_path": "logos/68c2106ed158b1e5468d8a6163deff814f0b930795c33ad7d731f03c8c65d292.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "68c2106ed158b1e5468d8a6163deff814f0b930795c33ad7d731f03c8c65d292",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "ABC Listen",
+      "source_name": "legacy",
+      "source_qid": "Q135746171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/68c2106ed158b1e5468d8a6163deff814f0b930795c33ad7d731f03c8c65d292.svg"
+    },
+    {
+      "asset_path": "logos/9a66e745d3bb74c4dc4998b932526989a5566c79ee50bdff32ec4ed1d3da6d52.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9a66e745d3bb74c4dc4998b932526989a5566c79ee50bdff32ec4ed1d3da6d52",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "ABC Listen",
+      "source_name": "legacy",
+      "source_qid": "Q135746171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9a66e745d3bb74c4dc4998b932526989a5566c79ee50bdff32ec4ed1d3da6d52.svg"
+    },
+    {
+      "asset_path": "logos/ba8a29f67648c32936cd4fbfaa09ba5122282ffe60a4225dc712fcc8a3993000.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "ba8a29f67648c32936cd4fbfaa09ba5122282ffe60a4225dc712fcc8a3993000",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "ABC Listen",
+      "source_name": "legacy",
+      "source_qid": "Q135746171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ba8a29f67648c32936cd4fbfaa09ba5122282ffe60a4225dc712fcc8a3993000.png"
+    },
+    {
+      "asset_path": "logos/c2065117726c5b2c183800aa524ff6775d7d33ebe3086daa0f00c73eab7772c7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c2065117726c5b2c183800aa524ff6775d7d33ebe3086daa0f00c73eab7772c7",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "ABC Listen",
+      "source_name": "legacy",
+      "source_qid": "Q135746171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c2065117726c5b2c183800aa524ff6775d7d33ebe3086daa0f00c73eab7772c7.png"
+    },
+    {
+      "asset_path": "logos/e9e3abec367bc0697982384f3e09e7c51ca39464b573ec2623c4989c3a3023f1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e9e3abec367bc0697982384f3e09e7c51ca39464b573ec2623c4989c3a3023f1",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "ABC Listen",
+      "source_name": "legacy",
+      "source_qid": "Q135746171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e9e3abec367bc0697982384f3e09e7c51ca39464b573ec2623c4989c3a3023f1.png"
+    },
+    {
+      "asset_path": "logos/efebd45eb5ec3f2b20e811df38b6bb0d6b7b80aacb7dbd2c3e8f1df50fcb314c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "efebd45eb5ec3f2b20e811df38b6bb0d6b7b80aacb7dbd2c3e8f1df50fcb314c",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "ABC Listen",
+      "source_name": "legacy",
+      "source_qid": "Q135746171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/efebd45eb5ec3f2b20e811df38b6bb0d6b7b80aacb7dbd2c3e8f1df50fcb314c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q135746171",
+  "lookup_name": "ABC Listen",
+  "member_canonical_brand_ids": [
+    "qid:Q135746171"
+  ],
+  "member_qids": [
+    "Q135746171"
+  ],
+  "official_websites": [
+    "https://www.abc.net.au/listen"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "abc.net.au"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Banco del Pichincha",
+    "Banco Pichincha",
+    "Banco Pichincha C.A.",
+    "Pichincha Bank",
+    "バンコピチンチャ銀行",
+    "皮欽查銀行",
+    "皮钦查银行"
+  ],
+  "all_legitimate_domains": [
+    "pichincha.com"
+  ],
+  "direct_domains": [
+    "pichincha.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pichincha.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/92c9b11d57ee86c37800490f6b5100ce399e4fc52c76e57d4511b7117178c5d6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "92c9b11d57ee86c37800490f6b5100ce399e4fc52c76e57d4511b7117178c5d6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Pichincha Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4854135",
+      "source_role": "BASE",
+      "source_asset_path": "assets/92c9b11d57ee86c37800490f6b5100ce399e4fc52c76e57d4511b7117178c5d6.svg"
+    },
+    {
+      "asset_path": "logos/b674e5a4e6235ef6da2e327f0f04cac27faae75af6380d0c92738dc91a395767.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b674e5a4e6235ef6da2e327f0f04cac27faae75af6380d0c92738dc91a395767",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Pichincha Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4854135",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b674e5a4e6235ef6da2e327f0f04cac27faae75af6380d0c92738dc91a395767.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4854135",
+  "lookup_name": "Pichincha Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q4854135"
+  ],
+  "member_qids": [
+    "Q4854135"
+  ],
+  "official_websites": [
+    "http://www.pichincha.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pichincha.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

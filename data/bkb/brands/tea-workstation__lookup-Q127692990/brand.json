@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Tea-Workstation",
+    "冰饌茶飲專賣店"
+  ],
+  "all_legitimate_domains": [
+    "binjuane.url.tw"
+  ],
+  "direct_domains": [
+    "binjuane.url.tw"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "binjuane.url.tw",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3ef667293639b15c9af24586c4fea514fb4d8dff6dc57eeb1ec2afe4502d6565.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3ef667293639b15c9af24586c4fea514fb4d8dff6dc57eeb1ec2afe4502d6565",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Tea-Workstation",
+      "source_name": "legacy",
+      "source_qid": "Q127692990",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3ef667293639b15c9af24586c4fea514fb4d8dff6dc57eeb1ec2afe4502d6565.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "25f10129fdcc353b324e96bf27a2814cfc60d0fc562fa75c2e10708b1b7bb1e4"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q127692990",
+  "lookup_name": "Tea-Workstation",
+  "member_canonical_brand_ids": [
+    "qid:Q127692990"
+  ],
+  "member_qids": [
+    "Q127692990"
+  ],
+  "official_websites": [
+    "http://www.binjuane.url.tw"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "url.tw"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

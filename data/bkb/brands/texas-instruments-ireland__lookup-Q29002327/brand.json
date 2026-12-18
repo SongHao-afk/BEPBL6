@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "Texas Instruments (Ireland)",
+    "Texas Instruments (Éire)",
+    "טקסס אינסטרומנטס (אירלנד)"
+  ],
+  "all_legitimate_domains": [
+    "ti.com"
+  ],
+  "direct_domains": [
+    "ti.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ti.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "8f5c54d9ba25d37b6620b5c5330a0ffb0ffe2eb501d4a6c365ee47a711aea3cc"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q29002327",
+  "lookup_name": "Texas Instruments (Ireland)",
+  "member_canonical_brand_ids": [
+    "qid:Q29002327"
+  ],
+  "member_qids": [
+    "Q29002327"
+  ],
+  "official_websites": [
+    "https://www.ti.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ti.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

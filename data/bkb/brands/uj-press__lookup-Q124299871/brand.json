@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "UJ Press",
+    "University of Johannesburg Press"
+  ],
+  "all_legitimate_domains": [
+    "ujonlinepress.uj.ac.za"
+  ],
+  "direct_domains": [
+    "ujonlinepress.uj.ac.za"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ujonlinepress.uj.ac.za",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/dabb9de146d504234c0c037eb451134c596322cde416a1b0fdb897b76c111b66.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "dabb9de146d504234c0c037eb451134c596322cde416a1b0fdb897b76c111b66",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "UJ Press",
+      "source_name": "legacy",
+      "source_qid": "Q124299871",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dabb9de146d504234c0c037eb451134c596322cde416a1b0fdb897b76c111b66.png"
+    },
+    {
+      "asset_path": "logos/fdfc031bf7ff51ecc8c95f316761cefb5cd14d5eddd2310945dc033fe0f99403.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "fdfc031bf7ff51ecc8c95f316761cefb5cd14d5eddd2310945dc033fe0f99403",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "UJ Press",
+      "source_name": "legacy",
+      "source_qid": "Q124299871",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fdfc031bf7ff51ecc8c95f316761cefb5cd14d5eddd2310945dc033fe0f99403.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124299871",
+  "lookup_name": "UJ Press",
+  "member_canonical_brand_ids": [
+    "qid:Q124299871"
+  ],
+  "member_qids": [
+    "Q124299871"
+  ],
+  "official_websites": [
+    "https://ujonlinepress.uj.ac.za/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "uj.ac.za"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

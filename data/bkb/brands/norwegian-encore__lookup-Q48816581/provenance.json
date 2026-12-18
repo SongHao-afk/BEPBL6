@@ -1,0 +1,43 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q48816581",
+  "member_canonical_brand_ids": [
+    "qid:Q48816581"
+  ],
+  "member_qids": [
+    "Q48816581"
+  ],
+  "source_assets": [
+    "assets/1a6acea06907295cdd68ae1c08dbd46426e69eed85019a271667e69e49173848.avif",
+    "assets/325672b513b2f5163b71b50539a1652ec7641f2647bf36081b28de49e3363ce7.avif",
+    "assets/3b169cbb1194cced65322e3ce9b16e33e7d004cb3b2d7f6364d6491c2ff12cc1.avif",
+    "assets/487e09d3716754aaefa0093202f05baeb76b8438f564c0873b548fa9683c30e2.avif",
+    "assets/7b16cf58d5dec1b40aa1362afc6403b47f931a85f690ed1ff944aa36b15ce0ed.avif",
+    "assets/803a7d365c2775db16fa0d7cf03edebd0d7bfe584d2c67835b24b8b28288e7cd.avif",
+    "assets/d9880368674f2063c14ed3c6b6fd651477167822cdeea832feb1840f34f87733.avif",
+    "assets/fdfa0c51cd23bec58243f3e0917580d76d48b18b675312e41eda9db4718bc870.avif",
+    "assets/fe28196a6264eb8c5a1e2a8c68a659a41af101e0dc63b157dc3e7d4c2ce3fe76.avif"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.ncl.com/content/experience-fragments/ncl/in/en/site/header/master/_jcr_content/root/header/logo%20image.coreimg.svg/1792100029478/logo-ncl-black.svg",
+      "asset_path": "logos/793a58944017cc1111369be819a98010d3ce83b7530215eb90415fcd4bb44425.svg"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.ncl.com/content/experience-fragments/ncl/in/en/site/header/master/_jcr_content/root/header/mobile%20logo%20image.coreimg.svg/1792100029491/logo-ncl-shield-black.svg",
+      "asset_path": "logos/4cd0725b5705ae494251228cb3eabd2f4c018308e35acf3fa1818b258dde3ef2.svg"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.ncl.com/favicon.ico",
+      "asset_path": "logos/6e68b7673c17727294386785f0d938363d9ca7c43756998d8b4a3e768d0be2d7.png"
+    }
+  ]
+}

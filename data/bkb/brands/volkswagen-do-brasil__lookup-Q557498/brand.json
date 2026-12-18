@@ -1,0 +1,77 @@
+{
+  "aliases": [
+    "Volkswagen Brasil",
+    "Volkswagen Brasilien",
+    "Volkswagen Brazil",
+    "Volkswagen Brazilie",
+    "Volkswagen Brazilië",
+    "Volkswagen do Brasil",
+    "Volkswagen do Brasil Indústria de Veículos Automotores Ltda.",
+    "Volkswagen do Brasil Ltda.",
+    "VW do Brasil",
+    "VWBR",
+    "פולקסווגן ברזיל",
+    "فولكس فاجن دو برازيل",
+    "فولكسفاغن البرازيل",
+    "فولکس‌واگن برزیل",
+    "ووکس ویگن ڈو برازیل",
+    "フォルクスワーゲン・ド・ブラジル",
+    "巴西福斯",
+    "폭스바겐 두 브라질"
+  ],
+  "all_legitimate_domains": [
+    "vw.com.br"
+  ],
+  "direct_domains": [
+    "vw.com.br"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vw.com.br",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5e9fb889f1ccc7776dd9305b235be41a256265d3fef19f26945ea414eb65edf5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "5e9fb889f1ccc7776dd9305b235be41a256265d3fef19f26945ea414eb65edf5",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Volkswagen do Brasil",
+      "source_name": "legacy",
+      "source_qid": "Q557498",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5e9fb889f1ccc7776dd9305b235be41a256265d3fef19f26945ea414eb65edf5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q557498",
+  "lookup_name": "Volkswagen do Brasil",
+  "member_canonical_brand_ids": [
+    "qid:Q557498"
+  ],
+  "member_qids": [
+    "Q557498"
+  ],
+  "official_websites": [
+    "http://www.vw.com.br"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vw.com.br"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

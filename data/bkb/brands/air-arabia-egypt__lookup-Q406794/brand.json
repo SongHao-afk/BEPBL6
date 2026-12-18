@@ -1,0 +1,107 @@
+{
+  "aliases": [
+    "Aero Arabio Egiptio",
+    "Air Arabia Egypt",
+    "אייר ערביה איג'יפט",
+    "العربية للطيران مصر",
+    "العربيه للطيران مصر",
+    "ایئر عربیہ مصر",
+    "ایر عربیا اجیپت",
+    "エア・アラビア・エジプト",
+    "埃及阿拉伯航空",
+    "에어 아라비아 이집트"
+  ],
+  "all_legitimate_domains": [
+    "airarabia.com"
+  ],
+  "direct_domains": [
+    "airarabia.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "airarabia.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4b2e407eda3c0e9ab5d1f67c81fc85cf7da9a23f025bfa78ef61065f1c0acfab.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4b2e407eda3c0e9ab5d1f67c81fc85cf7da9a23f025bfa78ef61065f1c0acfab",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Air Arabia Egypt",
+      "source_name": "legacy",
+      "source_qid": "Q406794",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4b2e407eda3c0e9ab5d1f67c81fc85cf7da9a23f025bfa78ef61065f1c0acfab.webp"
+    },
+    {
+      "asset_path": "logos/d11da5b7bc038570ff560ba0fff2edea801000f5df00884d3d879c40e4fcc623.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d11da5b7bc038570ff560ba0fff2edea801000f5df00884d3d879c40e4fcc623",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Air Arabia Egypt",
+      "source_name": "legacy",
+      "source_qid": "Q406794",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d11da5b7bc038570ff560ba0fff2edea801000f5df00884d3d879c40e4fcc623.svg"
+    },
+    {
+      "asset_path": "logos/f0934e003c7f7e5c92712aaeb14cee6f5aac89b3cbf5f3edeb757c9165833bbe.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f0934e003c7f7e5c92712aaeb14cee6f5aac89b3cbf5f3edeb757c9165833bbe",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Air Arabia Egypt",
+      "source_name": "legacy",
+      "source_qid": "Q406794",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f0934e003c7f7e5c92712aaeb14cee6f5aac89b3cbf5f3edeb757c9165833bbe.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q406794",
+  "lookup_name": "Air Arabia Egypt",
+  "member_canonical_brand_ids": [
+    "qid:Q406794"
+  ],
+  "member_qids": [
+    "Q406794"
+  ],
+  "official_websites": [
+    "http://www.airarabia.com/de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "airarabia.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

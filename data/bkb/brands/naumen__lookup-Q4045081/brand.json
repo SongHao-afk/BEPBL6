@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Naumen",
+    "Наумен"
+  ],
+  "all_legitimate_domains": [
+    "naumen.ru"
+  ],
+  "direct_domains": [
+    "naumen.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "naumen.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/56e9c599926cef758071ce32c06d5bfd807d9f705578c19386ba2398af071f60.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "56e9c599926cef758071ce32c06d5bfd807d9f705578c19386ba2398af071f60",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Q4045081",
+      "source_name": "legacy",
+      "source_qid": "Q4045081",
+      "source_role": "BASE",
+      "source_asset_path": "assets/56e9c599926cef758071ce32c06d5bfd807d9f705578c19386ba2398af071f60.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4045081",
+  "lookup_name": "Naumen",
+  "member_canonical_brand_ids": [
+    "qid:Q4045081"
+  ],
+  "member_qids": [
+    "Q4045081"
+  ],
+  "official_websites": [
+    "http://www.naumen.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "naumen.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,75 @@
+{
+  "aliases": [
+    "Daum (Internetportal)",
+    "Daum Communications",
+    "Daum Kakao",
+    "Kakao",
+    "Kakao (şirket)",
+    "Kakao Corporation",
+    "קקאו",
+    "كاكاو",
+    "کاکائو کورپوریشن",
+    "カカオ",
+    "ダウムカカオ",
+    "다음 카카오",
+    "다음카카오",
+    "다음커뮤니케이션",
+    "댜음 커뮤니케이션",
+    "카카오"
+  ],
+  "all_legitimate_domains": [
+    "pf.kakao.com"
+  ],
+  "direct_domains": [
+    "pf.kakao.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pf.kakao.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/16353038be4f6a0dd2221c066afe8c28cb5f669537731fbb2d49b480a1505921.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "16353038be4f6a0dd2221c066afe8c28cb5f669537731fbb2d49b480a1505921",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Kakao",
+      "source_name": "legacy",
+      "source_qid": "Q17684312",
+      "source_role": "BASE",
+      "source_asset_path": "assets/16353038be4f6a0dd2221c066afe8c28cb5f669537731fbb2d49b480a1505921.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17684312",
+  "lookup_name": "Kakao",
+  "member_canonical_brand_ids": [
+    "qid:Q17684312"
+  ],
+  "member_qids": [
+    "Q17684312"
+  ],
+  "official_websites": [
+    "https://pf.kakao.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kakao.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

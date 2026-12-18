@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "MobilityWare"
+  ],
+  "all_legitimate_domains": [
+    "mobilityware.com"
+  ],
+  "direct_domains": [
+    "mobilityware.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mobilityware.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3079c3377a3b295f4ea863eff5a7cec167297a7e3356872495fb3e83f64f79dd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "3079c3377a3b295f4ea863eff5a7cec167297a7e3356872495fb3e83f64f79dd",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "MobilityWare",
+      "source_name": "legacy",
+      "source_qid": "Q107358290",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3079c3377a3b295f4ea863eff5a7cec167297a7e3356872495fb3e83f64f79dd.png"
+    },
+    {
+      "asset_path": "logos/30c99368cc3095339c2ebf088526efc7a0f314e21f84d950fb7b9cfe0024114f.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "30c99368cc3095339c2ebf088526efc7a0f314e21f84d950fb7b9cfe0024114f",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "MobilityWare",
+      "source_name": "legacy",
+      "source_qid": "Q107358290",
+      "source_role": "BASE",
+      "source_asset_path": "assets/30c99368cc3095339c2ebf088526efc7a0f314e21f84d950fb7b9cfe0024114f.webp"
+    },
+    {
+      "asset_path": "logos/806ad71797a95a5fbc7a577fdba370c5eeae5e980a9290f6cb2247e64fe00a14.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "806ad71797a95a5fbc7a577fdba370c5eeae5e980a9290f6cb2247e64fe00a14",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "MobilityWare",
+      "source_name": "legacy",
+      "source_qid": "Q107358290",
+      "source_role": "BASE",
+      "source_asset_path": "assets/806ad71797a95a5fbc7a577fdba370c5eeae5e980a9290f6cb2247e64fe00a14.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q107358290",
+  "lookup_name": "MobilityWare",
+  "member_canonical_brand_ids": [
+    "qid:Q107358290"
+  ],
+  "member_qids": [
+    "Q107358290"
+  ],
+  "official_websites": [
+    "https://www.mobilityware.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mobilityware.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

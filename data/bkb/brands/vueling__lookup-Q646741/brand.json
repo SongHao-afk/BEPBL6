@@ -1,0 +1,108 @@
+{
+  "aliases": [
+    "VLG",
+    "Vueling",
+    "Vueling Air",
+    "Vueling Airline",
+    "Vueling Airlines",
+    "Vueling Airlines S.A.",
+    "Vueling com",
+    "Vueling.com",
+    "VY",
+    "Вуелинг",
+    "וולינג איירליינס",
+    "خطوط فيولينغ الجوية",
+    "شركة طيران فيولينج",
+    "هواپیمایی ویولینگ",
+    "ووئلنگ ایئر لائنز",
+    "ووئلینگ",
+    "ویلنگ ایئر لائنز",
+    "ویولینگ",
+    "वुएलिंग",
+    "वुएलिन्ग",
+    "व्युलिंग",
+    "ভিউয়িলিং",
+    "ವ್ಯೂಲಿಂಗ್",
+    "വ്യുലിംഗ്",
+    "บูเอลิง",
+    "ブエリング航空",
+    "ヴューリング",
+    "伏寧航空",
+    "伏林航空",
+    "부엘링 항공"
+  ],
+  "all_legitimate_domains": [
+    "vueling.com"
+  ],
+  "direct_domains": [
+    "vueling.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vueling.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/02819a8328e1fd3a187d9f116afe7f3cf88da5882b545782647fc759d03e5a44.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "02819a8328e1fd3a187d9f116afe7f3cf88da5882b545782647fc759d03e5a44",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Vueling",
+      "source_name": "legacy",
+      "source_qid": "Q646741",
+      "source_role": "BASE",
+      "source_asset_path": "assets/02819a8328e1fd3a187d9f116afe7f3cf88da5882b545782647fc759d03e5a44.svg"
+    },
+    {
+      "asset_path": "logos/7fc90763f515c307aec5ddd70e1b6e066f3744ffd5a1b7afc8c62c626404d96b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7fc90763f515c307aec5ddd70e1b6e066f3744ffd5a1b7afc8c62c626404d96b",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Vueling",
+      "source_name": "legacy",
+      "source_qid": "Q646741",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7fc90763f515c307aec5ddd70e1b6e066f3744ffd5a1b7afc8c62c626404d96b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q646741",
+  "lookup_name": "Vueling",
+  "member_canonical_brand_ids": [
+    "qid:Q646741"
+  ],
+  "member_qids": [
+    "Q646741"
+  ],
+  "official_websites": [
+    "https://www.vueling.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vueling.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

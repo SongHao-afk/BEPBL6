@@ -1,0 +1,109 @@
+{
+  "aliases": [
+    "TEMA",
+    "Toyota Motor Engineering & Manufacturing North America",
+    "Toyota Motor Engineering & Manufacturing North America, Inc. (Plano, TX)",
+    "טויוטה הנדסה וייצור צפון אמריקה",
+    "ٹویوٹا موٹر انجینئرنگ اینڈ مینوفیکچرنگ نارتھ امریکہ",
+    "トヨタ モーター エンジニアリング アンド マニファクチャリング ノース アメリカ",
+    "トヨタ モーター エンジニアリング アンド マニュファクチャリング ノース アメリカ",
+    "トヨタ モーター エンジニアリング アンドマニュファクチャリング ノース アメリカ",
+    "トヨタモーター エンジニアリング アンド マニュファクチャリング ノース アメリカ",
+    "トヨタモーターエンジニアリングアンドファクチャリングノースアメリカ",
+    "トヨタモーターエンジニアリングアンドマニュファクチャリングノースアメリカ",
+    "トヨタ・モーター・エンジニアリング・アンド・マニュファクチャリング・ノース・アメリカ"
+  ],
+  "all_legitimate_domains": [
+    "toyota.com"
+  ],
+  "direct_domains": [
+    "toyota.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "toyota.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1b1b61c456331e2d25aa274a26c306a9c6bd6ccc985691631e53e1403cc37af4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1b1b61c456331e2d25aa274a26c306a9c6bd6ccc985691631e53e1403cc37af4",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Toyota Motor Engineering & Manufacturing North America",
+      "source_name": "legacy",
+      "source_qid": "Q7830824",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1b1b61c456331e2d25aa274a26c306a9c6bd6ccc985691631e53e1403cc37af4.svg"
+    },
+    {
+      "asset_path": "logos/688c50538c35c6e07a8b3fa2dd8c26f870c83305a95452bfd253a7af56786f35.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "688c50538c35c6e07a8b3fa2dd8c26f870c83305a95452bfd253a7af56786f35",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Toyota Motor Engineering & Manufacturing North America",
+      "source_name": "legacy",
+      "source_qid": "Q7830824",
+      "source_role": "BASE",
+      "source_asset_path": "assets/688c50538c35c6e07a8b3fa2dd8c26f870c83305a95452bfd253a7af56786f35.png"
+    },
+    {
+      "asset_path": "logos/70e3fcceb11139497f826946b241b6a3a73935da396fb8e9725f0b5f271a9709.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "70e3fcceb11139497f826946b241b6a3a73935da396fb8e9725f0b5f271a9709",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Toyota Motor Engineering & Manufacturing North America",
+      "source_name": "legacy",
+      "source_qid": "Q7830824",
+      "source_role": "BASE",
+      "source_asset_path": "assets/70e3fcceb11139497f826946b241b6a3a73935da396fb8e9725f0b5f271a9709.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7830824",
+  "lookup_name": "Toyota Motor Engineering & Manufacturing North America",
+  "member_canonical_brand_ids": [
+    "qid:Q7830824"
+  ],
+  "member_qids": [
+    "Q7830824"
+  ],
+  "official_websites": [
+    "http://www.toyota.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "toyota.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

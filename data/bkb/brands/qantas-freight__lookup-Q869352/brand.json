@@ -1,0 +1,54 @@
+{
+  "aliases": [
+    "Qantas Freight",
+    "کانتاس فرایت",
+    "カンタスフレイト",
+    "カンタス・フライト",
+    "カンタス・フレート",
+    "澳洲航空貨運",
+    "澳洲航空货运",
+    "澳航貨運",
+    "콴타스 프레이트"
+  ],
+  "all_legitimate_domains": [
+    "qantas.com.au"
+  ],
+  "direct_domains": [
+    "qantas.com.au"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "qantas.com.au",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b0319aaaba48febb588ca6fb8ecb81082441aa306ccc0802ecf4df65152c8df4"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q869352",
+  "lookup_name": "Qantas Freight",
+  "member_canonical_brand_ids": [
+    "qid:Q869352"
+  ],
+  "member_qids": [
+    "Q869352"
+  ],
+  "official_websites": [
+    "http://www.qantas.com.au/qfreight/qfe/home/au/en"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "qantas.com.au"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

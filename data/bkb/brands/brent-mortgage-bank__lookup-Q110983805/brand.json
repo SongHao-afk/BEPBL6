@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Brent Mortgage Bank",
+    "SKYFIELD SAVINGS & LOANS LIMITED"
+  ],
+  "all_legitimate_domains": [
+    "brentng.com"
+  ],
+  "direct_domains": [
+    "brentng.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "brentng.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2527bbabc4c51f1c3dd8478ce25fe98eedc9bf1675a261bbbfca0cec5757edcc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "2527bbabc4c51f1c3dd8478ce25fe98eedc9bf1675a261bbbfca0cec5757edcc",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Brent Mortgage Bank",
+      "source_name": "legacy",
+      "source_qid": "Q110983805",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2527bbabc4c51f1c3dd8478ce25fe98eedc9bf1675a261bbbfca0cec5757edcc.png"
+    },
+    {
+      "asset_path": "logos/c11070a12061bc3095eaf83e438c0ca36d5c54d16c547f81f171bceaa2b86640.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c11070a12061bc3095eaf83e438c0ca36d5c54d16c547f81f171bceaa2b86640",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Brent Mortgage Bank",
+      "source_name": "legacy",
+      "source_qid": "Q110983805",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c11070a12061bc3095eaf83e438c0ca36d5c54d16c547f81f171bceaa2b86640.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q110983805",
+  "lookup_name": "Brent Mortgage Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q110983805"
+  ],
+  "member_qids": [
+    "Q110983805"
+  ],
+  "official_websites": [
+    "https://brentng.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "brentng.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

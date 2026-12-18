@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Bildungsverlag EINS",
+    "Bildungsverlag EINS GmbH",
+    "EINS educational publisher",
+    "Westermann Berufliche Bildung",
+    "Westermann Berufliche Bildung GmbH",
+    "Westermann Vocational Education"
+  ],
+  "all_legitimate_domains": [
+    "westermann.de"
+  ],
+  "direct_domains": [
+    "westermann.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "westermann.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/aebc659bda03ec93f36faf1aff79e16fab318b1822899734a56416a504e45068.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "aebc659bda03ec93f36faf1aff79e16fab318b1822899734a56416a504e45068",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Westermann Berufliche Bildung",
+      "source_name": "legacy",
+      "source_qid": "Q861629",
+      "source_role": "BASE",
+      "source_asset_path": "assets/aebc659bda03ec93f36faf1aff79e16fab318b1822899734a56416a504e45068.png"
+    },
+    {
+      "asset_path": "logos/b8e368afa042c3eb71b41f3c135ef1805579839a52e2c4aea8bc1a3b4a68f5dd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b8e368afa042c3eb71b41f3c135ef1805579839a52e2c4aea8bc1a3b4a68f5dd",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Westermann Berufliche Bildung",
+      "source_name": "legacy",
+      "source_qid": "Q861629",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b8e368afa042c3eb71b41f3c135ef1805579839a52e2c4aea8bc1a3b4a68f5dd.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q861629",
+  "lookup_name": "Westermann Berufliche Bildung",
+  "member_canonical_brand_ids": [
+    "qid:Q861629"
+  ],
+  "member_qids": [
+    "Q861629"
+  ],
+  "official_websites": [
+    "https://www.westermann.de/berufliche-bildung",
+    "https://www.westermann.de/bildungsverlag-eins"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "westermann.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

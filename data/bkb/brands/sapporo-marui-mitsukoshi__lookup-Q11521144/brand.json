@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Sapporo Marui Mitsukoshi",
+    "札幌丸井三越"
+  ],
+  "all_legitimate_domains": [
+    "maruiimai.mistore.jp"
+  ],
+  "direct_domains": [
+    "maruiimai.mistore.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "maruiimai.mistore.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/f4d2a5663c6f62eb1b5f848fa1544bdaa02c2a94ded5f2f7f08eb27160570808.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f4d2a5663c6f62eb1b5f848fa1544bdaa02c2a94ded5f2f7f08eb27160570808",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Sapporo Marui Mitsukoshi",
+      "source_name": "legacy",
+      "source_qid": "Q11521144",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f4d2a5663c6f62eb1b5f848fa1544bdaa02c2a94ded5f2f7f08eb27160570808.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11521144",
+  "lookup_name": "Sapporo Marui Mitsukoshi",
+  "member_canonical_brand_ids": [
+    "qid:Q11521144"
+  ],
+  "member_qids": [
+    "Q11521144"
+  ],
+  "official_websites": [
+    "https://www.maruiimai.mistore.jp/common/company.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mistore.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

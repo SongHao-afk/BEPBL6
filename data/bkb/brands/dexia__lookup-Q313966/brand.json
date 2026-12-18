@@ -1,0 +1,114 @@
+{
+  "aliases": [
+    "Banque Dexia",
+    "Crédit Communal de Belgique",
+    "Dexia",
+    "Dexia Bank",
+    "Dexia Banka",
+    "Dexia Group",
+    "Gemeentekrediet",
+    "דקסיה",
+    "دكسيا",
+    "دکسیا",
+    "डेक्सिया",
+    "デキシア",
+    "デクシア",
+    "德克夏銀行",
+    "德克夏银行",
+    "德克夏集團",
+    "덱시아"
+  ],
+  "all_legitimate_domains": [
+    "dexia.com"
+  ],
+  "direct_domains": [
+    "dexia.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dexia.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0a04ec27ead48b63053861d52d8788ed803db8ac9020d1023b7c02221faa07b3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0a04ec27ead48b63053861d52d8788ed803db8ac9020d1023b7c02221faa07b3",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Dexia",
+      "source_name": "legacy",
+      "source_qid": "Q313966",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0a04ec27ead48b63053861d52d8788ed803db8ac9020d1023b7c02221faa07b3.png"
+    },
+    {
+      "asset_path": "logos/b8feb305bbc7625235f430efb41ed6cbdd895087686c1be70aeeefa7a6496ef3.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b8feb305bbc7625235f430efb41ed6cbdd895087686c1be70aeeefa7a6496ef3",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Dexia",
+      "source_name": "legacy",
+      "source_qid": "Q313966",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b8feb305bbc7625235f430efb41ed6cbdd895087686c1be70aeeefa7a6496ef3.svg"
+    },
+    {
+      "asset_path": "logos/d52d4b34d3f256cba7da515c69ab884b67c7f95597ebe61c5c736dd9ebfe702c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d52d4b34d3f256cba7da515c69ab884b67c7f95597ebe61c5c736dd9ebfe702c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Dexia",
+      "source_name": "legacy",
+      "source_qid": "Q313966",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d52d4b34d3f256cba7da515c69ab884b67c7f95597ebe61c5c736dd9ebfe702c.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q313966",
+  "lookup_name": "Dexia",
+  "member_canonical_brand_ids": [
+    "qid:Q313966"
+  ],
+  "member_qids": [
+    "Q313966"
+  ],
+  "official_websites": [
+    "http://www.dexia.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dexia.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "[adult swim] games",
+    "Adult Swim",
+    "Adult Swim Games"
+  ],
+  "all_legitimate_domains": [
+    "adultswim.com"
+  ],
+  "direct_domains": [
+    "adultswim.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "adultswim.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/475859b3f0f19f6cf67193655ea8c8e783d2888281d016def606ea4581abd23b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "475859b3f0f19f6cf67193655ea8c8e783d2888281d016def606ea4581abd23b",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Adult Swim Games",
+      "source_name": "legacy",
+      "source_qid": "Q30145026",
+      "source_role": "BASE",
+      "source_asset_path": "assets/475859b3f0f19f6cf67193655ea8c8e783d2888281d016def606ea4581abd23b.svg"
+    },
+    {
+      "asset_path": "logos/f92d99d036cfd2364239ce3bb609f298f6ab9569241dc575f2bf55d557a794a5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f92d99d036cfd2364239ce3bb609f298f6ab9569241dc575f2bf55d557a794a5",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Adult Swim Games",
+      "source_name": "legacy",
+      "source_qid": "Q30145026",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f92d99d036cfd2364239ce3bb609f298f6ab9569241dc575f2bf55d557a794a5.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30145026",
+  "lookup_name": "Adult Swim Games",
+  "member_canonical_brand_ids": [
+    "qid:Q30145026"
+  ],
+  "member_qids": [
+    "Q30145026"
+  ],
+  "official_websites": [
+    "http://www.adultswim.com/games/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "adultswim.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

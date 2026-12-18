@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Haltdalen Sparebank"
+  ],
+  "all_legitimate_domains": [
+    "haltdalensparebank.no"
+  ],
+  "direct_domains": [
+    "haltdalensparebank.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "haltdalensparebank.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/90c4e410f0e594a1ce55262ebe31dfced55c9153ca4baf9959ed50ca14e2ff73.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "90c4e410f0e594a1ce55262ebe31dfced55c9153ca4baf9959ed50ca14e2ff73",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Haltdalen Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073572",
+      "source_role": "BASE",
+      "source_asset_path": "assets/90c4e410f0e594a1ce55262ebe31dfced55c9153ca4baf9959ed50ca14e2ff73.svg"
+    },
+    {
+      "asset_path": "logos/b8c8e2b4b2b37bd86c6b70120976db3d9c05bca4a86b13618e78cd5f368713bc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b8c8e2b4b2b37bd86c6b70120976db3d9c05bca4a86b13618e78cd5f368713bc",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Haltdalen Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073572",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b8c8e2b4b2b37bd86c6b70120976db3d9c05bca4a86b13618e78cd5f368713bc.svg"
+    },
+    {
+      "asset_path": "logos/e3090229492db4052f7455542bef0806d61a8057aa98e92263b97f7295eba065.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e3090229492db4052f7455542bef0806d61a8057aa98e92263b97f7295eba065",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Haltdalen Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073572",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e3090229492db4052f7455542bef0806d61a8057aa98e92263b97f7295eba065.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140073572",
+  "lookup_name": "Haltdalen Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q140073572"
+  ],
+  "member_qids": [
+    "Q140073572"
+  ],
+  "official_websites": [
+    "https://www.haltdalensparebank.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "haltdalensparebank.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

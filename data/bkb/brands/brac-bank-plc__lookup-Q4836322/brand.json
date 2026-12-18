@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "BRAC Bank",
+    "BRAC Bank PLC",
+    "براک بنک",
+    "ब्र्याक बेङ्क",
+    "ব্র্যাক ব্যাংক পিএলসি"
+  ],
+  "all_legitimate_domains": [
+    "bracbank.com"
+  ],
+  "direct_domains": [
+    "bracbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bracbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3353102d341e995034cae587d4abed066d7f5710afbea293d36ad71a6b7e63a9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3353102d341e995034cae587d4abed066d7f5710afbea293d36ad71a6b7e63a9",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "BRAC Bank PLC",
+      "source_name": "legacy",
+      "source_qid": "Q4836322",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3353102d341e995034cae587d4abed066d7f5710afbea293d36ad71a6b7e63a9.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4836322",
+  "lookup_name": "BRAC Bank PLC",
+  "member_canonical_brand_ids": [
+    "qid:Q4836322"
+  ],
+  "member_qids": [
+    "Q4836322"
+  ],
+  "official_websites": [
+    "http://www.bracbank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bracbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Pitney Bowes",
+    "Pitney-Bowes",
+    "פיטני באוס",
+    "بيتني بوز",
+    "پٹنی بوز",
+    "پیتنی بووز",
+    "ピツニーボウズ",
+    "必能宝公司"
+  ],
+  "all_legitimate_domains": [
+    "pitneybowes.com"
+  ],
+  "direct_domains": [
+    "pitneybowes.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pitneybowes.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/21c9e06d9a06de8204d03c224644205cc2ad5c1a63771062922fea6b5c29ad40.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "21c9e06d9a06de8204d03c224644205cc2ad5c1a63771062922fea6b5c29ad40",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Pitney Bowes",
+      "source_name": "legacy",
+      "source_qid": "Q428977",
+      "source_role": "BASE",
+      "source_asset_path": "assets/21c9e06d9a06de8204d03c224644205cc2ad5c1a63771062922fea6b5c29ad40.svg"
+    },
+    {
+      "asset_path": "logos/ec6c057f08dd5d1eb79ae53edfc81d5805771e656d8cd5f043c71b66de02c3c3.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ec6c057f08dd5d1eb79ae53edfc81d5805771e656d8cd5f043c71b66de02c3c3",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Pitney Bowes",
+      "source_name": "legacy",
+      "source_qid": "Q428977",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ec6c057f08dd5d1eb79ae53edfc81d5805771e656d8cd5f043c71b66de02c3c3.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q428977",
+  "lookup_name": "Pitney Bowes",
+  "member_canonical_brand_ids": [
+    "qid:Q428977"
+  ],
+  "member_qids": [
+    "Q428977"
+  ],
+  "official_websites": [
+    "http://www.pitneybowes.com/us"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pitneybowes.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

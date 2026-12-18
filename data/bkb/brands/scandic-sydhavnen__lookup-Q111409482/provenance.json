@@ -1,0 +1,34 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q111409482",
+  "member_canonical_brand_ids": [
+    "qid:Q111409482"
+  ],
+  "member_qids": [
+    "Q111409482"
+  ],
+  "source_assets": [
+    "assets/11431d7f76c6abb44808b56c5c8216bfc6b6d530bfeddb6d7adb9b4a5717d25e.webp",
+    "assets/1c43bd8c123723343a0ee610fedad0d9c5f544b244a740a4720f079a763904bc.webp",
+    "assets/27a0361f62069297b09e2fd128dbe9309f0d90c354becbd75aaed2c1668fe8ee.webp",
+    "assets/2b3680a8bcdee7463bdaf717ec4b86797fcb5105602c86619c129958218694bb.webp",
+    "assets/2fdd8a5c031a7a9964d118e8be68ccb456751d52f0f8d37a7ac31c0d92a85e57.webp",
+    "assets/415e65352a656b72a70ee566dffebc038b956c64270eb901ba4d070b6770090f.webp",
+    "assets/58147179f7103b247cb16ee96f818af286f334c7a16a8d5050ae5c4fc03f12de.webp",
+    "assets/669705820c76b90971e30bbe69a946f222f7b9ebecbc6efac49983e80678f6d0.webp",
+    "assets/a467828dacc4e84a547b7f977a48d7a00a59aa3847b654ad62044a691cc879c7.webp",
+    "assets/c3d3acdc64def62b349ae5b7df299d47aa716c494e4a5622636d6ecbfe194aa4.webp"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.scandichotels.com/favicon.ico",
+      "asset_path": "logos/e0f78373f8e11842fae36b1686e052ea7f0ba2f7e7d5ea91844efdebecb9349d.png"
+    }
+  ]
+}

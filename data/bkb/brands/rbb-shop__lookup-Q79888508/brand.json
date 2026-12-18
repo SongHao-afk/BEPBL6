@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "rbb Shop"
+  ],
+  "all_legitimate_domains": [
+    "rbb-online-shop.de"
+  ],
+  "direct_domains": [
+    "rbb-online-shop.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rbb-online-shop.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8e9471e89c430cfd8626dae799255e7bddddc59842da4d8301a79ad4ea2c2fa6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8e9471e89c430cfd8626dae799255e7bddddc59842da4d8301a79ad4ea2c2fa6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "rbb Shop",
+      "source_name": "legacy",
+      "source_qid": "Q79888508",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8e9471e89c430cfd8626dae799255e7bddddc59842da4d8301a79ad4ea2c2fa6.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q79888508",
+  "lookup_name": "rbb Shop",
+  "member_canonical_brand_ids": [
+    "qid:Q79888508"
+  ],
+  "member_qids": [
+    "Q79888508"
+  ],
+  "official_websites": [
+    "https://www.rbb-online-shop.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rbb-online-shop.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

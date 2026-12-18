@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Furnlux",
+    "furnlux.eu"
+  ],
+  "all_legitimate_domains": [
+    "furnlux.eu"
+  ],
+  "direct_domains": [
+    "furnlux.eu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "furnlux.eu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4b927546a24495d1ae331c22f10049d1bfa7702b1e6c229e2f4819bc9dde7571.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "4b927546a24495d1ae331c22f10049d1bfa7702b1e6c229e2f4819bc9dde7571",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Furnlux",
+      "source_name": "legacy",
+      "source_qid": "Q135237694",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4b927546a24495d1ae331c22f10049d1bfa7702b1e6c229e2f4819bc9dde7571.avif"
+    },
+    {
+      "asset_path": "logos/9bbdffc5e99d38b2bca2649339a0b50b949dce9cc023003025e2c8ca847b9259.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "9bbdffc5e99d38b2bca2649339a0b50b949dce9cc023003025e2c8ca847b9259",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Furnlux",
+      "source_name": "legacy",
+      "source_qid": "Q135237694",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9bbdffc5e99d38b2bca2649339a0b50b949dce9cc023003025e2c8ca847b9259.webp"
+    },
+    {
+      "asset_path": "logos/c6bc10938b9c8e8450e606c7c46f465b60856c8244ea88890342fbe0224e58e7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c6bc10938b9c8e8450e606c7c46f465b60856c8244ea88890342fbe0224e58e7",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Furnlux",
+      "source_name": "legacy",
+      "source_qid": "Q135237694",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c6bc10938b9c8e8450e606c7c46f465b60856c8244ea88890342fbe0224e58e7.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q135237694",
+  "lookup_name": "Furnlux",
+  "member_canonical_brand_ids": [
+    "qid:Q135237694"
+  ],
+  "member_qids": [
+    "Q135237694"
+  ],
+  "official_websites": [
+    "https://furnlux.eu/en"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "furnlux.eu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

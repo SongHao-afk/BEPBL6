@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Naked Wines"
+  ],
+  "all_legitimate_domains": [
+    "nakedwines.com"
+  ],
+  "direct_domains": [
+    "nakedwines.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nakedwines.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8da05cb799b3d1f954f1f5e78ab1319896f64a00fc4631e838cb92dcdf24fb35.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "8da05cb799b3d1f954f1f5e78ab1319896f64a00fc4631e838cb92dcdf24fb35",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Naked Wines",
+      "source_name": "legacy",
+      "source_qid": "Q6960507",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8da05cb799b3d1f954f1f5e78ab1319896f64a00fc4631e838cb92dcdf24fb35.svg"
+    },
+    {
+      "asset_path": "logos/919d66e846284633f4b90ef22a5c3c4271390c13aee5a36cebe5204768c0f589.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "919d66e846284633f4b90ef22a5c3c4271390c13aee5a36cebe5204768c0f589",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Naked Wines",
+      "source_name": "legacy",
+      "source_qid": "Q6960507",
+      "source_role": "BASE",
+      "source_asset_path": "assets/919d66e846284633f4b90ef22a5c3c4271390c13aee5a36cebe5204768c0f589.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "529363b57d1b7ecf9a2195fcd9de9c83078e259c10fe74df9708e89b7142e7cd"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6960507",
+  "lookup_name": "Naked Wines",
+  "member_canonical_brand_ids": [
+    "qid:Q6960507"
+  ],
+  "member_qids": [
+    "Q6960507"
+  ],
+  "official_websites": [
+    "http://www.nakedwines.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nakedwines.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

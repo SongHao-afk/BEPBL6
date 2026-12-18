@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "InVision"
+  ],
+  "all_legitimate_domains": [
+    "invisionapp.com"
+  ],
+  "direct_domains": [
+    "invisionapp.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "invisionapp.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/86fe5c5ddeb0752ea0b843f0631f41aee79de855f07c26e4c915ea086ee8c00d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "86fe5c5ddeb0752ea0b843f0631f41aee79de855f07c26e4c915ea086ee8c00d",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "InVision",
+      "source_name": "legacy",
+      "source_qid": "Q110787969",
+      "source_role": "BASE",
+      "source_asset_path": "assets/86fe5c5ddeb0752ea0b843f0631f41aee79de855f07c26e4c915ea086ee8c00d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q110787969",
+  "lookup_name": "InVision",
+  "member_canonical_brand_ids": [
+    "qid:Q110787969"
+  ],
+  "member_qids": [
+    "Q110787969"
+  ],
+  "official_websites": [
+    "https://www.invisionapp.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "invisionapp.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

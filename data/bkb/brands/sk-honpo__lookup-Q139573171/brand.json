@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "SK Honpo",
+    "skhonpo",
+    "skhonpo.com",
+    "SK本舗",
+    "エスケー本舗",
+    "フェリデンシア・キャピタル株式会社"
+  ],
+  "all_legitimate_domains": [
+    "skhonpo.com"
+  ],
+  "direct_domains": [
+    "skhonpo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "skhonpo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5eb36445280e03084435f85c2a3224f6766aa899a35f693ab8987f4a2dae520c.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5eb36445280e03084435f85c2a3224f6766aa899a35f693ab8987f4a2dae520c",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "SK Honpo",
+      "source_name": "legacy",
+      "source_qid": "Q139573171",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5eb36445280e03084435f85c2a3224f6766aa899a35f693ab8987f4a2dae520c.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139573171",
+  "lookup_name": "SK Honpo",
+  "member_canonical_brand_ids": [
+    "qid:Q139573171"
+  ],
+  "member_qids": [
+    "Q139573171"
+  ],
+  "official_websites": [
+    "https://skhonpo.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "skhonpo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

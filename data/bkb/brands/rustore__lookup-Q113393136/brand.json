@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "RuStore"
+  ],
+  "all_legitimate_domains": [
+    "rustore.ru"
+  ],
+  "direct_domains": [
+    "rustore.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rustore.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/20b4c54ccb26b5c8d5814683dae4c94663639f17401d37b4f7c0455c6187a3f7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "20b4c54ccb26b5c8d5814683dae4c94663639f17401d37b4f7c0455c6187a3f7",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "RuStore",
+      "source_name": "legacy",
+      "source_qid": "Q113393136",
+      "source_role": "BASE",
+      "source_asset_path": "assets/20b4c54ccb26b5c8d5814683dae4c94663639f17401d37b4f7c0455c6187a3f7.svg"
+    },
+    {
+      "asset_path": "logos/a0cdaf1d20f06d9a584a005cf0c1987f957e5fcd6d025a5d1940729593866078.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a0cdaf1d20f06d9a584a005cf0c1987f957e5fcd6d025a5d1940729593866078",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "RuStore",
+      "source_name": "legacy",
+      "source_qid": "Q113393136",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a0cdaf1d20f06d9a584a005cf0c1987f957e5fcd6d025a5d1940729593866078.svg"
+    },
+    {
+      "asset_path": "logos/c7cdd3add5c7234cb378ac647f1be4c24abe9b923cacdbf7f33baa88626af08b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c7cdd3add5c7234cb378ac647f1be4c24abe9b923cacdbf7f33baa88626af08b",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "RuStore",
+      "source_name": "legacy",
+      "source_qid": "Q113393136",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c7cdd3add5c7234cb378ac647f1be4c24abe9b923cacdbf7f33baa88626af08b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q113393136",
+  "lookup_name": "RuStore",
+  "member_canonical_brand_ids": [
+    "qid:Q113393136"
+  ],
+  "member_qids": [
+    "Q113393136"
+  ],
+  "official_websites": [
+    "https://www.rustore.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rustore.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

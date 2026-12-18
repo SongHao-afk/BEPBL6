@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Rochester Telephone Credit Union",
+    "SFCU",
+    "Summit FCU",
+    "The Summit",
+    "The Summit FCU",
+    "The Summit Federal Credit Union"
+  ],
+  "all_legitimate_domains": [
+    "summitfcu.org"
+  ],
+  "direct_domains": [
+    "summitfcu.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "summitfcu.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1cfe32b00d46feec9f8f8d8f4ab2516d9ce74a695c3c07cfc81a1a60b2145c19.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1cfe32b00d46feec9f8f8d8f4ab2516d9ce74a695c3c07cfc81a1a60b2145c19",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "The Summit Federal Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q77645344",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1cfe32b00d46feec9f8f8d8f4ab2516d9ce74a695c3c07cfc81a1a60b2145c19.png"
+    },
+    {
+      "asset_path": "logos/ae0fa9a780be942a28693faa092f3ad07e994fe926903692d11aaa554c4c857d.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ae0fa9a780be942a28693faa092f3ad07e994fe926903692d11aaa554c4c857d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "The Summit Federal Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q77645344",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ae0fa9a780be942a28693faa092f3ad07e994fe926903692d11aaa554c4c857d.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q77645344",
+  "lookup_name": "The Summit Federal Credit Union",
+  "member_canonical_brand_ids": [
+    "qid:Q77645344"
+  ],
+  "member_qids": [
+    "Q77645344"
+  ],
+  "official_websites": [
+    "https://www.summitfcu.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "summitfcu.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

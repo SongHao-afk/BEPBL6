@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Union State Bank"
+  ],
+  "all_legitimate_domains": [
+    "myunionstate.com"
+  ],
+  "direct_domains": [
+    "myunionstate.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "myunionstate.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/131fd9c1747a9dceeb0d99e84c854968cd67b47cdf49bd692721792d70a22d30.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "131fd9c1747a9dceeb0d99e84c854968cd67b47cdf49bd692721792d70a22d30",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Union State Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27883338",
+      "source_role": "BASE",
+      "source_asset_path": "assets/131fd9c1747a9dceeb0d99e84c854968cd67b47cdf49bd692721792d70a22d30.svg"
+    },
+    {
+      "asset_path": "logos/8dffb187cc30858d127e982c24bc6d1f585e8582e705aa8e9f76fcb416ddbc3f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8dffb187cc30858d127e982c24bc6d1f585e8582e705aa8e9f76fcb416ddbc3f",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Union State Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27883338",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8dffb187cc30858d127e982c24bc6d1f585e8582e705aa8e9f76fcb416ddbc3f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27883338",
+  "lookup_name": "Union State Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q27883338"
+  ],
+  "member_qids": [
+    "Q27883338"
+  ],
+  "official_websites": [
+    "https://www.myunionstate.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "myunionstate.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

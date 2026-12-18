@@ -1,0 +1,124 @@
+{
+  "aliases": [
+    "Bali Intercontinental",
+    "Hotel Intercontinental Bali",
+    "InterContinental Bali",
+    "Intercontinental Bali Hotel Jimbaran",
+    "InterContinental Bali Jimbaran",
+    "InterContinental Bali Resort",
+    "InterContinental Bali Resort Jimbaran",
+    "InterContinental Bali Resort, an IHG Hotel",
+    "InterContinental Bali Resort, an IHG Hotel Hotel",
+    "InterContinental Bali Resort, an IHG Hotel Hotel Jimbaran",
+    "InterContinental Bali Resort, an IHG Hotel Jimbaran",
+    "Intercontinental Hotel Bali",
+    "Intercontinental Hotel Jimbaran",
+    "InterContinental Hotels BALI RESORT",
+    "InterContinental Resort Bali",
+    "洲际巴厘岛酒店"
+  ],
+  "all_legitimate_domains": [
+    "bali.intercontinental.com",
+    "ihg.com"
+  ],
+  "direct_domains": [
+    "bali.intercontinental.com",
+    "ihg.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bali.intercontinental.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "ihg.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/887eff27facb93501b73e2a6e65bd3e93523e85790bdc9c4a601cdf9997e2d26.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "887eff27facb93501b73e2a6e65bd3e93523e85790bdc9c4a601cdf9997e2d26",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Intercontinental Hotel Bali",
+      "source_name": "legacy",
+      "source_qid": "Q6045916",
+      "source_role": "BASE",
+      "source_asset_path": "assets/887eff27facb93501b73e2a6e65bd3e93523e85790bdc9c4a601cdf9997e2d26.png"
+    },
+    {
+      "asset_path": "logos/e0d7c2f8274d2ec5771ccf743921ed20855bf7c5a4a2f65f80fc883344bca1bc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e0d7c2f8274d2ec5771ccf743921ed20855bf7c5a4a2f65f80fc883344bca1bc",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Intercontinental Hotel Bali",
+      "source_name": "legacy",
+      "source_qid": "Q6045916",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e0d7c2f8274d2ec5771ccf743921ed20855bf7c5a4a2f65f80fc883344bca1bc.png"
+    },
+    {
+      "asset_path": "logos/e93ad3a501f38b572070243f1abf4e2920f1d19a2a1a001b0a199e0489bb7602.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e93ad3a501f38b572070243f1abf4e2920f1d19a2a1a001b0a199e0489bb7602",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Intercontinental Hotel Bali",
+      "source_name": "legacy",
+      "source_qid": "Q6045916",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e93ad3a501f38b572070243f1abf4e2920f1d19a2a1a001b0a199e0489bb7602.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6045916",
+  "lookup_name": "Intercontinental Hotel Bali",
+  "member_canonical_brand_ids": [
+    "qid:Q6045916"
+  ],
+  "member_qids": [
+    "Q6045916"
+  ],
+  "official_websites": [
+    "http://www.bali.intercontinental.com/",
+    "https://www.ihg.com/intercontinental/hotels/us/en/bali/dpsha/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-ID-_-DPSHA"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ihg.com",
+    "intercontinental.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

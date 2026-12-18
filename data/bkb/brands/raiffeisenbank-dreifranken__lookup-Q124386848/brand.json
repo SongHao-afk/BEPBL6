@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Raiffeisenbank DreiFranken",
+    "Raiffeisenbank DreiFranken eG"
+  ],
+  "all_legitimate_domains": [
+    "rb-dreifranken.de"
+  ],
+  "direct_domains": [
+    "rb-dreifranken.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rb-dreifranken.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7ca249796a6d0d268e65bc0ec3a0bd822aad998d48d8eada1867284fd025ff4d.jpg",
+      "sha256": "7ca249796a6d0d268e65bc0ec3a0bd822aad998d48d8eada1867284fd025ff4d",
+      "source_url": "https://atruvia.scene7.com/is/image/atruvia/LogoVP_45px",
+      "source_page": "https://www.rb-dreifranken.de/startseite.html",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "JPEG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "ab2626a35cdc97b3f7fbd292edd75ba50774ad116920b5606fdbc7bc82413a1c"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124386848",
+  "lookup_name": "Raiffeisenbank DreiFranken",
+  "member_canonical_brand_ids": [
+    "qid:Q124386848"
+  ],
+  "member_qids": [
+    "Q124386848"
+  ],
+  "official_websites": [
+    "https://www.rb-dreifranken.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rb-dreifranken.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

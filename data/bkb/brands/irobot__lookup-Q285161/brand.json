@@ -1,0 +1,105 @@
+{
+  "aliases": [
+    "iRobot",
+    "iRobot Corp.",
+    "IRobot Corporation",
+    "آئی روبوٹ",
+    "آي روبوت",
+    "آی‌روبات",
+    "アイロボット",
+    "艾罗伯特"
+  ],
+  "all_legitimate_domains": [
+    "irobot.com"
+  ],
+  "direct_domains": [
+    "irobot.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "irobot.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d72752323dae67f19f0f26c0e521f2dfda406d94269c5c7192887aae9d88f616.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d72752323dae67f19f0f26c0e521f2dfda406d94269c5c7192887aae9d88f616",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "iRobot",
+      "source_name": "legacy",
+      "source_qid": "Q285161",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d72752323dae67f19f0f26c0e521f2dfda406d94269c5c7192887aae9d88f616.svg"
+    },
+    {
+      "asset_path": "logos/d7aca3175c829383132976fdfa794902609fa2e096912ae7bad3056f3db7fae6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d7aca3175c829383132976fdfa794902609fa2e096912ae7bad3056f3db7fae6",
+      "source_extension": ".png",
+      "source_file": "logo_12.png",
+      "source_folder": "iRobot",
+      "source_name": "legacy",
+      "source_qid": "Q285161",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d7aca3175c829383132976fdfa794902609fa2e096912ae7bad3056f3db7fae6.png"
+    },
+    {
+      "asset_path": "logos/e05d7de3000e3aefe5b3224056bf82ae8df1bada6d71755f0266303fc83dff9f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e05d7de3000e3aefe5b3224056bf82ae8df1bada6d71755f0266303fc83dff9f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "iRobot",
+      "source_name": "legacy",
+      "source_qid": "Q285161",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e05d7de3000e3aefe5b3224056bf82ae8df1bada6d71755f0266303fc83dff9f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q285161",
+  "lookup_name": "iRobot",
+  "member_canonical_brand_ids": [
+    "qid:Q285161"
+  ],
+  "member_qids": [
+    "Q285161"
+  ],
+  "official_websites": [
+    "https://www.irobot.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "irobot.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "4 Park Pl",
+    "Garden Networks",
+    "Planet Networks",
+    "Tellurian Networks"
+  ],
+  "all_legitimate_domains": [
+    "planet.net"
+  ],
+  "direct_domains": [
+    "planet.net"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "planet.net",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3a2469ed27b98da6d1f818eb43bcf55fc4cfdef2389b4715fb20aa001fefd560.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3a2469ed27b98da6d1f818eb43bcf55fc4cfdef2389b4715fb20aa001fefd560",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Planet Networks",
+      "source_name": "legacy",
+      "source_qid": "Q130409385",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3a2469ed27b98da6d1f818eb43bcf55fc4cfdef2389b4715fb20aa001fefd560.webp"
+    },
+    {
+      "asset_path": "logos/61f5304b76dae9a9b15d8457040988ab5797122a861b3d847f1463f694bae322.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "61f5304b76dae9a9b15d8457040988ab5797122a861b3d847f1463f694bae322",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Planet Networks",
+      "source_name": "legacy",
+      "source_qid": "Q130409385",
+      "source_role": "BASE",
+      "source_asset_path": "assets/61f5304b76dae9a9b15d8457040988ab5797122a861b3d847f1463f694bae322.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q130409385",
+  "lookup_name": "Planet Networks",
+  "member_canonical_brand_ids": [
+    "qid:Q130409385"
+  ],
+  "member_qids": [
+    "Q130409385"
+  ],
+  "official_websites": [
+    "https://planet.net/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "planet.net"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

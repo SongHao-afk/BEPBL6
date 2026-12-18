@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "First State Bank",
+    "第一州立銀行",
+    "第一州立银行"
+  ],
+  "all_legitimate_domains": [
+    "firststate.bank"
+  ],
+  "direct_domains": [
+    "firststate.bank"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "firststate.bank",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c36d029cb06fddfdbda4b0e42d3dfff10fef6601635ad9d34b46e97e7f94a3a0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c36d029cb06fddfdbda4b0e42d3dfff10fef6601635ad9d34b46e97e7f94a3a0",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "First State Bank",
+      "source_name": "legacy",
+      "source_qid": "Q87647065",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c36d029cb06fddfdbda4b0e42d3dfff10fef6601635ad9d34b46e97e7f94a3a0.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q87647065",
+  "lookup_name": "First State Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q87647065"
+  ],
+  "member_qids": [
+    "Q87647065"
+  ],
+  "official_websites": [
+    "https://www.firststate.bank/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "firststate.bank"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

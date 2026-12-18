@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Banca di Legnano",
+    "Bank of Legnano",
+    "Banque de Legnano"
+  ],
+  "all_legitimate_domains": [
+    "bancadilegnano.it"
+  ],
+  "direct_domains": [
+    "bancadilegnano.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bancadilegnano.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2457e81526b50104465038b4bfdc76713f740d8b0ea0ac81b91d321e3609feee.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2457e81526b50104465038b4bfdc76713f740d8b0ea0ac81b91d321e3609feee",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Bank of Legnano",
+      "source_name": "legacy",
+      "source_qid": "Q3633783",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2457e81526b50104465038b4bfdc76713f740d8b0ea0ac81b91d321e3609feee.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3633783",
+  "lookup_name": "Bank of Legnano",
+  "member_canonical_brand_ids": [
+    "qid:Q3633783"
+  ],
+  "member_qids": [
+    "Q3633783"
+  ],
+  "official_websites": [
+    "http://www.bancadilegnano.it"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bancadilegnano.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

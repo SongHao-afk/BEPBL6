@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "CIT Bank"
+  ],
+  "all_legitimate_domains": [
+    "cit.com"
+  ],
+  "direct_domains": [
+    "cit.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cit.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/00ccdce7fb56803f3d218871d81cf3c2716ff85d6e1f49912549602ef3a1ae40.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "00ccdce7fb56803f3d218871d81cf3c2716ff85d6e1f49912549602ef3a1ae40",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "CIT Bank",
+      "source_name": "legacy",
+      "source_qid": "Q65083714",
+      "source_role": "BASE",
+      "source_asset_path": "assets/00ccdce7fb56803f3d218871d81cf3c2716ff85d6e1f49912549602ef3a1ae40.svg"
+    },
+    {
+      "asset_path": "logos/75cb6799d527ff1b709e6db2bbafa77d39a9a975a1235699053360708e2b660a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "75cb6799d527ff1b709e6db2bbafa77d39a9a975a1235699053360708e2b660a",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "CIT Bank",
+      "source_name": "legacy",
+      "source_qid": "Q65083714",
+      "source_role": "BASE",
+      "source_asset_path": "assets/75cb6799d527ff1b709e6db2bbafa77d39a9a975a1235699053360708e2b660a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65083714",
+  "lookup_name": "CIT Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q65083714"
+  ],
+  "member_qids": [
+    "Q65083714"
+  ],
+  "official_websites": [
+    "http://cit.com/cit-bank/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cit.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

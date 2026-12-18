@@ -1,0 +1,93 @@
+{
+  "aliases": [
+    "Napstar",
+    "Napster",
+    "Napster Corporation",
+    "Napster Inc",
+    "Napster Network",
+    "נאפסטר",
+    "נפסטר",
+    "نابستر",
+    "نپستر",
+    "नैप्स्टर",
+    "நாப்ஸ்டர்",
+    "ನಾಪ್‌ಸ್ಟರ್",
+    "ナップスター",
+    "냅스터",
+    "넵스터"
+  ],
+  "all_legitimate_domains": [
+    "napster.com"
+  ],
+  "direct_domains": [
+    "napster.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "napster.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/31e476ae71fb6de3ca0fb1eaf338797b986b21c180e756dcc5d12f71cb8d0da7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "31e476ae71fb6de3ca0fb1eaf338797b986b21c180e756dcc5d12f71cb8d0da7",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Napster",
+      "source_name": "legacy",
+      "source_qid": "Q275141",
+      "source_role": "BASE",
+      "source_asset_path": "assets/31e476ae71fb6de3ca0fb1eaf338797b986b21c180e756dcc5d12f71cb8d0da7.svg"
+    },
+    {
+      "asset_path": "logos/86c7b119acda7cfd01a22e0ef8d01ea6a95d7026c4f88b6c2aa77c2df8e40c3e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "86c7b119acda7cfd01a22e0ef8d01ea6a95d7026c4f88b6c2aa77c2df8e40c3e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Napster",
+      "source_name": "legacy",
+      "source_qid": "Q275141",
+      "source_role": "BASE",
+      "source_asset_path": "assets/86c7b119acda7cfd01a22e0ef8d01ea6a95d7026c4f88b6c2aa77c2df8e40c3e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q275141",
+  "lookup_name": "Napster",
+  "member_canonical_brand_ids": [
+    "qid:Q275141"
+  ],
+  "member_qids": [
+    "Q275141"
+  ],
+  "official_websites": [
+    "https://www.napster.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "napster.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

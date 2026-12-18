@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "SaleCycle"
+  ],
+  "all_legitimate_domains": [
+    "salecycle.com"
+  ],
+  "direct_domains": [
+    "salecycle.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "salecycle.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/86c0d99c98da52af61197189a29e0f523a30f3f372ce5965615cac997612fbe1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "86c0d99c98da52af61197189a29e0f523a30f3f372ce5965615cac997612fbe1",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "SaleCycle",
+      "source_name": "legacy",
+      "source_qid": "Q24083525",
+      "source_role": "BASE",
+      "source_asset_path": "assets/86c0d99c98da52af61197189a29e0f523a30f3f372ce5965615cac997612fbe1.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "72519216f7fc746c60ab59600ff100f328162fe78a99e10d4a09b5f000a5a2d5"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q24083525",
+  "lookup_name": "SaleCycle",
+  "member_canonical_brand_ids": [
+    "qid:Q24083525"
+  ],
+  "member_qids": [
+    "Q24083525"
+  ],
+  "official_websites": [
+    "http://www.salecycle.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "salecycle.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

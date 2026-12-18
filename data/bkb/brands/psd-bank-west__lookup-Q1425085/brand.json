@@ -1,0 +1,53 @@
+{
+  "aliases": [
+    "PSD Bank Köln eG",
+    "PSD Bank West",
+    "PSD Bank West eG"
+  ],
+  "all_legitimate_domains": [
+    "psd-west.de"
+  ],
+  "direct_domains": [
+    "psd-west.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "psd-west.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b16fe0f689fe35fcf2dfda2832cfcab9df664197bd96ed0bf8b557e16d59e283.jpg",
+      "sha256": "b16fe0f689fe35fcf2dfda2832cfcab9df664197bd96ed0bf8b557e16d59e283",
+      "source_url": "https://atruvia.scene7.com/is/image/atruvia/favicon-26",
+      "source_page": "https://www.psd-west.de/startseite.html",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "JPEG"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1425085",
+  "lookup_name": "PSD Bank West",
+  "member_canonical_brand_ids": [
+    "qid:Q1425085"
+  ],
+  "member_qids": [
+    "Q1425085"
+  ],
+  "official_websites": [
+    "https://www.psd-west.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "psd-west.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

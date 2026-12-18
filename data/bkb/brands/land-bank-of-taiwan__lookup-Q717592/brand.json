@@ -1,0 +1,77 @@
+{
+  "aliases": [
+    "Land Bank of Taiwan",
+    "LBOT",
+    "Thòi-vân Thú-thi Ngiùn-hòng",
+    "Thú-thi Ngiùn-hòng",
+    "Tâi-oân Thó͘-tē Gîn-hâng",
+    "台湾土地銀行",
+    "台湾土地银行",
+    "台灣土地銀行",
+    "土地銀行",
+    "土地银行",
+    "土銀",
+    "土银",
+    "臺灣土地銀行"
+  ],
+  "all_legitimate_domains": [
+    "landbank.com.tw"
+  ],
+  "direct_domains": [
+    "landbank.com.tw"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "landbank.com.tw",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b9029d57e5814ba2e3c4ad8a262762d87740d616f8bbc28c9e38789875de60ba.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b9029d57e5814ba2e3c4ad8a262762d87740d616f8bbc28c9e38789875de60ba",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Land Bank of Taiwan",
+      "source_name": "legacy",
+      "source_qid": "Q717592",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b9029d57e5814ba2e3c4ad8a262762d87740d616f8bbc28c9e38789875de60ba.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "39485d7f67680bd83f7cfbc9304d8d38dab0d48c6a1c84fa2c0b97ccb16e4ac0"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q717592",
+  "lookup_name": "Land Bank of Taiwan",
+  "member_canonical_brand_ids": [
+    "qid:Q717592"
+  ],
+  "member_qids": [
+    "Q717592"
+  ],
+  "official_websites": [
+    "https://www.landbank.com.tw"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "landbank.com.tw"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

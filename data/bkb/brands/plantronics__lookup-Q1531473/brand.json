@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Plantronics",
+    "Poly",
+    "פלנטרוניקס",
+    "پلانٹرونکس",
+    "پلنترونیکس",
+    "プラントロニクス",
+    "플랜트로닉스"
+  ],
+  "all_legitimate_domains": [
+    "poly.com"
+  ],
+  "direct_domains": [
+    "poly.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "poly.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/68b7c1eff98b7d610d25540e1d22ed6dd576eed18591442f8989f8c6025d5d00.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "68b7c1eff98b7d610d25540e1d22ed6dd576eed18591442f8989f8c6025d5d00",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Plantronics",
+      "source_name": "legacy",
+      "source_qid": "Q1531473",
+      "source_role": "BASE",
+      "source_asset_path": "assets/68b7c1eff98b7d610d25540e1d22ed6dd576eed18591442f8989f8c6025d5d00.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1531473",
+  "lookup_name": "Plantronics",
+  "member_canonical_brand_ids": [
+    "qid:Q1531473"
+  ],
+  "member_qids": [
+    "Q1531473"
+  ],
+  "official_websites": [
+    "https://www.poly.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "poly.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

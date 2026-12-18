@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Masaĉusec-Golfa Transporta Aŭtoritato",
+    "Massachusetts Bay Transit Authority",
+    "Massachusetts Bay Transportation Authority",
+    "MBTA",
+    "Бостанскі мэтрапалітэн",
+    "Транспортне управління затоки Массачусетс",
+    "Транспортное управление залива Массачусетс",
+    "Јавни превоз у Бостону",
+    "רשות התחבורה במפרץ מסצ'וסטס",
+    "רשות התחבורה של מפרץ מסצ'וסטס",
+    "هيئة النقل بخليج ماساتشوستس",
+    "मॅसेच्युसेट्स बे ट्रान्सपोर्टेशन ऑथोरिटी",
+    "การคมนาคมอ่าวแมสซาชูเซตส์",
+    "ბოსტონის მეტროპოლიტენი",
+    "マサチューセッツ湾交通局",
+    "馬薩諸塞州交通局",
+    "馬薩諸塞州交通部",
+    "马萨诸塞州交通局",
+    "马萨诸塞州交通部",
+    "马萨诸塞湾交通局",
+    "麻省灣交通局",
+    "麻薩諸塞灣交通局",
+    "매사추세츠 교통국"
+  ],
+  "all_legitimate_domains": [
+    "mbta.com"
+  ],
+  "direct_domains": [
+    "mbta.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mbta.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/43bb47220f39855181cf31886c9d438c805e7976950d811b87a9b47afb0d8b5f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "43bb47220f39855181cf31886c9d438c805e7976950d811b87a9b47afb0d8b5f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Massachusetts Bay Transportation Authority",
+      "source_name": "legacy",
+      "source_qid": "Q171985",
+      "source_role": "BASE",
+      "source_asset_path": "assets/43bb47220f39855181cf31886c9d438c805e7976950d811b87a9b47afb0d8b5f.png"
+    },
+    {
+      "asset_path": "logos/4ff36eef4afb8c75ef3a03f3d86a47fadeefdcadedf8dbe30db38c6ed0cbc531.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4ff36eef4afb8c75ef3a03f3d86a47fadeefdcadedf8dbe30db38c6ed0cbc531",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Massachusetts Bay Transportation Authority",
+      "source_name": "legacy",
+      "source_qid": "Q171985",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4ff36eef4afb8c75ef3a03f3d86a47fadeefdcadedf8dbe30db38c6ed0cbc531.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q171985",
+  "lookup_name": "Massachusetts Bay Transportation Authority",
+  "member_canonical_brand_ids": [
+    "qid:Q171985"
+  ],
+  "member_qids": [
+    "Q171985"
+  ],
+  "official_websites": [
+    "https://www.mbta.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mbta.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

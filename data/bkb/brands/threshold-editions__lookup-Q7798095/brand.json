@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Threshold Editions",
+    "ת'רשולד אדישנס",
+    "تھریش ہولڈ ایڈیشنز",
+    "چاپەکانی ئاست"
+  ],
+  "all_legitimate_domains": [
+    "authors.simonandschuster.com"
+  ],
+  "direct_domains": [
+    "authors.simonandschuster.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "authors.simonandschuster.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/72427ee4b0a4675262ea7eb560d8d8ad8279f4ff0ffc4498feed27a4b0f48897.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "72427ee4b0a4675262ea7eb560d8d8ad8279f4ff0ffc4498feed27a4b0f48897",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Threshold Editions",
+      "source_name": "legacy",
+      "source_qid": "Q7798095",
+      "source_role": "BASE",
+      "source_asset_path": "assets/72427ee4b0a4675262ea7eb560d8d8ad8279f4ff0ffc4498feed27a4b0f48897.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "5b10022720fa0e3ac97c27e00f54bec600423b1afda7568785f99be4841605bc"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7798095",
+  "lookup_name": "Threshold Editions",
+  "member_canonical_brand_ids": [
+    "qid:Q7798095"
+  ],
+  "member_qids": [
+    "Q7798095"
+  ],
+  "official_websites": [
+    "http://authors.simonandschuster.com/Threshold-Editions/80028338"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "simonandschuster.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

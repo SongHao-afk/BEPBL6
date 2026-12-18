@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "FM Bank PBP",
+    "FM Bank PBP S.A.",
+    "Nest Bank",
+    "Nest Bank S.A."
+  ],
+  "all_legitimate_domains": [
+    "nestbank.pl"
+  ],
+  "direct_domains": [
+    "nestbank.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nestbank.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/72ae408f84185ff7388533143dd64e782846010ff623ff1323865802635eb258.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "72ae408f84185ff7388533143dd64e782846010ff623ff1323865802635eb258",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Nest Bank",
+      "source_name": "legacy",
+      "source_qid": "Q48853121",
+      "source_role": "BASE",
+      "source_asset_path": "assets/72ae408f84185ff7388533143dd64e782846010ff623ff1323865802635eb258.svg"
+    },
+    {
+      "asset_path": "logos/c21490f318b4e4313d7497e733dcea0ce9f748d644750350653e48a393dc28e6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c21490f318b4e4313d7497e733dcea0ce9f748d644750350653e48a393dc28e6",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Nest Bank",
+      "source_name": "legacy",
+      "source_qid": "Q48853121",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c21490f318b4e4313d7497e733dcea0ce9f748d644750350653e48a393dc28e6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q48853121",
+  "lookup_name": "Nest Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q48853121"
+  ],
+  "member_qids": [
+    "Q48853121"
+  ],
+  "official_websites": [
+    "https://www.nestbank.pl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nestbank.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

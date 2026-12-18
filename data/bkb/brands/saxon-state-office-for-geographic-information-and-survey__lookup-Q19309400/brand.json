@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "GeoSN",
+    "Landesamt für Geobasisinformation Sachsen",
+    "Saxon State Office for Geographic Information and Surveying",
+    "Saxony GIS State Office",
+    "Staatsbetrieb Geobasisinformation und Vermessung Sachsen",
+    "Urząd Pomiarów Krajowych Saksonii"
+  ],
+  "all_legitimate_domains": [
+    "landesvermessung.sachsen.de"
+  ],
+  "direct_domains": [
+    "landesvermessung.sachsen.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "landesvermessung.sachsen.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/16b018b614c7c694d46ca56fd121fb80b9d2b98739556ec78f235142621dd151.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "16b018b614c7c694d46ca56fd121fb80b9d2b98739556ec78f235142621dd151",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Saxon State Office for Geographic Information and Surveying",
+      "source_name": "legacy",
+      "source_qid": "Q19309400",
+      "source_role": "BASE",
+      "source_asset_path": "assets/16b018b614c7c694d46ca56fd121fb80b9d2b98739556ec78f235142621dd151.svg"
+    },
+    {
+      "asset_path": "logos/c58c63bbe7da055a8d8db60661c7f32215ef214b1f1b07f03f97a2effdf40d99.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "c58c63bbe7da055a8d8db60661c7f32215ef214b1f1b07f03f97a2effdf40d99",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Saxon State Office for Geographic Information and Surveying",
+      "source_name": "legacy",
+      "source_qid": "Q19309400",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c58c63bbe7da055a8d8db60661c7f32215ef214b1f1b07f03f97a2effdf40d99.svg"
+    },
+    {
+      "asset_path": "logos/e9036c063b9a3d06efe75fe289d150e6a3c30bfeec696f5d26e8d0abf8fcebbd.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e9036c063b9a3d06efe75fe289d150e6a3c30bfeec696f5d26e8d0abf8fcebbd",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "Saxon State Office for Geographic Information and Surveying",
+      "source_name": "legacy",
+      "source_qid": "Q19309400",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e9036c063b9a3d06efe75fe289d150e6a3c30bfeec696f5d26e8d0abf8fcebbd.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q19309400",
+  "lookup_name": "Saxon State Office for Geographic Information and Surveying",
+  "member_canonical_brand_ids": [
+    "qid:Q19309400"
+  ],
+  "member_qids": [
+    "Q19309400"
+  ],
+  "official_websites": [
+    "http://www.landesvermessung.sachsen.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sachsen.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

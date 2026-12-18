@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Night Ballet Press",
+    "NightBallet Press"
+  ],
+  "all_legitimate_domains": [
+    "nightballetpress.blogspot.com"
+  ],
+  "direct_domains": [
+    "nightballetpress.blogspot.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nightballetpress.blogspot.com",
+      "is_legitimate_domain": true,
+      "platform": "blogspot.com",
+      "role": "HOSTED_TENANT",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1a99f77f1600ef91cd6be504f8388c90317ed6c90649136d3b253f43426cc766.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1a99f77f1600ef91cd6be504f8388c90317ed6c90649136d3b253f43426cc766",
+      "source_extension": ".jpg",
+      "source_file": "logo_10.jpg",
+      "source_folder": "NightBallet Press",
+      "source_name": "legacy",
+      "source_qid": "Q133415557",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1a99f77f1600ef91cd6be504f8388c90317ed6c90649136d3b253f43426cc766.jpg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "51cf032768427bc57008f8415e7d4e5500e23697bb2d710daf0cb66833d9dc12"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q133415557",
+  "lookup_name": "NightBallet Press",
+  "member_canonical_brand_ids": [
+    "qid:Q133415557"
+  ],
+  "member_qids": [
+    "Q133415557"
+  ],
+  "official_websites": [
+    "https://nightballetpress.blogspot.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "blogspot.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

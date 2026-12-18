@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Naver",
+    "NAVER Corp.",
+    "Naver Corporation",
+    "NAVER CORPORATION (Gyeonggi-do)",
+    "Naver NOW.",
+    "NAVER株式会社",
+    "NAVER部落格",
+    "Tập đoàn Naver",
+    "נאבר",
+    "شركة نافير",
+    "ناور قورومو",
+    "ناور کورپوریشن",
+    "ناڤير",
+    "نیور کارپوریشن",
+    "کۆمپانیای ناڤێر",
+    "ネイバー",
+    "ネイバー株式会社",
+    "네이버",
+    "네이버 (기업)",
+    "네이버 주식회사",
+    "네이버주식회사",
+    "엔에이치엔"
+  ],
+  "all_legitimate_domains": [
+    "navercorp.com"
+  ],
+  "direct_domains": [
+    "navercorp.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "navercorp.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/397744b142991a3630fb1c64939a67956920cb7a5ac5338433b88c5048d327ca.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "397744b142991a3630fb1c64939a67956920cb7a5ac5338433b88c5048d327ca",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Naver Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q489247",
+      "source_role": "BASE",
+      "source_asset_path": "assets/397744b142991a3630fb1c64939a67956920cb7a5ac5338433b88c5048d327ca.svg"
+    },
+    {
+      "asset_path": "logos/6a9cae34d78b47a5eb25a38c8f70700214b52659cf0c0c06d9285351e3447d49.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "6a9cae34d78b47a5eb25a38c8f70700214b52659cf0c0c06d9285351e3447d49",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Naver Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q489247",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6a9cae34d78b47a5eb25a38c8f70700214b52659cf0c0c06d9285351e3447d49.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q489247",
+  "lookup_name": "Naver Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q489247"
+  ],
+  "member_qids": [
+    "Q489247"
+  ],
+  "official_websites": [
+    "https://navercorp.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "navercorp.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

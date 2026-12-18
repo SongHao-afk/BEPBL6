@@ -1,0 +1,119 @@
+{
+  "aliases": [
+    "10:51:43",
+    "ABC",
+    "abc SA",
+    "١٠:٥١:٤٣",
+    "۱۰:۵۱:۴۳",
+    "߁߀:߅߁:߄߃",
+    "१०:५१:४३",
+    "১০:৫১:৪৩",
+    "੧੦:੫੧:੪੩",
+    "૧૦:૫૧:૪૩",
+    "୧୦:୫୧:୪୩",
+    "౧౦:౫౧:౪౩",
+    "೧೦:೫೧:೪೩",
+    "൧൦:൫൧:൪൩",
+    "๑๐:๕๑:๔๓",
+    "໑໐:໕໑:໔໓",
+    "༡༠:༥༡:༤༣",
+    "၁၀:၅၁:၄၃",
+    "႑႐:႕႑:႔႓",
+    "១០:៥១:៤៣",
+    "᱑᱐:᱕᱑:᱔᱓",
+    "꯱꯰:꯵꯱:꯴꯳"
+  ],
+  "all_legitimate_domains": [
+    "abc.cl"
+  ],
+  "direct_domains": [
+    "abc.cl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "abc.cl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/276035e9770438b9882334c65a4aa60cff0dbae4791769ac65df651787dc450f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "276035e9770438b9882334c65a4aa60cff0dbae4791769ac65df651787dc450f",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "abc SA",
+      "source_name": "legacy",
+      "source_qid": "Q95053659",
+      "source_role": "BASE",
+      "source_asset_path": "assets/276035e9770438b9882334c65a4aa60cff0dbae4791769ac65df651787dc450f.png"
+    },
+    {
+      "asset_path": "logos/8a702fe0fd20fa0184e8baa876c4a4f2d429b3c2d2223176cdd66327b0f962bf.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "8a702fe0fd20fa0184e8baa876c4a4f2d429b3c2d2223176cdd66327b0f962bf",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "abc SA",
+      "source_name": "legacy",
+      "source_qid": "Q95053659",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8a702fe0fd20fa0184e8baa876c4a4f2d429b3c2d2223176cdd66327b0f962bf.png"
+    },
+    {
+      "asset_path": "logos/9e417b9895214ec1822d455ee14b12441b384d6f08db683ec56ca75b6c2e9d52.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9e417b9895214ec1822d455ee14b12441b384d6f08db683ec56ca75b6c2e9d52",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "abc SA",
+      "source_name": "legacy",
+      "source_qid": "Q95053659",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9e417b9895214ec1822d455ee14b12441b384d6f08db683ec56ca75b6c2e9d52.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q95053659",
+  "lookup_name": "abc SA",
+  "member_canonical_brand_ids": [
+    "qid:Q95053659"
+  ],
+  "member_qids": [
+    "Q95053659"
+  ],
+  "official_websites": [
+    "https://www.abc.cl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "abc.cl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

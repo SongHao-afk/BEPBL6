@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "bank99"
+  ],
+  "all_legitimate_domains": [
+    "bank99.at"
+  ],
+  "direct_domains": [
+    "bank99.at"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bank99.at",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/daa2fc6f26fdf8d2b9c434d6269d4bddbe4bb9d00f6f6337a5442eb39f3ea040.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "daa2fc6f26fdf8d2b9c434d6269d4bddbe4bb9d00f6f6337a5442eb39f3ea040",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "bank99",
+      "source_name": "legacy",
+      "source_qid": "Q91200481",
+      "source_role": "BASE",
+      "source_asset_path": "assets/daa2fc6f26fdf8d2b9c434d6269d4bddbe4bb9d00f6f6337a5442eb39f3ea040.svg"
+    },
+    {
+      "asset_path": "logos/dfd506e750bc827b1a5b8f650e1300131b60b3c3038b0631e60488804907db0d.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "dfd506e750bc827b1a5b8f650e1300131b60b3c3038b0631e60488804907db0d",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "bank99",
+      "source_name": "legacy",
+      "source_qid": "Q91200481",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dfd506e750bc827b1a5b8f650e1300131b60b3c3038b0631e60488804907db0d.avif"
+    },
+    {
+      "asset_path": "logos/fe4544bf5d359541e2cf4e84b02073ce18234af1c0693fd2896ece77f1c55a1a.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "fe4544bf5d359541e2cf4e84b02073ce18234af1c0693fd2896ece77f1c55a1a",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "bank99",
+      "source_name": "legacy",
+      "source_qid": "Q91200481",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fe4544bf5d359541e2cf4e84b02073ce18234af1c0693fd2896ece77f1c55a1a.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q91200481",
+  "lookup_name": "bank99",
+  "member_canonical_brand_ids": [
+    "qid:Q91200481"
+  ],
+  "member_qids": [
+    "Q91200481"
+  ],
+  "official_websites": [
+    "https://www.bank99.at/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bank99.at"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

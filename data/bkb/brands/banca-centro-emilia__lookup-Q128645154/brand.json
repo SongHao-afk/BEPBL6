@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Banca Centro Emilia",
+    "Banca Centro Emilia - Credito Cooperativo Società Cooperativa",
+    "Banca Centro Emilia-Credito Cooperativo"
+  ],
+  "all_legitimate_domains": [
+    "bancacentroemilia.it"
+  ],
+  "direct_domains": [
+    "bancacentroemilia.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bancacentroemilia.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0b6ae0b2c6512ff6a21427d0e20844308e4f8006b53e430d0c3575ee31054dbe.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "0b6ae0b2c6512ff6a21427d0e20844308e4f8006b53e430d0c3575ee31054dbe",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Banca Centro Emilia",
+      "source_name": "legacy",
+      "source_qid": "Q128645154",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0b6ae0b2c6512ff6a21427d0e20844308e4f8006b53e430d0c3575ee31054dbe.png"
+    },
+    {
+      "asset_path": "logos/5646d573070034e2df553a62bd0b4bab268ea22dfc9ebf06813b024294ff8d7c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "HIGH_FREQUENCY_SHARED_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_CROSS_QID",
+      "sha256": "5646d573070034e2df553a62bd0b4bab268ea22dfc9ebf06813b024294ff8d7c",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Banca Centro Emilia",
+      "source_name": "legacy",
+      "source_qid": "Q128645154",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5646d573070034e2df553a62bd0b4bab268ea22dfc9ebf06813b024294ff8d7c.svg"
+    },
+    {
+      "asset_path": "logos/d75221d8354589dffcc2e5ab85ff72ad02e00808001807728da467775d3fcbaf.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "HIGH_FREQUENCY_SHARED_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_CROSS_QID",
+      "sha256": "d75221d8354589dffcc2e5ab85ff72ad02e00808001807728da467775d3fcbaf",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Banca Centro Emilia",
+      "source_name": "legacy",
+      "source_qid": "Q128645154",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d75221d8354589dffcc2e5ab85ff72ad02e00808001807728da467775d3fcbaf.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q128645154",
+  "lookup_name": "Banca Centro Emilia",
+  "member_canonical_brand_ids": [
+    "qid:Q128645154"
+  ],
+  "member_qids": [
+    "Q128645154"
+  ],
+  "official_websites": [
+    "https://www.bancacentroemilia.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bancacentroemilia.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

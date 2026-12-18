@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Oma Savings Bank",
+    "Oma Säästöpankki",
+    "Oma Säästöpankki Oyj",
+    "OmaSP"
+  ],
+  "all_legitimate_domains": [
+    "omasp.fi"
+  ],
+  "direct_domains": [
+    "omasp.fi"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "omasp.fi",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/53a23bc317565aa2873c71ad60992dc2886da714bd795c1d323af1dadeb63c57.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "53a23bc317565aa2873c71ad60992dc2886da714bd795c1d323af1dadeb63c57",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Oma Savings Bank",
+      "source_name": "legacy",
+      "source_qid": "Q18689022",
+      "source_role": "BASE",
+      "source_asset_path": "assets/53a23bc317565aa2873c71ad60992dc2886da714bd795c1d323af1dadeb63c57.svg"
+    },
+    {
+      "asset_path": "logos/cd44139f162ba4922f872d807d1e2dd310996450826588fce0cea692faabdfe8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "cd44139f162ba4922f872d807d1e2dd310996450826588fce0cea692faabdfe8",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Oma Savings Bank",
+      "source_name": "legacy",
+      "source_qid": "Q18689022",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cd44139f162ba4922f872d807d1e2dd310996450826588fce0cea692faabdfe8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q18689022",
+  "lookup_name": "Oma Savings Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q18689022"
+  ],
+  "member_qids": [
+    "Q18689022"
+  ],
+  "official_websites": [
+    "https://www.omasp.fi"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "omasp.fi"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

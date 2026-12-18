@@ -1,0 +1,143 @@
+{
+  "aliases": [
+    "Aquafina",
+    "bebsi",
+    "Citrus Blast",
+    "lode",
+    "Pepsi",
+    "Pepsi co.",
+    "Pepsi Cola Company",
+    "PepsiCo",
+    "PepsiCo Inc",
+    "PepsiCo Inc.",
+    "PepsiCo Incorporated",
+    "PepsiCo Internacional",
+    "PepsiCo Mexicana",
+    "PepsiCo, Inc. (Purchase, NY)",
+    "PepsiCo.",
+    "Sierra Mist",
+    "Tập đoàn Pepsi",
+    "Пепси",
+    "ПепсиКо",
+    "ПепсіКо",
+    "פפסיקו",
+    "بيبسيكو",
+    "پپسی کو",
+    "پپسیکو",
+    "پپسی‌کو",
+    "پیپسی کو",
+    "پێپسیکۆ",
+    "पेप्सिको",
+    "পেপসিকো",
+    "ਪੈਪਸੀ",
+    "ਪੈਪਸੀਕੋ",
+    "પેપ્સીકો",
+    "పెప్సికో",
+    "ಪೆಪ್ಸಿಕೋ",
+    "เป๊ปซี่โค",
+    "პეპსიკო",
+    "ペプシコ",
+    "百事公司",
+    "百事可乐公司",
+    "百事可樂公司",
+    "百事集团",
+    "米国 ペプシコ",
+    "펩시 콜라 컴패니",
+    "펩시 회사",
+    "펩시코",
+    "펲시코"
+  ],
+  "all_legitimate_domains": [
+    "pepsico.com"
+  ],
+  "direct_domains": [
+    "pepsico.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pepsico.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/49e68ea718ac8d786279df93dd9e76af77ed3930c7ef8ae6d43c8e405497f97c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "49e68ea718ac8d786279df93dd9e76af77ed3930c7ef8ae6d43c8e405497f97c",
+      "source_extension": ".svg",
+      "source_file": "logo_12.svg",
+      "source_folder": "PepsiCo",
+      "source_name": "legacy",
+      "source_qid": "Q334800",
+      "source_role": "BASE",
+      "source_asset_path": "assets/49e68ea718ac8d786279df93dd9e76af77ed3930c7ef8ae6d43c8e405497f97c.svg"
+    },
+    {
+      "asset_path": "logos/4c54f6d21bf80c8a6b659c3d89c22ccc0ab6c29b74cc891e99812dc4969eb26a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "4c54f6d21bf80c8a6b659c3d89c22ccc0ab6c29b74cc891e99812dc4969eb26a",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "PepsiCo",
+      "source_name": "legacy",
+      "source_qid": "Q334800",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4c54f6d21bf80c8a6b659c3d89c22ccc0ab6c29b74cc891e99812dc4969eb26a.png"
+    },
+    {
+      "asset_path": "logos/6b5f0a445da76f042162d87ef1b57054bf1ed44893ccbe64ca0b92eecddaab9a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6b5f0a445da76f042162d87ef1b57054bf1ed44893ccbe64ca0b92eecddaab9a",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "PepsiCo",
+      "source_name": "legacy",
+      "source_qid": "Q334800",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6b5f0a445da76f042162d87ef1b57054bf1ed44893ccbe64ca0b92eecddaab9a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q334800",
+  "lookup_name": "PepsiCo",
+  "member_canonical_brand_ids": [
+    "qid:Q334800"
+  ],
+  "member_qids": [
+    "Q334800"
+  ],
+  "official_websites": [
+    "https://www.pepsico.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pepsico.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

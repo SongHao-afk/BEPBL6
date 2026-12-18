@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Hotel Savoy",
+    "Hotel Savoy (Londen)",
+    "Hotell Savoy",
+    "hôtel Savoy",
+    "Savoy Court",
+    "Savoy Hotel",
+    "Savoy hotela",
+    "Savoy London",
+    "The Savoy Hotel",
+    "The Savoy London",
+    "Савой (Лондон)",
+    "מלון סבוי",
+    "فندق سافوى",
+    "فندق سافوي",
+    "هتل سوی",
+    "サボイホテル",
+    "サボイ・ホテル",
+    "サヴォイ・ホテル",
+    "萨沃伊饭店",
+    "사보이 호텔"
+  ],
+  "all_legitimate_domains": [
+    "fairmont.com"
+  ],
+  "direct_domains": [
+    "fairmont.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fairmont.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/256a2b2d74ddd3cc07d10af550a766b9cec217e5cd70e933784ecd9dd2336cb5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "256a2b2d74ddd3cc07d10af550a766b9cec217e5cd70e933784ecd9dd2336cb5",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Savoy Hotel",
+      "source_name": "legacy",
+      "source_qid": "Q746639",
+      "source_role": "BASE",
+      "source_asset_path": "assets/256a2b2d74ddd3cc07d10af550a766b9cec217e5cd70e933784ecd9dd2336cb5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q746639",
+  "lookup_name": "Savoy Hotel",
+  "member_canonical_brand_ids": [
+    "qid:Q746639"
+  ],
+  "member_qids": [
+    "Q746639"
+  ],
+  "official_websites": [
+    "https://www.fairmont.com/savoy-london/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fairmont.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

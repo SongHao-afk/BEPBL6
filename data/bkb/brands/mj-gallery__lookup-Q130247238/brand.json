@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "MJ Gallery"
+  ],
+  "all_legitimate_domains": [
+    "cargocollective.com"
+  ],
+  "direct_domains": [
+    "cargocollective.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cargocollective.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c80de2e81a4f947d028574c39f5e89d3af26775cb26d087f402e7a6b5395d144.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c80de2e81a4f947d028574c39f5e89d3af26775cb26d087f402e7a6b5395d144",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "MJ Gallery",
+      "source_name": "legacy",
+      "source_qid": "Q130247238",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c80de2e81a4f947d028574c39f5e89d3af26775cb26d087f402e7a6b5395d144.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q130247238",
+  "lookup_name": "MJ Gallery",
+  "member_canonical_brand_ids": [
+    "qid:Q130247238"
+  ],
+  "member_qids": [
+    "Q130247238"
+  ],
+  "official_websites": [
+    "http://cargocollective.com/m___j___"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cargocollective.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

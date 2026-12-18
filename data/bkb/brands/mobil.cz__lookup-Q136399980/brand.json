@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Mobil.cz"
+  ],
+  "all_legitimate_domains": [
+    "mobil.cz"
+  ],
+  "direct_domains": [
+    "mobil.cz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mobil.cz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/33cddff6260897c894ba782ab71a23f43d4cd1cf468c039fc2ac8e9c109ee6d8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "33cddff6260897c894ba782ab71a23f43d4cd1cf468c039fc2ac8e9c109ee6d8",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Mobil.cz",
+      "source_name": "legacy",
+      "source_qid": "Q136399980",
+      "source_role": "BASE",
+      "source_asset_path": "assets/33cddff6260897c894ba782ab71a23f43d4cd1cf468c039fc2ac8e9c109ee6d8.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "35d7c34bd19dd1f9397057041d20e9dc4e18d322771a8a1551b761088f82fc5f"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q136399980",
+  "lookup_name": "Mobil.cz",
+  "member_canonical_brand_ids": [
+    "qid:Q136399980"
+  ],
+  "member_qids": [
+    "Q136399980"
+  ],
+  "official_websites": [
+    "https://www.mobil.cz"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mobil.cz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

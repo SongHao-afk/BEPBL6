@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Finetwork",
+    "Wewi Mobile"
+  ],
+  "all_legitimate_domains": [
+    "finetwork.com"
+  ],
+  "direct_domains": [
+    "finetwork.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "finetwork.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2bfda2f71b24b162b8b3635182b92e83aab1e46f3f9cc7c986d4b0119b01fdd6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2bfda2f71b24b162b8b3635182b92e83aab1e46f3f9cc7c986d4b0119b01fdd6",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Finetwork",
+      "source_name": "legacy",
+      "source_qid": "Q120170692",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2bfda2f71b24b162b8b3635182b92e83aab1e46f3f9cc7c986d4b0119b01fdd6.png"
+    },
+    {
+      "asset_path": "logos/d65b369f1d6b062f94da92c62685a3ad0be4dd869b3085f3c6e93338f3275f60.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "d65b369f1d6b062f94da92c62685a3ad0be4dd869b3085f3c6e93338f3275f60",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Finetwork",
+      "source_name": "legacy",
+      "source_qid": "Q120170692",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d65b369f1d6b062f94da92c62685a3ad0be4dd869b3085f3c6e93338f3275f60.svg"
+    },
+    {
+      "asset_path": "logos/f1d1d99a7c3e013afd00c7f1875619890f4a321599da032b926fbab99bf9a197.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "f1d1d99a7c3e013afd00c7f1875619890f4a321599da032b926fbab99bf9a197",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Finetwork",
+      "source_name": "legacy",
+      "source_qid": "Q120170692",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f1d1d99a7c3e013afd00c7f1875619890f4a321599da032b926fbab99bf9a197.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q120170692",
+  "lookup_name": "Finetwork",
+  "member_canonical_brand_ids": [
+    "qid:Q120170692"
+  ],
+  "member_qids": [
+    "Q120170692"
+  ],
+  "official_websites": [
+    "https://www.finetwork.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "finetwork.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

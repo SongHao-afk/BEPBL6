@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Hyundai Credit Union",
+    "Hyundai Swiss Savings Bank",
+    "SBI Savings Bank",
+    "SBI貯蓄銀行",
+    "SBI저축은행"
+  ],
+  "all_legitimate_domains": [
+    "sbisb.co.kr"
+  ],
+  "direct_domains": [
+    "sbisb.co.kr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sbisb.co.kr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/442b23832547207e52d274e9b46c09a2d6779c2059a5c76c31ee86fa8c021440.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "442b23832547207e52d274e9b46c09a2d6779c2059a5c76c31ee86fa8c021440",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "SBI Savings Bank",
+      "source_name": "legacy",
+      "source_qid": "Q45154988",
+      "source_role": "BASE",
+      "source_asset_path": "assets/442b23832547207e52d274e9b46c09a2d6779c2059a5c76c31ee86fa8c021440.svg"
+    },
+    {
+      "asset_path": "logos/8f672f6ec890fa431568a2c40219ebab8c6918f53fa5afdfc50425dcc3d0002a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8f672f6ec890fa431568a2c40219ebab8c6918f53fa5afdfc50425dcc3d0002a",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "SBI Savings Bank",
+      "source_name": "legacy",
+      "source_qid": "Q45154988",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f672f6ec890fa431568a2c40219ebab8c6918f53fa5afdfc50425dcc3d0002a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q45154988",
+  "lookup_name": "SBI Savings Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q45154988"
+  ],
+  "member_qids": [
+    "Q45154988"
+  ],
+  "official_websites": [
+    "http://www.sbisb.co.kr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sbisb.co.kr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,44 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q16125198",
+  "member_canonical_brand_ids": [
+    "qid:Q16125198"
+  ],
+  "member_qids": [
+    "Q16125198"
+  ],
+  "source_assets": [
+    "assets/2215c7c7344bbcbd1c8f2548b32657e917a429639730530c22f124ace10d8353.svg",
+    "assets/51455f28aeea5f72ddee44e7b12d71ee59814d8e6eaeaf51a78228dff6745161.svg",
+    "assets/6afc0109486b70991a9126e360d5135eec85a9c2b5973493c2908583791e17ce.svg",
+    "assets/783c9581a3103b089a4182cd18a2ddf00065a60d5121a32106131ec6d3d0c52c.svg",
+    "assets/7bfec1b78db1052432297bb7f727db686275637bff3f2f6d2168aef6068a31c9.svg",
+    "assets/9299db1709ed0cb79550ec56d673dbfa5789907bbbc1c82a6c05eb447c078a31.svg",
+    "assets/9327d082892d84c35a96e9762128cee7ba201d9e6a221802487ded1f2dfbf63b.svg",
+    "assets/c601b4c839b44e1c68fa44fe58795f54f352af43cf396a441e41a82a084cbacf.svg",
+    "assets/e23dbf306ea097dc2a0b50739864a0642bc5059a7a73c56e9eb729ae7f052958.svg",
+    "assets/ea69d40eaa3a09b2e299af9a8e416f89a1e6d3fb0b33228af025b870c0d12359.svg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.tadhamonbank.com/images/ico/apple-icon-57x57.png",
+      "asset_path": "logos/f3b79cb813a2974bbb0e2b70afa290852bdeb28f8ed627dd134a25a0917eb92f.png"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.tadhamonbank.com/images/ico/apple-icon-60x60.png",
+      "asset_path": "logos/28267613f34bfb222df8a1d9f001661f8e07d96c882bca75bb341645bbc73619.png"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.tadhamonbank.com/images/ico/apple-icon-72x72.png",
+      "asset_path": "logos/0c5bcb35957ac638a5af196fb4c2fca9db0ba8388d13a386a78ee7b03a0978f9.png"
+    }
+  ]
+}

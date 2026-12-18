@@ -1,0 +1,43 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q1049511",
+  "member_qids": [
+    "Q1049511"
+  ],
+  "member_canonical_brand_ids": [
+    "qid:Q1049511"
+  ],
+  "source_assets": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/a1/10/78a11046-7937-eaf8-24b6-96ee9a30d479/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q1049511",
+      "revision_id": 2550489655,
+      "languages": [
+        "en",
+        "vi"
+      ]
+    },
+    {
+      "url": "https://apps.apple.com/us/app/whatsapp-messenger/id310633997?uo=4",
+      "app_name": "WhatsApp Messenger",
+      "publisher": "WhatsApp Inc."
+    }
+  ],
+  "logo_sources": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/a1/10/78a11046-7937-eaf8-24b6-96ee9a30d479/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "page": "https://apps.apple.com/us/app/whatsapp-messenger/id310633997?uo=4"
+    }
+  ],
+  "notes": [
+    "Pending user review; not imported into BKB.",
+    "Original official app icon; not a separate corporate wordmark.",
+    "Domain list is curated and not exhaustive. No feature vectors."
+  ]
+}

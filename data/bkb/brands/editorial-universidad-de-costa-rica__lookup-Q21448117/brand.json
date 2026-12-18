@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Editorial Universidad de Costa Rica",
+    "EUCR"
+  ],
+  "all_legitimate_domains": [
+    "editorial.ucr.ac.cr"
+  ],
+  "direct_domains": [
+    "editorial.ucr.ac.cr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "editorial.ucr.ac.cr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3ac68863edede6e2a60a5b225b69a80bac4c51e484d3c50c4b5999f8a70ad44f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "3ac68863edede6e2a60a5b225b69a80bac4c51e484d3c50c4b5999f8a70ad44f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Editorial Universidad de Costa Rica",
+      "source_name": "legacy",
+      "source_qid": "Q21448117",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3ac68863edede6e2a60a5b225b69a80bac4c51e484d3c50c4b5999f8a70ad44f.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "78a6db83bfbb6569cfb4af700910fca72ca72f8c658946a4eef2371c3168e05a"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q21448117",
+  "lookup_name": "Editorial Universidad de Costa Rica",
+  "member_canonical_brand_ids": [
+    "qid:Q21448117"
+  ],
+  "member_qids": [
+    "Q21448117"
+  ],
+  "official_websites": [
+    "http://www.editorial.ucr.ac.cr"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ucr.ac.cr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

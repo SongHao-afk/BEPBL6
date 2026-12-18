@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Raiffeisenbank Straubing",
+    "Raiffeisenbank Straubing eG"
+  ],
+  "all_legitimate_domains": [
+    "raiffeisenbank-straubing.de"
+  ],
+  "direct_domains": [
+    "raiffeisenbank-straubing.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "raiffeisenbank-straubing.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/44406d3d8eb63363999da02bd2f2be171510d93d9bdfbe22936cf08e2eb79520.jpg",
+      "sha256": "44406d3d8eb63363999da02bd2f2be171510d93d9bdfbe22936cf08e2eb79520",
+      "source_url": "https://atruvia.scene7.com/is/image/atruvia/Favicon_128x128px",
+      "source_page": "https://www.raiffeisenbank-straubing.de/startseite.html",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "JPEG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "86fe6a0449120ce61ff1ca2b5ca992a5b879aad9a32081a8e46791ac81b95f55"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q116766229",
+  "lookup_name": "Raiffeisenbank Straubing",
+  "member_canonical_brand_ids": [
+    "qid:Q116766229"
+  ],
+  "member_qids": [
+    "Q116766229"
+  ],
+  "official_websites": [
+    "https://www.raiffeisenbank-straubing.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "raiffeisenbank-straubing.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

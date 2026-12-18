@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Quickbase, Inc",
+    "QuickBase, Inc."
+  ],
+  "all_legitimate_domains": [
+    "quickbase.com"
+  ],
+  "direct_domains": [
+    "quickbase.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "quickbase.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4de876690dbf1698c6a806498594999f6083b345b688458ae832327f1ab353b2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4de876690dbf1698c6a806498594999f6083b345b688458ae832327f1ab353b2",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "QuickBase, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q25025169",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4de876690dbf1698c6a806498594999f6083b345b688458ae832327f1ab353b2.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q25025169",
+  "lookup_name": "QuickBase, Inc.",
+  "member_canonical_brand_ids": [
+    "qid:Q25025169"
+  ],
+  "member_qids": [
+    "Q25025169"
+  ],
+  "official_websites": [
+    "https://www.quickbase.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "quickbase.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

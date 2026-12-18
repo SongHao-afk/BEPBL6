@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "ABank",
+    "Alternatif Bank",
+    "Alternatifbank A.Ş.",
+    "آلترناتیف بنک",
+    "البنك البديل"
+  ],
+  "all_legitimate_domains": [
+    "alternatifbank.com.tr"
+  ],
+  "direct_domains": [
+    "alternatifbank.com.tr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "alternatifbank.com.tr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/79ce1d8ac1f9afda69e58f6c527cd6acd3ecf5b6806299d4578e436a9e551c1f.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "79ce1d8ac1f9afda69e58f6c527cd6acd3ecf5b6806299d4578e436a9e551c1f",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Alternatif Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4736403",
+      "source_role": "BASE",
+      "source_asset_path": "assets/79ce1d8ac1f9afda69e58f6c527cd6acd3ecf5b6806299d4578e436a9e551c1f.jpg"
+    },
+    {
+      "asset_path": "logos/ef98391c5f6bff3a46b1ba765fc05f5dd24f2293f1cad9576a3ba299ca5cc7d5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ef98391c5f6bff3a46b1ba765fc05f5dd24f2293f1cad9576a3ba299ca5cc7d5",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Alternatif Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4736403",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ef98391c5f6bff3a46b1ba765fc05f5dd24f2293f1cad9576a3ba299ca5cc7d5.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4736403",
+  "lookup_name": "Alternatif Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q4736403"
+  ],
+  "member_qids": [
+    "Q4736403"
+  ],
+  "official_websites": [
+    "https://www.alternatifbank.com.tr"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "alternatifbank.com.tr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Caribbeancom",
+    "カリビアンコム"
+  ],
+  "all_legitimate_domains": [
+    "caribbeancom.com"
+  ],
+  "direct_domains": [
+    "caribbeancom.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "caribbeancom.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/709c88d4d01f3700c9474742a7f6355b4f9a0851e20a7c0e79b9554870b79e2a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "709c88d4d01f3700c9474742a7f6355b4f9a0851e20a7c0e79b9554870b79e2a",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Caribbeancom",
+      "source_name": "legacy",
+      "source_qid": "Q140380098",
+      "source_role": "BASE",
+      "source_asset_path": "assets/709c88d4d01f3700c9474742a7f6355b4f9a0851e20a7c0e79b9554870b79e2a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140380098",
+  "lookup_name": "Caribbeancom",
+  "member_canonical_brand_ids": [
+    "qid:Q140380098"
+  ],
+  "member_qids": [
+    "Q140380098"
+  ],
+  "official_websites": [
+    "https://www.caribbeancom.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "caribbeancom.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Dun & Bradstreet"
+  ],
+  "all_legitimate_domains": [
+    "dnb.com"
+  ],
+  "direct_domains": [
+    "dnb.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dnb.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/84711bfed5e5640e82a1f1f38f51eb2b7f92be38339ea611c990ed63b0f18dc0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "84711bfed5e5640e82a1f1f38f51eb2b7f92be38339ea611c990ed63b0f18dc0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Transatlantic Arts, Incorporated",
+      "source_name": "legacy",
+      "source_qid": "Q116869752",
+      "source_role": "BASE",
+      "source_asset_path": "assets/84711bfed5e5640e82a1f1f38f51eb2b7f92be38339ea611c990ed63b0f18dc0.png"
+    },
+    {
+      "asset_path": "logos/fb5edf6d9760a242cd056fcf8cc8cdfcf837d2f6a5545054ddf06bdf29230c40.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fb5edf6d9760a242cd056fcf8cc8cdfcf837d2f6a5545054ddf06bdf29230c40",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Transatlantic Arts, Incorporated",
+      "source_name": "legacy",
+      "source_qid": "Q116869752",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fb5edf6d9760a242cd056fcf8cc8cdfcf837d2f6a5545054ddf06bdf29230c40.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q116869752",
+  "lookup_name": "Dun & Bradstreet",
+  "member_canonical_brand_ids": [
+    "qid:Q116869752"
+  ],
+  "member_qids": [
+    "Q116869752"
+  ],
+  "official_websites": [
+    "https://www.dnb.com/business-directory/company-profiles.transatlantic_arts_inc.1433d42346d26d48f2a102fbb1b9c000.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dnb.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

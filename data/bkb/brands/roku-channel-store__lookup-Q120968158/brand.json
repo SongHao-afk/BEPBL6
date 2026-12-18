@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "Channel Store",
+    "Roku",
+    "Roku Channel Store"
+  ],
+  "all_legitimate_domains": [
+    "channelstore.roku.com"
+  ],
+  "direct_domains": [
+    "channelstore.roku.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "channelstore.roku.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "5ad284a3a6cd1ad7114cfe3a289e44889a036fd2cca1fee7692ef7a3aae34c31"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q120968158",
+  "lookup_name": "Roku Channel Store",
+  "member_canonical_brand_ids": [
+    "qid:Q120968158"
+  ],
+  "member_qids": [
+    "Q120968158"
+  ],
+  "official_websites": [
+    "https://channelstore.roku.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "roku.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

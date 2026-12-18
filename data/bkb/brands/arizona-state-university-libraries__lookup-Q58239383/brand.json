@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Arizona State University Libraries",
+    "ASU Libraries",
+    "ASU Library System",
+    "Knjižnice Državne univerze v Arizoni"
+  ],
+  "all_legitimate_domains": [
+    "lib.asu.edu"
+  ],
+  "direct_domains": [
+    "lib.asu.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lib.asu.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8e3072ce3f92e7d9bf50797763eb94ee8fa0f03fb54dd5ffc22b3fb58097c84f.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8e3072ce3f92e7d9bf50797763eb94ee8fa0f03fb54dd5ffc22b3fb58097c84f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Arizona State University Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q58239383",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8e3072ce3f92e7d9bf50797763eb94ee8fa0f03fb54dd5ffc22b3fb58097c84f.webp"
+    },
+    {
+      "asset_path": "logos/c135cf4c9dcef74b7cfd5892e97100c6b74caa5b3d05b28bd417f537809ec343.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c135cf4c9dcef74b7cfd5892e97100c6b74caa5b3d05b28bd417f537809ec343",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Arizona State University Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q58239383",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c135cf4c9dcef74b7cfd5892e97100c6b74caa5b3d05b28bd417f537809ec343.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q58239383",
+  "lookup_name": "Arizona State University Libraries",
+  "member_canonical_brand_ids": [
+    "qid:Q58239383"
+  ],
+  "member_qids": [
+    "Q58239383"
+  ],
+  "official_websites": [
+    "https://lib.asu.edu/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "asu.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

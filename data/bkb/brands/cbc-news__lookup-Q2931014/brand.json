@@ -1,0 +1,109 @@
+{
+  "aliases": [
+    "Canadian Broadcasting Corporation News",
+    "CBC News",
+    "CBC 뉴스",
+    "CBCニュース (カナダ放送協会)",
+    "CBC新聞",
+    "CBC新闻",
+    "سي بي سي نيوز",
+    "সিবিসি নিউজ",
+    "加拿大广播公司新闻",
+    "加拿大廣播公司新聞",
+    "加拿大廣播公司新聞網",
+    "加拿大廣播公司新聞部"
+  ],
+  "all_legitimate_domains": [
+    "cbc.ca"
+  ],
+  "direct_domains": [
+    "cbc.ca"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cbc.ca",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3c3fae00a5a7b5d22fe06e5d103522b268598bca7b9a2c355fadf4118d435c9f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "3c3fae00a5a7b5d22fe06e5d103522b268598bca7b9a2c355fadf4118d435c9f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "CBC News",
+      "source_name": "legacy",
+      "source_qid": "Q2931014",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3c3fae00a5a7b5d22fe06e5d103522b268598bca7b9a2c355fadf4118d435c9f.png"
+    },
+    {
+      "asset_path": "logos/62dfa9d8654767991af28a9199e0093687f87059b3773c17658164414ae62a5c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "62dfa9d8654767991af28a9199e0093687f87059b3773c17658164414ae62a5c",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "CBC News",
+      "source_name": "legacy",
+      "source_qid": "Q2931014",
+      "source_role": "BASE",
+      "source_asset_path": "assets/62dfa9d8654767991af28a9199e0093687f87059b3773c17658164414ae62a5c.svg"
+    },
+    {
+      "asset_path": "logos/9a04546142dccb72dca495a4ebcda5eb099005232021802c843cf775dfb497d0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "9a04546142dccb72dca495a4ebcda5eb099005232021802c843cf775dfb497d0",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "CBC News",
+      "source_name": "legacy",
+      "source_qid": "Q2931014",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9a04546142dccb72dca495a4ebcda5eb099005232021802c843cf775dfb497d0.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2931014",
+  "lookup_name": "CBC News",
+  "member_canonical_brand_ids": [
+    "qid:Q2931014"
+  ],
+  "member_qids": [
+    "Q2931014"
+  ],
+  "official_websites": [
+    "https://www.cbc.ca/news"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cbc.ca"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

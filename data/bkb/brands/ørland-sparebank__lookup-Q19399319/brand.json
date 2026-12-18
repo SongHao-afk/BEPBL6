@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Ørland Sparebank",
+    "Ørlandets og Bjugn Sparebank",
+    "Ørlandets Sparekasse"
+  ],
+  "all_legitimate_domains": [
+    "orland-sparebank.no"
+  ],
+  "direct_domains": [
+    "orland-sparebank.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "orland-sparebank.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c18ba7bec12881c2f3fd605f486a749e1f3531d4bda7a42f0e50b990e86349f2.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c18ba7bec12881c2f3fd605f486a749e1f3531d4bda7a42f0e50b990e86349f2",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Ørland Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q19399319",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c18ba7bec12881c2f3fd605f486a749e1f3531d4bda7a42f0e50b990e86349f2.webp"
+    },
+    {
+      "asset_path": "logos/ea974cac70f6f3531ef343b97d142771588a0543d9c376ad1cc6356b24a31502.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ea974cac70f6f3531ef343b97d142771588a0543d9c376ad1cc6356b24a31502",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Ørland Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q19399319",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ea974cac70f6f3531ef343b97d142771588a0543d9c376ad1cc6356b24a31502.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q19399319",
+  "lookup_name": "Ørland Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q19399319"
+  ],
+  "member_qids": [
+    "Q19399319"
+  ],
+  "official_websites": [
+    "https://www.orland-sparebank.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "orland-sparebank.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

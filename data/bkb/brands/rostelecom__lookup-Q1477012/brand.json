@@ -1,0 +1,73 @@
+{
+  "aliases": [
+    "onlime",
+    "Rostelecom",
+    "Rostelekom",
+    "RTKM",
+    "онлайм",
+    "Ростелеком",
+    "Ռոստելեկոմ",
+    "רוסטלקום",
+    "روس للاتصالات",
+    "روسٹیلی کام",
+    "روس‌تلکام",
+    "रोस दूरसञ्चार",
+    "ロステレコム",
+    "俄罗斯电信公司"
+  ],
+  "all_legitimate_domains": [
+    "company.rt.ru"
+  ],
+  "direct_domains": [
+    "company.rt.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "company.rt.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b73c2125fd71ef06edd69391656df4bca64f6e751cdcce890e3c02f10c48494f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b73c2125fd71ef06edd69391656df4bca64f6e751cdcce890e3c02f10c48494f",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Rostelecom",
+      "source_name": "legacy",
+      "source_qid": "Q1477012",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b73c2125fd71ef06edd69391656df4bca64f6e751cdcce890e3c02f10c48494f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1477012",
+  "lookup_name": "Rostelecom",
+  "member_canonical_brand_ids": [
+    "qid:Q1477012"
+  ],
+  "member_qids": [
+    "Q1477012"
+  ],
+  "official_websites": [
+    "https://www.company.rt.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rt.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

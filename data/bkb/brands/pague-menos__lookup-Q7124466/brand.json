@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Farmácia Pague Menos",
+    "Farmácias Pague Menos",
+    "Pague Menos",
+    "Rede de Farmácias Pague Menos"
+  ],
+  "all_legitimate_domains": [
+    "paguemenos.com.br"
+  ],
+  "direct_domains": [
+    "paguemenos.com.br"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "paguemenos.com.br",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/08e94d171576dde20862ac958db0510162c4820d9b968e3672439ace17deb57e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "08e94d171576dde20862ac958db0510162c4820d9b968e3672439ace17deb57e",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Pague Menos",
+      "source_name": "legacy",
+      "source_qid": "Q7124466",
+      "source_role": "BASE",
+      "source_asset_path": "assets/08e94d171576dde20862ac958db0510162c4820d9b968e3672439ace17deb57e.svg"
+    },
+    {
+      "asset_path": "logos/7de22a4d7c6cddde27962592909f04cef2141ecd95ccbe0989167b0adb49a789.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7de22a4d7c6cddde27962592909f04cef2141ecd95ccbe0989167b0adb49a789",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Pague Menos",
+      "source_name": "legacy",
+      "source_qid": "Q7124466",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7de22a4d7c6cddde27962592909f04cef2141ecd95ccbe0989167b0adb49a789.svg"
+    },
+    {
+      "asset_path": "logos/e1a1bf6f315e5008c9f5870999dd0f5e7d7d6fef0c664adc881a9ff90b55e9a6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e1a1bf6f315e5008c9f5870999dd0f5e7d7d6fef0c664adc881a9ff90b55e9a6",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "Pague Menos",
+      "source_name": "legacy",
+      "source_qid": "Q7124466",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e1a1bf6f315e5008c9f5870999dd0f5e7d7d6fef0c664adc881a9ff90b55e9a6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7124466",
+  "lookup_name": "Pague Menos",
+  "member_canonical_brand_ids": [
+    "qid:Q7124466"
+  ],
+  "member_qids": [
+    "Q7124466"
+  ],
+  "official_websites": [
+    "https://www.paguemenos.com.br/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "paguemenos.com.br"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

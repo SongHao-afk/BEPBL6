@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Bookcafe"
+  ],
+  "all_legitimate_domains": [
+    "bookcafe.com.my"
+  ],
+  "direct_domains": [
+    "bookcafe.com.my"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bookcafe.com.my",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/49bfc018d86a77f943e596cbe1b692564551f66d2feecf8653ebff683af79131.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "49bfc018d86a77f943e596cbe1b692564551f66d2feecf8653ebff683af79131",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Bookcafe",
+      "source_name": "legacy",
+      "source_qid": "Q112656108",
+      "source_role": "BASE",
+      "source_asset_path": "assets/49bfc018d86a77f943e596cbe1b692564551f66d2feecf8653ebff683af79131.webp"
+    },
+    {
+      "asset_path": "logos/c46f6f11b26d979ed1a104d68b0b437e6e2853104345e9303d6bcfcc8c198931.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c46f6f11b26d979ed1a104d68b0b437e6e2853104345e9303d6bcfcc8c198931",
+      "source_extension": ".jpg",
+      "source_file": "logo_08.jpg",
+      "source_folder": "Bookcafe",
+      "source_name": "legacy",
+      "source_qid": "Q112656108",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c46f6f11b26d979ed1a104d68b0b437e6e2853104345e9303d6bcfcc8c198931.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112656108",
+  "lookup_name": "Bookcafe",
+  "member_canonical_brand_ids": [
+    "qid:Q112656108"
+  ],
+  "member_qids": [
+    "Q112656108"
+  ],
+  "official_websites": [
+    "https://bookcafe.com.my/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bookcafe.com.my"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

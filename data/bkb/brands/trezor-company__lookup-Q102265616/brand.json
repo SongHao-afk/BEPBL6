@@ -1,0 +1,121 @@
+{
+  "aliases": [
+    "SatoshiLabs",
+    "SatoshiLabs s.r.o.",
+    "Trezor",
+    "Trezor Company",
+    "Trezor Company s.r.o."
+  ],
+  "all_legitimate_domains": [
+    "trezor.io"
+  ],
+  "direct_domains": [
+    "trezor.io"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "trezor.io",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0928f520809ac852e1c87499735c42e41447d41b57b29d411913fe270713750e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "0928f520809ac852e1c87499735c42e41447d41b57b29d411913fe270713750e",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Trezor Company",
+      "source_name": "legacy",
+      "source_qid": "Q102265616",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0928f520809ac852e1c87499735c42e41447d41b57b29d411913fe270713750e.png"
+    },
+    {
+      "asset_path": "logos/e9b684d4944bcbcdb560997ac94eb2e1d20af03b51ed0bfda3a3360dd812e3fb.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e9b684d4944bcbcdb560997ac94eb2e1d20af03b51ed0bfda3a3360dd812e3fb",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "Trezor Company",
+      "source_name": "legacy",
+      "source_qid": "Q102265616",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e9b684d4944bcbcdb560997ac94eb2e1d20af03b51ed0bfda3a3360dd812e3fb.png"
+    },
+    {
+      "asset_path": "logos/f6d041ffc76796ec507eedcf8e4153049249a0684f1160ecdfd3667c7be88c7d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "f6d041ffc76796ec507eedcf8e4153049249a0684f1160ecdfd3667c7be88c7d",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Trezor Company",
+      "source_name": "legacy",
+      "source_qid": "Q102265616",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f6d041ffc76796ec507eedcf8e4153049249a0684f1160ecdfd3667c7be88c7d.png"
+    },
+    {
+      "asset_path": "logos/ffd1d16818c101b96d62d2639e24ea054e17a1aa63cdf91b03e37e8dc1375175.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ffd1d16818c101b96d62d2639e24ea054e17a1aa63cdf91b03e37e8dc1375175",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Trezor Company",
+      "source_name": "legacy",
+      "source_qid": "Q102265616",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ffd1d16818c101b96d62d2639e24ea054e17a1aa63cdf91b03e37e8dc1375175.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q102265616",
+  "lookup_name": "Trezor Company",
+  "member_canonical_brand_ids": [
+    "qid:Q102265616"
+  ],
+  "member_qids": [
+    "Q102265616"
+  ],
+  "official_websites": [
+    "https://trezor.io/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "trezor.io"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

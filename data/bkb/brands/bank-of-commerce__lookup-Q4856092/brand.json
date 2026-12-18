@@ -1,0 +1,72 @@
+{
+  "aliases": [
+    "Banco de comercio",
+    "Bancommerce",
+    "Bank of Commerce",
+    "BankCom",
+    "BoC",
+    "バンクコム",
+    "バンク・オブ・コマース",
+    "バンク・オヴ・コマース",
+    "バンコマース",
+    "商业银行",
+    "商業銀行",
+    "菲律宾商业银行",
+    "菲律賓商業銀行"
+  ],
+  "all_legitimate_domains": [
+    "bankcom.com.ph"
+  ],
+  "direct_domains": [
+    "bankcom.com.ph"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bankcom.com.ph",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/948cef7c0281c99bd1c376576a7e69adcbcc0886d4f3a5bb2ef7d20dca47dc3f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "948cef7c0281c99bd1c376576a7e69adcbcc0886d4f3a5bb2ef7d20dca47dc3f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Bank of Commerce",
+      "source_name": "legacy",
+      "source_qid": "Q4856092",
+      "source_role": "BASE",
+      "source_asset_path": "assets/948cef7c0281c99bd1c376576a7e69adcbcc0886d4f3a5bb2ef7d20dca47dc3f.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4856092",
+  "lookup_name": "Bank of Commerce",
+  "member_canonical_brand_ids": [
+    "qid:Q4856092"
+  ],
+  "member_qids": [
+    "Q4856092"
+  ],
+  "official_websites": [
+    "https://www.bankcom.com.ph"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bankcom.com.ph"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

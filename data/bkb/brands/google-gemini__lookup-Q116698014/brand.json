@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Google Gemini",
+    "Gemini",
+    "Google Bard",
+    "Bard",
+    "Gemini AI"
+  ],
+  "all_legitimate_domains": [
+    "gemini.google.com"
+  ],
+  "direct_domains": [
+    "gemini.google.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gemini.google.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE",
+      "source_url": "https://gemini.google.com/"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/gemini-official.png",
+      "sha256": "5e7cfecaa53f4f65a313fe89b0f389548126544a78fad8489510c70ae641a4a1",
+      "canonical_content_type": "image/png",
+      "detected_format": "PNG",
+      "format_status": "VERIFIED",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "quality_class": "LOGO",
+      "quality_reason": "OFFICIAL_WEBSITE_ASSET",
+      "source_extension": ".png",
+      "source_file": "gemini-official.png",
+      "source_folder": "https://gemini.google.com/",
+      "source_name": "official_website",
+      "source_qid": "Q116698014",
+      "source_role": "BASE",
+      "source_url": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+      "source_page": "https://gemini.google.com/",
+      "source_asset_path": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "lookup_brand_id": "lookup:Q116698014",
+  "lookup_name": "Google Gemini",
+  "member_canonical_brand_ids": [
+    "qid:Q116698014"
+  ],
+  "member_qids": [
+    "Q116698014"
+  ],
+  "official_websites": [
+    "https://gemini.google.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gemini.google.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "manual_review_20261025"
+}

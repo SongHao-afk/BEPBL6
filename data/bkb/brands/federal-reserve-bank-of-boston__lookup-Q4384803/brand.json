@@ -1,0 +1,131 @@
+{
+  "aliases": [
+    "Banc de la Reserva Federal de Boston",
+    "Boston Fed",
+    "Federal Reserve Bank of Boston",
+    "FRBB",
+    "Ngân hàng dự trữ liên bang Boston",
+    "Ngân hàng FED Boston",
+    "Федеральний резервний банк Бостона",
+    "Федеральный резервный банк Бостона",
+    "بانک فدرال رزرو بوستون",
+    "بنك الاحتياطي الفيدرالي (بوسطن)",
+    "ボストン連邦準備銀行",
+    "ボストン連銀",
+    "波士頓聯邦儲備銀行",
+    "波士顿联邦储备银行",
+    "聯邦準備銀行波士頓分行"
+  ],
+  "all_legitimate_domains": [
+    "bostonfed.org"
+  ],
+  "direct_domains": [
+    "bostonfed.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bostonfed.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/592f2df0d35e9a11eef77c0ce517e88a9839e2446783120f00a17c94697b3aa2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "592f2df0d35e9a11eef77c0ce517e88a9839e2446783120f00a17c94697b3aa2",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Federal Reserve Bank of Boston",
+      "source_name": "legacy",
+      "source_qid": "Q4384803",
+      "source_role": "BASE",
+      "source_asset_path": "assets/592f2df0d35e9a11eef77c0ce517e88a9839e2446783120f00a17c94697b3aa2.png"
+    },
+    {
+      "asset_path": "logos/a8923eb8ea27c1da215eb53e0a75066915fec46bba210b68755454ebd74f60a9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a8923eb8ea27c1da215eb53e0a75066915fec46bba210b68755454ebd74f60a9",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Federal Reserve Bank of Boston",
+      "source_name": "legacy",
+      "source_qid": "Q4384803",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a8923eb8ea27c1da215eb53e0a75066915fec46bba210b68755454ebd74f60a9.svg"
+    },
+    {
+      "asset_path": "logos/ba43710941c09ed11e97aef2825a66e1ee6e08b4960ed52f100402c22eb257a8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ba43710941c09ed11e97aef2825a66e1ee6e08b4960ed52f100402c22eb257a8",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Federal Reserve Bank of Boston",
+      "source_name": "legacy",
+      "source_qid": "Q4384803",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ba43710941c09ed11e97aef2825a66e1ee6e08b4960ed52f100402c22eb257a8.png"
+    },
+    {
+      "asset_path": "logos/fe7908ead88dd044842138d6abc49f5076194118760002a03f247c1c5fdc8475.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "fe7908ead88dd044842138d6abc49f5076194118760002a03f247c1c5fdc8475",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Federal Reserve Bank of Boston",
+      "source_name": "legacy",
+      "source_qid": "Q4384803",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fe7908ead88dd044842138d6abc49f5076194118760002a03f247c1c5fdc8475.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4384803",
+  "lookup_name": "Federal Reserve Bank of Boston",
+  "member_canonical_brand_ids": [
+    "qid:Q4384803"
+  ],
+  "member_qids": [
+    "Q4384803"
+  ],
+  "official_websites": [
+    "https://www.bostonfed.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bostonfed.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

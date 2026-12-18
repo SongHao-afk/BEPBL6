@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Genesis",
+    "Genesis Motor",
+    "Genesis Motors",
+    "Џенезис моторс",
+    "ג'נסיס מוטורס",
+    "جنسیس موتورز",
+    "جينيسيس موتورز",
+    "ジェネシス",
+    "捷恩斯汽車",
+    "제네시스 (자동차)"
+  ],
+  "all_legitimate_domains": [
+    "genesis.com"
+  ],
+  "direct_domains": [
+    "genesis.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "genesis.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e597c0aa6fb26642c7001edc8fc01fad9e89d695f30c00444a26034323eb3e5d.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e597c0aa6fb26642c7001edc8fc01fad9e89d695f30c00444a26034323eb3e5d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Genesis Motor",
+      "source_name": "legacy",
+      "source_qid": "Q21451523",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e597c0aa6fb26642c7001edc8fc01fad9e89d695f30c00444a26034323eb3e5d.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q21451523",
+  "lookup_name": "Genesis Motor",
+  "member_canonical_brand_ids": [
+    "qid:Q21451523"
+  ],
+  "member_qids": [
+    "Q21451523"
+  ],
+  "official_websites": [
+    "https://www.genesis.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "genesis.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

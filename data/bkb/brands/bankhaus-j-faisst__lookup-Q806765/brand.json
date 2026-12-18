@@ -1,0 +1,96 @@
+{
+  "aliases": [
+    "Yapi Kredi Bank Deutschland"
+  ],
+  "all_legitimate_domains": [
+    "yapikredi.de"
+  ],
+  "direct_domains": [
+    "yapikredi.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "yapikredi.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "MANUAL_REVIEW"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8dc4de9c03c4715068d61e779a77e08cbd797448d33964367aa1520efa3c5497.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8dc4de9c03c4715068d61e779a77e08cbd797448d33964367aa1520efa3c5497",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q806765",
+      "source_name": "legacy",
+      "source_qid": "Q806765",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8dc4de9c03c4715068d61e779a77e08cbd797448d33964367aa1520efa3c5497.png"
+    },
+    {
+      "asset_path": "logos/9ed291b62c84d711ebe1a2d611c387ea17f40613a0c87bed5c2a2b99aa7a153b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9ed291b62c84d711ebe1a2d611c387ea17f40613a0c87bed5c2a2b99aa7a153b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q806765",
+      "source_name": "legacy",
+      "source_qid": "Q806765",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9ed291b62c84d711ebe1a2d611c387ea17f40613a0c87bed5c2a2b99aa7a153b.png"
+    },
+    {
+      "asset_path": "logos/e81776e4ad3293378201186b8d0752f1c8e2695430bedbcfdc66131c706b8dad.ico",
+      "canonical_content_type": "image/x-icon",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/png",
+      "detected_format": "ICO",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e81776e4ad3293378201186b8d0752f1c8e2695430bedbcfdc66131c706b8dad",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Q806765",
+      "source_name": "legacy",
+      "source_qid": "Q806765",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e81776e4ad3293378201186b8d0752f1c8e2695430bedbcfdc66131c706b8dad.ico"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q806765",
+  "lookup_name": "Yapi Kredi Bank Deutschland",
+  "member_canonical_brand_ids": [
+    "qid:Q806765"
+  ],
+  "member_qids": [
+    "Q806765"
+  ],
+  "official_websites": [
+    "https://yapikredi.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

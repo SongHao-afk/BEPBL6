@@ -1,0 +1,124 @@
+{
+  "aliases": [
+    "Central National Bank of Enid",
+    "CNB",
+    "Stride Bank"
+  ],
+  "all_legitimate_domains": [
+    "stridebank.com"
+  ],
+  "direct_domains": [
+    "stridebank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "stridebank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2c8a392e7ce5cdda8bfa484222fd27cabe609ac6f60b4c56ef533f8f38450cfd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2c8a392e7ce5cdda8bfa484222fd27cabe609ac6f60b4c56ef533f8f38450cfd",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Stride Bank",
+      "source_name": "legacy",
+      "source_qid": "Q126426585",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2c8a392e7ce5cdda8bfa484222fd27cabe609ac6f60b4c56ef533f8f38450cfd.png"
+    },
+    {
+      "asset_path": "logos/9fb5bc69b0ebda2c10edbfa2be9ba72a93448bb71c7fdc48f947c90c91a9871c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9fb5bc69b0ebda2c10edbfa2be9ba72a93448bb71c7fdc48f947c90c91a9871c",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Stride Bank",
+      "source_name": "legacy",
+      "source_qid": "Q126426585",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9fb5bc69b0ebda2c10edbfa2be9ba72a93448bb71c7fdc48f947c90c91a9871c.png"
+    },
+    {
+      "asset_path": "logos/b02cb9151c6bbe5d67ec9a43004a1d9eadad558b9ace8b00ad9385878052aaae.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "b02cb9151c6bbe5d67ec9a43004a1d9eadad558b9ace8b00ad9385878052aaae",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Stride Bank",
+      "source_name": "legacy",
+      "source_qid": "Q126426585",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b02cb9151c6bbe5d67ec9a43004a1d9eadad558b9ace8b00ad9385878052aaae.svg"
+    },
+    {
+      "asset_path": "logos/c3a2c94d7d61b10aa62d1a35998c385e4fb09541497d83d5705bd9cd6a03136d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c3a2c94d7d61b10aa62d1a35998c385e4fb09541497d83d5705bd9cd6a03136d",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Stride Bank",
+      "source_name": "legacy",
+      "source_qid": "Q126426585",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c3a2c94d7d61b10aa62d1a35998c385e4fb09541497d83d5705bd9cd6a03136d.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "ac1415db7d3e53ea340e798dc81379b93177b38566fe33be847437ee2a17e971"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q126426585",
+  "lookup_name": "Stride Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q126426585"
+  ],
+  "member_qids": [
+    "Q126426585"
+  ],
+  "official_websites": [
+    "https://stridebank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "stridebank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

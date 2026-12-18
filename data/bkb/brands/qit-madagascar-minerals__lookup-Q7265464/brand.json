@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "QIT Madagascar Minerals",
+    "QITマダガスカル・ミネラルズ"
+  ],
+  "all_legitimate_domains": [
+    "riotinto.com"
+  ],
+  "direct_domains": [
+    "riotinto.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "riotinto.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7bedb4f46ec7e0046894a9d01e15097d5b8cc9e5ef6af36cec4f4b6753628e97.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7bedb4f46ec7e0046894a9d01e15097d5b8cc9e5ef6af36cec4f4b6753628e97",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "QIT Madagascar Minerals",
+      "source_name": "legacy",
+      "source_qid": "Q7265464",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7bedb4f46ec7e0046894a9d01e15097d5b8cc9e5ef6af36cec4f4b6753628e97.png"
+    },
+    {
+      "asset_path": "logos/90dfb5be1c88fc2f205c672dab3d1abb8336cdfdb353c0b4f52f72340972220d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "90dfb5be1c88fc2f205c672dab3d1abb8336cdfdb353c0b4f52f72340972220d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "QIT Madagascar Minerals",
+      "source_name": "legacy",
+      "source_qid": "Q7265464",
+      "source_role": "BASE",
+      "source_asset_path": "assets/90dfb5be1c88fc2f205c672dab3d1abb8336cdfdb353c0b4f52f72340972220d.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7265464",
+  "lookup_name": "QIT Madagascar Minerals",
+  "member_canonical_brand_ids": [
+    "qid:Q7265464"
+  ],
+  "member_qids": [
+    "Q7265464"
+  ],
+  "official_websites": [
+    "http://www.riotinto.com/energyandminerals/qit-madagascar-minerals-4645.aspx"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "riotinto.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

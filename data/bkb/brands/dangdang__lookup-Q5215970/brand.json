@@ -1,0 +1,121 @@
+{
+  "aliases": [
+    "Dangdang",
+    "当当",
+    "当当网",
+    "當當",
+    "當當網"
+  ],
+  "all_legitimate_domains": [
+    "dangdang.com"
+  ],
+  "direct_domains": [
+    "dangdang.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dangdang.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1e91eb67ff584efd73d34f8bc0340fdeceac10966f0640c6426a95c0f7dba714.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1e91eb67ff584efd73d34f8bc0340fdeceac10966f0640c6426a95c0f7dba714",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Dangdang",
+      "source_name": "legacy",
+      "source_qid": "Q5215970",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1e91eb67ff584efd73d34f8bc0340fdeceac10966f0640c6426a95c0f7dba714.png"
+    },
+    {
+      "asset_path": "logos/90aca76c7f4a7ebc5a6adca4ea3e701055e4783710d9d83fa3c00df03135b6c2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "90aca76c7f4a7ebc5a6adca4ea3e701055e4783710d9d83fa3c00df03135b6c2",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Dangdang",
+      "source_name": "legacy",
+      "source_qid": "Q5215970",
+      "source_role": "BASE",
+      "source_asset_path": "assets/90aca76c7f4a7ebc5a6adca4ea3e701055e4783710d9d83fa3c00df03135b6c2.png"
+    },
+    {
+      "asset_path": "logos/bf655c2c1f44db85644562ee1e1b571cbc4c17de1298aa95291cd33036979d76.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "bf655c2c1f44db85644562ee1e1b571cbc4c17de1298aa95291cd33036979d76",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Dangdang",
+      "source_name": "legacy",
+      "source_qid": "Q5215970",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bf655c2c1f44db85644562ee1e1b571cbc4c17de1298aa95291cd33036979d76.png"
+    },
+    {
+      "asset_path": "logos/cc6f42490b5f4df76c6918a87826cdf3f6d183711eec25874ed7b2a685af5e10.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "cc6f42490b5f4df76c6918a87826cdf3f6d183711eec25874ed7b2a685af5e10",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Dangdang",
+      "source_name": "legacy",
+      "source_qid": "Q5215970",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cc6f42490b5f4df76c6918a87826cdf3f6d183711eec25874ed7b2a685af5e10.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5215970",
+  "lookup_name": "Dangdang",
+  "member_canonical_brand_ids": [
+    "qid:Q5215970"
+  ],
+  "member_qids": [
+    "Q5215970"
+  ],
+  "official_websites": [
+    "http://www.dangdang.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dangdang.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

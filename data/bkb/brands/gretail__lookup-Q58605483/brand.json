@@ -1,0 +1,72 @@
+{
+  "aliases": [
+    "CS Apparel group",
+    "GRetail",
+    "GRetail s.r.o.",
+    "GRetail.",
+    "SAM",
+    "SAM 73",
+    "SAM 73 APPAREL s.r.o.",
+    "SAM73"
+  ],
+  "all_legitimate_domains": [
+    "sam73.cz"
+  ],
+  "direct_domains": [
+    "sam73.cz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sam73.cz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d29d7b5fb425c4932413d558e86e82e3933f0822d807b627863d2f7472f98d57.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d29d7b5fb425c4932413d558e86e82e3933f0822d807b627863d2f7472f98d57",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "GRetail",
+      "source_name": "legacy",
+      "source_qid": "Q58605483",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d29d7b5fb425c4932413d558e86e82e3933f0822d807b627863d2f7472f98d57.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b0d633ef01a3e3c98279e5f47893d8f462dc25c28987aca2fbc5618e2c8cd421"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q58605483",
+  "lookup_name": "GRetail",
+  "member_canonical_brand_ids": [
+    "qid:Q58605483"
+  ],
+  "member_qids": [
+    "Q58605483"
+  ],
+  "official_websites": [
+    "https://www.sam73.cz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sam73.cz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

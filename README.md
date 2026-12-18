@@ -155,7 +155,11 @@ data/bkb/
 └── proposals/<id>/               brands Brand Lookup found that are NOT in the BKB: proposal.json, logos/
 ```
 
-Put a BKB there once (hard links on the same drive, so no extra disk space; `--copy` copies instead):
+The BKB (`data/bkb`, 9,533 brands, about 630 MB) is committed in this repository, so a clone already has it;
+`proposals/` is not committed. Approving a brand changes files under `data/bkb` on that machine: commit them
+there, or `git pull` may stop on a conflict.
+
+To build `data/bkb` from another BKB folder (hard links on the same drive, so no extra disk space; `--copy` copies instead):
 
 ```powershell
 python tools\import_bkb.py D:\path\to\data_bkb_v0006_embedded      # into data\bkb, then builds index.json

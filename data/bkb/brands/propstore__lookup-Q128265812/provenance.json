@@ -1,0 +1,31 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q128265812",
+  "member_canonical_brand_ids": [
+    "qid:Q128265812"
+  ],
+  "member_qids": [
+    "Q128265812"
+  ],
+  "source_assets": [
+    "assets/45517030fd5bf38138c6636b8274073fb7230fff0b3b1c399701d981c31009f2.jpg",
+    "assets/66729d678e7a02a6a5c17d4828dda05002a590208c626eedaab3eb8ba8a89631.jpg",
+    "assets/7365827344c4b8e14e0a372279b6a1871ea960824f4951fe3e5b285175e16f20.jpg",
+    "assets/766561842206f5e779eff362721e88b9eea69268f59d2cdcf08d0a8e4819602d.jpg",
+    "assets/a0515237de465264209d17adde59f2b024366c5ff8707f0e00802c02a441d768.jpg",
+    "assets/ceefa1ff9def166650ef7c40dab26c18cbb6edfc528bcf8d94b4c7985bec0319.jpg",
+    "assets/f79dfa52b13727e867c75ffb2c1f14d9c767105a1fd865399918f507d19b0dcc.jpg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://content.propstore.com/public-img/favicon.ico",
+      "asset_path": "logos/0bc71a5f5445271be7b76f93987d904ff4e4ecdda47e575078c221d4e0356ec1.bmp"
+    }
+  ]
+}

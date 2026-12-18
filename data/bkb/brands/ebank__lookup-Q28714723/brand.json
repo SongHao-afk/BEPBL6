@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "EBank",
+    "البنك المصري لتنمية الصادرات"
+  ],
+  "all_legitimate_domains": [
+    "ebank.com.eg"
+  ],
+  "direct_domains": [
+    "ebank.com.eg"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ebank.com.eg",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/537d32b7bc99ececdf899da13b195defee725bfe7ff1f85acce391dbe63a7af2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "537d32b7bc99ececdf899da13b195defee725bfe7ff1f85acce391dbe63a7af2",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "EBank",
+      "source_name": "legacy",
+      "source_qid": "Q28714723",
+      "source_role": "BASE",
+      "source_asset_path": "assets/537d32b7bc99ececdf899da13b195defee725bfe7ff1f85acce391dbe63a7af2.png"
+    },
+    {
+      "asset_path": "logos/f1216d50c43d4544167de217c01bd66e2cc3e24161952ef6e66c09923831b287.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f1216d50c43d4544167de217c01bd66e2cc3e24161952ef6e66c09923831b287",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "EBank",
+      "source_name": "legacy",
+      "source_qid": "Q28714723",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f1216d50c43d4544167de217c01bd66e2cc3e24161952ef6e66c09923831b287.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q28714723",
+  "lookup_name": "EBank",
+  "member_canonical_brand_ids": [
+    "qid:Q28714723"
+  ],
+  "member_qids": [
+    "Q28714723"
+  ],
+  "official_websites": [
+    "https://ebank.com.eg"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ebank.com.eg"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

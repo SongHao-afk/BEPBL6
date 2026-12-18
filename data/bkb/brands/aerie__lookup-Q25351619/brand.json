@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "AE",
+    "AEO",
+    "Aerie",
+    "American Eagle",
+    "American Eagle Outfitters",
+    "ארי (חברה)"
+  ],
+  "all_legitimate_domains": [
+    "ae.com"
+  ],
+  "direct_domains": [
+    "ae.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ae.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/94a7ae165227893d98b548b23e4170dc147f9eb26431d1c017474541c6d5e43b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "94a7ae165227893d98b548b23e4170dc147f9eb26431d1c017474541c6d5e43b",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Aerie",
+      "source_name": "legacy",
+      "source_qid": "Q25351619",
+      "source_role": "BASE",
+      "source_asset_path": "assets/94a7ae165227893d98b548b23e4170dc147f9eb26431d1c017474541c6d5e43b.svg"
+    },
+    {
+      "asset_path": "logos/be62032d1f02580e9ff0ad2488f49a537872ae776644f5dd852f6c5367ed0a5c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "be62032d1f02580e9ff0ad2488f49a537872ae776644f5dd852f6c5367ed0a5c",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Aerie",
+      "source_name": "legacy",
+      "source_qid": "Q25351619",
+      "source_role": "BASE",
+      "source_asset_path": "assets/be62032d1f02580e9ff0ad2488f49a537872ae776644f5dd852f6c5367ed0a5c.svg"
+    },
+    {
+      "asset_path": "logos/c3c9ba90db8618a814af9f456828d6a4701bb471b78572031e959137395db9dd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c3c9ba90db8618a814af9f456828d6a4701bb471b78572031e959137395db9dd",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Aerie",
+      "source_name": "legacy",
+      "source_qid": "Q25351619",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c3c9ba90db8618a814af9f456828d6a4701bb471b78572031e959137395db9dd.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q25351619",
+  "lookup_name": "Aerie",
+  "member_canonical_brand_ids": [
+    "qid:Q25351619"
+  ],
+  "member_qids": [
+    "Q25351619"
+  ],
+  "official_websites": [
+    "https://www.ae.com/us/en"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ae.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

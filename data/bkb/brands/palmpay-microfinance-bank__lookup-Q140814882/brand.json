@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "PalmPay MFB",
+    "PalmPay Microfinance Bank"
+  ],
+  "all_legitimate_domains": [
+    "palmpay.com"
+  ],
+  "direct_domains": [
+    "palmpay.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "palmpay.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "74e7bc967e2f6f51c87c0b25b42c5b8f4918f86f43855efef8e027290ff24e1a"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140814882",
+  "lookup_name": "PalmPay Microfinance Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q140814882"
+  ],
+  "member_qids": [
+    "Q140814882"
+  ],
+  "official_websites": [
+    "https://www.palmpay.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "palmpay.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

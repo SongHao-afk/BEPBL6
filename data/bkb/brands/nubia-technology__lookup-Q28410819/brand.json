@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "Nubia Store (Global)",
+    "Nubia Technology",
+    "نوبيا تيكنولوجي",
+    "نوبیا",
+    "努比亚",
+    "努比亞",
+    "누비아 테크놀로지"
+  ],
+  "all_legitimate_domains": [
+    "nubia.com"
+  ],
+  "direct_domains": [
+    "nubia.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nubia.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4eec7e75957fd5c1e6b6cac278dfb46b2c96380982e46eb6b5c41ed788e4e4a5.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4eec7e75957fd5c1e6b6cac278dfb46b2c96380982e46eb6b5c41ed788e4e4a5",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Nubia Technology",
+      "source_name": "legacy",
+      "source_qid": "Q28410819",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4eec7e75957fd5c1e6b6cac278dfb46b2c96380982e46eb6b5c41ed788e4e4a5.avif"
+    },
+    {
+      "asset_path": "logos/a22d3f77d4df8d7325f28acbcd0ec9befca73a5c711fbf0a29755e4d3bc34887.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a22d3f77d4df8d7325f28acbcd0ec9befca73a5c711fbf0a29755e4d3bc34887",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Nubia Technology",
+      "source_name": "legacy",
+      "source_qid": "Q28410819",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a22d3f77d4df8d7325f28acbcd0ec9befca73a5c711fbf0a29755e4d3bc34887.svg"
+    },
+    {
+      "asset_path": "logos/e07beddba008e171056ffa448f1d581806df609765e23d9859b17c19e6b4239f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e07beddba008e171056ffa448f1d581806df609765e23d9859b17c19e6b4239f",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Nubia Technology",
+      "source_name": "legacy",
+      "source_qid": "Q28410819",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e07beddba008e171056ffa448f1d581806df609765e23d9859b17c19e6b4239f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q28410819",
+  "lookup_name": "Nubia Technology",
+  "member_canonical_brand_ids": [
+    "qid:Q28410819"
+  ],
+  "member_qids": [
+    "Q28410819"
+  ],
+  "official_websites": [
+    "https://www.nubia.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nubia.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

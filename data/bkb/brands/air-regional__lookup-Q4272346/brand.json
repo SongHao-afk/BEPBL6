@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Vistaprint"
+  ],
+  "all_legitimate_domains": [
+    "vistaprint.com"
+  ],
+  "direct_domains": [
+    "vistaprint.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vistaprint.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "MANUAL_REVIEW"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2efe34c571321da04bc6cbae9f758f43aefce52d06ad5bf66576ce6cac74e510.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "2efe34c571321da04bc6cbae9f758f43aefce52d06ad5bf66576ce6cac74e510",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Air Regional",
+      "source_name": "legacy",
+      "source_qid": "Q4272346",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2efe34c571321da04bc6cbae9f758f43aefce52d06ad5bf66576ce6cac74e510.svg"
+    },
+    {
+      "asset_path": "logos/79d2578d974772ba70728151a695634e4a5aef4935be7da6b05cf49bcc71da73.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "79d2578d974772ba70728151a695634e4a5aef4935be7da6b05cf49bcc71da73",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Air Regional",
+      "source_name": "legacy",
+      "source_qid": "Q4272346",
+      "source_role": "BASE",
+      "source_asset_path": "assets/79d2578d974772ba70728151a695634e4a5aef4935be7da6b05cf49bcc71da73.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4272346",
+  "lookup_name": "Vistaprint",
+  "member_canonical_brand_ids": [
+    "qid:Q4272346"
+  ],
+  "member_qids": [
+    "Q4272346"
+  ],
+  "official_websites": [
+    "https://vistaprint.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "webs.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

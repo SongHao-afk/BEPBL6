@@ -1,0 +1,88 @@
+{
+  "aliases": [
+    "Agetec",
+    "Agetec, Inc.",
+    "אגטק",
+    "إيج تيك",
+    "اجتیک",
+    "ايچ تيك",
+    "アゲテック"
+  ],
+  "all_legitimate_domains": [
+    "agetec.com"
+  ],
+  "direct_domains": [
+    "agetec.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "agetec.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "AUTO_STRONG_LOOKUP_EVIDENCE",
+  "logos": [
+    {
+      "asset_path": "logos/7b88ebe4bc6cceb7d49e6995bc84bb4f18d350567b34663597046987dc524792.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7b88ebe4bc6cceb7d49e6995bc84bb4f18d350567b34663597046987dc524792",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Q130946731",
+      "source_name": "legacy",
+      "source_qid": "Q130946731",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7b88ebe4bc6cceb7d49e6995bc84bb4f18d350567b34663597046987dc524792.png"
+    },
+    {
+      "asset_path": "logos/a55e54eefff6fa55bbe77bf18476a73b5821dd869d427565460fa0c58d67e6fc.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a55e54eefff6fa55bbe77bf18476a73b5821dd869d427565460fa0c58d67e6fc",
+      "source_extension": ".gif",
+      "source_file": "logo_02.gif",
+      "source_folder": "Q130946731",
+      "source_name": "legacy",
+      "source_qid": "Q130946731",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a55e54eefff6fa55bbe77bf18476a73b5821dd869d427565460fa0c58d67e6fc.gif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3606516",
+  "lookup_name": "Agetec",
+  "member_canonical_brand_ids": [
+    "qid:Q130946731",
+    "qid:Q3606516"
+  ],
+  "member_qids": [
+    "Q3606516",
+    "Q130946731"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/20161206185154/https://www.agetec.com",
+    "https://web.archive.org/web/20161206185154/https://www.agetec.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

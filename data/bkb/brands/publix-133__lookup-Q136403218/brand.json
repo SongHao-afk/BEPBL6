@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Publix #133"
+  ],
+  "all_legitimate_domains": [
+    "publix.com"
+  ],
+  "direct_domains": [
+    "publix.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "publix.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d2beef0addb86023e84f05cecec6d6438bff86f25cc5d9c258c33cd4df00d154.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d2beef0addb86023e84f05cecec6d6438bff86f25cc5d9c258c33cd4df00d154",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Publix #133",
+      "source_name": "legacy",
+      "source_qid": "Q136403218",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d2beef0addb86023e84f05cecec6d6438bff86f25cc5d9c258c33cd4df00d154.png"
+    },
+    {
+      "asset_path": "logos/e4774e98a30e9b935a981468d081b640e4daf08f6125892c73e1535e81127a46.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e4774e98a30e9b935a981468d081b640e4daf08f6125892c73e1535e81127a46",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Publix #133",
+      "source_name": "legacy",
+      "source_qid": "Q136403218",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e4774e98a30e9b935a981468d081b640e4daf08f6125892c73e1535e81127a46.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q136403218",
+  "lookup_name": "Publix #133",
+  "member_canonical_brand_ids": [
+    "qid:Q136403218"
+  ],
+  "member_qids": [
+    "Q136403218"
+  ],
+  "official_websites": [
+    "https://www.publix.com/locations/133-the-grove"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "publix.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

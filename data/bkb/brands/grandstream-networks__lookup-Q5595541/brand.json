@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Grandstream",
+    "Grandstream Networks"
+  ],
+  "all_legitimate_domains": [
+    "grandstream.com"
+  ],
+  "direct_domains": [
+    "grandstream.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "grandstream.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/97c9370f2be78f7829a6a9c907673cff1f71ca9e6a7e8e30a09bb9b02028f457.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "97c9370f2be78f7829a6a9c907673cff1f71ca9e6a7e8e30a09bb9b02028f457",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Grandstream Networks",
+      "source_name": "legacy",
+      "source_qid": "Q5595541",
+      "source_role": "BASE",
+      "source_asset_path": "assets/97c9370f2be78f7829a6a9c907673cff1f71ca9e6a7e8e30a09bb9b02028f457.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5595541",
+  "lookup_name": "Grandstream Networks",
+  "member_canonical_brand_ids": [
+    "qid:Q5595541"
+  ],
+  "member_qids": [
+    "Q5595541"
+  ],
+  "official_websites": [
+    "http://www.grandstream.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "grandstream.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

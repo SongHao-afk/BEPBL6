@@ -1,0 +1,111 @@
+{
+  "aliases": [
+    "R Λ Z Ξ R",
+    "Razer",
+    "Razer Inc.",
+    "Razer USA",
+    "RΛZΞR",
+    "Рейзър",
+    "רייזר",
+    "ریزر",
+    "ریزر انک",
+    "شركة راذر",
+    "شرکت ریزر",
+    "レイザー",
+    "雷蛇",
+    "레이저 주식회사"
+  ],
+  "all_legitimate_domains": [
+    "razer.com"
+  ],
+  "direct_domains": [
+    "razer.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "razer.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/489dc185cca2aa186407a9563b94816fbc57168805bd40498b58754cc65ebbf7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "489dc185cca2aa186407a9563b94816fbc57168805bd40498b58754cc65ebbf7",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Razer Inc",
+      "source_name": "legacy",
+      "source_qid": "Q367412",
+      "source_role": "BASE",
+      "source_asset_path": "assets/489dc185cca2aa186407a9563b94816fbc57168805bd40498b58754cc65ebbf7.svg"
+    },
+    {
+      "asset_path": "logos/5beec6b8f0ee5b2f481fdf26045d918ca3a5952ecedc61ad51444ecbf054fd60.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5beec6b8f0ee5b2f481fdf26045d918ca3a5952ecedc61ad51444ecbf054fd60",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Razer Inc",
+      "source_name": "legacy",
+      "source_qid": "Q367412",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5beec6b8f0ee5b2f481fdf26045d918ca3a5952ecedc61ad51444ecbf054fd60.svg"
+    },
+    {
+      "asset_path": "logos/61ffa923659f1548ece64e4f3790f22efdfdc029eeaadbc1409e0e22b05df814.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "61ffa923659f1548ece64e4f3790f22efdfdc029eeaadbc1409e0e22b05df814",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Razer Inc",
+      "source_name": "legacy",
+      "source_qid": "Q367412",
+      "source_role": "BASE",
+      "source_asset_path": "assets/61ffa923659f1548ece64e4f3790f22efdfdc029eeaadbc1409e0e22b05df814.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q367412",
+  "lookup_name": "Razer Inc.",
+  "member_canonical_brand_ids": [
+    "qid:Q367412"
+  ],
+  "member_qids": [
+    "Q367412"
+  ],
+  "official_websites": [
+    "https://www.razer.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "razer.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

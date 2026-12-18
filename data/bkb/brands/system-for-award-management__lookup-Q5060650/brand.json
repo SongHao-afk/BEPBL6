@@ -1,0 +1,59 @@
+{
+  "aliases": [
+    "Central Contractor Registration",
+    "SAM",
+    "SAM.gov",
+    "System for Award Management"
+  ],
+  "all_legitimate_domains": [
+    "sam.gov"
+  ],
+  "direct_domains": [
+    "sam.gov"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sam.gov",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/12d364763c4b9a778ebadcecccaef9782a9c635a11c083dc64287f4b8c9b8b1c.png",
+      "sha256": "12d364763c4b9a778ebadcecccaef9782a9c635a11c083dc64287f4b8c9b8b1c",
+      "source_url": "https://sam.gov/themes/custom/uswds_samgov/favicon.ico",
+      "source_page": "https://sam.gov",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "3be435b9b3571075b38a9369e52f4094dfcfd4b7059970c0e7ec2fd6b90aa803"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5060650",
+  "lookup_name": "System for Award Management",
+  "member_canonical_brand_ids": [
+    "qid:Q5060650"
+  ],
+  "member_qids": [
+    "Q5060650"
+  ],
+  "official_websites": [
+    "https://sam.gov/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sam.gov"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

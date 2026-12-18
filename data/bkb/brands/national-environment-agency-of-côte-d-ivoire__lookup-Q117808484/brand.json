@@ -1,0 +1,49 @@
+{
+  "aliases": [
+    "Agence nationale de l'environnement",
+    "ANDE",
+    "National Environment Agency of Côte d'Ivoire",
+    "NEA"
+  ],
+  "all_legitimate_domains": [
+    "ande-ci-officiel.business.site"
+  ],
+  "direct_domains": [
+    "ande-ci-officiel.business.site"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ande-ci-officiel.business.site",
+      "is_legitimate_domain": true,
+      "platform": "business.site",
+      "role": "HOSTED_TENANT",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "9628f37601871efee879132c212ac54fd0fb1d0834ab8652b63d56ddf64bbb4e"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q117808484",
+  "lookup_name": "National Environment Agency of Côte d'Ivoire",
+  "member_canonical_brand_ids": [
+    "qid:Q117808484"
+  ],
+  "member_qids": [
+    "Q117808484"
+  ],
+  "official_websites": [
+    "https://ande-ci-officiel.business.site/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "business.site"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

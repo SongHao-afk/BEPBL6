@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Bank Pocztowy",
+    "Bank Pocztowy S.A.",
+    "Bank Pocztowy SA"
+  ],
+  "all_legitimate_domains": [
+    "pocztowy.pl"
+  ],
+  "direct_domains": [
+    "pocztowy.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pocztowy.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2548e46a0f2dba83d65141d259a062aa7aaa8333b1605514e74c46f998082c29.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2548e46a0f2dba83d65141d259a062aa7aaa8333b1605514e74c46f998082c29",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Bank Pocztowy",
+      "source_name": "legacy",
+      "source_qid": "Q4034834",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2548e46a0f2dba83d65141d259a062aa7aaa8333b1605514e74c46f998082c29.svg"
+    },
+    {
+      "asset_path": "logos/494ea005372a60103fde1409b0f906da7cfb107d82578b59ea8e923ac736b35d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "494ea005372a60103fde1409b0f906da7cfb107d82578b59ea8e923ac736b35d",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Bank Pocztowy",
+      "source_name": "legacy",
+      "source_qid": "Q4034834",
+      "source_role": "BASE",
+      "source_asset_path": "assets/494ea005372a60103fde1409b0f906da7cfb107d82578b59ea8e923ac736b35d.svg"
+    },
+    {
+      "asset_path": "logos/7a02692312772f161b618353546fd62b1521c56906884012945b18e36b1e3a67.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7a02692312772f161b618353546fd62b1521c56906884012945b18e36b1e3a67",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Bank Pocztowy",
+      "source_name": "legacy",
+      "source_qid": "Q4034834",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7a02692312772f161b618353546fd62b1521c56906884012945b18e36b1e3a67.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4034834",
+  "lookup_name": "Bank Pocztowy",
+  "member_canonical_brand_ids": [
+    "qid:Q4034834"
+  ],
+  "member_qids": [
+    "Q4034834"
+  ],
+  "official_websites": [
+    "https://www.pocztowy.pl"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pocztowy.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

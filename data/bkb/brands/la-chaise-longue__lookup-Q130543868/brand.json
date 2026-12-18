@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "La Chaise Longue"
+  ],
+  "all_legitimate_domains": [
+    "lachaiselongue.fr"
+  ],
+  "direct_domains": [
+    "lachaiselongue.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lachaiselongue.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/558c7cd8731ff1329382bbb02aba2dc2c13bfe534430f4d40e236bea75b27d2c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "558c7cd8731ff1329382bbb02aba2dc2c13bfe534430f4d40e236bea75b27d2c",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "La Chaise Longue",
+      "source_name": "legacy",
+      "source_qid": "Q130543868",
+      "source_role": "BASE",
+      "source_asset_path": "assets/558c7cd8731ff1329382bbb02aba2dc2c13bfe534430f4d40e236bea75b27d2c.svg"
+    },
+    {
+      "asset_path": "logos/7f536aa9095effa11f364c243d8c691a9112e6869fb4c3682abd5e6914e1cccb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7f536aa9095effa11f364c243d8c691a9112e6869fb4c3682abd5e6914e1cccb",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "La Chaise Longue",
+      "source_name": "legacy",
+      "source_qid": "Q130543868",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7f536aa9095effa11f364c243d8c691a9112e6869fb4c3682abd5e6914e1cccb.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q130543868",
+  "lookup_name": "La Chaise Longue",
+  "member_canonical_brand_ids": [
+    "qid:Q130543868"
+  ],
+  "member_qids": [
+    "Q130543868"
+  ],
+  "official_websites": [
+    "https://www.lachaiselongue.fr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lachaiselongue.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "PBCom",
+    "Philippine Bank of Communications",
+    "菲律賓通訊銀行"
+  ],
+  "all_legitimate_domains": [
+    "pbcom.com.ph"
+  ],
+  "direct_domains": [
+    "pbcom.com.ph"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pbcom.com.ph",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/59658677385a3dab429372f1fa1b99d523b9d1dfa714834f3de3fd93d18bb962.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "59658677385a3dab429372f1fa1b99d523b9d1dfa714834f3de3fd93d18bb962",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Philippine Bank of Communications",
+      "source_name": "legacy",
+      "source_qid": "Q7184974",
+      "source_role": "BASE",
+      "source_asset_path": "assets/59658677385a3dab429372f1fa1b99d523b9d1dfa714834f3de3fd93d18bb962.svg"
+    },
+    {
+      "asset_path": "logos/8e83e4503e4f55503c6770650f0dfe89e975b6e0393420356b1d5b6030e26887.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8e83e4503e4f55503c6770650f0dfe89e975b6e0393420356b1d5b6030e26887",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Philippine Bank of Communications",
+      "source_name": "legacy",
+      "source_qid": "Q7184974",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8e83e4503e4f55503c6770650f0dfe89e975b6e0393420356b1d5b6030e26887.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7184974",
+  "lookup_name": "Philippine Bank of Communications",
+  "member_canonical_brand_ids": [
+    "qid:Q7184974"
+  ],
+  "member_qids": [
+    "Q7184974"
+  ],
+  "official_websites": [
+    "https://www.pbcom.com.ph/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pbcom.com.ph"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

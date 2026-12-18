@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "D&B",
+    "Dave & Buster's",
+    "ڈیو اینڈ بسٹرز",
+    "デイブ＆バスターズ",
+    "戴宝氏",
+    "戴寶氏"
+  ],
+  "all_legitimate_domains": [
+    "daveandbusters.com"
+  ],
+  "direct_domains": [
+    "daveandbusters.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "daveandbusters.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/57ce1ac3766a0e6aa5e2bababfad0e712ff6d073ec65d939e0cb2ce60724197a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "57ce1ac3766a0e6aa5e2bababfad0e712ff6d073ec65d939e0cb2ce60724197a",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Dave & Buster's",
+      "source_name": "legacy",
+      "source_qid": "Q5228205",
+      "source_role": "BASE",
+      "source_asset_path": "assets/57ce1ac3766a0e6aa5e2bababfad0e712ff6d073ec65d939e0cb2ce60724197a.png"
+    },
+    {
+      "asset_path": "logos/762f885484e887a06379f3e43a5ba90b3a21e50431933b8bb013a507004e6819.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "762f885484e887a06379f3e43a5ba90b3a21e50431933b8bb013a507004e6819",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Dave & Buster's",
+      "source_name": "legacy",
+      "source_qid": "Q5228205",
+      "source_role": "BASE",
+      "source_asset_path": "assets/762f885484e887a06379f3e43a5ba90b3a21e50431933b8bb013a507004e6819.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5228205",
+  "lookup_name": "Dave & Buster's",
+  "member_canonical_brand_ids": [
+    "qid:Q5228205"
+  ],
+  "member_qids": [
+    "Q5228205"
+  ],
+  "official_websites": [
+    "http://www.daveandbusters.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "daveandbusters.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

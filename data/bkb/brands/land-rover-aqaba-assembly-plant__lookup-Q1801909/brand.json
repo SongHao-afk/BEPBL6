@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Land Rover Aqaba Assembly Plant",
+    "Land Rover Ma'an Assembly Plant",
+    "Land Rover Ma'an Assembly Plant Co., Ltd."
+  ],
+  "all_legitimate_domains": [
+    "landrover.com"
+  ],
+  "direct_domains": [
+    "landrover.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "landrover.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/48c3721b26aa180c5f97cab4cc3a67b40d283ccda868e0d44bde2f17afcf3c37.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "48c3721b26aa180c5f97cab4cc3a67b40d283ccda868e0d44bde2f17afcf3c37",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Land Rover Aqaba Assembly Plant",
+      "source_name": "legacy",
+      "source_qid": "Q1801909",
+      "source_role": "BASE",
+      "source_asset_path": "assets/48c3721b26aa180c5f97cab4cc3a67b40d283ccda868e0d44bde2f17afcf3c37.svg"
+    },
+    {
+      "asset_path": "logos/6b7b49cfadac56a16a7ba139aff897fba045b9f8e2cb7078b7b353e38296e20f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6b7b49cfadac56a16a7ba139aff897fba045b9f8e2cb7078b7b353e38296e20f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Land Rover Aqaba Assembly Plant",
+      "source_name": "legacy",
+      "source_qid": "Q1801909",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6b7b49cfadac56a16a7ba139aff897fba045b9f8e2cb7078b7b353e38296e20f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1801909",
+  "lookup_name": "Land Rover Aqaba Assembly Plant",
+  "member_canonical_brand_ids": [
+    "qid:Q1801909"
+  ],
+  "member_qids": [
+    "Q1801909"
+  ],
+  "official_websites": [
+    "http://www.landrover.com/me/en/lr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "landrover.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

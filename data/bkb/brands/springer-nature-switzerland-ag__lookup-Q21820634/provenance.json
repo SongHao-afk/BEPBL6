@@ -1,0 +1,32 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q21820634",
+  "member_canonical_brand_ids": [
+    "qid:Q21820634"
+  ],
+  "member_qids": [
+    "Q21820634"
+  ],
+  "source_assets": [
+    "audit-20261023/c544016ee76594d8767f4c497516574f44d0d70d7a4ec8a01511701004c56b34.svg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/c544016ee76594d8767f4c497516574f44d0d70d7a4ec8a01511701004c56b34.svg",
+          "source_url": "https://link.springer.com/oscar-static/images/logo-springernature-white-0689727e50.svg",
+          "source_page": "https://link.springer.com/brands/springer?error=cookies_not_supported&code=0c5bdb02-2936-4697-9692-7c9d242f8038"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Acme Industrial Laundry Company",
+    "Cintas",
+    "Cintas Corporation",
+    "سنتاس",
+    "سینتاس",
+    "সিনটাস",
+    "シンタス",
+    "信達思"
+  ],
+  "all_legitimate_domains": [
+    "cintas.com"
+  ],
+  "direct_domains": [
+    "cintas.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cintas.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/89da5623978e0aabc3bbbb4c923db9fafb33d83a6fc60c4ee805117ec4005e80.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "89da5623978e0aabc3bbbb4c923db9fafb33d83a6fc60c4ee805117ec4005e80",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Cintas",
+      "source_name": "legacy",
+      "source_qid": "Q1092571",
+      "source_role": "BASE",
+      "source_asset_path": "assets/89da5623978e0aabc3bbbb4c923db9fafb33d83a6fc60c4ee805117ec4005e80.svg"
+    },
+    {
+      "asset_path": "logos/e8845905bff430c348478efef7d277dc08a93c61cd26e62f585b57a89fa238a9.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e8845905bff430c348478efef7d277dc08a93c61cd26e62f585b57a89fa238a9",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Cintas",
+      "source_name": "legacy",
+      "source_qid": "Q1092571",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e8845905bff430c348478efef7d277dc08a93c61cd26e62f585b57a89fa238a9.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1092571",
+  "lookup_name": "Cintas",
+  "member_canonical_brand_ids": [
+    "qid:Q1092571"
+  ],
+  "member_qids": [
+    "Q1092571"
+  ],
+  "official_websites": [
+    "http://www.cintas.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cintas.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "GreenNet"
+  ],
+  "all_legitimate_domains": [
+    "gn.apc.org"
+  ],
+  "direct_domains": [
+    "gn.apc.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gn.apc.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/27abc8f9da3dca73c4c70f498fc2cdf48af8e4110a418d448e39ffcff9706697.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "27abc8f9da3dca73c4c70f498fc2cdf48af8e4110a418d448e39ffcff9706697",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "GreenNet",
+      "source_name": "legacy",
+      "source_qid": "Q5602215",
+      "source_role": "BASE",
+      "source_asset_path": "assets/27abc8f9da3dca73c4c70f498fc2cdf48af8e4110a418d448e39ffcff9706697.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5602215",
+  "lookup_name": "GreenNet",
+  "member_canonical_brand_ids": [
+    "qid:Q5602215"
+  ],
+  "member_qids": [
+    "Q5602215"
+  ],
+  "official_websites": [
+    "https://www.gn.apc.org"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "apc.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Empresa Provincial de la Energía de Santa Fe",
+    "EPESF"
+  ],
+  "all_legitimate_domains": [
+    "epe.santafe.gov.ar"
+  ],
+  "direct_domains": [
+    "epe.santafe.gov.ar"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "epe.santafe.gov.ar",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1e2c4a6b14c7a59fb3e18698902cc8e35b03d1d7db3ce56b9258e89ce6a9862c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1e2c4a6b14c7a59fb3e18698902cc8e35b03d1d7db3ce56b9258e89ce6a9862c",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Empresa Provincial de la Energía de Santa Fe",
+      "source_name": "legacy",
+      "source_qid": "Q132128310",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1e2c4a6b14c7a59fb3e18698902cc8e35b03d1d7db3ce56b9258e89ce6a9862c.svg"
+    },
+    {
+      "asset_path": "logos/a64007839aaace93bd44e63b2d05e05937160a3d4ffe1ac29bd981a20ac6063c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a64007839aaace93bd44e63b2d05e05937160a3d4ffe1ac29bd981a20ac6063c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Empresa Provincial de la Energía de Santa Fe",
+      "source_name": "legacy",
+      "source_qid": "Q132128310",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a64007839aaace93bd44e63b2d05e05937160a3d4ffe1ac29bd981a20ac6063c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q132128310",
+  "lookup_name": "Empresa Provincial de la Energía de Santa Fe",
+  "member_canonical_brand_ids": [
+    "qid:Q132128310"
+  ],
+  "member_qids": [
+    "Q132128310"
+  ],
+  "official_websites": [
+    "https://epe.santafe.gov.ar"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "santafe.gov.ar"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

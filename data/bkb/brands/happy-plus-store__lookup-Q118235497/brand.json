@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "FLAG SHOP",
+    "HAPPY PLUS STORE",
+    "ハッピープラスストア"
+  ],
+  "all_legitimate_domains": [
+    "store.hpplus.jp"
+  ],
+  "direct_domains": [
+    "store.hpplus.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "store.hpplus.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1a0f3d584c34251213cf24781d507435388782eca26e68d752808f08af22c69e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1a0f3d584c34251213cf24781d507435388782eca26e68d752808f08af22c69e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "HAPPY PLUS STORE",
+      "source_name": "legacy",
+      "source_qid": "Q118235497",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1a0f3d584c34251213cf24781d507435388782eca26e68d752808f08af22c69e.svg"
+    },
+    {
+      "asset_path": "logos/482d0e5e5ba30503501f8587749e8c69565143c8a71fe7d38b4820a5b02af3d5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "482d0e5e5ba30503501f8587749e8c69565143c8a71fe7d38b4820a5b02af3d5",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "HAPPY PLUS STORE",
+      "source_name": "legacy",
+      "source_qid": "Q118235497",
+      "source_role": "BASE",
+      "source_asset_path": "assets/482d0e5e5ba30503501f8587749e8c69565143c8a71fe7d38b4820a5b02af3d5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q118235497",
+  "lookup_name": "HAPPY PLUS STORE",
+  "member_canonical_brand_ids": [
+    "qid:Q118235497"
+  ],
+  "member_qids": [
+    "Q118235497"
+  ],
+  "official_websites": [
+    "https://store.hpplus.jp/fs/shop/default.aspx"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hpplus.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Méliuz"
+  ],
+  "all_legitimate_domains": [
+    "meliuz.com.br"
+  ],
+  "direct_domains": [
+    "meliuz.com.br"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "meliuz.com.br",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1e3ae885f0fc12d54445102838cba3c940d189a9e584bfc979cb46b58a830e08.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1e3ae885f0fc12d54445102838cba3c940d189a9e584bfc979cb46b58a830e08",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Méliuz",
+      "source_name": "legacy",
+      "source_qid": "Q20049860",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1e3ae885f0fc12d54445102838cba3c940d189a9e584bfc979cb46b58a830e08.svg"
+    },
+    {
+      "asset_path": "logos/2d8a8ee46b29487b4303bb8618f05a99f0888cb57bf11ac1c10c0fdb1e60b7e4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2d8a8ee46b29487b4303bb8618f05a99f0888cb57bf11ac1c10c0fdb1e60b7e4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Méliuz",
+      "source_name": "legacy",
+      "source_qid": "Q20049860",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2d8a8ee46b29487b4303bb8618f05a99f0888cb57bf11ac1c10c0fdb1e60b7e4.png"
+    },
+    {
+      "asset_path": "logos/cf7cf276d2003b6d48f8adb51ea58cebd26c777b82c7d92f488d7e46e80bd3e3.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "cf7cf276d2003b6d48f8adb51ea58cebd26c777b82c7d92f488d7e46e80bd3e3",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Méliuz",
+      "source_name": "legacy",
+      "source_qid": "Q20049860",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cf7cf276d2003b6d48f8adb51ea58cebd26c777b82c7d92f488d7e46e80bd3e3.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20049860",
+  "lookup_name": "Méliuz",
+  "member_canonical_brand_ids": [
+    "qid:Q20049860"
+  ],
+  "member_qids": [
+    "Q20049860"
+  ],
+  "official_websites": [
+    "http://meliuz.com.br"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "meliuz.com.br"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q11985226",
+  "member_canonical_brand_ids": [
+    "qid:Q11985226"
+  ],
+  "member_qids": [
+    "Q11985226"
+  ],
+  "source_assets": [
+    "assets/0c7a53f832a9b08183b0c202928464677d1de93d315b41766fc85811bb13d6a0.jpg",
+    "assets/120fb8715fc1f807baf6eae914a645fc2268fe2129af86b1248f5d102ae215ba.jpg",
+    "assets/729274979294c594ed898dbf323f3c18916bde60423e94b385f6b6fa07ea8cb3.png",
+    "assets/8f5f0f7f00e4f2fd13e80b0c66348eaa69a26e0ff293065a7750969e994248c1.png",
+    "assets/8fd1216144e200319f2437b2c768837414ffcb64cdc1aff19537c9f13ef1b359.png",
+    "assets/9ddf7ced18b7f3861f73a5f503cda53f071ad5a6abce0b4f6eba371e1f4747d8.png",
+    "assets/cc515fc66928554ad48e4f41bc5b2375565902087944eb9f69e7050d8ff1cbbe.png",
+    "assets/ddc0604a6966b25e0aa9ef2b188a0466b6375df94e18cd1275e1da17c6249e59.png",
+    "assets/eff9530790651a84ebdaafec6eed4c41c6531b4e94bc5c9cb0269b251d08eb72.jpg"
+  ]
+}

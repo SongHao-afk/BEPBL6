@@ -1,0 +1,73 @@
+{
+  "aliases": [
+    "Mawallafan University of Wisconsin Press",
+    "University of Wisconsin Press",
+    "UW Press",
+    "انتشارات دانشگاه ویسکانسین",
+    "یونیورسٹی آف وسکونسن پریس",
+    "ウィスコンシン大学出版会",
+    "ウィスコンシン大学出版局",
+    "ユニヴァーシティ・オヴ・ウィスコンシン・プレス",
+    "威斯康星大学出版社",
+    "威斯康辛大学出版社",
+    "威斯康辛大學出版社"
+  ],
+  "all_legitimate_domains": [
+    "uwpress.wisc.edu"
+  ],
+  "direct_domains": [
+    "uwpress.wisc.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "uwpress.wisc.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b02e0d5fb00310c671910a825409ae1bdd7d94b86632c859bad557321fb3ba2b.png",
+      "sha256": "b02e0d5fb00310c671910a825409ae1bdd7d94b86632c859bad557321fb3ba2b",
+      "detected_format": "PNG",
+      "canonical_content_type": "image/png",
+      "declared_content_type": "image/png",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/b02e0d5fb00310c671910a825409ae1bdd7d94b86632c859bad557321fb3ba2b.png",
+      "source_url": "https://uwpress.wisc.edu/extension/uwisc/design/uwisc/images/favicon.ico",
+      "source_page": "https://uwpress.wisc.edu"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "88b6110022a807745353c0115368dd46187b7581129ea2ad5de33594db30d288"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7896633",
+  "lookup_name": "University of Wisconsin Press",
+  "member_canonical_brand_ids": [
+    "qid:Q7896633"
+  ],
+  "member_qids": [
+    "Q7896633"
+  ],
+  "official_websites": [
+    "https://uwpress.wisc.edu/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wisc.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

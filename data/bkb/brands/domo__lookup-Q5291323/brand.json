@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Domo",
+    "Domo Technologies",
+    "Domo, Inc."
+  ],
+  "all_legitimate_domains": [
+    "domo.com"
+  ],
+  "direct_domains": [
+    "domo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "domo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/662b41a723d27c06169ff2801abf9ed451bb7bcb79885b8c8b1d6943ce50821a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "662b41a723d27c06169ff2801abf9ed451bb7bcb79885b8c8b1d6943ce50821a",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Domo",
+      "source_name": "legacy",
+      "source_qid": "Q5291323",
+      "source_role": "BASE",
+      "source_asset_path": "assets/662b41a723d27c06169ff2801abf9ed451bb7bcb79885b8c8b1d6943ce50821a.svg"
+    },
+    {
+      "asset_path": "logos/c36f56b2a1f285d43d1ed1c5ff7a843716daea39593ff6dc4484d13d17c9f30d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c36f56b2a1f285d43d1ed1c5ff7a843716daea39593ff6dc4484d13d17c9f30d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Domo",
+      "source_name": "legacy",
+      "source_qid": "Q5291323",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c36f56b2a1f285d43d1ed1c5ff7a843716daea39593ff6dc4484d13d17c9f30d.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5291323",
+  "lookup_name": "Domo",
+  "member_canonical_brand_ids": [
+    "qid:Q5291323"
+  ],
+  "member_qids": [
+    "Q5291323"
+  ],
+  "official_websites": [
+    "https://www.domo.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "domo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Telecom Niue",
+    "Telecom Niue Limited"
+  ],
+  "all_legitimate_domains": [
+    "telecomniue.com"
+  ],
+  "direct_domains": [
+    "telecomniue.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "telecomniue.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4e63ff85e6904e1ca0ad6510f68ed01fe6e19d348bda1a88b14c35c89056d35e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "4e63ff85e6904e1ca0ad6510f68ed01fe6e19d348bda1a88b14c35c89056d35e",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Telecom Niue",
+      "source_name": "legacy",
+      "source_qid": "Q128307202",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4e63ff85e6904e1ca0ad6510f68ed01fe6e19d348bda1a88b14c35c89056d35e.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q128307202",
+  "lookup_name": "Telecom Niue",
+  "member_canonical_brand_ids": [
+    "qid:Q128307202"
+  ],
+  "member_qids": [
+    "Q128307202"
+  ],
+  "official_websites": [
+    "https://telecomniue.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "telecomniue.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

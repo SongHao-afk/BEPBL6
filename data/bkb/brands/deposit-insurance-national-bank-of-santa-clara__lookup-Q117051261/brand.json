@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "Banco Nacional de Depósitos Asegurados de Santa Clara",
+    "Banco Nacional de Seguro de Depósitos de Santa Clara",
+    "Deposit Insurance National Bank",
+    "Deposit Insurance National Bank of Santa Clara",
+    "DINB",
+    "DINB of Santa Clara",
+    "DINBSC",
+    "FDIC as Receiver for Silicon Valley Bank",
+    "Silicon Valley Bank",
+    "SVB",
+    "圣克拉拉国家银行存款保险",
+    "圣克拉拉存款保险国家银行"
+  ],
+  "all_legitimate_domains": [
+    "fdic.gov"
+  ],
+  "direct_domains": [
+    "fdic.gov"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fdic.gov",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5544c888dd1c55892bb844e41b5a428a7ac6978863ead659e0b041579d585db6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "5544c888dd1c55892bb844e41b5a428a7ac6978863ead659e0b041579d585db6",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Deposit Insurance National Bank of Santa Clara",
+      "source_name": "legacy",
+      "source_qid": "Q117051261",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5544c888dd1c55892bb844e41b5a428a7ac6978863ead659e0b041579d585db6.svg"
+    },
+    {
+      "asset_path": "logos/6e283ad1a0ce92efc9672b3680ea412f74f457b9da854307bc7ec43f3480d939.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6e283ad1a0ce92efc9672b3680ea412f74f457b9da854307bc7ec43f3480d939",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Deposit Insurance National Bank of Santa Clara",
+      "source_name": "legacy",
+      "source_qid": "Q117051261",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6e283ad1a0ce92efc9672b3680ea412f74f457b9da854307bc7ec43f3480d939.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q117051261",
+  "lookup_name": "Deposit Insurance National Bank of Santa Clara",
+  "member_canonical_brand_ids": [
+    "qid:Q117051261"
+  ],
+  "member_qids": [
+    "Q117051261"
+  ],
+  "official_websites": [
+    "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/silicon-valley.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fdic.gov"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

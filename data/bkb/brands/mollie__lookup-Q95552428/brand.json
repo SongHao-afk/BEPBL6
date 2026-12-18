@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Mobile",
+    "Mollie",
+    "Mollie B.V."
+  ],
+  "all_legitimate_domains": [
+    "mollie.com"
+  ],
+  "direct_domains": [
+    "mollie.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mollie.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/64e7bf5150b8f1ff8c8cecad6a838cd2727cfadc24a689b771cb921e3cc38195.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "64e7bf5150b8f1ff8c8cecad6a838cd2727cfadc24a689b771cb921e3cc38195",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Mollie",
+      "source_name": "legacy",
+      "source_qid": "Q95552428",
+      "source_role": "BASE",
+      "source_asset_path": "assets/64e7bf5150b8f1ff8c8cecad6a838cd2727cfadc24a689b771cb921e3cc38195.png"
+    },
+    {
+      "asset_path": "logos/d5f706e45ab186a10dafc7a60620f6c1d1c076c4acd403fdeca1e3f6947e0d15.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d5f706e45ab186a10dafc7a60620f6c1d1c076c4acd403fdeca1e3f6947e0d15",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Mollie",
+      "source_name": "legacy",
+      "source_qid": "Q95552428",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d5f706e45ab186a10dafc7a60620f6c1d1c076c4acd403fdeca1e3f6947e0d15.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q95552428",
+  "lookup_name": "Mollie",
+  "member_canonical_brand_ids": [
+    "qid:Q95552428"
+  ],
+  "member_qids": [
+    "Q95552428"
+  ],
+  "official_websites": [
+    "https://www.mollie.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mollie.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

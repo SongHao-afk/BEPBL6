@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Banca 5",
+    "Banca ITB",
+    "isybank"
+  ],
+  "all_legitimate_domains": [
+    "isybank.com"
+  ],
+  "direct_domains": [
+    "isybank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "isybank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/85fa803d7d53d3125bcc6d552448b602b3627b523561092b31677e5f8162d479.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "85fa803d7d53d3125bcc6d552448b602b3627b523561092b31677e5f8162d479",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "isybank",
+      "source_name": "legacy",
+      "source_qid": "Q30889878",
+      "source_role": "BASE",
+      "source_asset_path": "assets/85fa803d7d53d3125bcc6d552448b602b3627b523561092b31677e5f8162d479.png"
+    },
+    {
+      "asset_path": "logos/a4ae7ae5a39c8637725e5cdbae2f03417302fd3b32b531660f6588371eb724cd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a4ae7ae5a39c8637725e5cdbae2f03417302fd3b32b531660f6588371eb724cd",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "isybank",
+      "source_name": "legacy",
+      "source_qid": "Q30889878",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a4ae7ae5a39c8637725e5cdbae2f03417302fd3b32b531660f6588371eb724cd.svg"
+    },
+    {
+      "asset_path": "logos/d94f673dd290077eb8650b51f783fc12c5324eaefd6e8b9c952d0fd20a4d21c8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d94f673dd290077eb8650b51f783fc12c5324eaefd6e8b9c952d0fd20a4d21c8",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "isybank",
+      "source_name": "legacy",
+      "source_qid": "Q30889878",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d94f673dd290077eb8650b51f783fc12c5324eaefd6e8b9c952d0fd20a4d21c8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30889878",
+  "lookup_name": "isybank",
+  "member_canonical_brand_ids": [
+    "qid:Q30889878"
+  ],
+  "member_qids": [
+    "Q30889878"
+  ],
+  "official_websites": [
+    "https://www.isybank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "isybank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

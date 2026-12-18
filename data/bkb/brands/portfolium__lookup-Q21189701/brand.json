@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Instructure",
+    "Portfolium"
+  ],
+  "all_legitimate_domains": [
+    "portfolium.com"
+  ],
+  "direct_domains": [
+    "portfolium.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "portfolium.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ec5371675e69a0b522b5758bcba3737606930cc3a19975cd2cd50d62108e485f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ec5371675e69a0b522b5758bcba3737606930cc3a19975cd2cd50d62108e485f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Portfolium",
+      "source_name": "legacy",
+      "source_qid": "Q21189701",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ec5371675e69a0b522b5758bcba3737606930cc3a19975cd2cd50d62108e485f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q21189701",
+  "lookup_name": "Portfolium",
+  "member_canonical_brand_ids": [
+    "qid:Q21189701"
+  ],
+  "member_qids": [
+    "Q21189701"
+  ],
+  "official_websites": [
+    "https://portfolium.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "portfolium.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

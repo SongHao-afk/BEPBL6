@@ -1,0 +1,118 @@
+{
+  "aliases": [
+    "drchrono"
+  ],
+  "all_legitimate_domains": [
+    "drchrono.com"
+  ],
+  "direct_domains": [
+    "drchrono.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "drchrono.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/13b06eb4db621f04e9fffe79e7c11007b89f8fd92b919a67240122d1054cc007.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "13b06eb4db621f04e9fffe79e7c11007b89f8fd92b919a67240122d1054cc007",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "drchrono",
+      "source_name": "legacy",
+      "source_qid": "Q5306192",
+      "source_role": "BASE",
+      "source_asset_path": "assets/13b06eb4db621f04e9fffe79e7c11007b89f8fd92b919a67240122d1054cc007.webp"
+    },
+    {
+      "asset_path": "logos/293399895d9c102c941751628d898d9f080e621d9bb8399d8d9cdb7ee5fecebb.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "293399895d9c102c941751628d898d9f080e621d9bb8399d8d9cdb7ee5fecebb",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "drchrono",
+      "source_name": "legacy",
+      "source_qid": "Q5306192",
+      "source_role": "BASE",
+      "source_asset_path": "assets/293399895d9c102c941751628d898d9f080e621d9bb8399d8d9cdb7ee5fecebb.webp"
+    },
+    {
+      "asset_path": "logos/7d579266ac2dba404dbb2117b34ed44bae48b3b64d0986fd8f4b846665f17439.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7d579266ac2dba404dbb2117b34ed44bae48b3b64d0986fd8f4b846665f17439",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "drchrono",
+      "source_name": "legacy",
+      "source_qid": "Q5306192",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7d579266ac2dba404dbb2117b34ed44bae48b3b64d0986fd8f4b846665f17439.webp"
+    },
+    {
+      "asset_path": "logos/b4575391ff85192d3510f6559446560325cc12500be86217e980f5c3c76d11db.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "b4575391ff85192d3510f6559446560325cc12500be86217e980f5c3c76d11db",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "drchrono",
+      "source_name": "legacy",
+      "source_qid": "Q5306192",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b4575391ff85192d3510f6559446560325cc12500be86217e980f5c3c76d11db.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5306192",
+  "lookup_name": "drchrono",
+  "member_canonical_brand_ids": [
+    "qid:Q5306192"
+  ],
+  "member_qids": [
+    "Q5306192"
+  ],
+  "official_websites": [
+    "http://drchrono.com",
+    "http://www.drchrono.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "drchrono.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

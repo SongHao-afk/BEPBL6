@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Oklahoma Geological Survey",
+    "הסקר הגאולוגי של אוקלהומה"
+  ],
+  "all_legitimate_domains": [
+    "ou.edu"
+  ],
+  "direct_domains": [
+    "ou.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ou.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0a379b4b233e1d450f77bfab4fc536976940a4e45352bc195a944ebefa654aa4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0a379b4b233e1d450f77bfab4fc536976940a4e45352bc195a944ebefa654aa4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Oklahoma Geological Survey",
+      "source_name": "legacy",
+      "source_qid": "Q21819322",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0a379b4b233e1d450f77bfab4fc536976940a4e45352bc195a944ebefa654aa4.png"
+    },
+    {
+      "asset_path": "logos/c262e4270278234f5dcf5a6c0bfed354e88b70b47ff4188ad3b260a39c80221c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c262e4270278234f5dcf5a6c0bfed354e88b70b47ff4188ad3b260a39c80221c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Oklahoma Geological Survey",
+      "source_name": "legacy",
+      "source_qid": "Q21819322",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c262e4270278234f5dcf5a6c0bfed354e88b70b47ff4188ad3b260a39c80221c.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q21819322",
+  "lookup_name": "Oklahoma Geological Survey",
+  "member_canonical_brand_ids": [
+    "qid:Q21819322"
+  ],
+  "member_qids": [
+    "Q21819322"
+  ],
+  "official_websites": [
+    "http://www.ou.edu/ogs"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ou.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

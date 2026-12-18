@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Hønefoss Sparebank"
+  ],
+  "all_legitimate_domains": [
+    "honefossbank.no"
+  ],
+  "direct_domains": [
+    "honefossbank.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "honefossbank.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/34b441c3e2d52ae842d4e1110f90637d026d6e5fd529de1dff5b56ad81a079ef.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "34b441c3e2d52ae842d4e1110f90637d026d6e5fd529de1dff5b56ad81a079ef",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Hønefoss Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q19375208",
+      "source_role": "BASE",
+      "source_asset_path": "assets/34b441c3e2d52ae842d4e1110f90637d026d6e5fd529de1dff5b56ad81a079ef.svg"
+    },
+    {
+      "asset_path": "logos/f6e23b2d6050f77926e2ab9bf7851330fa5b38a115f4212916139762f4881177.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "f6e23b2d6050f77926e2ab9bf7851330fa5b38a115f4212916139762f4881177",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Hønefoss Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q19375208",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f6e23b2d6050f77926e2ab9bf7851330fa5b38a115f4212916139762f4881177.webp"
+    },
+    {
+      "asset_path": "logos/fec3e66e0fe765d2fdb329ee13414f5bac014d542127b7334ff469299b927bee.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "fec3e66e0fe765d2fdb329ee13414f5bac014d542127b7334ff469299b927bee",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Hønefoss Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q19375208",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fec3e66e0fe765d2fdb329ee13414f5bac014d542127b7334ff469299b927bee.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q19375208",
+  "lookup_name": "Hønefoss Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q19375208"
+  ],
+  "member_qids": [
+    "Q19375208"
+  ],
+  "official_websites": [
+    "https://honefossbank.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "honefossbank.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

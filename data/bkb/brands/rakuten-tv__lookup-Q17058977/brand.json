@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "Rakuten ShowTime",
+    "Rakuten TV",
+    "乐天showTime",
+    "乐天视频网",
+    "楽天TV",
+    "楽天ショウタイム",
+    "樂天Show Time",
+    "樂天showTime",
+    "樂天TV",
+    "樂天視訊網",
+    "樂天視頻網",
+    "樂天電視",
+    "라쿠텐 TV"
+  ],
+  "all_legitimate_domains": [
+    "tv.rakuten.co.jp"
+  ],
+  "direct_domains": [
+    "tv.rakuten.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tv.rakuten.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1f4c9c7b8c0c7a0273c144505768861b7fc6dda998d8406a95d34d352bdef2ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "1f4c9c7b8c0c7a0273c144505768861b7fc6dda998d8406a95d34d352bdef2ed",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Rakuten TV",
+      "source_name": "legacy",
+      "source_qid": "Q17058977",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1f4c9c7b8c0c7a0273c144505768861b7fc6dda998d8406a95d34d352bdef2ed.png"
+    },
+    {
+      "asset_path": "logos/40b2a249327602e61d5468e7db4ba0c1775a6f478d796ee1cc39462824d8ce07.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "40b2a249327602e61d5468e7db4ba0c1775a6f478d796ee1cc39462824d8ce07",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Rakuten TV",
+      "source_name": "legacy",
+      "source_qid": "Q17058977",
+      "source_role": "BASE",
+      "source_asset_path": "assets/40b2a249327602e61d5468e7db4ba0c1775a6f478d796ee1cc39462824d8ce07.svg"
+    },
+    {
+      "asset_path": "logos/43b83db4948b04a3072ce264265452e59a65a4ccc4e32c710c73044ebf49ae86.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "43b83db4948b04a3072ce264265452e59a65a4ccc4e32c710c73044ebf49ae86",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Rakuten TV",
+      "source_name": "legacy",
+      "source_qid": "Q17058977",
+      "source_role": "BASE",
+      "source_asset_path": "assets/43b83db4948b04a3072ce264265452e59a65a4ccc4e32c710c73044ebf49ae86.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17058977",
+  "lookup_name": "Rakuten TV",
+  "member_canonical_brand_ids": [
+    "qid:Q17058977"
+  ],
+  "member_qids": [
+    "Q17058977"
+  ],
+  "official_websites": [
+    "https://tv.rakuten.co.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rakuten.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

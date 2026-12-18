@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Ngân hàng Tiên Phong",
+    "Tien Phong Bank",
+    "TPBank",
+    "先锋商业股份银行"
+  ],
+  "all_legitimate_domains": [
+    "tpb.vn"
+  ],
+  "direct_domains": [
+    "tpb.vn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tpb.vn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/47a9a02ac2051613d966a30cff55439f5442db05c7b64d94919ac7c8e28c65c0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "47a9a02ac2051613d966a30cff55439f5442db05c7b64d94919ac7c8e28c65c0",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Tien Phong Bank",
+      "source_name": "legacy",
+      "source_qid": "Q7801033",
+      "source_role": "BASE",
+      "source_asset_path": "assets/47a9a02ac2051613d966a30cff55439f5442db05c7b64d94919ac7c8e28c65c0.png"
+    },
+    {
+      "asset_path": "logos/97ffaa4f45c43f977fb653729c2f23c91a11297b535d10bb4ffa8a8e2152896c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "97ffaa4f45c43f977fb653729c2f23c91a11297b535d10bb4ffa8a8e2152896c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Tien Phong Bank",
+      "source_name": "legacy",
+      "source_qid": "Q7801033",
+      "source_role": "BASE",
+      "source_asset_path": "assets/97ffaa4f45c43f977fb653729c2f23c91a11297b535d10bb4ffa8a8e2152896c.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7801033",
+  "lookup_name": "Tien Phong Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q7801033"
+  ],
+  "member_qids": [
+    "Q7801033"
+  ],
+  "official_websites": [
+    "https://tpb.vn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tpb.vn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

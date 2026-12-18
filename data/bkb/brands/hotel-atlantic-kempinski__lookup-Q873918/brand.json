@@ -1,0 +1,56 @@
+{
+  "aliases": [
+    "Grand Hotel",
+    "Hotel Atlantic",
+    "Hotel Atlantic Kempinski",
+    "Hotel Atlantic Kempinski Hamburg",
+    "Kempinski Hotels",
+    "Kempinski Hotels S.A.",
+    "فندق أتلانتيك كمبنسكي",
+    "هتل آتلانتیک کمپینسکی",
+    "హోటల్ అట్లాంటిక్ హాంబర్గ్",
+    "ホテル・アトランティック"
+  ],
+  "all_legitimate_domains": [
+    "kempinski.com"
+  ],
+  "direct_domains": [
+    "kempinski.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kempinski.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "de4689b71313639ec8bb5098d13bf9ba3e7cefbc355e7dd6028e6df182026b62"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q873918",
+  "lookup_name": "Hotel Atlantic Kempinski",
+  "member_canonical_brand_ids": [
+    "qid:Q873918"
+  ],
+  "member_qids": [
+    "Q873918"
+  ],
+  "official_websites": [
+    "http://www.kempinski.com/de/hamburg/hotel-atlantic",
+    "http://www.kempinski.com/en/hamburg/hotel-atlantic/welcome/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kempinski.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

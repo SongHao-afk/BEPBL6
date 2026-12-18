@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Banco de Poupança e Crédito",
+    "Savings and Credit Bank",
+    "بنك بوبانسا وكريديتو",
+    "储蓄和信贷银行",
+    "儲蓄和信貸銀行"
+  ],
+  "all_legitimate_domains": [
+    "bpc.ao"
+  ],
+  "direct_domains": [
+    "bpc.ao"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bpc.ao",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/33028461805caf8260be8395b7de08f2f726ed38b5b7f15266a56e29ea03ded7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "33028461805caf8260be8395b7de08f2f726ed38b5b7f15266a56e29ea03ded7",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Savings and Credit Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4854132",
+      "source_role": "BASE",
+      "source_asset_path": "assets/33028461805caf8260be8395b7de08f2f726ed38b5b7f15266a56e29ea03ded7.png"
+    },
+    {
+      "asset_path": "logos/b178d2fa6e549cef8c5cd803b8548e562771a01bb918edf55688bab68509d5ee.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b178d2fa6e549cef8c5cd803b8548e562771a01bb918edf55688bab68509d5ee",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Savings and Credit Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4854132",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b178d2fa6e549cef8c5cd803b8548e562771a01bb918edf55688bab68509d5ee.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4854132",
+  "lookup_name": "Savings and Credit Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q4854132"
+  ],
+  "member_qids": [
+    "Q4854132"
+  ],
+  "official_websites": [
+    "http://www.bpc.ao/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bpc.ao"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

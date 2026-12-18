@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Hostnet",
+    "HostnetB.V., hostnet.nl"
+  ],
+  "all_legitimate_domains": [
+    "hostnet.nl"
+  ],
+  "direct_domains": [
+    "hostnet.nl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hostnet.nl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/abcb041e9e8768ae0174326254c118036b237c9170cf4d7aa10b9bb3ad637477.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "abcb041e9e8768ae0174326254c118036b237c9170cf4d7aa10b9bb3ad637477",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Hostnet",
+      "source_name": "legacy",
+      "source_qid": "Q141016376",
+      "source_role": "BASE",
+      "source_asset_path": "assets/abcb041e9e8768ae0174326254c118036b237c9170cf4d7aa10b9bb3ad637477.svg"
+    },
+    {
+      "asset_path": "logos/b3bd5a36a417e9dc4aca8388b848962fa0b3d5827ff6ce8165e312e1e653ca5f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "b3bd5a36a417e9dc4aca8388b848962fa0b3d5827ff6ce8165e312e1e653ca5f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Hostnet",
+      "source_name": "legacy",
+      "source_qid": "Q141016376",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b3bd5a36a417e9dc4aca8388b848962fa0b3d5827ff6ce8165e312e1e653ca5f.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "d45c7c288f184114be356a3f66d1672b4d95c3d5b816c758b0938425c448376c"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q141016376",
+  "lookup_name": "Hostnet",
+  "member_canonical_brand_ids": [
+    "qid:Q141016376"
+  ],
+  "member_qids": [
+    "Q141016376"
+  ],
+  "official_websites": [
+    "https://www.hostnet.nl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hostnet.nl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Trøgstad Sparebank"
+  ],
+  "all_legitimate_domains": [
+    "tsbank.no"
+  ],
+  "direct_domains": [
+    "tsbank.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tsbank.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/003bfe17fcb763414026832cff0785e9e7416b614b581f1e01666ac30639f9ae.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "003bfe17fcb763414026832cff0785e9e7416b614b581f1e01666ac30639f9ae",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Trøgstad Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073507",
+      "source_role": "BASE",
+      "source_asset_path": "assets/003bfe17fcb763414026832cff0785e9e7416b614b581f1e01666ac30639f9ae.svg"
+    },
+    {
+      "asset_path": "logos/1823f47caedc5d08bd26e6569329170542b3700e88b8fe3997793059356fdf0d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1823f47caedc5d08bd26e6569329170542b3700e88b8fe3997793059356fdf0d",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Trøgstad Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073507",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1823f47caedc5d08bd26e6569329170542b3700e88b8fe3997793059356fdf0d.svg"
+    },
+    {
+      "asset_path": "logos/73acd338c19b00a0a37fa4f6d1e63872a8013febb9aa5c70560caf3a8ec0eb3b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "73acd338c19b00a0a37fa4f6d1e63872a8013febb9aa5c70560caf3a8ec0eb3b",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Trøgstad Sparebank",
+      "source_name": "legacy",
+      "source_qid": "Q140073507",
+      "source_role": "BASE",
+      "source_asset_path": "assets/73acd338c19b00a0a37fa4f6d1e63872a8013febb9aa5c70560caf3a8ec0eb3b.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140073507",
+  "lookup_name": "Trøgstad Sparebank",
+  "member_canonical_brand_ids": [
+    "qid:Q140073507"
+  ],
+  "member_qids": [
+    "Q140073507"
+  ],
+  "official_websites": [
+    "https://www.tsbank.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tsbank.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

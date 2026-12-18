@@ -1,0 +1,23 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q7129795",
+  "member_canonical_brand_ids": [
+    "qid:Q7129795"
+  ],
+  "member_qids": [
+    "Q7129795"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.pfu.ricoh.com/favicon.ico",
+      "asset_path": "logos/788ffa351b740436ff36fbc08982908e2c7b1213ba79c04719937e0a4429863e.png"
+    }
+  ]
+}

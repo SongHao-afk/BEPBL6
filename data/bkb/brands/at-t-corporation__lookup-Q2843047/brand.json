@@ -1,0 +1,87 @@
+{
+  "aliases": [
+    "American Telephone & Telegraph",
+    "American Telephone and Telegraph",
+    "American Telephone and Telegraph Company",
+    "American Telephone and Telegraph Corporation",
+    "AT&T",
+    "AT&T Corp",
+    "AT&T Corp.",
+    "AT&T Corporation",
+    "AT&T Korporasiyası",
+    "AT&Tコーポレーション",
+    "AT&T公司",
+    "תאגיד AT&T",
+    "التليفون والتلغراف الأمريكي",
+    "التيليفون و التلغراف الأمريكي",
+    "الهاتف و التلغراف الأمريكي",
+    "شركة إيه تي أند تي",
+    "شرکت تلفن و تلگراف آمریکا",
+    "এটিঅ্যান্ডটি কর্পোরেশন",
+    "美国电报电话公司",
+    "美国电讯公司",
+    "美国电话电报",
+    "美国电话电报公司",
+    "美國電報電話",
+    "美國電報電話公司",
+    "美國電話電報",
+    "美國電話電報公司",
+    "貝爾電話公司",
+    "미국전화전신회사"
+  ],
+  "all_legitimate_domains": [
+    "att.com"
+  ],
+  "direct_domains": [
+    "att.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "att.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d626c7c57ff528c3560569691b048639ea5ed19625fd68ade2acde6cbb4648d7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d626c7c57ff528c3560569691b048639ea5ed19625fd68ade2acde6cbb4648d7",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "AT&T Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q2843047",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d626c7c57ff528c3560569691b048639ea5ed19625fd68ade2acde6cbb4648d7.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2843047",
+  "lookup_name": "AT&T Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q2843047"
+  ],
+  "member_qids": [
+    "Q2843047"
+  ],
+  "official_websites": [
+    "http://www.att.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "att.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

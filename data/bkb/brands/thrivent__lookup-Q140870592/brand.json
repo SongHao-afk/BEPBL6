@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Thrivent"
+  ],
+  "all_legitimate_domains": [
+    "thrivent.com"
+  ],
+  "direct_domains": [
+    "thrivent.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "thrivent.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "f8a8d085a76ccffb0bc58d15d92066f35e5855b4e0155a5de66978b710272f13"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140870592",
+  "lookup_name": "Thrivent",
+  "member_canonical_brand_ids": [
+    "qid:Q140870592"
+  ],
+  "member_qids": [
+    "Q140870592"
+  ],
+  "official_websites": [
+    "https://www.thrivent.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "thrivent.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

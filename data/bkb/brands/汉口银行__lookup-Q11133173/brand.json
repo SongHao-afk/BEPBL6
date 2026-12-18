@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "汉口银行"
+  ],
+  "all_legitimate_domains": [
+    "hkbchina.com"
+  ],
+  "direct_domains": [
+    "hkbchina.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hkbchina.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "72b92b81af4b9a035fc40d27dfee2c553a2e9896f6a4541d22d7d2325a79b1f4"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11133173",
+  "lookup_name": "汉口银行",
+  "member_canonical_brand_ids": [
+    "qid:Q11133173"
+  ],
+  "member_qids": [
+    "Q11133173"
+  ],
+  "official_websites": [
+    "http://www.hkbchina.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hkbchina.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

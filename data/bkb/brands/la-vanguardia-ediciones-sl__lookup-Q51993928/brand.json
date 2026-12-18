@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "La Vanguardia Ediciones",
+    "La Vanguardia Ediciones, SL",
+    "ラ・バングアルディア・エディシオネス、SL"
+  ],
+  "all_legitimate_domains": [
+    "lavanguardia.com"
+  ],
+  "direct_domains": [
+    "lavanguardia.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lavanguardia.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5b76479f892b01c6573e5c65f49f80fa105e6c185a07d3466cb1b0a1dbda7744.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5b76479f892b01c6573e5c65f49f80fa105e6c185a07d3466cb1b0a1dbda7744",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "La Vanguardia Ediciones, SL",
+      "source_name": "legacy",
+      "source_qid": "Q51993928",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5b76479f892b01c6573e5c65f49f80fa105e6c185a07d3466cb1b0a1dbda7744.webp"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "cde728633303eaeeb08d1fbd92127d478fa242b790b99e5ac80b8be151f1ed31"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q51993928",
+  "lookup_name": "La Vanguardia Ediciones, SL",
+  "member_canonical_brand_ids": [
+    "qid:Q51993928"
+  ],
+  "member_qids": [
+    "Q51993928"
+  ],
+  "official_websites": [
+    "http://www.lavanguardia.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lavanguardia.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

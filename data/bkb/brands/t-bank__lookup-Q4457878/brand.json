@@ -1,0 +1,119 @@
+{
+  "aliases": [
+    "T-Bank",
+    "T-Bank (Rusya)",
+    "TCS",
+    "Tinkoff (pankki)",
+    "Tinkoff Bank",
+    "Tinkoff Credit Systems",
+    "ÐÐ Â«Ð¢ÐÐ°Ð½ÐºÂ»",
+    "Ð¢âÐÐ°Ð½Ðº",
+    "Банк Тинькофф",
+    "Т-Банк",
+    "Т-бонк",
+    "ТБанк",
+    "Тинкофф бонк",
+    "Тинькофф банк",
+    "Тинькофф Кредитные Системы",
+    "ТКС-банк",
+    "בנק טינקוף",
+    "بانک تینکوف",
+    "مصرف تينكوف",
+    "チンコフ銀行",
+    "丁科夫銀行",
+    "京科夫银行"
+  ],
+  "all_legitimate_domains": [
+    "tbank.ru"
+  ],
+  "direct_domains": [
+    "tbank.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tbank.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/733fbb856c50a9d13d2119aaf7a27beed006d1919141bf2e6ca47b0eed9c0310.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "733fbb856c50a9d13d2119aaf7a27beed006d1919141bf2e6ca47b0eed9c0310",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "T-Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4457878",
+      "source_role": "BASE",
+      "source_asset_path": "assets/733fbb856c50a9d13d2119aaf7a27beed006d1919141bf2e6ca47b0eed9c0310.svg"
+    },
+    {
+      "asset_path": "logos/b19f8d69f3f3c6852615e2089d231a16e3702c67d4d5d51baab720ec0798097c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b19f8d69f3f3c6852615e2089d231a16e3702c67d4d5d51baab720ec0798097c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "T-Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4457878",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b19f8d69f3f3c6852615e2089d231a16e3702c67d4d5d51baab720ec0798097c.svg"
+    },
+    {
+      "asset_path": "logos/bea1efe3786b869ebe5ecbe7618ba0aab977dde72c64a284a4449a029af18571.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "bea1efe3786b869ebe5ecbe7618ba0aab977dde72c64a284a4449a029af18571",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "T-Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4457878",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bea1efe3786b869ebe5ecbe7618ba0aab977dde72c64a284a4449a029af18571.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4457878",
+  "lookup_name": "T-Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q4457878"
+  ],
+  "member_qids": [
+    "Q4457878"
+  ],
+  "official_websites": [
+    "https://www.tbank.ru"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tbank.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

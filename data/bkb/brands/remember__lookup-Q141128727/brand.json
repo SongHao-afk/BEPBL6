@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Remember"
+  ],
+  "all_legitimate_domains": [
+    "remember.de"
+  ],
+  "direct_domains": [
+    "remember.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "remember.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6e962e2a1f96f0a5c5c7eb7a3223e9a5c980a04ad787ebba60c7f40b8b11b0a1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6e962e2a1f96f0a5c5c7eb7a3223e9a5c980a04ad787ebba60c7f40b8b11b0a1",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Remember",
+      "source_name": "legacy",
+      "source_qid": "Q141128727",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6e962e2a1f96f0a5c5c7eb7a3223e9a5c980a04ad787ebba60c7f40b8b11b0a1.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q141128727",
+  "lookup_name": "Remember",
+  "member_canonical_brand_ids": [
+    "qid:Q141128727"
+  ],
+  "member_qids": [
+    "Q141128727"
+  ],
+  "official_websites": [
+    "https://www.remember.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "remember.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

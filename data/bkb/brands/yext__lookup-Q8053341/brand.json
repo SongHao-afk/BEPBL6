@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Yext",
+    "Yext, Inc.",
+    "yext.com",
+    "یکست"
+  ],
+  "all_legitimate_domains": [
+    "yext.com"
+  ],
+  "direct_domains": [
+    "yext.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "yext.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/445f33f7b940fa9e3e3cea2ee9c1ff752688e465d85542738a3378bf9fe4b1bf.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "445f33f7b940fa9e3e3cea2ee9c1ff752688e465d85542738a3378bf9fe4b1bf",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Yext",
+      "source_name": "legacy",
+      "source_qid": "Q8053341",
+      "source_role": "BASE",
+      "source_asset_path": "assets/445f33f7b940fa9e3e3cea2ee9c1ff752688e465d85542738a3378bf9fe4b1bf.svg"
+    },
+    {
+      "asset_path": "logos/d6ace6d7c4550c28603e65a8ec4469752f364bb31752f5bb5f611de5cf6c6edb.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d6ace6d7c4550c28603e65a8ec4469752f364bb31752f5bb5f611de5cf6c6edb",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Yext",
+      "source_name": "legacy",
+      "source_qid": "Q8053341",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d6ace6d7c4550c28603e65a8ec4469752f364bb31752f5bb5f611de5cf6c6edb.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q8053341",
+  "lookup_name": "Yext",
+  "member_canonical_brand_ids": [
+    "qid:Q8053341"
+  ],
+  "member_qids": [
+    "Q8053341"
+  ],
+  "official_websites": [
+    "http://yext.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "yext.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

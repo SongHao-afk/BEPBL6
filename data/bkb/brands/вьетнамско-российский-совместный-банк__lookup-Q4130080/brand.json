@@ -1,0 +1,58 @@
+{
+  "aliases": [
+    "Вьетнамско-Российский Совместный Банк"
+  ],
+  "all_legitimate_domains": [
+    "vrbank.com.vn"
+  ],
+  "direct_domains": [
+    "vrbank.com.vn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vrbank.com.vn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/50ac239ce73b6d5c0198442f40022402bcde099770082580f74f59af9e13d940.png",
+      "sha256": "50ac239ce73b6d5c0198442f40022402bcde099770082580f74f59af9e13d940",
+      "detected_format": "PNG",
+      "canonical_content_type": "image/png",
+      "declared_content_type": "image/png",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/50ac239ce73b6d5c0198442f40022402bcde099770082580f74f59af9e13d940.png",
+      "source_url": "https://vrbank.com.vn/Uploads/Logo_LienKet/logo-VRB.png",
+      "source_page": "https://vrbank.com.vn"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4130080",
+  "lookup_name": "Вьетнамско-Российский Совместный Банк",
+  "member_canonical_brand_ids": [
+    "qid:Q4130080"
+  ],
+  "member_qids": [
+    "Q4130080"
+  ],
+  "official_websites": [
+    "http://www.vrbank.com.vn/GioithieuVrb.aspx?lang=rus//"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vrbank.com.vn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

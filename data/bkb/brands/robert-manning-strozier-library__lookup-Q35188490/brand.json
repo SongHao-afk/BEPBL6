@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Florida State University Robert Manning Strozier Library",
+    "Robert Manning Strozier Library",
+    "Strozier Library"
+  ],
+  "all_legitimate_domains": [
+    "lib.fsu.edu"
+  ],
+  "direct_domains": [
+    "lib.fsu.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lib.fsu.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1f54579b8b0ed198661674877526e21c4c9e34db91856ef63cf0e7399e742c65.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1f54579b8b0ed198661674877526e21c4c9e34db91856ef63cf0e7399e742c65",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Robert Manning Strozier Library",
+      "source_name": "legacy",
+      "source_qid": "Q35188490",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1f54579b8b0ed198661674877526e21c4c9e34db91856ef63cf0e7399e742c65.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "27f6088a70174cb6a72d3780cac4d49693b84d3aaf14cbb65fe87e7f2cbe91fe"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q35188490",
+  "lookup_name": "Robert Manning Strozier Library",
+  "member_canonical_brand_ids": [
+    "qid:Q35188490"
+  ],
+  "member_qids": [
+    "Q35188490"
+  ],
+  "official_websites": [
+    "https://www.lib.fsu.edu/robert-manning-strozier-library"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fsu.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

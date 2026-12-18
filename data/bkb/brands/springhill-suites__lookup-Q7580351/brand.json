@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "SpringHill Suites",
+    "SpringHill Suites by Marriott",
+    "SpringHill Suites by Marriott | Book Your Stay"
+  ],
+  "all_legitimate_domains": [
+    "springhillsuites.marriott.com"
+  ],
+  "direct_domains": [
+    "springhillsuites.marriott.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "springhillsuites.marriott.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/13f127ce0eaa64ebb00e45e3ae2f2cf516e0b46119a7988900e097b068b37197.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "13f127ce0eaa64ebb00e45e3ae2f2cf516e0b46119a7988900e097b068b37197",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "SpringHill Suites",
+      "source_name": "legacy",
+      "source_qid": "Q7580351",
+      "source_role": "BASE",
+      "source_asset_path": "assets/13f127ce0eaa64ebb00e45e3ae2f2cf516e0b46119a7988900e097b068b37197.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7580351",
+  "lookup_name": "SpringHill Suites",
+  "member_canonical_brand_ids": [
+    "qid:Q7580351"
+  ],
+  "member_qids": [
+    "Q7580351"
+  ],
+  "official_websites": [
+    "https://springhillsuites.marriott.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "marriott.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

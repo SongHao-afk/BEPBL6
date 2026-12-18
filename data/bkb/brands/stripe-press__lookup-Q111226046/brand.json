@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "Stripe Press"
+  ],
+  "all_legitimate_domains": [
+    "press.stripe.com"
+  ],
+  "direct_domains": [
+    "press.stripe.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "press.stripe.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7253e3eb4657773723a696a1f4ad9c8f62794191b9f09c1359db74a51d2d3ae5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7253e3eb4657773723a696a1f4ad9c8f62794191b9f09c1359db74a51d2d3ae5",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Stripe Press",
+      "source_name": "legacy",
+      "source_qid": "Q111226046",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7253e3eb4657773723a696a1f4ad9c8f62794191b9f09c1359db74a51d2d3ae5.svg"
+    },
+    {
+      "asset_path": "logos/af3bacdcd1badb3b4a7bb90428042e77f4169e075bceee8b3e8a8f3db4e181dd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "af3bacdcd1badb3b4a7bb90428042e77f4169e075bceee8b3e8a8f3db4e181dd",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Stripe Press",
+      "source_name": "legacy",
+      "source_qid": "Q111226046",
+      "source_role": "BASE",
+      "source_asset_path": "assets/af3bacdcd1badb3b4a7bb90428042e77f4169e075bceee8b3e8a8f3db4e181dd.png"
+    },
+    {
+      "asset_path": "logos/cb86ad335799c963a12003be1ef5ca21afe578fb4fa0592dd344294b42a5aba2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "cb86ad335799c963a12003be1ef5ca21afe578fb4fa0592dd344294b42a5aba2",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Stripe Press",
+      "source_name": "legacy",
+      "source_qid": "Q111226046",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cb86ad335799c963a12003be1ef5ca21afe578fb4fa0592dd344294b42a5aba2.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "614c05ab30d918704b3610cfcafa734d27103dad491d079689380236b1f6a960"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111226046",
+  "lookup_name": "Stripe Press",
+  "member_canonical_brand_ids": [
+    "qid:Q111226046"
+  ],
+  "member_qids": [
+    "Q111226046"
+  ],
+  "official_websites": [
+    "https://press.stripe.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "stripe.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

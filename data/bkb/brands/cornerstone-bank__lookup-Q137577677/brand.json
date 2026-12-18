@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Cornerstone Bank"
+  ],
+  "all_legitimate_domains": [
+    "cornerstonebank.com"
+  ],
+  "direct_domains": [
+    "cornerstonebank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cornerstonebank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/103a62c57e9eebc956d45efb555fe76319cab7b4f9515e158cf47fd00fc422e4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "103a62c57e9eebc956d45efb555fe76319cab7b4f9515e158cf47fd00fc422e4",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Cornerstone Bank",
+      "source_name": "legacy",
+      "source_qid": "Q137577677",
+      "source_role": "BASE",
+      "source_asset_path": "assets/103a62c57e9eebc956d45efb555fe76319cab7b4f9515e158cf47fd00fc422e4.png"
+    },
+    {
+      "asset_path": "logos/2ea7d6cb6e484874f969602019474b31d44b0a0750c40cce38433a382195105e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2ea7d6cb6e484874f969602019474b31d44b0a0750c40cce38433a382195105e",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Cornerstone Bank",
+      "source_name": "legacy",
+      "source_qid": "Q137577677",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2ea7d6cb6e484874f969602019474b31d44b0a0750c40cce38433a382195105e.png"
+    },
+    {
+      "asset_path": "logos/c12e0967620e343534ef04843adb49c060ebfa9f4d83862195b369055a24328a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c12e0967620e343534ef04843adb49c060ebfa9f4d83862195b369055a24328a",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Cornerstone Bank",
+      "source_name": "legacy",
+      "source_qid": "Q137577677",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c12e0967620e343534ef04843adb49c060ebfa9f4d83862195b369055a24328a.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q137577677",
+  "lookup_name": "Cornerstone Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q137577677"
+  ],
+  "member_qids": [
+    "Q137577677"
+  ],
+  "official_websites": [
+    "https://cornerstonebank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cornerstonebank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

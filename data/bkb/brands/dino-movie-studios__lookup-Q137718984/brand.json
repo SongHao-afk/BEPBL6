@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Dino Movie Studios",
+    "استوديوهات دينو موفي"
+  ],
+  "all_legitimate_domains": [
+    "dino-movie-s.github.io"
+  ],
+  "direct_domains": [
+    "dino-movie-s.github.io"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dino-movie-s.github.io",
+      "is_legitimate_domain": true,
+      "platform": "github.io",
+      "role": "HOSTED_TENANT",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/169ac903049de4a3661ef9cb0e93485a5325779cc68ae22170840a56a0c3006f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "169ac903049de4a3661ef9cb0e93485a5325779cc68ae22170840a56a0c3006f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Dino Movie Studios",
+      "source_name": "legacy",
+      "source_qid": "Q137718984",
+      "source_role": "BASE",
+      "source_asset_path": "assets/169ac903049de4a3661ef9cb0e93485a5325779cc68ae22170840a56a0c3006f.png"
+    },
+    {
+      "asset_path": "logos/555f046ba76ec4231ed48389bfa1ffb4f9fbf525d346580b94bd3b3dc6561b3f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "555f046ba76ec4231ed48389bfa1ffb4f9fbf525d346580b94bd3b3dc6561b3f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Dino Movie Studios",
+      "source_name": "legacy",
+      "source_qid": "Q137718984",
+      "source_role": "BASE",
+      "source_asset_path": "assets/555f046ba76ec4231ed48389bfa1ffb4f9fbf525d346580b94bd3b3dc6561b3f.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q137718984",
+  "lookup_name": "Dino Movie Studios",
+  "member_canonical_brand_ids": [
+    "qid:Q137718984"
+  ],
+  "member_qids": [
+    "Q137718984"
+  ],
+  "official_websites": [
+    "https://dino-movie-s.github.io/DinoMovieStudios/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "github.io"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

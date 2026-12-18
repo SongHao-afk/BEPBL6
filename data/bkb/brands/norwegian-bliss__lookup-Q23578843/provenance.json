@@ -1,0 +1,41 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q23578843",
+  "member_canonical_brand_ids": [
+    "qid:Q23578843"
+  ],
+  "member_qids": [
+    "Q23578843"
+  ],
+  "source_assets": [
+    "assets/12c2780ae8ce1ff41b893f1eb3407cda0677ae0a05422a0bd1417954853fe0de.avif",
+    "assets/22b80bd7981680c891d6a4f7e172fcfb91e67d0076bc1007e9bb114a29772fca.jpg",
+    "assets/297dee17750950510a13f065cb9fc5d1640a4788cecd765501ec1932dd780223.avif",
+    "assets/908197f3571e5fd21ca7a1866c945230a55939ababf0c0f61e905fd37d46bca7.webp",
+    "assets/c5193a0a8ec9ab4b1fe85c51e14664220a56a594e462067600df018c10442559.avif",
+    "assets/f7e34a78a2acb287b32408a754085b0e0506b3eebf1729832f41439783b989a5.avif",
+    "assets/fd846240c65b4ea2a261a70759489f4459ca078e92b595e36d63217b2e773a17.avif"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.ncl.com/content/experience-fragments/ncl/in/en/site/header/master/_jcr_content/root/header/logo%20image.coreimg.svg/1792100029478/logo-ncl-black.svg",
+      "asset_path": "logos/793a58944017cc1111369be819a98010d3ce83b7530215eb90415fcd4bb44425.svg"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.ncl.com/content/experience-fragments/ncl/in/en/site/header/master/_jcr_content/root/header/mobile%20logo%20image.coreimg.svg/1792100029491/logo-ncl-shield-black.svg",
+      "asset_path": "logos/4cd0725b5705ae494251228cb3eabd2f4c018308e35acf3fa1818b258dde3ef2.svg"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.ncl.com/favicon.ico",
+      "asset_path": "logos/6e68b7673c17727294386785f0d938363d9ca7c43756998d8b4a3e768d0be2d7.png"
+    }
+  ]
+}

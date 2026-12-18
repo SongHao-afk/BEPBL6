@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Globo Play",
+    "Globoplay",
+    "グローボプレイ",
+    "環球點播"
+  ],
+  "all_legitimate_domains": [
+    "globoplay.globo.com"
+  ],
+  "direct_domains": [
+    "globoplay.globo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "globoplay.globo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/17d3528c0b3aebc58d876a8335622ecedc1c42646efa4f7845e5fa19f78b609a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "17d3528c0b3aebc58d876a8335622ecedc1c42646efa4f7845e5fa19f78b609a",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Globoplay",
+      "source_name": "legacy",
+      "source_qid": "Q10290155",
+      "source_role": "BASE",
+      "source_asset_path": "assets/17d3528c0b3aebc58d876a8335622ecedc1c42646efa4f7845e5fa19f78b609a.svg"
+    },
+    {
+      "asset_path": "logos/46901b7504f4b97eae529b05426782b54becd2b011ed5bcfce21c8c548609d2b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "46901b7504f4b97eae529b05426782b54becd2b011ed5bcfce21c8c548609d2b",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Globoplay",
+      "source_name": "legacy",
+      "source_qid": "Q10290155",
+      "source_role": "BASE",
+      "source_asset_path": "assets/46901b7504f4b97eae529b05426782b54becd2b011ed5bcfce21c8c548609d2b.svg"
+    },
+    {
+      "asset_path": "logos/92a05907a26c74786540d1a710b0a8c0615fa1f9b72737824a4874cdfcb7f22f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "92a05907a26c74786540d1a710b0a8c0615fa1f9b72737824a4874cdfcb7f22f",
+      "source_extension": ".svg",
+      "source_file": "logo_13.svg",
+      "source_folder": "Globoplay",
+      "source_name": "legacy",
+      "source_qid": "Q10290155",
+      "source_role": "BASE",
+      "source_asset_path": "assets/92a05907a26c74786540d1a710b0a8c0615fa1f9b72737824a4874cdfcb7f22f.svg"
+    },
+    {
+      "asset_path": "logos/bfea8bd000e40e9ca26ea2c7787995db39eea5c36e1523a8f6fea3ac930ab516.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "bfea8bd000e40e9ca26ea2c7787995db39eea5c36e1523a8f6fea3ac930ab516",
+      "source_extension": ".svg",
+      "source_file": "logo_12.svg",
+      "source_folder": "Globoplay",
+      "source_name": "legacy",
+      "source_qid": "Q10290155",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bfea8bd000e40e9ca26ea2c7787995db39eea5c36e1523a8f6fea3ac930ab516.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10290155",
+  "lookup_name": "Globoplay",
+  "member_canonical_brand_ids": [
+    "qid:Q10290155"
+  ],
+  "member_qids": [
+    "Q10290155"
+  ],
+  "official_websites": [
+    "https://globoplay.globo.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "globo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

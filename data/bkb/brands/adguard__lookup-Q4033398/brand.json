@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "AdGaurd",
+    "AdGuard",
+    "ادگارد",
+    "애드가드"
+  ],
+  "all_legitimate_domains": [
+    "adguard.com"
+  ],
+  "direct_domains": [
+    "adguard.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "adguard.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/fa4f754a2ed6253ae6a571400f1227ab616fced7846ef846c68463c08c3d8d79.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "fa4f754a2ed6253ae6a571400f1227ab616fced7846ef846c68463c08c3d8d79",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "AdGuard",
+      "source_name": "legacy",
+      "source_qid": "Q4033398",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fa4f754a2ed6253ae6a571400f1227ab616fced7846ef846c68463c08c3d8d79.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/Screenshot 2026-10-16 220307.png",
+      "sha256": "87b5b97e961e99d8f6fefb0d121a866fdc7e737008a9382dc1ee3f6d9c58719e"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4033398",
+  "lookup_name": "AdGuard",
+  "member_canonical_brand_ids": [
+    "qid:Q4033398"
+  ],
+  "member_qids": [
+    "Q4033398"
+  ],
+  "official_websites": [
+    "https://adguard.com",
+    "https://adguard.com/fr/welcome.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "adguard.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

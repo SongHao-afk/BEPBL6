@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "P&N Bank"
+  ],
+  "all_legitimate_domains": [
+    "pnbank.com.au"
+  ],
+  "direct_domains": [
+    "pnbank.com.au"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pnbank.com.au",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2dd74dfd6150e77e365c2c4c7714c66318fe2cb4b3acb226c746dc0eb19f6ecf.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2dd74dfd6150e77e365c2c4c7714c66318fe2cb4b3acb226c746dc0eb19f6ecf",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "P&N Bank",
+      "source_name": "legacy",
+      "source_qid": "Q18359036",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2dd74dfd6150e77e365c2c4c7714c66318fe2cb4b3acb226c746dc0eb19f6ecf.svg"
+    },
+    {
+      "asset_path": "logos/d1d20b226ed197b752d0b4407b9ac31139860cdaf3bd7a3b2fab2733da8e77de.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d1d20b226ed197b752d0b4407b9ac31139860cdaf3bd7a3b2fab2733da8e77de",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "P&N Bank",
+      "source_name": "legacy",
+      "source_qid": "Q18359036",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d1d20b226ed197b752d0b4407b9ac31139860cdaf3bd7a3b2fab2733da8e77de.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q18359036",
+  "lookup_name": "P&N Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q18359036"
+  ],
+  "member_qids": [
+    "Q18359036"
+  ],
+  "official_websites": [
+    "http://www.pnbank.com.au"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pnbank.com.au"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

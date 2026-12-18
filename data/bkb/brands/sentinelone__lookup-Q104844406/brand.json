@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "SentinelOne",
+    "SentinelOne, Inc.",
+    "סנטינל וואן",
+    "센티넬원"
+  ],
+  "all_legitimate_domains": [
+    "sentinelone.com"
+  ],
+  "direct_domains": [
+    "sentinelone.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sentinelone.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1fc8c640cd3e4724eff44b36cac4b48075b60bdef03cdd653e4ff9092b2eea41.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1fc8c640cd3e4724eff44b36cac4b48075b60bdef03cdd653e4ff9092b2eea41",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "SentinelOne",
+      "source_name": "legacy",
+      "source_qid": "Q104844406",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1fc8c640cd3e4724eff44b36cac4b48075b60bdef03cdd653e4ff9092b2eea41.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q104844406",
+  "lookup_name": "SentinelOne",
+  "member_canonical_brand_ids": [
+    "qid:Q104844406"
+  ],
+  "member_qids": [
+    "Q104844406"
+  ],
+  "official_websites": [
+    "http://www.sentinelone.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sentinelone.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,118 @@
+{
+  "aliases": [
+    "HURR",
+    "HURR Limited"
+  ],
+  "all_legitimate_domains": [
+    "hurrcollective.com"
+  ],
+  "direct_domains": [
+    "hurrcollective.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hurrcollective.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/376f13afbea886feb0aa1b4a8731cf75d8a2bb83c129a0bde6371bf443d35d4f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "376f13afbea886feb0aa1b4a8731cf75d8a2bb83c129a0bde6371bf443d35d4f",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "HURR",
+      "source_name": "legacy",
+      "source_qid": "Q130325432",
+      "source_role": "BASE",
+      "source_asset_path": "assets/376f13afbea886feb0aa1b4a8731cf75d8a2bb83c129a0bde6371bf443d35d4f.png"
+    },
+    {
+      "asset_path": "logos/3c60c0504c1616036d0662831de9d88ae9858325dcf6f66d2d4d8d31c3e76a37.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3c60c0504c1616036d0662831de9d88ae9858325dcf6f66d2d4d8d31c3e76a37",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "HURR",
+      "source_name": "legacy",
+      "source_qid": "Q130325432",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3c60c0504c1616036d0662831de9d88ae9858325dcf6f66d2d4d8d31c3e76a37.svg"
+    },
+    {
+      "asset_path": "logos/9bcdaaae015ee4024e24189187d49da43e992ee1d6904a37a5caf3eaa299351a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9bcdaaae015ee4024e24189187d49da43e992ee1d6904a37a5caf3eaa299351a",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "HURR",
+      "source_name": "legacy",
+      "source_qid": "Q130325432",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9bcdaaae015ee4024e24189187d49da43e992ee1d6904a37a5caf3eaa299351a.png"
+    },
+    {
+      "asset_path": "logos/d84d30b3012cccb33eb655d83baa98f30f2c2f4c027acbec9b3e3fe838299fc2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d84d30b3012cccb33eb655d83baa98f30f2c2f4c027acbec9b3e3fe838299fc2",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "HURR",
+      "source_name": "legacy",
+      "source_qid": "Q130325432",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d84d30b3012cccb33eb655d83baa98f30f2c2f4c027acbec9b3e3fe838299fc2.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q130325432",
+  "lookup_name": "HURR",
+  "member_canonical_brand_ids": [
+    "qid:Q130325432"
+  ],
+  "member_qids": [
+    "Q130325432"
+  ],
+  "official_websites": [
+    "https://www.hurrcollective.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hurrcollective.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

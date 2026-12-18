@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Amazon Japan",
+    "Amazon Japan G.K.",
+    "Amazon.co.jp",
+    "アマゾン",
+    "アマゾンジャパン",
+    "アマゾンジャパン合同会社",
+    "亚马逊日本",
+    "亚马逊日本株式会社",
+    "亞馬遜日本"
+  ],
+  "all_legitimate_domains": [
+    "amazon.co.jp"
+  ],
+  "direct_domains": [
+    "amazon.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "amazon.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3cf47ddd8aa6d74830d9f218b2d339253f5863af29ff45a1ccabfb2ffe5f7e4a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3cf47ddd8aa6d74830d9f218b2d339253f5863af29ff45a1ccabfb2ffe5f7e4a",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Amazon.co.jp",
+      "source_name": "legacy",
+      "source_qid": "Q10846439",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3cf47ddd8aa6d74830d9f218b2d339253f5863af29ff45a1ccabfb2ffe5f7e4a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10846439",
+  "lookup_name": "Amazon.co.jp",
+  "member_canonical_brand_ids": [
+    "qid:Q10846439"
+  ],
+  "member_qids": [
+    "Q10846439"
+  ],
+  "official_websites": [
+    "https://www.amazon.co.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amazon.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

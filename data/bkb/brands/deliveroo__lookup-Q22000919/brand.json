@@ -1,0 +1,105 @@
+{
+  "aliases": [
+    "Deliveroo",
+    "Deliveroo Italy s.r.l.",
+    "Roofoods",
+    "Roofoods Ltd.",
+    "دلیورو",
+    "デリバルー",
+    "戶戶送",
+    "딜리버루"
+  ],
+  "all_legitimate_domains": [
+    "deliveroo.co.uk"
+  ],
+  "direct_domains": [
+    "deliveroo.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "deliveroo.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/32be53c5e9ff49f836c602f0a6ba974de4548df61c2dcde0cceda53463d16357.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "32be53c5e9ff49f836c602f0a6ba974de4548df61c2dcde0cceda53463d16357",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Deliveroo",
+      "source_name": "legacy",
+      "source_qid": "Q22000919",
+      "source_role": "BASE",
+      "source_asset_path": "assets/32be53c5e9ff49f836c602f0a6ba974de4548df61c2dcde0cceda53463d16357.svg"
+    },
+    {
+      "asset_path": "logos/b513504329238510bd49a82a8db8f6d8941f58d7f26b4411a8fa6f0ec7d336ab.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "b513504329238510bd49a82a8db8f6d8941f58d7f26b4411a8fa6f0ec7d336ab",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Deliveroo",
+      "source_name": "legacy",
+      "source_qid": "Q22000919",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b513504329238510bd49a82a8db8f6d8941f58d7f26b4411a8fa6f0ec7d336ab.png"
+    },
+    {
+      "asset_path": "logos/c76bbdba8f254c47bb8ee4ebb7bfdd86a6aba22bb1015bfb63afc69bb82edbdc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c76bbdba8f254c47bb8ee4ebb7bfdd86a6aba22bb1015bfb63afc69bb82edbdc",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Deliveroo",
+      "source_name": "legacy",
+      "source_qid": "Q22000919",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c76bbdba8f254c47bb8ee4ebb7bfdd86a6aba22bb1015bfb63afc69bb82edbdc.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q22000919",
+  "lookup_name": "Deliveroo",
+  "member_canonical_brand_ids": [
+    "qid:Q22000919"
+  ],
+  "member_qids": [
+    "Q22000919"
+  ],
+  "official_websites": [
+    "https://deliveroo.co.uk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "deliveroo.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

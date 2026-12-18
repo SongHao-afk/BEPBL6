@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "Caixa",
+    "Caixa Geral de Depósitos",
+    "Caixa Geral de Depósitos (CGD)",
+    "Caixa Geral de Depósitos, Crédito e Previdência",
+    "Caixa Geral de Depósitos, S.A.",
+    "CGD",
+    "كايكسا جيرال دي ديبوسيتوس",
+    "ポルトガル貯蓄銀行",
+    "一般现金存款",
+    "葡國儲蓄信貸銀行",
+    "葡萄牙儲金總局",
+    "葡萄牙通用储蓄银行"
+  ],
+  "all_legitimate_domains": [
+    "cgd.pt"
+  ],
+  "direct_domains": [
+    "cgd.pt"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cgd.pt",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3bef05eb249e6d2cbfccaa296e8cf186416e2aaeefa1002540728e49ed05258d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "3bef05eb249e6d2cbfccaa296e8cf186416e2aaeefa1002540728e49ed05258d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Caixa Geral de Depósitos",
+      "source_name": "legacy",
+      "source_qid": "Q1026044",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3bef05eb249e6d2cbfccaa296e8cf186416e2aaeefa1002540728e49ed05258d.png"
+    },
+    {
+      "asset_path": "logos/f0e6e0f46225429f8f13cfd1e770d9200722636d2febc8456de8db5b69ff3efd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f0e6e0f46225429f8f13cfd1e770d9200722636d2febc8456de8db5b69ff3efd",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Caixa Geral de Depósitos",
+      "source_name": "legacy",
+      "source_qid": "Q1026044",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f0e6e0f46225429f8f13cfd1e770d9200722636d2febc8456de8db5b69ff3efd.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1026044",
+  "lookup_name": "Caixa Geral de Depósitos",
+  "member_canonical_brand_ids": [
+    "qid:Q1026044"
+  ],
+  "member_qids": [
+    "Q1026044"
+  ],
+  "official_websites": [
+    "https://www.cgd.pt"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cgd.pt"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

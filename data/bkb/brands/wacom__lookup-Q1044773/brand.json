@@ -1,0 +1,127 @@
+{
+  "aliases": [
+    "Wacom",
+    "Wacom Co., Ltd.",
+    "ואקום (חברה)",
+    "قلم وکوم",
+    "واکوم",
+    "وکوم",
+    "วาคอม",
+    "ワコム",
+    "和冠",
+    "株式会社ワコム",
+    "와콤"
+  ],
+  "all_legitimate_domains": [
+    "wacom.com"
+  ],
+  "direct_domains": [
+    "wacom.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wacom.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/110380569908a315970cf49cbf35db0d3ba0fd5cce1c74a08dacb6d9b2dc9f04.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "110380569908a315970cf49cbf35db0d3ba0fd5cce1c74a08dacb6d9b2dc9f04",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Wacom",
+      "source_name": "legacy",
+      "source_qid": "Q1044773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/110380569908a315970cf49cbf35db0d3ba0fd5cce1c74a08dacb6d9b2dc9f04.svg"
+    },
+    {
+      "asset_path": "logos/5ce54f02cedd69e20822699888b593af9b9d901b8947b9611da32a3c19d428b0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5ce54f02cedd69e20822699888b593af9b9d901b8947b9611da32a3c19d428b0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Wacom",
+      "source_name": "legacy",
+      "source_qid": "Q1044773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5ce54f02cedd69e20822699888b593af9b9d901b8947b9611da32a3c19d428b0.png"
+    },
+    {
+      "asset_path": "logos/a7f4e6d07c44f4fdbc38a7babfd7406dc9043d5b1f92fec2eeb4e4fad698afd6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a7f4e6d07c44f4fdbc38a7babfd7406dc9043d5b1f92fec2eeb4e4fad698afd6",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Wacom",
+      "source_name": "legacy",
+      "source_qid": "Q1044773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a7f4e6d07c44f4fdbc38a7babfd7406dc9043d5b1f92fec2eeb4e4fad698afd6.svg"
+    },
+    {
+      "asset_path": "logos/d5359ec418f7d163c5b42b4d98777c4eb8508728bfc0d4b71f2f3074024a3f9d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d5359ec418f7d163c5b42b4d98777c4eb8508728bfc0d4b71f2f3074024a3f9d",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Wacom",
+      "source_name": "legacy",
+      "source_qid": "Q1044773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d5359ec418f7d163c5b42b4d98777c4eb8508728bfc0d4b71f2f3074024a3f9d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1044773",
+  "lookup_name": "Wacom",
+  "member_canonical_brand_ids": [
+    "qid:Q1044773"
+  ],
+  "member_qids": [
+    "Q1044773"
+  ],
+  "official_websites": [
+    "https://www.wacom.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wacom.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

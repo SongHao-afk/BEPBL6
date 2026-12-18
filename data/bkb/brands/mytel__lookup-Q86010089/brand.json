@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Mytel",
+    "မိုင်တဲလ်",
+    "緬甸電訊",
+    "缅甸电信"
+  ],
+  "all_legitimate_domains": [
+    "mytel.com.mm"
+  ],
+  "direct_domains": [
+    "mytel.com.mm"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mytel.com.mm",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8f1e0400127e888eb1ad6de069cba76e9d2e7a44fcbaffd07238e524208304fc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8f1e0400127e888eb1ad6de069cba76e9d2e7a44fcbaffd07238e524208304fc",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Mytel",
+      "source_name": "legacy",
+      "source_qid": "Q86010089",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f1e0400127e888eb1ad6de069cba76e9d2e7a44fcbaffd07238e524208304fc.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q86010089",
+  "lookup_name": "Mytel",
+  "member_canonical_brand_ids": [
+    "qid:Q86010089"
+  ],
+  "member_qids": [
+    "Q86010089"
+  ],
+  "official_websites": [
+    "http://mytel.com.mm/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mytel.com.mm"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

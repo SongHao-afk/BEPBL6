@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Runway Catalog",
+    "Runway Catalog Inc.",
+    "Runway Catalogue",
+    "RunwayCatalog",
+    "RunwayCatalogue"
+  ],
+  "all_legitimate_domains": [
+    "runwaycatalog.com"
+  ],
+  "direct_domains": [
+    "runwaycatalog.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "runwaycatalog.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/63a3de782742d6a7344d27a65635cd54adb70df24f3ad5d86431c6bdf8707f96.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "63a3de782742d6a7344d27a65635cd54adb70df24f3ad5d86431c6bdf8707f96",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Runway Catalog",
+      "source_name": "legacy",
+      "source_qid": "Q140298448",
+      "source_role": "BASE",
+      "source_asset_path": "assets/63a3de782742d6a7344d27a65635cd54adb70df24f3ad5d86431c6bdf8707f96.avif"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "c8ef90c096f4e978d86eea72dd9626f7e88f358c25849e980f860b100b0e0c67"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140298448",
+  "lookup_name": "Runway Catalog",
+  "member_canonical_brand_ids": [
+    "qid:Q140298448"
+  ],
+  "member_qids": [
+    "Q140298448"
+  ],
+  "official_websites": [
+    "https://www.runwaycatalog.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "runwaycatalog.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

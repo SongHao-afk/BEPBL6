@@ -1,0 +1,135 @@
+{
+  "aliases": [
+    "River Island",
+    "Ривер Айланд",
+    "Ривер Исланд",
+    "РиверАйланд ру",
+    "РиверИсланд ру",
+    "ريفر أيلاند",
+    "ریور آئی لینڈ",
+    "রিভার আইল্যান্ড",
+    "リバーアイランド"
+  ],
+  "all_legitimate_domains": [
+    "riverisland.com",
+    "us.riverisland.com"
+  ],
+  "direct_domains": [
+    "riverisland.com",
+    "us.riverisland.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "riverisland.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "us.riverisland.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/56a7e0cd8601cb77adcb7b865b4345cf44c30948d2f3543f367ef750f7ecd79d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "56a7e0cd8601cb77adcb7b865b4345cf44c30948d2f3543f367ef750f7ecd79d",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "River Island",
+      "source_name": "legacy",
+      "source_qid": "Q2670328",
+      "source_role": "BASE",
+      "source_asset_path": "assets/56a7e0cd8601cb77adcb7b865b4345cf44c30948d2f3543f367ef750f7ecd79d.png"
+    },
+    {
+      "asset_path": "logos/8bbcbb38e15666f8da49606f311e78f2b94a3817654e7cfa86f47e5d0fa82159.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8bbcbb38e15666f8da49606f311e78f2b94a3817654e7cfa86f47e5d0fa82159",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "River Island",
+      "source_name": "legacy",
+      "source_qid": "Q2670328",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8bbcbb38e15666f8da49606f311e78f2b94a3817654e7cfa86f47e5d0fa82159.svg"
+    },
+    {
+      "asset_path": "logos/98bc70cb5203dd8a3e6e46fe2485f69a511c2e79423e23395baeaa4124d43292.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "98bc70cb5203dd8a3e6e46fe2485f69a511c2e79423e23395baeaa4124d43292",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "River Island",
+      "source_name": "legacy",
+      "source_qid": "Q2670328",
+      "source_role": "BASE",
+      "source_asset_path": "assets/98bc70cb5203dd8a3e6e46fe2485f69a511c2e79423e23395baeaa4124d43292.png"
+    },
+    {
+      "asset_path": "logos/f3addd7442e58403e432c1c107d91c3ab4e1203f40b1efe514cebd06cd5e5fc6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f3addd7442e58403e432c1c107d91c3ab4e1203f40b1efe514cebd06cd5e5fc6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "River Island",
+      "source_name": "legacy",
+      "source_qid": "Q2670328",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f3addd7442e58403e432c1c107d91c3ab4e1203f40b1efe514cebd06cd5e5fc6.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2670328",
+  "lookup_name": "River Island",
+  "member_canonical_brand_ids": [
+    "qid:Q2670328"
+  ],
+  "member_qids": [
+    "Q2670328"
+  ],
+  "official_websites": [
+    "https://us.riverisland.com/",
+    "https://www.riverisland.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "riverisland.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

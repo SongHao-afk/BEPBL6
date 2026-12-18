@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Ngân hàng Thương mại cổ phần Việt Á",
+    "VAB",
+    "VietABank"
+  ],
+  "all_legitimate_domains": [
+    "vietabank.com.vn"
+  ],
+  "direct_domains": [
+    "vietabank.com.vn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vietabank.com.vn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/63923a2bd7e1710c410679826f792cb6f8a4dbd59cbac4c50c19cc74b7076023.png",
+      "sha256": "63923a2bd7e1710c410679826f792cb6f8a4dbd59cbac4c50c19cc74b7076023",
+      "source_url": "https://vietabank.com.vn/Content/theme_btq/images/favicon.png",
+      "source_page": "https://vietabank.com.vn",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "asset_path": "logos/634cbaa3fd18a88812ecc88d3468d7602c0cf7caf5b0f22a7ac728097d1efc89.png",
+      "sha256": "634cbaa3fd18a88812ecc88d3468d7602c0cf7caf5b0f22a7ac728097d1efc89",
+      "source_url": "https://vietabank.com.vn/Content/theme_btq/images/icon-512.png",
+      "source_page": "https://vietabank.com.vn",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "c30a2f538df3d5905a870da6465eba04b6c79e67d2f24286d353134a6f74da58"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10800279",
+  "lookup_name": "VietABank",
+  "member_canonical_brand_ids": [
+    "qid:Q10800279"
+  ],
+  "member_qids": [
+    "Q10800279"
+  ],
+  "official_websites": [
+    "https://www.vietabank.com.vn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vietabank.com.vn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

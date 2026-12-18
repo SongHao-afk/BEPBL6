@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Raiffeisen Bank (Croatia)",
+    "Raiffeisen banka",
+    "Raiffeisenbank Austria d.d.",
+    "RBA"
+  ],
+  "all_legitimate_domains": [
+    "rba.hr"
+  ],
+  "direct_domains": [
+    "rba.hr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rba.hr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7d9b09135bf8afdbf3aaceba1494d90db4be054f41ac6574993982f14483899e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7d9b09135bf8afdbf3aaceba1494d90db4be054f41ac6574993982f14483899e",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Raiffeisen Bank (Croatia)",
+      "source_name": "legacy",
+      "source_qid": "Q125756787",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7d9b09135bf8afdbf3aaceba1494d90db4be054f41ac6574993982f14483899e.png"
+    },
+    {
+      "asset_path": "logos/7e2b16e0c39dcd9ec1137ed666e61fa524cecf875e8d518d9a420e25526ccb41.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7e2b16e0c39dcd9ec1137ed666e61fa524cecf875e8d518d9a420e25526ccb41",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Raiffeisen Bank (Croatia)",
+      "source_name": "legacy",
+      "source_qid": "Q125756787",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7e2b16e0c39dcd9ec1137ed666e61fa524cecf875e8d518d9a420e25526ccb41.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q125756787",
+  "lookup_name": "Raiffeisen Bank (Croatia)",
+  "member_canonical_brand_ids": [
+    "qid:Q125756787"
+  ],
+  "member_qids": [
+    "Q125756787"
+  ],
+  "official_websites": [
+    "https://www.rba.hr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rba.hr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

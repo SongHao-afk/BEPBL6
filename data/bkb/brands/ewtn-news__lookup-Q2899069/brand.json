@@ -1,0 +1,108 @@
+{
+  "aliases": [
+    "Catholic News Agency",
+    "CNA",
+    "EWTN News",
+    "סוכנות הידיעות הקתולית",
+    "وكالة الانباء الكاثوليكيه",
+    "ক্যাথলিক নিউজ এজেন্সি",
+    "カトリックニュースエージェンシー",
+    "カトリック通信社",
+    "天主教通訊社",
+    "美國天主教新聞社",
+    "가톨릭 뉴스 에이전시"
+  ],
+  "all_legitimate_domains": [
+    "catholicnewsagency.com"
+  ],
+  "direct_domains": [
+    "catholicnewsagency.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "catholicnewsagency.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/527d78775355a8b61c2392298920a2037987767929078e259b4d494edce4ba85.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "527d78775355a8b61c2392298920a2037987767929078e259b4d494edce4ba85",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "EWTN News",
+      "source_name": "legacy",
+      "source_qid": "Q2899069",
+      "source_role": "BASE",
+      "source_asset_path": "assets/527d78775355a8b61c2392298920a2037987767929078e259b4d494edce4ba85.svg"
+    },
+    {
+      "asset_path": "logos/93406ffaefd88499a67560d917c0f2402c9c7e4768e8468ee3f248c94baff830.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "93406ffaefd88499a67560d917c0f2402c9c7e4768e8468ee3f248c94baff830",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "EWTN News",
+      "source_name": "legacy",
+      "source_qid": "Q2899069",
+      "source_role": "BASE",
+      "source_asset_path": "assets/93406ffaefd88499a67560d917c0f2402c9c7e4768e8468ee3f248c94baff830.png"
+    },
+    {
+      "asset_path": "logos/f3ae2a75bf37e1a738113428a15a66db5f4411aeb2ddc2ca38b2b71436e2c20e.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f3ae2a75bf37e1a738113428a15a66db5f4411aeb2ddc2ca38b2b71436e2c20e",
+      "source_extension": ".webp",
+      "source_file": "logo_03.webp",
+      "source_folder": "EWTN News",
+      "source_name": "legacy",
+      "source_qid": "Q2899069",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f3ae2a75bf37e1a738113428a15a66db5f4411aeb2ddc2ca38b2b71436e2c20e.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2899069",
+  "lookup_name": "EWTN News",
+  "member_canonical_brand_ids": [
+    "qid:Q2899069"
+  ],
+  "member_qids": [
+    "Q2899069"
+  ],
+  "official_websites": [
+    "https://catholicnewsagency.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "catholicnewsagency.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

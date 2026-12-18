@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Rarible"
+  ],
+  "all_legitimate_domains": [
+    "rarible.com"
+  ],
+  "direct_domains": [
+    "rarible.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rarible.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7f51603bbd0273bcf89e8758159e68d1e7985eab5db7e1cb18d016d212cb5204.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7f51603bbd0273bcf89e8758159e68d1e7985eab5db7e1cb18d016d212cb5204",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Rarible",
+      "source_name": "legacy",
+      "source_qid": "Q111211295",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7f51603bbd0273bcf89e8758159e68d1e7985eab5db7e1cb18d016d212cb5204.png"
+    },
+    {
+      "asset_path": "logos/c585f77e2e470e18eadd0be03fd4d86c43d8d92fd8b198e947c8a6a22f694c8f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c585f77e2e470e18eadd0be03fd4d86c43d8d92fd8b198e947c8a6a22f694c8f",
+      "source_extension": ".png",
+      "source_file": "logo_12.png",
+      "source_folder": "Rarible",
+      "source_name": "legacy",
+      "source_qid": "Q111211295",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c585f77e2e470e18eadd0be03fd4d86c43d8d92fd8b198e947c8a6a22f694c8f.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111211295",
+  "lookup_name": "Rarible",
+  "member_canonical_brand_ids": [
+    "qid:Q111211295"
+  ],
+  "member_qids": [
+    "Q111211295"
+  ],
+  "official_websites": [
+    "https://rarible.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rarible.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

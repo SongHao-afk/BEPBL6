@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Mascom",
+    "Mascom Wireless"
+  ],
+  "all_legitimate_domains": [
+    "mascom.bw"
+  ],
+  "direct_domains": [
+    "mascom.bw"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mascom.bw",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b65343d5b0d55207e418ad8fc0c2588b25e955d54e955865d1f11db0470dd9f8.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "b65343d5b0d55207e418ad8fc0c2588b25e955d54e955865d1f11db0470dd9f8",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Mascom",
+      "source_name": "legacy",
+      "source_qid": "Q18356125",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b65343d5b0d55207e418ad8fc0c2588b25e955d54e955865d1f11db0470dd9f8.jpg"
+    },
+    {
+      "asset_path": "logos/b77a4e98b767d96b7ee1baf9495b129d5e5bafd01fed73d901926e2736b79fb8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b77a4e98b767d96b7ee1baf9495b129d5e5bafd01fed73d901926e2736b79fb8",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Mascom",
+      "source_name": "legacy",
+      "source_qid": "Q18356125",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b77a4e98b767d96b7ee1baf9495b129d5e5bafd01fed73d901926e2736b79fb8.png"
+    },
+    {
+      "asset_path": "logos/c78a5a8d8b4aaef7dcb68312d781854981b2fde4d57e305a9ae9a88b74ba5f42.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c78a5a8d8b4aaef7dcb68312d781854981b2fde4d57e305a9ae9a88b74ba5f42",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Mascom",
+      "source_name": "legacy",
+      "source_qid": "Q18356125",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c78a5a8d8b4aaef7dcb68312d781854981b2fde4d57e305a9ae9a88b74ba5f42.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q18356125",
+  "lookup_name": "Mascom",
+  "member_canonical_brand_ids": [
+    "qid:Q18356125"
+  ],
+  "member_qids": [
+    "Q18356125"
+  ],
+  "official_websites": [
+    "https://www.mascom.bw/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mascom.bw"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

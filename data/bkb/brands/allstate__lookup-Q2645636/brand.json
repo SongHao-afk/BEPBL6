@@ -1,0 +1,71 @@
+{
+  "aliases": [
+    "Allstate",
+    "Allstate Corporation",
+    "Allstate Insurance",
+    "The Allstate Corporation",
+    "آل سٹیٹ",
+    "آل‌استیت",
+    "أولستايت",
+    "オールステート",
+    "オールステート保険",
+    "好事达",
+    "好事達",
+    "올스테이트"
+  ],
+  "all_legitimate_domains": [
+    "allstate.com"
+  ],
+  "direct_domains": [
+    "allstate.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "allstate.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3cf9a4174513bffb36aba9430e50feea8667b6bc061de8e491c2f625bb2ee18f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3cf9a4174513bffb36aba9430e50feea8667b6bc061de8e491c2f625bb2ee18f",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Allstate",
+      "source_name": "legacy",
+      "source_qid": "Q2645636",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3cf9a4174513bffb36aba9430e50feea8667b6bc061de8e491c2f625bb2ee18f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2645636",
+  "lookup_name": "Allstate",
+  "member_canonical_brand_ids": [
+    "qid:Q2645636"
+  ],
+  "member_qids": [
+    "Q2645636"
+  ],
+  "official_websites": [
+    "https://www.allstate.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "allstate.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,119 @@
+{
+  "aliases": [
+    "Portal R7",
+    "R7",
+    "R7.com"
+  ],
+  "all_legitimate_domains": [
+    "r7.com"
+  ],
+  "direct_domains": [
+    "r7.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "r7.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1cb8109cca01b0a284849e567863270c73f26758ef2f8aef1b5c3e0cbc58bba2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1cb8109cca01b0a284849e567863270c73f26758ef2f8aef1b5c3e0cbc58bba2",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "R7",
+      "source_name": "legacy",
+      "source_qid": "Q10356556",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1cb8109cca01b0a284849e567863270c73f26758ef2f8aef1b5c3e0cbc58bba2.png"
+    },
+    {
+      "asset_path": "logos/82b781f338035c8f84a1554822f75c9314d939abb1cda634acf3a3ccc9bdefee.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "82b781f338035c8f84a1554822f75c9314d939abb1cda634acf3a3ccc9bdefee",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "R7",
+      "source_name": "legacy",
+      "source_qid": "Q10356556",
+      "source_role": "BASE",
+      "source_asset_path": "assets/82b781f338035c8f84a1554822f75c9314d939abb1cda634acf3a3ccc9bdefee.svg"
+    },
+    {
+      "asset_path": "logos/8fedaf35dcd347233d5df23dfe855ebb7ff0cdb012502d68a70ba1042403cf05.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8fedaf35dcd347233d5df23dfe855ebb7ff0cdb012502d68a70ba1042403cf05",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "R7",
+      "source_name": "legacy",
+      "source_qid": "Q10356556",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8fedaf35dcd347233d5df23dfe855ebb7ff0cdb012502d68a70ba1042403cf05.svg"
+    },
+    {
+      "asset_path": "logos/fe43f1ca5433ea0f158eb0bc2ca1849ed0e3cc4c5a0c4f3ea9661bcaa51880c3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fe43f1ca5433ea0f158eb0bc2ca1849ed0e3cc4c5a0c4f3ea9661bcaa51880c3",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "R7",
+      "source_name": "legacy",
+      "source_qid": "Q10356556",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fe43f1ca5433ea0f158eb0bc2ca1849ed0e3cc4c5a0c4f3ea9661bcaa51880c3.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10356556",
+  "lookup_name": "R7",
+  "member_canonical_brand_ids": [
+    "qid:Q10356556"
+  ],
+  "member_qids": [
+    "Q10356556"
+  ],
+  "official_websites": [
+    "https://www.r7.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "r7.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

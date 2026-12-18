@@ -1,0 +1,141 @@
+{
+  "aliases": [
+    "W Hotels",
+    "W 호텔",
+    "Wホテル",
+    "W飯店",
+    "Отели W",
+    "دبلیو هتلز"
+  ],
+  "all_legitimate_domains": [
+    "w-hotels.marriott.com"
+  ],
+  "direct_domains": [
+    "w-hotels.marriott.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "w-hotels.marriott.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/34b9dae91531028a59e64c7f3879e65f5c38bde878381b36cfd979c8e89b3d2c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "34b9dae91531028a59e64c7f3879e65f5c38bde878381b36cfd979c8e89b3d2c",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "W Hotels",
+      "source_name": "legacy",
+      "source_qid": "Q7958488",
+      "source_role": "BASE",
+      "source_asset_path": "assets/34b9dae91531028a59e64c7f3879e65f5c38bde878381b36cfd979c8e89b3d2c.webp"
+    },
+    {
+      "asset_path": "logos/60d00812bc1fa82caea4b15a6e714a7fbc0b521fff77bd0fd3b806568ac96fca.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "60d00812bc1fa82caea4b15a6e714a7fbc0b521fff77bd0fd3b806568ac96fca",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "W Hotels",
+      "source_name": "legacy",
+      "source_qid": "Q7958488",
+      "source_role": "BASE",
+      "source_asset_path": "assets/60d00812bc1fa82caea4b15a6e714a7fbc0b521fff77bd0fd3b806568ac96fca.webp"
+    },
+    {
+      "asset_path": "logos/82b7a44b00f1ece6a5f306272cc404d1da55c49f953c13b87448c46629c915e5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "82b7a44b00f1ece6a5f306272cc404d1da55c49f953c13b87448c46629c915e5",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "W Hotels",
+      "source_name": "legacy",
+      "source_qid": "Q7958488",
+      "source_role": "BASE",
+      "source_asset_path": "assets/82b7a44b00f1ece6a5f306272cc404d1da55c49f953c13b87448c46629c915e5.svg"
+    },
+    {
+      "asset_path": "logos/a6ff718daf44d8a1a6cec9249f83accfbf8606531e3bc32cc751b2f3bdd38afe.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a6ff718daf44d8a1a6cec9249f83accfbf8606531e3bc32cc751b2f3bdd38afe",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "W Hotels",
+      "source_name": "legacy",
+      "source_qid": "Q7958488",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a6ff718daf44d8a1a6cec9249f83accfbf8606531e3bc32cc751b2f3bdd38afe.webp"
+    },
+    {
+      "asset_path": "logos/c4889b95bb1f212dd27a0798a769a9a56ff5a97f5415da58d5dabbf989455bcf.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c4889b95bb1f212dd27a0798a769a9a56ff5a97f5415da58d5dabbf989455bcf",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "W Hotels",
+      "source_name": "legacy",
+      "source_qid": "Q7958488",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c4889b95bb1f212dd27a0798a769a9a56ff5a97f5415da58d5dabbf989455bcf.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7958488",
+  "lookup_name": "W Hotels",
+  "member_canonical_brand_ids": [
+    "qid:Q7958488"
+  ],
+  "member_qids": [
+    "Q7958488"
+  ],
+  "official_websites": [
+    "https://w-hotels.marriott.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "marriott.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

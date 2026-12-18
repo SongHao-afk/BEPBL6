@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "WebCatalog"
+  ],
+  "all_legitimate_domains": [
+    "webcatalog.io"
+  ],
+  "direct_domains": [
+    "webcatalog.io"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "webcatalog.io",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/06dddb27d43bdfc678d1bdd44cf0658f5dfc11bbc19f55bf67fc6cdf1c4a8391.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "06dddb27d43bdfc678d1bdd44cf0658f5dfc11bbc19f55bf67fc6cdf1c4a8391",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "WebCatalog",
+      "source_name": "legacy",
+      "source_qid": "Q136949054",
+      "source_role": "BASE",
+      "source_asset_path": "assets/06dddb27d43bdfc678d1bdd44cf0658f5dfc11bbc19f55bf67fc6cdf1c4a8391.png"
+    },
+    {
+      "asset_path": "logos/75b695693e2893f5a382f2f4648c79ee9910a2f506efbdfa970397549be41ebf.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "75b695693e2893f5a382f2f4648c79ee9910a2f506efbdfa970397549be41ebf",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "WebCatalog",
+      "source_name": "legacy",
+      "source_qid": "Q136949054",
+      "source_role": "BASE",
+      "source_asset_path": "assets/75b695693e2893f5a382f2f4648c79ee9910a2f506efbdfa970397549be41ebf.svg"
+    },
+    {
+      "asset_path": "logos/ef1f64a4b6aca4dcd439cf712ff21f50b2c83cf6f412d411484b3d256e328ad7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ef1f64a4b6aca4dcd439cf712ff21f50b2c83cf6f412d411484b3d256e328ad7",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "WebCatalog",
+      "source_name": "legacy",
+      "source_qid": "Q136949054",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ef1f64a4b6aca4dcd439cf712ff21f50b2c83cf6f412d411484b3d256e328ad7.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q136949054",
+  "lookup_name": "WebCatalog",
+  "member_canonical_brand_ids": [
+    "qid:Q136949054"
+  ],
+  "member_qids": [
+    "Q136949054"
+  ],
+  "official_websites": [
+    "https://webcatalog.io"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "webcatalog.io"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

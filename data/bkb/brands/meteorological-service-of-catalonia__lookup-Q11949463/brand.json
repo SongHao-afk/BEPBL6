@@ -1,0 +1,134 @@
+{
+  "aliases": [
+    "Meteocat",
+    "Meteorological Service of Catalonia",
+    "Servei Meteorològic",
+    "Servei Meteorològic de Catalunya",
+    "Service météorologique de Catalogne",
+    "Servicio Meteorológico de Cataluña",
+    "Servizo Meteorolóxico de Cataluña",
+    "SMC"
+  ],
+  "all_legitimate_domains": [
+    "en.meteocat.gencat.cat",
+    "es.meteocat.gencat.cat"
+  ],
+  "direct_domains": [
+    "en.meteocat.gencat.cat",
+    "es.meteocat.gencat.cat"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "en.meteocat.gencat.cat",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "es.meteocat.gencat.cat",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/06f67d1a6916f30558be2be6ba43926d6eedf7637f199f7af317baf65ab70da2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "06f67d1a6916f30558be2be6ba43926d6eedf7637f199f7af317baf65ab70da2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Meteorological Service of Catalonia",
+      "source_name": "legacy",
+      "source_qid": "Q11949463",
+      "source_role": "BASE",
+      "source_asset_path": "assets/06f67d1a6916f30558be2be6ba43926d6eedf7637f199f7af317baf65ab70da2.png"
+    },
+    {
+      "asset_path": "logos/1c32b2ba2a89829b3c106046433039408b0c27c0f46b6c6fbe3d353fe5dd9963.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1c32b2ba2a89829b3c106046433039408b0c27c0f46b6c6fbe3d353fe5dd9963",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Meteorological Service of Catalonia",
+      "source_name": "legacy",
+      "source_qid": "Q11949463",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1c32b2ba2a89829b3c106046433039408b0c27c0f46b6c6fbe3d353fe5dd9963.png"
+    },
+    {
+      "asset_path": "logos/68108e635100e55eee034f265d586bebe395eda26354171b1a4903641ce6506d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "68108e635100e55eee034f265d586bebe395eda26354171b1a4903641ce6506d",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Meteorological Service of Catalonia",
+      "source_name": "legacy",
+      "source_qid": "Q11949463",
+      "source_role": "BASE",
+      "source_asset_path": "assets/68108e635100e55eee034f265d586bebe395eda26354171b1a4903641ce6506d.png"
+    },
+    {
+      "asset_path": "logos/e319810c3b294cdf74ff888d6a3fd08edfabc74ef7608a9e5dedea4028c40cae.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e319810c3b294cdf74ff888d6a3fd08edfabc74ef7608a9e5dedea4028c40cae",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Meteorological Service of Catalonia",
+      "source_name": "legacy",
+      "source_qid": "Q11949463",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e319810c3b294cdf74ff888d6a3fd08edfabc74ef7608a9e5dedea4028c40cae.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11949463",
+  "lookup_name": "Meteorological Service of Catalonia",
+  "member_canonical_brand_ids": [
+    "qid:Q11949463"
+  ],
+  "member_qids": [
+    "Q11949463"
+  ],
+  "official_websites": [
+    "https://en.meteocat.gencat.cat/?lang=en",
+    "https://es.meteocat.gencat.cat/?lang=es"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gencat.cat"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

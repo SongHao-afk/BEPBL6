@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "LOWYA",
+    "ロウヤ"
+  ],
+  "all_legitimate_domains": [
+    "low-ya.com"
+  ],
+  "direct_domains": [
+    "low-ya.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "low-ya.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8b03b97acbb3a5ee49a4a5987aa81d021d1a67d9b067ad3a14e65387cad1a612.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "8b03b97acbb3a5ee49a4a5987aa81d021d1a67d9b067ad3a14e65387cad1a612",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "LOWYA",
+      "source_name": "legacy",
+      "source_qid": "Q136746402",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8b03b97acbb3a5ee49a4a5987aa81d021d1a67d9b067ad3a14e65387cad1a612.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q136746402",
+  "lookup_name": "LOWYA",
+  "member_canonical_brand_ids": [
+    "qid:Q136746402"
+  ],
+  "member_qids": [
+    "Q136746402"
+  ],
+  "official_websites": [
+    "https://www.low-ya.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "low-ya.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

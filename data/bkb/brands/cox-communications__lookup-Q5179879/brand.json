@@ -1,0 +1,71 @@
+{
+  "aliases": [
+    "Cox",
+    "Cox Communications",
+    "Cox Mobile",
+    "کاکس کمیونیکیشنز",
+    "コックス・コミュニケーションズ社",
+    "コックス通信",
+    "考克斯传播",
+    "考克斯通訊",
+    "考克斯通讯",
+    "콕스 커뮤니케이션즈"
+  ],
+  "all_legitimate_domains": [
+    "cox.com"
+  ],
+  "direct_domains": [
+    "cox.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cox.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8d82a25eb67089998d690144a1609256c0637187ebe74c815d0fb98adeca6e76.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8d82a25eb67089998d690144a1609256c0637187ebe74c815d0fb98adeca6e76",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Cox Communications",
+      "source_name": "legacy",
+      "source_qid": "Q5179879",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8d82a25eb67089998d690144a1609256c0637187ebe74c815d0fb98adeca6e76.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5179879",
+  "lookup_name": "Cox Communications",
+  "member_canonical_brand_ids": [
+    "qid:Q5179879"
+  ],
+  "member_qids": [
+    "Q5179879"
+  ],
+  "official_websites": [
+    "http://www.cox.com",
+    "https://www.cox.com",
+    "https://www.cox.com/residential/home.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cox.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

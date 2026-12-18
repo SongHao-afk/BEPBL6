@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Fanzy Market",
+    "FanzyMarket",
+    "FanzyMarket, fanzymarket.com"
+  ],
+  "all_legitimate_domains": [
+    "fanzymarket.com"
+  ],
+  "direct_domains": [
+    "fanzymarket.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fanzymarket.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/eb33d53dd78d5b138c6c3b28d1001fd3eaa9006cce1cd76be266fbeddbb6380f.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "eb33d53dd78d5b138c6c3b28d1001fd3eaa9006cce1cd76be266fbeddbb6380f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Fanzy Market",
+      "source_name": "legacy",
+      "source_qid": "Q140356199",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eb33d53dd78d5b138c6c3b28d1001fd3eaa9006cce1cd76be266fbeddbb6380f.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140356199",
+  "lookup_name": "Fanzy Market",
+  "member_canonical_brand_ids": [
+    "qid:Q140356199"
+  ],
+  "member_qids": [
+    "Q140356199"
+  ],
+  "official_websites": [
+    "https://fanzymarket.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fanzymarket.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

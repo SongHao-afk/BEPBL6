@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Aigle Noir Fontainebleau MGallery",
+    "Aigle Noir Hotel",
+    "hôtel de l'Aigle Noir",
+    "L'Aigle Noir Hôtel"
+  ],
+  "all_legitimate_domains": [
+    "mgallery.accor.com"
+  ],
+  "direct_domains": [
+    "mgallery.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mgallery.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/64ba5e460dbc3f232d6215da705782880377f5c171b56bd5a43c213b43e849c7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "64ba5e460dbc3f232d6215da705782880377f5c171b56bd5a43c213b43e849c7",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Aigle Noir Hotel",
+      "source_name": "legacy",
+      "source_qid": "Q85419723",
+      "source_role": "BASE",
+      "source_asset_path": "assets/64ba5e460dbc3f232d6215da705782880377f5c171b56bd5a43c213b43e849c7.png"
+    },
+    {
+      "asset_path": "logos/73b0a2eba57d8a40ff9609178f83abb2e4f527659389b0c64977bb5592c2e6ef.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "73b0a2eba57d8a40ff9609178f83abb2e4f527659389b0c64977bb5592c2e6ef",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Aigle Noir Hotel",
+      "source_name": "legacy",
+      "source_qid": "Q85419723",
+      "source_role": "BASE",
+      "source_asset_path": "assets/73b0a2eba57d8a40ff9609178f83abb2e4f527659389b0c64977bb5592c2e6ef.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q85419723",
+  "lookup_name": "Aigle Noir Hotel",
+  "member_canonical_brand_ids": [
+    "qid:Q85419723"
+  ],
+  "member_qids": [
+    "Q85419723"
+  ],
+  "official_websites": [
+    "https://mgallery.accor.com/fr/hotels/B7Q1.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

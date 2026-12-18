@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Scarlet",
+    "Scarlet Belgium",
+    "اسکارلت کمپانی"
+  ],
+  "all_legitimate_domains": [
+    "scarlet.be"
+  ],
+  "direct_domains": [
+    "scarlet.be"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "scarlet.be",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/40fbfeb9a851a719f3019403899bdef02d361cbec6a28cad11b298383fd4c4aa.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "40fbfeb9a851a719f3019403899bdef02d361cbec6a28cad11b298383fd4c4aa",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Scarlet Belgium",
+      "source_name": "legacy",
+      "source_qid": "Q2345207",
+      "source_role": "BASE",
+      "source_asset_path": "assets/40fbfeb9a851a719f3019403899bdef02d361cbec6a28cad11b298383fd4c4aa.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "1f68f2275c2b136e6fa6a243416af138265f780277f9d0f795c4bbdaa2a8e7b6"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2345207",
+  "lookup_name": "Scarlet Belgium",
+  "member_canonical_brand_ids": [
+    "qid:Q2345207"
+  ],
+  "member_qids": [
+    "Q2345207"
+  ],
+  "official_websites": [
+    "http://www.scarlet.be"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "scarlet.be"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

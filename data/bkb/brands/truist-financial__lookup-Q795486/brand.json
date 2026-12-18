@@ -1,0 +1,116 @@
+{
+  "aliases": [
+    "BB&T",
+    "BB&T Corp.",
+    "BB&T Corporation",
+    "BB&T公司",
+    "BB&T銀行",
+    "BBT",
+    "Branch Banking & Trust",
+    "Branch Banking and Trust Company",
+    "Truist",
+    "Truist Financial",
+    "Truist金融",
+    "بی‌بی اند تی",
+    "ٹرائیسٹ",
+    "トゥルーイスト・ファイナンシャル",
+    "トゥルーイスト・フィナンシャル",
+    "信託金融",
+    "储亿银行",
+    "布兰奇银行与信托公司",
+    "肯塔基银行"
+  ],
+  "all_legitimate_domains": [
+    "truist.com"
+  ],
+  "direct_domains": [
+    "truist.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "truist.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3c83ddfab516508483cbba41b0944bc618f2ac4d742473b66bb2e3b3e507e0c2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3c83ddfab516508483cbba41b0944bc618f2ac4d742473b66bb2e3b3e507e0c2",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Truist Financial",
+      "source_name": "legacy",
+      "source_qid": "Q795486",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3c83ddfab516508483cbba41b0944bc618f2ac4d742473b66bb2e3b3e507e0c2.svg"
+    },
+    {
+      "asset_path": "logos/af324142bb4ed248149cf55609b520f335d9a4f1a5bf4a7307ce0d30c34ff9cd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "af324142bb4ed248149cf55609b520f335d9a4f1a5bf4a7307ce0d30c34ff9cd",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Truist Financial",
+      "source_name": "legacy",
+      "source_qid": "Q795486",
+      "source_role": "BASE",
+      "source_asset_path": "assets/af324142bb4ed248149cf55609b520f335d9a4f1a5bf4a7307ce0d30c34ff9cd.svg"
+    },
+    {
+      "asset_path": "logos/ff098c451f2f9581bdc2c18af2377bce77b7761029561b0f6fa2344486096254.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ff098c451f2f9581bdc2c18af2377bce77b7761029561b0f6fa2344486096254",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Truist Financial",
+      "source_name": "legacy",
+      "source_qid": "Q795486",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ff098c451f2f9581bdc2c18af2377bce77b7761029561b0f6fa2344486096254.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q795486",
+  "lookup_name": "Truist Financial",
+  "member_canonical_brand_ids": [
+    "qid:Q795486"
+  ],
+  "member_qids": [
+    "Q795486"
+  ],
+  "official_websites": [
+    "https://www.truist.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "truist.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

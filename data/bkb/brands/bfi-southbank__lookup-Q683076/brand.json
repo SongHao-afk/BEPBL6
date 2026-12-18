@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "BFI Southbank",
+    "BFI סאות'בנק",
+    "BFIサウスバンク",
+    "National Film Theatre",
+    "National Film Theatre (NFT)",
+    "Telekinema",
+    "بی‌اف‌ای ساوت بانک",
+    "ナショナル・フィルム・シアター"
+  ],
+  "all_legitimate_domains": [
+    "bfi.org.uk"
+  ],
+  "direct_domains": [
+    "bfi.org.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bfi.org.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1ab04aef3f30cf837dc42cfc86fe055590b7825fef30e37861312f51123a0861.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1ab04aef3f30cf837dc42cfc86fe055590b7825fef30e37861312f51123a0861",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "BFI Southbank",
+      "source_name": "legacy",
+      "source_qid": "Q683076",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1ab04aef3f30cf837dc42cfc86fe055590b7825fef30e37861312f51123a0861.svg"
+    },
+    {
+      "asset_path": "logos/dbfcb52b8c4e5c193cca19b0d3b904671b8d600dd607fe360efa672b71059761.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "dbfcb52b8c4e5c193cca19b0d3b904671b8d600dd607fe360efa672b71059761",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "BFI Southbank",
+      "source_name": "legacy",
+      "source_qid": "Q683076",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dbfcb52b8c4e5c193cca19b0d3b904671b8d600dd607fe360efa672b71059761.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q683076",
+  "lookup_name": "BFI Southbank",
+  "member_canonical_brand_ids": [
+    "qid:Q683076"
+  ],
+  "member_qids": [
+    "Q683076"
+  ],
+  "official_websites": [
+    "http://www.bfi.org.uk/whatson/bfi_southbank"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bfi.org.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

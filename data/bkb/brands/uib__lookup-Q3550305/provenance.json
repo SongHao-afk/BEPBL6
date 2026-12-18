@@ -1,0 +1,26 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q3550305",
+  "member_canonical_brand_ids": [
+    "qid:Q3550305"
+  ],
+  "member_qids": [
+    "Q3550305"
+  ],
+  "source_assets": [
+    "assets/7644b44d015f897c87525a10138886dd82fc8bb7efc3b866b72dbbd5f301790c.jpg",
+    "assets/c5d2bed6484d8358f3dc6de3aa13b4f1da4e0ea29fbc4f6ffebfefbb9a39e782.jpg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.uib.com.tn/logo/uib-logo.png",
+      "asset_path": "logos/4fea3cb8895539144d21a37c61adb7fe3899551f8aa2ef999acc821a21b785bc.png"
+    }
+  ]
+}

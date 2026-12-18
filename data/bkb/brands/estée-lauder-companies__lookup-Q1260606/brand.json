@@ -1,0 +1,115 @@
+{
+  "aliases": [
+    "ELC",
+    "Estee Lauder",
+    "Estee Lauder Companies",
+    "Estee Lauder Companies Inc",
+    "Estée Lauder",
+    "Estée Lauder Companies",
+    "The Estée Lauder Companies",
+    "The Estée Lauder Companies Inc.",
+    "חברת אסתי לאודר",
+    "إستي لودر",
+    "استه لودر",
+    "ايستى لودر",
+    "ایسته لودر",
+    "ایسٹی لاڈر کمپنیز",
+    "エスティローダー",
+    "雅詩蘭黛集團",
+    "雅诗兰黛公司",
+    "에스티 로더"
+  ],
+  "all_legitimate_domains": [
+    "elcompanies.com"
+  ],
+  "direct_domains": [
+    "elcompanies.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "elcompanies.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d4273982a14e1cfc99a5d877d597d0e162618eb1ef23122d5dd66fb976a400df.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d4273982a14e1cfc99a5d877d597d0e162618eb1ef23122d5dd66fb976a400df",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Estée Lauder Companies",
+      "source_name": "legacy",
+      "source_qid": "Q1260606",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d4273982a14e1cfc99a5d877d597d0e162618eb1ef23122d5dd66fb976a400df.png"
+    },
+    {
+      "asset_path": "logos/e52c05d9b074cc4f5f0713e26f7ce590aa147f9bf68dbe2bdeab2f41870cfd34.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e52c05d9b074cc4f5f0713e26f7ce590aa147f9bf68dbe2bdeab2f41870cfd34",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Estée Lauder Companies",
+      "source_name": "legacy",
+      "source_qid": "Q1260606",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e52c05d9b074cc4f5f0713e26f7ce590aa147f9bf68dbe2bdeab2f41870cfd34.png"
+    },
+    {
+      "asset_path": "logos/edaecac08fbe3abb29bacc3048840ba246b3ea1d226ad8f9a6c4fc6a6bef902d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "edaecac08fbe3abb29bacc3048840ba246b3ea1d226ad8f9a6c4fc6a6bef902d",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Estée Lauder Companies",
+      "source_name": "legacy",
+      "source_qid": "Q1260606",
+      "source_role": "BASE",
+      "source_asset_path": "assets/edaecac08fbe3abb29bacc3048840ba246b3ea1d226ad8f9a6c4fc6a6bef902d.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1260606",
+  "lookup_name": "Estée Lauder Companies",
+  "member_canonical_brand_ids": [
+    "qid:Q1260606"
+  ],
+  "member_qids": [
+    "Q1260606"
+  ],
+  "official_websites": [
+    "http://www.elcompanies.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "elcompanies.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

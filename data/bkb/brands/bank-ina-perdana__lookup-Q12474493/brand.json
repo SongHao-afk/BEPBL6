@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Bank Ina Perdana",
+    "Bank Ina Perdana Tbk",
+    "BINA",
+    "PT Bank Ina Perdana Tbk",
+    "PT Bank Ina Perdana Tbk."
+  ],
+  "all_legitimate_domains": [
+    "bankina.co.id"
+  ],
+  "direct_domains": [
+    "bankina.co.id"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bankina.co.id",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4401074216b037c559937fd183ba29ad2394a19ef19d5cf0446c7c3309ca58e3.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4401074216b037c559937fd183ba29ad2394a19ef19d5cf0446c7c3309ca58e3",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "Bank Ina Perdana",
+      "source_name": "legacy",
+      "source_qid": "Q12474493",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4401074216b037c559937fd183ba29ad2394a19ef19d5cf0446c7c3309ca58e3.webp"
+    },
+    {
+      "asset_path": "logos/5528172405b85e4262f11a4ddce70e637715567a83db11da26294d2a586ec55c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5528172405b85e4262f11a4ddce70e637715567a83db11da26294d2a586ec55c",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Bank Ina Perdana",
+      "source_name": "legacy",
+      "source_qid": "Q12474493",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5528172405b85e4262f11a4ddce70e637715567a83db11da26294d2a586ec55c.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12474493",
+  "lookup_name": "Bank Ina Perdana",
+  "member_canonical_brand_ids": [
+    "qid:Q12474493"
+  ],
+  "member_qids": [
+    "Q12474493"
+  ],
+  "official_websites": [
+    "http://www.bankina.co.id"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bankina.co.id"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

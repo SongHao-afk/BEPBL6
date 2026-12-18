@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Tail Aki"
+  ],
+  "all_legitimate_domains": [
+    "ci-en.dlsite.com"
+  ],
+  "direct_domains": [
+    "ci-en.dlsite.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ci-en.dlsite.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ae30a3b36a6e35da4c9a7ea9074a1d25db77158ebd8f7bcead3209da00897f7d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ae30a3b36a6e35da4c9a7ea9074a1d25db77158ebd8f7bcead3209da00897f7d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Tail Aki",
+      "source_name": "legacy",
+      "source_qid": "Q112874946",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ae30a3b36a6e35da4c9a7ea9074a1d25db77158ebd8f7bcead3209da00897f7d.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112874946",
+  "lookup_name": "Tail Aki",
+  "member_canonical_brand_ids": [
+    "qid:Q112874946"
+  ],
+  "member_qids": [
+    "Q112874946"
+  ],
+  "official_websites": [
+    "https://ci-en.dlsite.com/creator/2049"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dlsite.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

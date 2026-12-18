@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Discover",
+    "Discover (Software)",
+    "المستكشف",
+    "ديسكوفر"
+  ],
+  "all_legitimate_domains": [
+    "apps.kde.org"
+  ],
+  "direct_domains": [
+    "apps.kde.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "apps.kde.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/18be39a52fc9fa254beafa74490f192169aa99afc6f5515916473e0dada6c8ca.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "18be39a52fc9fa254beafa74490f192169aa99afc6f5515916473e0dada6c8ca",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Discover",
+      "source_name": "legacy",
+      "source_qid": "Q64788058",
+      "source_role": "BASE",
+      "source_asset_path": "assets/18be39a52fc9fa254beafa74490f192169aa99afc6f5515916473e0dada6c8ca.svg"
+    },
+    {
+      "asset_path": "logos/75d4ff69f5c5c3ee3f62c7a45e635412667495394c12ca5159a4ae1949b64aea.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "75d4ff69f5c5c3ee3f62c7a45e635412667495394c12ca5159a4ae1949b64aea",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Discover",
+      "source_name": "legacy",
+      "source_qid": "Q64788058",
+      "source_role": "BASE",
+      "source_asset_path": "assets/75d4ff69f5c5c3ee3f62c7a45e635412667495394c12ca5159a4ae1949b64aea.png"
+    },
+    {
+      "asset_path": "logos/7d9957fed5e3731bb4f0f3265fb0318ecf3226d32c148680e4e3d34a5a265caf.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7d9957fed5e3731bb4f0f3265fb0318ecf3226d32c148680e4e3d34a5a265caf",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Discover",
+      "source_name": "legacy",
+      "source_qid": "Q64788058",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7d9957fed5e3731bb4f0f3265fb0318ecf3226d32c148680e4e3d34a5a265caf.png"
+    },
+    {
+      "asset_path": "logos/e840a0920f24434926f85f6e2460224835903781779c862f0e615c2add1e4550.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e840a0920f24434926f85f6e2460224835903781779c862f0e615c2add1e4550",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Discover",
+      "source_name": "legacy",
+      "source_qid": "Q64788058",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e840a0920f24434926f85f6e2460224835903781779c862f0e615c2add1e4550.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q64788058",
+  "lookup_name": "Discover",
+  "member_canonical_brand_ids": [
+    "qid:Q64788058"
+  ],
+  "member_qids": [
+    "Q64788058"
+  ],
+  "official_websites": [
+    "https://apps.kde.org/discover/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kde.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "NKBM",
+    "Nova KBM",
+    "Nova Kreditna banka Maribor"
+  ],
+  "all_legitimate_domains": [
+    "nkbm.si"
+  ],
+  "direct_domains": [
+    "nkbm.si"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nkbm.si",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5639ffeae1fd23ecc04371b19c276df6a295cd06acde895ea592615d9ac509ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5639ffeae1fd23ecc04371b19c276df6a295cd06acde895ea592615d9ac509ed",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Nova Kreditna banka Maribor",
+      "source_name": "legacy",
+      "source_qid": "Q48688552",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5639ffeae1fd23ecc04371b19c276df6a295cd06acde895ea592615d9ac509ed.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "737957696a5df211aff655d1df71011bc2d8941f285e2d2bc6e3d43965eb0497"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q48688552",
+  "lookup_name": "Nova Kreditna banka Maribor",
+  "member_canonical_brand_ids": [
+    "qid:Q48688552"
+  ],
+  "member_qids": [
+    "Q48688552"
+  ],
+  "official_websites": [
+    "https://www.nkbm.si/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nkbm.si"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

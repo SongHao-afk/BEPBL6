@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Marathon Motors Engineering"
+  ],
+  "all_legitimate_domains": [
+    "hyundai.com"
+  ],
+  "direct_domains": [
+    "hyundai.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hyundai.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/05dadec97b8095b92391b5a84607ef9f4a5f57ba9545fbcf2f1620e9acb05ca8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "05dadec97b8095b92391b5a84607ef9f4a5f57ba9545fbcf2f1620e9acb05ca8",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Marathon Motors Engineering",
+      "source_name": "legacy",
+      "source_qid": "Q1270344",
+      "source_role": "BASE",
+      "source_asset_path": "assets/05dadec97b8095b92391b5a84607ef9f4a5f57ba9545fbcf2f1620e9acb05ca8.svg"
+    },
+    {
+      "asset_path": "logos/5ae185bd4b27f436038445148aca3c2a19e6bcd1d94c82f884691c27b571180e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5ae185bd4b27f436038445148aca3c2a19e6bcd1d94c82f884691c27b571180e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Marathon Motors Engineering",
+      "source_name": "legacy",
+      "source_qid": "Q1270344",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5ae185bd4b27f436038445148aca3c2a19e6bcd1d94c82f884691c27b571180e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1270344",
+  "lookup_name": "Marathon Motors Engineering",
+  "member_canonical_brand_ids": [
+    "qid:Q1270344"
+  ],
+  "member_qids": [
+    "Q1270344"
+  ],
+  "official_websites": [
+    "http://www.hyundai.com/ET/en/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hyundai.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

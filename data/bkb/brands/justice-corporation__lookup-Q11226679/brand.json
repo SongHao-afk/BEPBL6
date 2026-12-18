@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "JUSTICE CORPORATION",
+    "ジャスティスコーポレーション",
+    "저스티스 코퍼레이션"
+  ],
+  "all_legitimate_domains": [
+    "justicecorp.web.fc2.com"
+  ],
+  "direct_domains": [
+    "justicecorp.web.fc2.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "justicecorp.web.fc2.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d497a21abd3d09682118509d9baba221787921432ac099544611294b0a6d4427.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d497a21abd3d09682118509d9baba221787921432ac099544611294b0a6d4427",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "JUSTICE CORPORATION",
+      "source_name": "legacy",
+      "source_qid": "Q11226679",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d497a21abd3d09682118509d9baba221787921432ac099544611294b0a6d4427.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11226679",
+  "lookup_name": "JUSTICE CORPORATION",
+  "member_canonical_brand_ids": [
+    "qid:Q11226679"
+  ],
+  "member_qids": [
+    "Q11226679"
+  ],
+  "official_websites": [
+    "http://justicecorp.web.fc2.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fc2.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

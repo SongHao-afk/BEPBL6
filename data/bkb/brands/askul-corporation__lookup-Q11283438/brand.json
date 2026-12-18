@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "ASKUL",
+    "Askul Corporation",
+    "ぽちっとアスクル",
+    "アスクル",
+    "アスマル"
+  ],
+  "all_legitimate_domains": [
+    "askul.co.jp"
+  ],
+  "direct_domains": [
+    "askul.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "askul.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7f95e45e3460b01b6977ff9ca9478b0b4769c4113fd009cfb8dec8ac3e83a366.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7f95e45e3460b01b6977ff9ca9478b0b4769c4113fd009cfb8dec8ac3e83a366",
+      "source_extension": ".gif",
+      "source_file": "logo_03.gif",
+      "source_folder": "Askul Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q11283438",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7f95e45e3460b01b6977ff9ca9478b0b4769c4113fd009cfb8dec8ac3e83a366.gif"
+    },
+    {
+      "asset_path": "logos/db30c6637da845d0ae6a8fa28194efce10f7450ad74996b27ee4eb88c3b739d6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "db30c6637da845d0ae6a8fa28194efce10f7450ad74996b27ee4eb88c3b739d6",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Askul Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q11283438",
+      "source_role": "BASE",
+      "source_asset_path": "assets/db30c6637da845d0ae6a8fa28194efce10f7450ad74996b27ee4eb88c3b739d6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11283438",
+  "lookup_name": "Askul Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q11283438"
+  ],
+  "member_qids": [
+    "Q11283438"
+  ],
+  "official_websites": [
+    "https://www.askul.co.jp"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "askul.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Mobinil",
+    "Orange Egipto",
+    "Orange Egitto",
+    "Orange Egypt",
+    "Orange Egypte",
+    "Orange Ägypten",
+    "Orange Égypte",
+    "Orange Египет",
+    "אורנג' מצרים",
+    "أورنج مصر",
+    "اورنج مصر",
+    "اورنچ مصر",
+    "اورنژ مصر",
+    "موبينيل"
+  ],
+  "all_legitimate_domains": [
+    "orange.eg",
+    "store.orange.eg"
+  ],
+  "direct_domains": [
+    "orange.eg",
+    "store.orange.eg"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "orange.eg",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "store.orange.eg",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Orange Egypt",
+      "source_name": "legacy",
+      "source_qid": "Q266341",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q266341",
+  "lookup_name": "Orange Egypt",
+  "member_canonical_brand_ids": [
+    "qid:Q266341"
+  ],
+  "member_qids": [
+    "Q266341"
+  ],
+  "official_websites": [
+    "https://store.orange.eg/",
+    "https://www.orange.eg"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "orange.eg"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

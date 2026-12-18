@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "polnische Tochter der Deutschen Telekom",
+    "Polska Telefonia Cyfrowa",
+    "T-Mobile PL",
+    "T-Mobile Poland",
+    "T-Mobile Polen",
+    "T-Mobile Polska",
+    "Т-Мобайл Полска",
+    "تي موبايل بولندا",
+    "تی-موبایل پولسکا",
+    "تی-مۆبایلی پۆڵەندی"
+  ],
+  "all_legitimate_domains": [
+    "t-mobile.pl"
+  ],
+  "direct_domains": [
+    "t-mobile.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "t-mobile.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c139829f3f5aa2ef8eeacf7cc48253ac186b8b63c7a0e7c740d5dce38f04df26.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c139829f3f5aa2ef8eeacf7cc48253ac186b8b63c7a0e7c740d5dce38f04df26",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "T-Mobile Polska",
+      "source_name": "legacy",
+      "source_qid": "Q425956",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c139829f3f5aa2ef8eeacf7cc48253ac186b8b63c7a0e7c740d5dce38f04df26.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q425956",
+  "lookup_name": "T-Mobile Polska",
+  "member_canonical_brand_ids": [
+    "qid:Q425956"
+  ],
+  "member_qids": [
+    "Q425956"
+  ],
+  "official_websites": [
+    "https://www.t-mobile.pl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "t-mobile.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

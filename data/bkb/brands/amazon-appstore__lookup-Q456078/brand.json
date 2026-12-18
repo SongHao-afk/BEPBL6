@@ -1,0 +1,87 @@
+{
+  "aliases": [
+    "Amazon App Store",
+    "Amazon Appstore",
+    "Gedung Aplikasi Amazon",
+    "آمازون اپ‌استور",
+    "أمازون آب ستور",
+    "اپ استور آمازون برای اندروید",
+    "سوق تطبيقات أمازون",
+    "متجر تطبيقات أمازون",
+    "아마존 앱스토어"
+  ],
+  "all_legitimate_domains": [
+    "amazon.com"
+  ],
+  "direct_domains": [
+    "amazon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "amazon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1098e50a9fa7f00592f1eed933b4a0b22a2b44d99fd6f48b09be118d843c8da8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1098e50a9fa7f00592f1eed933b4a0b22a2b44d99fd6f48b09be118d843c8da8",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Amazon Appstore",
+      "source_name": "legacy",
+      "source_qid": "Q456078",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1098e50a9fa7f00592f1eed933b4a0b22a2b44d99fd6f48b09be118d843c8da8.svg"
+    },
+    {
+      "asset_path": "logos/d5a801120899532aba71f869ab65dae58c956da8ee7e144dbc0f992a5512b668.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d5a801120899532aba71f869ab65dae58c956da8ee7e144dbc0f992a5512b668",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Amazon Appstore",
+      "source_name": "legacy",
+      "source_qid": "Q456078",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d5a801120899532aba71f869ab65dae58c956da8ee7e144dbc0f992a5512b668.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q456078",
+  "lookup_name": "Amazon Appstore",
+  "member_canonical_brand_ids": [
+    "qid:Q456078"
+  ],
+  "member_qids": [
+    "Q456078"
+  ],
+  "official_websites": [
+    "https://www.amazon.com/appstore/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amazon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

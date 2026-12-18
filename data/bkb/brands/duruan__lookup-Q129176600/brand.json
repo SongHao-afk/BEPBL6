@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "DURUAN",
+    "두루안"
+  ],
+  "all_legitimate_domains": [
+    "duruan.co.kr"
+  ],
+  "direct_domains": [
+    "duruan.co.kr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "duruan.co.kr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2071f475359b4f19a04813b7d4d44288851ce655108240e93e8b7ce8f0e4d11e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2071f475359b4f19a04813b7d4d44288851ce655108240e93e8b7ce8f0e4d11e",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "DURUAN",
+      "source_name": "legacy",
+      "source_qid": "Q129176600",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2071f475359b4f19a04813b7d4d44288851ce655108240e93e8b7ce8f0e4d11e.png"
+    },
+    {
+      "asset_path": "logos/e19818fe4cf65750b3ecec0499abfef5472935383dbb03377dd6b353cafae2fa.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e19818fe4cf65750b3ecec0499abfef5472935383dbb03377dd6b353cafae2fa",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "DURUAN",
+      "source_name": "legacy",
+      "source_qid": "Q129176600",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e19818fe4cf65750b3ecec0499abfef5472935383dbb03377dd6b353cafae2fa.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q129176600",
+  "lookup_name": "DURUAN",
+  "member_canonical_brand_ids": [
+    "qid:Q129176600"
+  ],
+  "member_qids": [
+    "Q129176600"
+  ],
+  "official_websites": [
+    "http://www.duruan.co.kr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "duruan.co.kr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Creditsafe",
+    "Creditsafe Deutschland",
+    "Creditsafe Group",
+    "گروه کردیت سیف",
+    "クレディセイフ・グループ"
+  ],
+  "all_legitimate_domains": [
+    "creditsafe.com"
+  ],
+  "direct_domains": [
+    "creditsafe.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "creditsafe.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0ae6799f4e1fa5f6d42a8b8b11745b80f17832ac4d386a39efc951773ad3c189.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "0ae6799f4e1fa5f6d42a8b8b11745b80f17832ac4d386a39efc951773ad3c189",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Creditsafe Group",
+      "source_name": "legacy",
+      "source_qid": "Q5183803",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0ae6799f4e1fa5f6d42a8b8b11745b80f17832ac4d386a39efc951773ad3c189.png"
+    },
+    {
+      "asset_path": "logos/9d0bd4811ef08891d1c7c74ca10aeaa02b5aaa9aebcb8fe28a5af0c40b13db27.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "9d0bd4811ef08891d1c7c74ca10aeaa02b5aaa9aebcb8fe28a5af0c40b13db27",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Creditsafe Group",
+      "source_name": "legacy",
+      "source_qid": "Q5183803",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9d0bd4811ef08891d1c7c74ca10aeaa02b5aaa9aebcb8fe28a5af0c40b13db27.svg"
+    },
+    {
+      "asset_path": "logos/a1eebf37006aa7a77db003f994e3d471aa90fa80fee3de74164b957fded8b641.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a1eebf37006aa7a77db003f994e3d471aa90fa80fee3de74164b957fded8b641",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Creditsafe Group",
+      "source_name": "legacy",
+      "source_qid": "Q5183803",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a1eebf37006aa7a77db003f994e3d471aa90fa80fee3de74164b957fded8b641.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5183803",
+  "lookup_name": "Creditsafe Group",
+  "member_canonical_brand_ids": [
+    "qid:Q5183803"
+  ],
+  "member_qids": [
+    "Q5183803"
+  ],
+  "official_websites": [
+    "https://www.creditsafe.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "creditsafe.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

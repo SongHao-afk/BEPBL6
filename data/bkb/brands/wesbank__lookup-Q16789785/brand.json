@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "WesBank"
+  ],
+  "all_legitimate_domains": [
+    "wesbank.co.za"
+  ],
+  "direct_domains": [
+    "wesbank.co.za"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wesbank.co.za",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a174593364a6625c0f6c106a27946307aed06e9108b94e765ad61c6931887980.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "a174593364a6625c0f6c106a27946307aed06e9108b94e765ad61c6931887980",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "WesBank",
+      "source_name": "legacy",
+      "source_qid": "Q16789785",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a174593364a6625c0f6c106a27946307aed06e9108b94e765ad61c6931887980.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "eb82f0958fa8fe6042f666cdfec832c5b4ea2e33ecff300987daf988fd094aab"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q16789785",
+  "lookup_name": "WesBank",
+  "member_canonical_brand_ids": [
+    "qid:Q16789785"
+  ],
+  "member_qids": [
+    "Q16789785"
+  ],
+  "official_websites": [
+    "https://www.wesbank.co.za/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wesbank.co.za"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

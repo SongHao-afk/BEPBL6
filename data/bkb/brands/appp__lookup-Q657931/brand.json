@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "A.P.P.P.",
+    "Another Push Pin Planning Co.,Ltd.",
+    "APPP",
+    "Studio A.P.P.P.",
+    "アナザープッシュピンプランニング",
+    "アナザープッシュピン・プランニング"
+  ],
+  "all_legitimate_domains": [
+    "appp.web.fc2.com"
+  ],
+  "direct_domains": [
+    "appp.web.fc2.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "appp.web.fc2.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/f6ca7bad365fb0b7e6ef1843c69b7bfd469b77368c843ce93b2d182f500f954f.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "f6ca7bad365fb0b7e6ef1843c69b7bfd469b77368c843ce93b2d182f500f954f",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "APPP",
+      "source_name": "legacy",
+      "source_qid": "Q657931",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f6ca7bad365fb0b7e6ef1843c69b7bfd469b77368c843ce93b2d182f500f954f.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q657931",
+  "lookup_name": "APPP",
+  "member_canonical_brand_ids": [
+    "qid:Q657931"
+  ],
+  "member_qids": [
+    "Q657931"
+  ],
+  "official_websites": [
+    "http://appp.web.fc2.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fc2.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

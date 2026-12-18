@@ -1,0 +1,23 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q3430466",
+  "member_canonical_brand_ids": [
+    "qid:Q3430466"
+  ],
+  "member_qids": [
+    "Q3430466"
+  ],
+  "source_assets": [
+    "assets/246e428d47604c67e732c563a60c463b7d642908ef52f0fc5b9b3b80faf4b1ef.png",
+    "assets/639efdc89b7b4c8caf2916ada0e918fd487ea6822b7b23754c3d88eca311816b.png",
+    "assets/7e74bb8672c221e2f3f7668fe456a89da5cf0f8018263c44d2729b4d4bb3a07a.svg",
+    "assets/8fd77621b99f68aa4bbe7dc32c5173f226a95a6994dcfdc19a044f7fccfe454e.png",
+    "assets/936efab21fc1d8fa27b5bccc390f676e975f3ba06cf1ba75f83bb9d393d0ff52.png",
+    "assets/cbec14dd0b816878c2dc4afa0bccd8a0031b28b2829d64c5f842b5dded79fabe.png"
+  ]
+}

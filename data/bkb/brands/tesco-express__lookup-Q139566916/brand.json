@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Bay Horse",
+    "Black Bull",
+    "Old Manor House",
+    "Tesco Express",
+    "The Boro Bar",
+    "The Boys Head",
+    "The Rising Sun",
+    "Top Bell"
+  ],
+  "all_legitimate_domains": [
+    "tesco.com"
+  ],
+  "direct_domains": [
+    "tesco.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tesco.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "AUTO_STRONG_LOOKUP_EVIDENCE",
+  "logos": [
+    {
+      "asset_path": "logos/09b003cf708f6ca20c7b4b19c20d14ed349345078621c03458d17a10ee387f90.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "HIGH_FREQUENCY_BRAND_LOGO",
+      "sha256": "09b003cf708f6ca20c7b4b19c20d14ed349345078621c03458d17a10ee387f90",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Tesco Express",
+      "source_name": "legacy",
+      "source_qid": "Q139566916",
+      "source_role": "BASE",
+      "source_asset_path": "assets/09b003cf708f6ca20c7b4b19c20d14ed349345078621c03458d17a10ee387f90.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139566916",
+  "lookup_name": "Tesco Express",
+  "member_canonical_brand_ids": [
+    "qid:Q139566916",
+    "qid:Q139583977",
+    "qid:Q139908669",
+    "qid:Q140110536",
+    "qid:Q140347868",
+    "qid:Q141110397"
+  ],
+  "member_qids": [
+    "Q139566916",
+    "Q139583977",
+    "Q139908669",
+    "Q140110536",
+    "Q140347868",
+    "Q141110397"
+  ],
+  "official_websites": [
+    "https://www.tesco.com/store-locator/accrington/543-manchester-road?srsltid=AfmBOooJL4U2Kpj1SaD8WzCGChKEYlgAU1IPDWyZY_rakgor7AF8A5Sz",
+    "https://www.tesco.com/store-locator/bognor-regis/351-chichester-road?srsltid=AfmBOopjuhLar3zY5h8kshN-hYp91FBcSmISCIjAa8tD2Lv3Og8rVA4F",
+    "https://www.tesco.com/store-locator/peterborough/140-oundle-rd?srsltid=AfmBOopkxmtRYvw8kvXNMHevxFwJj6i1X5U93-oZyvVD65TrMQ6f8M5R",
+    "https://www.tesco.com/store-locator/sandown/the-fairway?srsltid=AfmBOopYrysTGl-57KMW6DlRS31x_7Irb6-oQqAV9G5hKn2isngEXqyK",
+    "https://www.tesco.com/store-locator/somersham/89-high-st?srsltid=AfmBOopPEUBpBv_2bff82sx46za4bXZseI8wUEZBHbyr4sCvimg2c3oD",
+    "https://www.tesco.com/store-locator/stourbridge/belmont-road?srsltid=AfmBOorpCyjmIJO9W1C17RsjoFKvlBI3DSKrQYY4EQFN50P2c4EO34Ja"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tesco.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

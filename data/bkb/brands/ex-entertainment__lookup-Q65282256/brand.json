@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "EX Entertainment",
+    "이엑스 엔터테인먼트"
+  ],
+  "all_legitimate_domains": [
+    "post.naver.com"
+  ],
+  "direct_domains": [
+    "post.naver.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "post.naver.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4ce9f6bffb9673ce818a6d9a0a1c8db61625f1220e6d7b5762a5c4166e1f42e2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "4ce9f6bffb9673ce818a6d9a0a1c8db61625f1220e6d7b5762a5c4166e1f42e2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "EX Entertainment",
+      "source_name": "legacy",
+      "source_qid": "Q65282256",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4ce9f6bffb9673ce818a6d9a0a1c8db61625f1220e6d7b5762a5c4166e1f42e2.png"
+    },
+    {
+      "asset_path": "logos/74538ea46ae1daf8345e6fd1784b1a9b51e77e2b8282d19f31e0f8a1a0575d01.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "74538ea46ae1daf8345e6fd1784b1a9b51e77e2b8282d19f31e0f8a1a0575d01",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "EX Entertainment",
+      "source_name": "legacy",
+      "source_qid": "Q65282256",
+      "source_role": "BASE",
+      "source_asset_path": "assets/74538ea46ae1daf8345e6fd1784b1a9b51e77e2b8282d19f31e0f8a1a0575d01.png"
+    },
+    {
+      "asset_path": "logos/9db2248ad222c1a3ac36e026ec8c12a3b9d167267c9dd9949fd32a5cccada716.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "9db2248ad222c1a3ac36e026ec8c12a3b9d167267c9dd9949fd32a5cccada716",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "EX Entertainment",
+      "source_name": "legacy",
+      "source_qid": "Q65282256",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9db2248ad222c1a3ac36e026ec8c12a3b9d167267c9dd9949fd32a5cccada716.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "57fae7330e664d590c26a7d4f8cf05e3222fd0778c6d91c4ac12047e35bded20"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65282256",
+  "lookup_name": "EX Entertainment",
+  "member_canonical_brand_ids": [
+    "qid:Q65282256"
+  ],
+  "member_qids": [
+    "Q65282256"
+  ],
+  "official_websites": [
+    "http://post.naver.com/my.nhn?memberNo=45638760"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "naver.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

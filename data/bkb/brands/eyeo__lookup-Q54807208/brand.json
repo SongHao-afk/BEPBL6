@@ -1,0 +1,123 @@
+{
+  "aliases": [
+    "eyeo",
+    "eyeo GmbH"
+  ],
+  "all_legitimate_domains": [
+    "eyeo.com"
+  ],
+  "direct_domains": [
+    "eyeo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "eyeo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1d904db50e1ce953693ebac08c154728801213cb80f2fba511f4a56f0e5f6a73.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "1d904db50e1ce953693ebac08c154728801213cb80f2fba511f4a56f0e5f6a73",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "eyeo",
+      "source_name": "legacy",
+      "source_qid": "Q54807208",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1d904db50e1ce953693ebac08c154728801213cb80f2fba511f4a56f0e5f6a73.webp"
+    },
+    {
+      "asset_path": "logos/67db21b45de87e24e746143e43c3b047fb43b9b2a13f110badb54d887dc7d8e3.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "67db21b45de87e24e746143e43c3b047fb43b9b2a13f110badb54d887dc7d8e3",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "eyeo",
+      "source_name": "legacy",
+      "source_qid": "Q54807208",
+      "source_role": "BASE",
+      "source_asset_path": "assets/67db21b45de87e24e746143e43c3b047fb43b9b2a13f110badb54d887dc7d8e3.webp"
+    },
+    {
+      "asset_path": "logos/ae1beaa8e03d5e92d6ffdb8023953d467fbe9c9f3d6acbdd7a6abfb87db1736b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "ae1beaa8e03d5e92d6ffdb8023953d467fbe9c9f3d6acbdd7a6abfb87db1736b",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "eyeo",
+      "source_name": "legacy",
+      "source_qid": "Q54807208",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ae1beaa8e03d5e92d6ffdb8023953d467fbe9c9f3d6acbdd7a6abfb87db1736b.webp"
+    },
+    {
+      "asset_path": "logos/f2c96f7c4de99a667273979a84438cb5ff3b01c5280f87ed57ebf76eee15ee5e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f2c96f7c4de99a667273979a84438cb5ff3b01c5280f87ed57ebf76eee15ee5e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "eyeo",
+      "source_name": "legacy",
+      "source_qid": "Q54807208",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f2c96f7c4de99a667273979a84438cb5ff3b01c5280f87ed57ebf76eee15ee5e.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/Screenshot 2026-10-17 224348.png",
+      "sha256": "51bfbc4995883c767b5ee2db41611d6cd22b11d6b8aa45576833cf0f7ff86141"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q54807208",
+  "lookup_name": "eyeo",
+  "member_canonical_brand_ids": [
+    "qid:Q54807208"
+  ],
+  "member_qids": [
+    "Q54807208"
+  ],
+  "official_websites": [
+    "https://eyeo.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "eyeo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

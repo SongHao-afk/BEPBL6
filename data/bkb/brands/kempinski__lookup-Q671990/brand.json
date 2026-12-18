@@ -1,0 +1,73 @@
+{
+  "aliases": [
+    "Hotel Kempinski",
+    "Kempinski",
+    "Kempinski Hotels",
+    "Kempinski Hotels & Resorts",
+    "Kempinski Hotels S.A.",
+    "קמפינסקי",
+    "كمبنسكي",
+    "هتل‌های کمپینسکی",
+    "کمپینسکی هوتل‌لری",
+    "کیمپنسکی",
+    "ケンピンスキー",
+    "凯宾斯基酒店",
+    "凱賓斯基酒店",
+    "켐핀스키"
+  ],
+  "all_legitimate_domains": [
+    "kempinski.com"
+  ],
+  "direct_domains": [
+    "kempinski.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kempinski.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0d1d17f0b5ba56b5f219c565dbe80224a9219d7ade6a20f70f90d8c3d00e2438.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0d1d17f0b5ba56b5f219c565dbe80224a9219d7ade6a20f70f90d8c3d00e2438",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Kempinski",
+      "source_name": "legacy",
+      "source_qid": "Q671990",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0d1d17f0b5ba56b5f219c565dbe80224a9219d7ade6a20f70f90d8c3d00e2438.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q671990",
+  "lookup_name": "Kempinski",
+  "member_canonical_brand_ids": [
+    "qid:Q671990"
+  ],
+  "member_qids": [
+    "Q671990"
+  ],
+  "official_websites": [
+    "http://www.kempinski.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kempinski.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

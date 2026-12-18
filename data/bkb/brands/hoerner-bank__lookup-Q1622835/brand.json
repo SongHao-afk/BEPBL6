@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Hoerner Bank",
+    "Hoerner Bank AG"
+  ],
+  "all_legitimate_domains": [
+    "hoernerbank.de"
+  ],
+  "direct_domains": [
+    "hoernerbank.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hoernerbank.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c17835e3e5257d179a9e35ba87dadcd25671a0817d4a8dde201586b5c8e55aee.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c17835e3e5257d179a9e35ba87dadcd25671a0817d4a8dde201586b5c8e55aee",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Hoerner Bank",
+      "source_name": "legacy",
+      "source_qid": "Q1622835",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c17835e3e5257d179a9e35ba87dadcd25671a0817d4a8dde201586b5c8e55aee.webp"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "2c286e0de6541869a84f7cd8546ff0ebcad761c7ef11107e50e6d8aee0d81c99"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1622835",
+  "lookup_name": "Hoerner Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q1622835"
+  ],
+  "member_qids": [
+    "Q1622835"
+  ],
+  "official_websites": [
+    "http://www.hoernerbank.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hoernerbank.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

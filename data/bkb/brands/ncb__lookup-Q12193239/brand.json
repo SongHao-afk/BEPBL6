@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "NCB",
+    "المصرف التجاري الوطني"
+  ],
+  "all_legitimate_domains": [
+    "ncb.ly"
+  ],
+  "direct_domains": [
+    "ncb.ly"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ncb.ly",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/39bf01cd554ec845a81f24c548770fc76e271e6346d9c8dc008159f1f073278a.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "video/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "39bf01cd554ec845a81f24c548770fc76e271e6346d9c8dc008159f1f073278a",
+      "source_extension": ".webp",
+      "source_file": "logo_04.webp",
+      "source_folder": "NCB",
+      "source_name": "legacy",
+      "source_qid": "Q12193239",
+      "source_role": "BASE",
+      "source_asset_path": "assets/39bf01cd554ec845a81f24c548770fc76e271e6346d9c8dc008159f1f073278a.webp"
+    },
+    {
+      "asset_path": "logos/e4326fabfc993aba6151317960936fd4e408efdae34c747594b461a6ed3a5b7b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "video/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e4326fabfc993aba6151317960936fd4e408efdae34c747594b461a6ed3a5b7b",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "NCB",
+      "source_name": "legacy",
+      "source_qid": "Q12193239",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e4326fabfc993aba6151317960936fd4e408efdae34c747594b461a6ed3a5b7b.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12193239",
+  "lookup_name": "NCB",
+  "member_canonical_brand_ids": [
+    "qid:Q12193239"
+  ],
+  "member_qids": [
+    "Q12193239"
+  ],
+  "official_websites": [
+    "http://www.ncb.ly/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ncb.ly"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

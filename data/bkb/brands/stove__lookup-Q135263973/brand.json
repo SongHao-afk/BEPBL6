@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "OnStove",
+    "onstove.com",
+    "Stove"
+  ],
+  "all_legitimate_domains": [
+    "onstove.com"
+  ],
+  "direct_domains": [
+    "onstove.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "onstove.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9dc0a7a94f803736277f4875708579ebaea9d3433b09fa392429dc785a03eaea.png",
+      "sha256": "9dc0a7a94f803736277f4875708579ebaea9d3433b09fa392429dc785a03eaea",
+      "detected_format": "PNG",
+      "canonical_content_type": "image/png",
+      "declared_content_type": "image/png",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/9dc0a7a94f803736277f4875708579ebaea9d3433b09fa392429dc785a03eaea.png",
+      "source_url": "https://store.onstove.vn/public_store_v2/favicon.ico",
+      "source_page": "https://store.onstove.vn/vi"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "bd5885f1cb9565e19b4fe1b6c07d110e18e2a3e1d593837f40f921624073a8cb"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q135263973",
+  "lookup_name": "Stove",
+  "member_canonical_brand_ids": [
+    "qid:Q135263973"
+  ],
+  "member_qids": [
+    "Q135263973"
+  ],
+  "official_websites": [
+    "https://www.onstove.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "onstove.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

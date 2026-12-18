@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "WatchGuard",
+    "WatchGuard Technologies",
+    "WatchGuard Technologies, Inc.",
+    "واتچ‌گارد",
+    "ウォッチガード",
+    "ウォッチガード・テクノロジー"
+  ],
+  "all_legitimate_domains": [
+    "watchguard.com"
+  ],
+  "direct_domains": [
+    "watchguard.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "watchguard.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0551c19ad8f6e6214b31a555529d141528771c2cdf9cbbe44d09147108642aa4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0551c19ad8f6e6214b31a555529d141528771c2cdf9cbbe44d09147108642aa4",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "WatchGuard",
+      "source_name": "legacy",
+      "source_qid": "Q1476967",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0551c19ad8f6e6214b31a555529d141528771c2cdf9cbbe44d09147108642aa4.svg"
+    },
+    {
+      "asset_path": "logos/7a47cdc6e7e7343d1dc490605349760c565949542dd50446483add77c003da50.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7a47cdc6e7e7343d1dc490605349760c565949542dd50446483add77c003da50",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "WatchGuard",
+      "source_name": "legacy",
+      "source_qid": "Q1476967",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7a47cdc6e7e7343d1dc490605349760c565949542dd50446483add77c003da50.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1476967",
+  "lookup_name": "WatchGuard",
+  "member_canonical_brand_ids": [
+    "qid:Q1476967"
+  ],
+  "member_qids": [
+    "Q1476967"
+  ],
+  "official_websites": [
+    "http://www.watchguard.com/",
+    "https://www.watchguard.com/uk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "watchguard.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

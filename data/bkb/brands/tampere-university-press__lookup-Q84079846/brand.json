@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Tampere University Press"
+  ],
+  "all_legitimate_domains": [
+    "tuni.fi"
+  ],
+  "direct_domains": [
+    "tuni.fi"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tuni.fi",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a895eecec444d62ad6f18539816a17a38507882c5efa82cb11f52bfd55738f0c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a895eecec444d62ad6f18539816a17a38507882c5efa82cb11f52bfd55738f0c",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Tampere University Press",
+      "source_name": "legacy",
+      "source_qid": "Q84079846",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a895eecec444d62ad6f18539816a17a38507882c5efa82cb11f52bfd55738f0c.svg"
+    },
+    {
+      "asset_path": "logos/c6ac40d2ee4aceffe84c2f5b73cf92f526d12ff1280d79d8a6b9ea3ac250cb5c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c6ac40d2ee4aceffe84c2f5b73cf92f526d12ff1280d79d8a6b9ea3ac250cb5c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Tampere University Press",
+      "source_name": "legacy",
+      "source_qid": "Q84079846",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c6ac40d2ee4aceffe84c2f5b73cf92f526d12ff1280d79d8a6b9ea3ac250cb5c.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "58da68beb1ba4c8560ede510ff0d81ad3f204509132f324bb70780cdb42f7a22"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q84079846",
+  "lookup_name": "Tampere University Press",
+  "member_canonical_brand_ids": [
+    "qid:Q84079846"
+  ],
+  "member_qids": [
+    "Q84079846"
+  ],
+  "official_websites": [
+    "https://www.tuni.fi/fi/kirjasto/opi-ja-tutki/tampere-university-press"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tuni.fi"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

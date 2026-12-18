@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "NJ Transit Morris, Inc.",
+    "PABCO Transit, Inc"
+  ],
+  "all_legitimate_domains": [
+    "njtransit.com"
+  ],
+  "direct_domains": [
+    "njtransit.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "njtransit.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5f0e25beac00ba11a024123723b6d1da9a6b930f3a4fa6de06baadc016a05ac0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5f0e25beac00ba11a024123723b6d1da9a6b930f3a4fa6de06baadc016a05ac0",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "PABCO Transit, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q7118019",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5f0e25beac00ba11a024123723b6d1da9a6b930f3a4fa6de06baadc016a05ac0.svg"
+    },
+    {
+      "asset_path": "logos/84c63db8547da12ac752b4273ef63a7ed1506fa13ad7729a42e9628927d04589.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "84c63db8547da12ac752b4273ef63a7ed1506fa13ad7729a42e9628927d04589",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "PABCO Transit, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q7118019",
+      "source_role": "BASE",
+      "source_asset_path": "assets/84c63db8547da12ac752b4273ef63a7ed1506fa13ad7729a42e9628927d04589.svg"
+    },
+    {
+      "asset_path": "logos/ecfedc84561a65805898a8087a353c7855aca68f3b8b8001039f2d7c7fa88861.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ecfedc84561a65805898a8087a353c7855aca68f3b8b8001039f2d7c7fa88861",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "PABCO Transit, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q7118019",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ecfedc84561a65805898a8087a353c7855aca68f3b8b8001039f2d7c7fa88861.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "ddb179cbc9cb731a9441c937e35646692de896ed55f2a4bf052cf41866568118"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7118019",
+  "lookup_name": "PABCO Transit, Inc",
+  "member_canonical_brand_ids": [
+    "qid:Q7118019"
+  ],
+  "member_qids": [
+    "Q7118019"
+  ],
+  "official_websites": [
+    "http://www.njtransit.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "njtransit.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

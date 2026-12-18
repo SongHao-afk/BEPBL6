@@ -1,0 +1,93 @@
+{
+  "aliases": [
+    "Bursa Efek Papan Chicago",
+    "CBOE",
+    "CBOE Global Markets Inc.",
+    "Chicago Board Option Exchange",
+    "Chicago Board Options Exchange",
+    "Chicago Opsiyon Borsası",
+    "XCBO",
+    "Чикагская биржа опционов",
+    "Чыкаская біржа апцыёнаў",
+    "بورس اختیار معامله شیکاگو",
+    "シカゴオプション取引所",
+    "シカゴ・オプション取引所",
+    "芝加哥期权交易所",
+    "芝加哥期權交易所",
+    "芝加哥選擇權交易所"
+  ],
+  "all_legitimate_domains": [
+    "markets.cboe.com"
+  ],
+  "direct_domains": [
+    "markets.cboe.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "markets.cboe.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7e1fecf13a2b92a1c18150bd447a5b60ab45826a8048dfbea726868301ccff5c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7e1fecf13a2b92a1c18150bd447a5b60ab45826a8048dfbea726868301ccff5c",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Chicago Board Options Exchange",
+      "source_name": "legacy",
+      "source_qid": "Q1071853",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7e1fecf13a2b92a1c18150bd447a5b60ab45826a8048dfbea726868301ccff5c.png"
+    },
+    {
+      "asset_path": "logos/931511c2f9873473dc9c83a5e70c05ef8809747ec9a43b3f14b7ce362819a7f8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "931511c2f9873473dc9c83a5e70c05ef8809747ec9a43b3f14b7ce362819a7f8",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Chicago Board Options Exchange",
+      "source_name": "legacy",
+      "source_qid": "Q1071853",
+      "source_role": "BASE",
+      "source_asset_path": "assets/931511c2f9873473dc9c83a5e70c05ef8809747ec9a43b3f14b7ce362819a7f8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1071853",
+  "lookup_name": "Chicago Board Options Exchange",
+  "member_canonical_brand_ids": [
+    "qid:Q1071853"
+  ],
+  "member_qids": [
+    "Q1071853"
+  ],
+  "official_websites": [
+    "https://markets.cboe.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cboe.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

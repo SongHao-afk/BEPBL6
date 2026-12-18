@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Asia Unido Banco",
+    "Asia United Bank",
+    "AUB",
+    "ایژیا یونایتد بنک",
+    "بنك آسيا المتحد",
+    "亚洲联合银行",
+    "亞洲聯合銀行"
+  ],
+  "all_legitimate_domains": [
+    "aub.com.ph"
+  ],
+  "direct_domains": [
+    "aub.com.ph"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aub.com.ph",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3875872566cc3e142209e3cc735474fff493452eded4e88f47032c8bfdba40c1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3875872566cc3e142209e3cc735474fff493452eded4e88f47032c8bfdba40c1",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Asia United Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4806482",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3875872566cc3e142209e3cc735474fff493452eded4e88f47032c8bfdba40c1.svg"
+    },
+    {
+      "asset_path": "logos/dac1dd8b973e204803439a8bf46a7707ebe424f5b1d13d14b743496d08ee845f.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": null,
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "dac1dd8b973e204803439a8bf46a7707ebe424f5b1d13d14b743496d08ee845f",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Asia United Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4806482",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dac1dd8b973e204803439a8bf46a7707ebe424f5b1d13d14b743496d08ee845f.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4806482",
+  "lookup_name": "Asia United Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q4806482"
+  ],
+  "member_qids": [
+    "Q4806482"
+  ],
+  "official_websites": [
+    "https://www.aub.com.ph"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "aub.com.ph"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

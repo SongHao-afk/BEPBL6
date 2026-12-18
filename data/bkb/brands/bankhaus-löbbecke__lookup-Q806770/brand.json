@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Bankhaus Löbbecke"
+  ],
+  "all_legitimate_domains": [
+    "bankhaus-loebbecke.de"
+  ],
+  "direct_domains": [
+    "bankhaus-loebbecke.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bankhaus-loebbecke.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/34ce565d57706e8768ccdc7875e89ec2cc175cc22fcdf9ab5db9adc18795aa67.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "34ce565d57706e8768ccdc7875e89ec2cc175cc22fcdf9ab5db9adc18795aa67",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Bankhaus Löbbecke",
+      "source_name": "legacy",
+      "source_qid": "Q806770",
+      "source_role": "BASE",
+      "source_asset_path": "assets/34ce565d57706e8768ccdc7875e89ec2cc175cc22fcdf9ab5db9adc18795aa67.svg"
+    },
+    {
+      "asset_path": "logos/60832fb5f08f2035fc3e3d22c5ea2f8bd65c3a9852e2272193712859ed3d22bc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "60832fb5f08f2035fc3e3d22c5ea2f8bd65c3a9852e2272193712859ed3d22bc",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Bankhaus Löbbecke",
+      "source_name": "legacy",
+      "source_qid": "Q806770",
+      "source_role": "BASE",
+      "source_asset_path": "assets/60832fb5f08f2035fc3e3d22c5ea2f8bd65c3a9852e2272193712859ed3d22bc.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q806770",
+  "lookup_name": "Bankhaus Löbbecke",
+  "member_canonical_brand_ids": [
+    "qid:Q806770"
+  ],
+  "member_qids": [
+    "Q806770"
+  ],
+  "official_websites": [
+    "http://www.bankhaus-loebbecke.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bankhaus-loebbecke.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

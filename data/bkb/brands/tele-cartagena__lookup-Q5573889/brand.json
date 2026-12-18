@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Tele Cartagena"
+  ],
+  "all_legitimate_domains": [
+    "telecartagena.es"
+  ],
+  "direct_domains": [
+    "telecartagena.es"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "telecartagena.es",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/87652176954e8aebadf48597d57e35c177e663abe2b8551c74c2841f49977292.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "87652176954e8aebadf48597d57e35c177e663abe2b8551c74c2841f49977292",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Tele Cartagena",
+      "source_name": "legacy",
+      "source_qid": "Q5573889",
+      "source_role": "BASE",
+      "source_asset_path": "assets/87652176954e8aebadf48597d57e35c177e663abe2b8551c74c2841f49977292.jpg"
+    },
+    {
+      "asset_path": "logos/b75ec175eaf617d55130e30f5c011e29a87d373631274edfb50b842b1310b11d.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b75ec175eaf617d55130e30f5c011e29a87d373631274edfb50b842b1310b11d",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Tele Cartagena",
+      "source_name": "legacy",
+      "source_qid": "Q5573889",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b75ec175eaf617d55130e30f5c011e29a87d373631274edfb50b842b1310b11d.jpg"
+    },
+    {
+      "asset_path": "logos/ef6339b4274a5f9f4cf44aedc37cc3e8cdfc51936dfe79fb57ed47ec4d6970a6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ef6339b4274a5f9f4cf44aedc37cc3e8cdfc51936dfe79fb57ed47ec4d6970a6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Tele Cartagena",
+      "source_name": "legacy",
+      "source_qid": "Q5573889",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ef6339b4274a5f9f4cf44aedc37cc3e8cdfc51936dfe79fb57ed47ec4d6970a6.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5573889",
+  "lookup_name": "Tele Cartagena",
+  "member_canonical_brand_ids": [
+    "qid:Q5573889"
+  ],
+  "member_qids": [
+    "Q5573889"
+  ],
+  "official_websites": [
+    "http://www.telecartagena.es"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "telecartagena.es"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

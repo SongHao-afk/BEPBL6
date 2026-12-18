@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Podpisnie Izdaniya",
+    "Podpisnye Izdaniya",
+    "Подписные издания"
+  ],
+  "all_legitimate_domains": [
+    "podpisnie.ru"
+  ],
+  "direct_domains": [
+    "podpisnie.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "podpisnie.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/43b5cd199ee899f0ed3f7fa28979800778dc35755f990c6905ccdd26f1fb9764.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "43b5cd199ee899f0ed3f7fa28979800778dc35755f990c6905ccdd26f1fb9764",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Podpisnie Izdaniya",
+      "source_name": "legacy",
+      "source_qid": "Q112960429",
+      "source_role": "BASE",
+      "source_asset_path": "assets/43b5cd199ee899f0ed3f7fa28979800778dc35755f990c6905ccdd26f1fb9764.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112960429",
+  "lookup_name": "Podpisnie Izdaniya",
+  "member_canonical_brand_ids": [
+    "qid:Q112960429"
+  ],
+  "member_qids": [
+    "Q112960429"
+  ],
+  "official_websites": [
+    "https://www.podpisnie.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "podpisnie.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

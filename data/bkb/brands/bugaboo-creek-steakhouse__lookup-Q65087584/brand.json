@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Bugaboo Creek Steakhouse"
+  ],
+  "all_legitimate_domains": [
+    "bugaboocreeksteakhouse.com"
+  ],
+  "direct_domains": [
+    "bugaboocreeksteakhouse.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bugaboocreeksteakhouse.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3a2a9371883e25b468d5278c208fb1596f8ba174a0ebc7176ccab0b8993f277b.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3a2a9371883e25b468d5278c208fb1596f8ba174a0ebc7176ccab0b8993f277b",
+      "source_extension": ".gif",
+      "source_file": "logo_01.gif",
+      "source_folder": "Bugaboo Creek Steakhouse",
+      "source_name": "legacy",
+      "source_qid": "Q65087584",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3a2a9371883e25b468d5278c208fb1596f8ba174a0ebc7176ccab0b8993f277b.gif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65087584",
+  "lookup_name": "Bugaboo Creek Steakhouse",
+  "member_canonical_brand_ids": [
+    "qid:Q65087584"
+  ],
+  "member_qids": [
+    "Q65087584"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/19991214135407/http://www.bugaboocreeksteakhouse.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

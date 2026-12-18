@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Scopely",
+    "Scopely, Inc.",
+    "سكوبلي",
+    "スコペリー",
+    "スコープリー"
+  ],
+  "all_legitimate_domains": [
+    "scopely.com"
+  ],
+  "direct_domains": [
+    "scopely.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "scopely.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9df4cf109c2e853c1cb7fcd52743e34f31551a5dd5e071e79e320ae7b556bf24.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "9df4cf109c2e853c1cb7fcd52743e34f31551a5dd5e071e79e320ae7b556bf24",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Scopely",
+      "source_name": "legacy",
+      "source_qid": "Q17108073",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9df4cf109c2e853c1cb7fcd52743e34f31551a5dd5e071e79e320ae7b556bf24.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17108073",
+  "lookup_name": "Scopely",
+  "member_canonical_brand_ids": [
+    "qid:Q17108073"
+  ],
+  "member_qids": [
+    "Q17108073"
+  ],
+  "official_websites": [
+    "https://scopely.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "scopely.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

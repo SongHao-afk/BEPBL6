@@ -1,0 +1,23 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q124453891",
+  "member_canonical_brand_ids": [
+    "qid:Q124453891"
+  ],
+  "member_qids": [
+    "Q124453891"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://atruvia.scene7.com/is/image/atruvia/Logo%20Favicon%20Homepage%20neu",
+      "asset_path": "logos/29144443d5f2370bb514067bb98e3a74c44e9056f65761c56f4dd1cb923097ed.jpg"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Centro Nacional de Pesquisa de Arroz e Feijão",
+    "Centro Nacional de Pesquisa de Arroz e Feijão (CNPAF)",
+    "CNPAF",
+    "Embrapa Arroz e Feijão",
+    "Embrapa Arroz y Frijol",
+    "Embrapa Rice & Beans",
+    "Embrapa Riz et Haricot"
+  ],
+  "all_legitimate_domains": [
+    "embrapa.br"
+  ],
+  "direct_domains": [
+    "embrapa.br"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "embrapa.br",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0e6a4ed2e91148a64266423e5444932b3d714934289824f949c04281c1b804f4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "0e6a4ed2e91148a64266423e5444932b3d714934289824f949c04281c1b804f4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Embrapa Rice & Beans",
+      "source_name": "legacy",
+      "source_qid": "Q96621043",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0e6a4ed2e91148a64266423e5444932b3d714934289824f949c04281c1b804f4.png"
+    },
+    {
+      "asset_path": "logos/298410759e8aab03fd2b5f0c7c116e8274ec1049c740d7e35f90a8c8e8c600ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "298410759e8aab03fd2b5f0c7c116e8274ec1049c740d7e35f90a8c8e8c600ed",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Embrapa Rice & Beans",
+      "source_name": "legacy",
+      "source_qid": "Q96621043",
+      "source_role": "BASE",
+      "source_asset_path": "assets/298410759e8aab03fd2b5f0c7c116e8274ec1049c740d7e35f90a8c8e8c600ed.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q96621043",
+  "lookup_name": "Embrapa Rice & Beans",
+  "member_canonical_brand_ids": [
+    "qid:Q96621043"
+  ],
+  "member_qids": [
+    "Q96621043"
+  ],
+  "official_websites": [
+    "https://www.embrapa.br/arroz-e-feijao"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "embrapa.br"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

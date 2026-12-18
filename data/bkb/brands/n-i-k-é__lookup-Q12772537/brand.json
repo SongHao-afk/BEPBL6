@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "N I K É",
+    "N I K É , spol. s r.o.",
+    "Niké"
+  ],
+  "all_legitimate_domains": [
+    "nike.sk"
+  ],
+  "direct_domains": [
+    "nike.sk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nike.sk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4fb36582cdfa909221945604984fc63d2ae5f120ab0ea575f603223b58bc9b40.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4fb36582cdfa909221945604984fc63d2ae5f120ab0ea575f603223b58bc9b40",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "N I K É",
+      "source_name": "legacy",
+      "source_qid": "Q12772537",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4fb36582cdfa909221945604984fc63d2ae5f120ab0ea575f603223b58bc9b40.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12772537",
+  "lookup_name": "N I K É",
+  "member_canonical_brand_ids": [
+    "qid:Q12772537"
+  ],
+  "member_qids": [
+    "Q12772537"
+  ],
+  "official_websites": [
+    "https://www.nike.sk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nike.sk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

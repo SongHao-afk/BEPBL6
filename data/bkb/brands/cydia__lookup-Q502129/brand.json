@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Cydia",
+    "Cydia סידיה",
+    "Cydia.vnviêm",
+    "Сидия",
+    "سيديا Cydia",
+    "سیدیا",
+    "시디아",
+    "제이 프리먼"
+  ],
+  "all_legitimate_domains": [
+    "cydia.saurik.com"
+  ],
+  "direct_domains": [
+    "cydia.saurik.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cydia.saurik.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/485df5d3321c535838175071f5177220f582a5922ee1f9665902657db6453e68.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "485df5d3321c535838175071f5177220f582a5922ee1f9665902657db6453e68",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Cydia",
+      "source_name": "legacy",
+      "source_qid": "Q502129",
+      "source_role": "BASE",
+      "source_asset_path": "assets/485df5d3321c535838175071f5177220f582a5922ee1f9665902657db6453e68.png"
+    },
+    {
+      "asset_path": "logos/8555b868ac0648ea89f30dfbe1b708313041025756b30dc93f0284af74e63214.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8555b868ac0648ea89f30dfbe1b708313041025756b30dc93f0284af74e63214",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Cydia",
+      "source_name": "legacy",
+      "source_qid": "Q502129",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8555b868ac0648ea89f30dfbe1b708313041025756b30dc93f0284af74e63214.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q502129",
+  "lookup_name": "Cydia",
+  "member_canonical_brand_ids": [
+    "qid:Q502129"
+  ],
+  "member_qids": [
+    "Q502129"
+  ],
+  "official_websites": [
+    "https://cydia.saurik.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "saurik.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

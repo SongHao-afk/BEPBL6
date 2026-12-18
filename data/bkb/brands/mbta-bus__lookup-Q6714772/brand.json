@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "bus MBTA",
+    "MBTA bus",
+    "MBTA 버스",
+    "MBTA公交",
+    "MBTA公交車",
+    "MBTA公交车",
+    "大波士頓地區公交車",
+    "大波士顿地区公交车",
+    "波士頓公交",
+    "波士頓公交列表",
+    "波士頓公交車",
+    "波士頓公共汽車",
+    "波士頓巴士",
+    "波士顿公交",
+    "波士顿公交列表",
+    "波士顿公交车",
+    "波士顿公共汽车",
+    "馬薩諸塞灣交通局公交",
+    "馬薩諸塞灣交通局公交車",
+    "馬薩諸塞灣交通局公共汽車",
+    "马萨诸塞湾交通局公交",
+    "马萨诸塞湾交通局公交车",
+    "马萨诸塞湾交通局公共汽车"
+  ],
+  "all_legitimate_domains": [
+    "mbta.com"
+  ],
+  "direct_domains": [
+    "mbta.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mbta.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "68606fa435bd700c97924af2054bdeac3c221220fee44e3d18a0a5427891de2d"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6714772",
+  "lookup_name": "MBTA bus",
+  "member_canonical_brand_ids": [
+    "qid:Q6714772"
+  ],
+  "member_qids": [
+    "Q6714772"
+  ],
+  "official_websites": [
+    "https://mbta.com/bus"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mbta.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

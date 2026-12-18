@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "Ivanti",
+    "LANDesk",
+    "آئیوانٹی"
+  ],
+  "all_legitimate_domains": [
+    "ivanti.com"
+  ],
+  "direct_domains": [
+    "ivanti.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ivanti.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "8e7559888fb3b48bd9a29eb999c78beddb4c251d8bda05565b27f1a3cb26b008"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4042416",
+  "lookup_name": "Ivanti",
+  "member_canonical_brand_ids": [
+    "qid:Q4042416"
+  ],
+  "member_qids": [
+    "Q4042416"
+  ],
+  "official_websites": [
+    "https://www.ivanti.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ivanti.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

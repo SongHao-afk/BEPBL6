@@ -1,0 +1,117 @@
+{
+  "aliases": [
+    "Virtru"
+  ],
+  "all_legitimate_domains": [
+    "virtru.com"
+  ],
+  "direct_domains": [
+    "virtru.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "virtru.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/39becd6bc4d6ce117a6cc4511e1677b1f708e7e76cb09b7c7bc2bfc62e1fe689.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "39becd6bc4d6ce117a6cc4511e1677b1f708e7e76cb09b7c7bc2bfc62e1fe689",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Virtru",
+      "source_name": "legacy",
+      "source_qid": "Q25345895",
+      "source_role": "BASE",
+      "source_asset_path": "assets/39becd6bc4d6ce117a6cc4511e1677b1f708e7e76cb09b7c7bc2bfc62e1fe689.png"
+    },
+    {
+      "asset_path": "logos/42b2fd30540e66486d05269f9795ef224f8577a3e4f8d843a0796cf4ce019af7.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "42b2fd30540e66486d05269f9795ef224f8577a3e4f8d843a0796cf4ce019af7",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Virtru",
+      "source_name": "legacy",
+      "source_qid": "Q25345895",
+      "source_role": "BASE",
+      "source_asset_path": "assets/42b2fd30540e66486d05269f9795ef224f8577a3e4f8d843a0796cf4ce019af7.webp"
+    },
+    {
+      "asset_path": "logos/63414b97a72eee9f3c06b81e2cb9f5f6aeecb61e6e9fc6f36b4cad03f378e7bc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "63414b97a72eee9f3c06b81e2cb9f5f6aeecb61e6e9fc6f36b4cad03f378e7bc",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Virtru",
+      "source_name": "legacy",
+      "source_qid": "Q25345895",
+      "source_role": "BASE",
+      "source_asset_path": "assets/63414b97a72eee9f3c06b81e2cb9f5f6aeecb61e6e9fc6f36b4cad03f378e7bc.svg"
+    },
+    {
+      "asset_path": "logos/7787ca33d9dd8fe73262ae6d6911e07ef7806522050243bc315b6a44fa5ca583.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7787ca33d9dd8fe73262ae6d6911e07ef7806522050243bc315b6a44fa5ca583",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Virtru",
+      "source_name": "legacy",
+      "source_qid": "Q25345895",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7787ca33d9dd8fe73262ae6d6911e07ef7806522050243bc315b6a44fa5ca583.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q25345895",
+  "lookup_name": "Virtru",
+  "member_canonical_brand_ids": [
+    "qid:Q25345895"
+  ],
+  "member_qids": [
+    "Q25345895"
+  ],
+  "official_websites": [
+    "https://www.virtru.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "virtru.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

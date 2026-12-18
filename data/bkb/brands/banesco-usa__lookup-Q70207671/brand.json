@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Banesco USA"
+  ],
+  "all_legitimate_domains": [
+    "banescousa.com"
+  ],
+  "direct_domains": [
+    "banescousa.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "banescousa.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c7b78a8f4c996a9fa8107fb6da6d227118b0bbaf5f045d75b13187529b066c6d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c7b78a8f4c996a9fa8107fb6da6d227118b0bbaf5f045d75b13187529b066c6d",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Banesco USA",
+      "source_name": "legacy",
+      "source_qid": "Q70207671",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c7b78a8f4c996a9fa8107fb6da6d227118b0bbaf5f045d75b13187529b066c6d.svg"
+    },
+    {
+      "asset_path": "logos/d16281360d87a25d1d1bffa57e61d07921a0427b128c4e8603cdbadda3e67323.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d16281360d87a25d1d1bffa57e61d07921a0427b128c4e8603cdbadda3e67323",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Banesco USA",
+      "source_name": "legacy",
+      "source_qid": "Q70207671",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d16281360d87a25d1d1bffa57e61d07921a0427b128c4e8603cdbadda3e67323.svg"
+    },
+    {
+      "asset_path": "logos/d958f150bd7221f84f30485b392cb541d73cb35f7d21bcb6b36eb3f5a2a5d54d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d958f150bd7221f84f30485b392cb541d73cb35f7d21bcb6b36eb3f5a2a5d54d",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Banesco USA",
+      "source_name": "legacy",
+      "source_qid": "Q70207671",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d958f150bd7221f84f30485b392cb541d73cb35f7d21bcb6b36eb3f5a2a5d54d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q70207671",
+  "lookup_name": "Banesco USA",
+  "member_canonical_brand_ids": [
+    "qid:Q70207671"
+  ],
+  "member_qids": [
+    "Q70207671"
+  ],
+  "official_websites": [
+    "https://www.banescousa.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "banescousa.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

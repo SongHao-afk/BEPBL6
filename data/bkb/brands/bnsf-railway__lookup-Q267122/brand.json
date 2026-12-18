@@ -1,0 +1,111 @@
+{
+  "aliases": [
+    "BNSF",
+    "BNSF Railway",
+    "BNSF 철도",
+    "BNSF鉄道",
+    "BNSF鐵路",
+    "BNSF鐵路公司",
+    "BNSF铁路",
+    "Burlington Northern and Santa Fe Railway",
+    "Burlington Northern Santa Fe",
+    "Burlington Northern Santa Fe Railway",
+    "Ferrovia BNSF",
+    "חברת הרכבת BNSF",
+    "بي إن إس إف",
+    "خط آهن بی‌ان‌اس‌اف"
+  ],
+  "all_legitimate_domains": [
+    "bnsf.com"
+  ],
+  "direct_domains": [
+    "bnsf.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bnsf.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2a1df4d6e9370c330232d24b3e658d99c680e718124e1e29a92fd6752cfd8c11.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2a1df4d6e9370c330232d24b3e658d99c680e718124e1e29a92fd6752cfd8c11",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "BNSF Railway",
+      "source_name": "legacy",
+      "source_qid": "Q267122",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2a1df4d6e9370c330232d24b3e658d99c680e718124e1e29a92fd6752cfd8c11.png"
+    },
+    {
+      "asset_path": "logos/820076abdbf0565eb891dc18a7cfd21ed52f98d2bf8996e6d0083dd5c1181bf6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "820076abdbf0565eb891dc18a7cfd21ed52f98d2bf8996e6d0083dd5c1181bf6",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "BNSF Railway",
+      "source_name": "legacy",
+      "source_qid": "Q267122",
+      "source_role": "BASE",
+      "source_asset_path": "assets/820076abdbf0565eb891dc18a7cfd21ed52f98d2bf8996e6d0083dd5c1181bf6.png"
+    },
+    {
+      "asset_path": "logos/977af52f9a0c7283b5e2f5a2ff37131c4b0986736ff17622448aa73b59122bf8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "977af52f9a0c7283b5e2f5a2ff37131c4b0986736ff17622448aa73b59122bf8",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "BNSF Railway",
+      "source_name": "legacy",
+      "source_qid": "Q267122",
+      "source_role": "BASE",
+      "source_asset_path": "assets/977af52f9a0c7283b5e2f5a2ff37131c4b0986736ff17622448aa73b59122bf8.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q267122",
+  "lookup_name": "BNSF Railway",
+  "member_canonical_brand_ids": [
+    "qid:Q267122"
+  ],
+  "member_qids": [
+    "Q267122"
+  ],
+  "official_websites": [
+    "https://www.bnsf.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bnsf.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

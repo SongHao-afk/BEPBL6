@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Bio Kapitol",
+    "Biograf Sanssouci",
+    "Grand Hotel v Praze",
+    "Grand Hôtel Praha",
+    "Kolej Jednota",
+    "Langemarckhaus",
+    "The Grand Hotel Prague"
+  ],
+  "all_legitimate_domains": [
+    "kam.cuni.cz"
+  ],
+  "direct_domains": [
+    "kam.cuni.cz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kam.cuni.cz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8f5f0f7f00e4f2fd13e80b0c66348eaa69a26e0ff293065a7750969e994248c1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "8f5f0f7f00e4f2fd13e80b0c66348eaa69a26e0ff293065a7750969e994248c1",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Kolej Jednota",
+      "source_name": "legacy",
+      "source_qid": "Q65735016",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f5f0f7f00e4f2fd13e80b0c66348eaa69a26e0ff293065a7750969e994248c1.png"
+    },
+    {
+      "asset_path": "logos/b426df1cf3b40c153be46a627c16e235bf9f08fd7d180afe774674f8c0c7e536.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b426df1cf3b40c153be46a627c16e235bf9f08fd7d180afe774674f8c0c7e536",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Kolej Jednota",
+      "source_name": "legacy",
+      "source_qid": "Q65735016",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b426df1cf3b40c153be46a627c16e235bf9f08fd7d180afe774674f8c0c7e536.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65735016",
+  "lookup_name": "Kolej Jednota",
+  "member_canonical_brand_ids": [
+    "qid:Q65735016"
+  ],
+  "member_qids": [
+    "Q65735016"
+  ],
+  "official_websites": [
+    "https://kam.cuni.cz/KAM-299.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cuni.cz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Kundenkreditbank",
+    "Targobank",
+    "TARGOBANK AG & Co. KGaA",
+    "بانک تارگو"
+  ],
+  "all_legitimate_domains": [
+    "targobank.de"
+  ],
+  "direct_domains": [
+    "targobank.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "targobank.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/080b945ee94c9d2f9cb34024aeafd553fc77efca9a685495526fbbaea38ad97a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "080b945ee94c9d2f9cb34024aeafd553fc77efca9a685495526fbbaea38ad97a",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Targobank",
+      "source_name": "legacy",
+      "source_qid": "Q1455437",
+      "source_role": "BASE",
+      "source_asset_path": "assets/080b945ee94c9d2f9cb34024aeafd553fc77efca9a685495526fbbaea38ad97a.png"
+    },
+    {
+      "asset_path": "logos/b96a25ee9b269479b0b19ec289d986ccc33db4e8a8d2f58a338aea99485a1dc1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b96a25ee9b269479b0b19ec289d986ccc33db4e8a8d2f58a338aea99485a1dc1",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Targobank",
+      "source_name": "legacy",
+      "source_qid": "Q1455437",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b96a25ee9b269479b0b19ec289d986ccc33db4e8a8d2f58a338aea99485a1dc1.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1455437",
+  "lookup_name": "Targobank",
+  "member_canonical_brand_ids": [
+    "qid:Q1455437"
+  ],
+  "member_qids": [
+    "Q1455437"
+  ],
+  "official_websites": [
+    "https://www.targobank.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "targobank.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

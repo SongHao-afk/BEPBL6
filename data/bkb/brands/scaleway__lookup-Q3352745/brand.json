@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Online",
+    "Scaleway",
+    "オンライン",
+    "スケールウェイ"
+  ],
+  "all_legitimate_domains": [
+    "scaleway.com"
+  ],
+  "direct_domains": [
+    "scaleway.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "scaleway.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/383c2d029a072e000f36f404c29f08924f6c58e161068d9cf115843b3c7af5bc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "383c2d029a072e000f36f404c29f08924f6c58e161068d9cf115843b3c7af5bc",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Scaleway",
+      "source_name": "legacy",
+      "source_qid": "Q3352745",
+      "source_role": "BASE",
+      "source_asset_path": "assets/383c2d029a072e000f36f404c29f08924f6c58e161068d9cf115843b3c7af5bc.svg"
+    },
+    {
+      "asset_path": "logos/f691fef645dd35b6d87dd08edf81714d7bf8328a24c8061f586c3e4b4d6dd856.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f691fef645dd35b6d87dd08edf81714d7bf8328a24c8061f586c3e4b4d6dd856",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Scaleway",
+      "source_name": "legacy",
+      "source_qid": "Q3352745",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f691fef645dd35b6d87dd08edf81714d7bf8328a24c8061f586c3e4b4d6dd856.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3352745",
+  "lookup_name": "Scaleway",
+  "member_canonical_brand_ids": [
+    "qid:Q3352745"
+  ],
+  "member_qids": [
+    "Q3352745"
+  ],
+  "official_websites": [
+    "https://www.scaleway.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "scaleway.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

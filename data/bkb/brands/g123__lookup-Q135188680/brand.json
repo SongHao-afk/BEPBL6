@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "CTW Inc.",
+    "G123",
+    "G123 browser gaming platform",
+    "ジーイチニサン"
+  ],
+  "all_legitimate_domains": [
+    "g123.jp"
+  ],
+  "direct_domains": [
+    "g123.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "g123.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/161f2f4ce5abccb364425734631a272221cb6bc80815c8bc03296e5d85082f68.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "161f2f4ce5abccb364425734631a272221cb6bc80815c8bc03296e5d85082f68",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "G123",
+      "source_name": "legacy",
+      "source_qid": "Q135188680",
+      "source_role": "BASE",
+      "source_asset_path": "assets/161f2f4ce5abccb364425734631a272221cb6bc80815c8bc03296e5d85082f68.png"
+    },
+    {
+      "asset_path": "logos/5e3b72ef1e8e1de08a03d42d57e50379c3a8865afe2e4fea376502c751f53883.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "5e3b72ef1e8e1de08a03d42d57e50379c3a8865afe2e4fea376502c751f53883",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "G123",
+      "source_name": "legacy",
+      "source_qid": "Q135188680",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5e3b72ef1e8e1de08a03d42d57e50379c3a8865afe2e4fea376502c751f53883.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q135188680",
+  "lookup_name": "G123",
+  "member_canonical_brand_ids": [
+    "qid:Q135188680"
+  ],
+  "member_qids": [
+    "Q135188680"
+  ],
+  "official_websites": [
+    "https://g123.jp/?lang=en",
+    "https://g123.jp/?lang=ja",
+    "https://g123.jp/?lang=ko",
+    "https://g123.jp/?lang=zh-TW"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "g123.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

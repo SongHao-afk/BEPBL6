@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Avira",
+    "Avira Holding GmbH & Co. KG",
+    "Avira Operations GmbH & Co. KG",
+    "H+BEDV"
+  ],
+  "all_legitimate_domains": [
+    "avira.com"
+  ],
+  "direct_domains": [
+    "avira.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "avira.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b06a086772e41e5c71e268946669ad339dd475cd64aa09c2cdcf0c0ad9cb1b49.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b06a086772e41e5c71e268946669ad339dd475cd64aa09c2cdcf0c0ad9cb1b49",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Avira",
+      "source_name": "legacy",
+      "source_qid": "Q468381",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b06a086772e41e5c71e268946669ad339dd475cd64aa09c2cdcf0c0ad9cb1b49.svg"
+    },
+    {
+      "asset_path": "logos/caddb09dfe181e1c0d32b1de1c04ec41ffd3a1ff47b73646eeb2f49e33207e67.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "caddb09dfe181e1c0d32b1de1c04ec41ffd3a1ff47b73646eeb2f49e33207e67",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Avira",
+      "source_name": "legacy",
+      "source_qid": "Q468381",
+      "source_role": "BASE",
+      "source_asset_path": "assets/caddb09dfe181e1c0d32b1de1c04ec41ffd3a1ff47b73646eeb2f49e33207e67.svg"
+    },
+    {
+      "asset_path": "logos/e099f2caa122a0ba3847a3b6bb26327996540831ba782936bc2e3f3fe73ca1ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e099f2caa122a0ba3847a3b6bb26327996540831ba782936bc2e3f3fe73ca1ed",
+      "source_extension": ".png",
+      "source_file": "logo_12.png",
+      "source_folder": "Avira",
+      "source_name": "legacy",
+      "source_qid": "Q468381",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e099f2caa122a0ba3847a3b6bb26327996540831ba782936bc2e3f3fe73ca1ed.png"
+    },
+    {
+      "asset_path": "logos/ff972ae42b5d1a0423d6ece4af149fb4e894d9be16cea04fb7af53911eed30ba.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ff972ae42b5d1a0423d6ece4af149fb4e894d9be16cea04fb7af53911eed30ba",
+      "source_extension": ".svg",
+      "source_file": "logo_13.svg",
+      "source_folder": "Avira",
+      "source_name": "legacy",
+      "source_qid": "Q468381",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ff972ae42b5d1a0423d6ece4af149fb4e894d9be16cea04fb7af53911eed30ba.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q468381",
+  "lookup_name": "Avira",
+  "member_canonical_brand_ids": [
+    "qid:Q468381"
+  ],
+  "member_qids": [
+    "Q468381"
+  ],
+  "official_websites": [
+    "https://www.avira.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "avira.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

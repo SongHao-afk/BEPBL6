@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Blu",
+    "Blu S.p.A."
+  ],
+  "all_legitimate_domains": [
+    "blu.it"
+  ],
+  "direct_domains": [
+    "blu.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "blu.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8b8ecdc8717ed491314733c86fdbe197ff437c6db4bf7fc59ad65cfdfe5b1e0e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8b8ecdc8717ed491314733c86fdbe197ff437c6db4bf7fc59ad65cfdfe5b1e0e",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Blu",
+      "source_name": "legacy",
+      "source_qid": "Q175431",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8b8ecdc8717ed491314733c86fdbe197ff437c6db4bf7fc59ad65cfdfe5b1e0e.png"
+    },
+    {
+      "asset_path": "logos/8f1e504ec1eb17b1f553b3faac5d75d0a6dc4a92abd57e269523d9bf3b621d38.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8f1e504ec1eb17b1f553b3faac5d75d0a6dc4a92abd57e269523d9bf3b621d38",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Blu",
+      "source_name": "legacy",
+      "source_qid": "Q175431",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f1e504ec1eb17b1f553b3faac5d75d0a6dc4a92abd57e269523d9bf3b621d38.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q175431",
+  "lookup_name": "Blu",
+  "member_canonical_brand_ids": [
+    "qid:Q175431"
+  ],
+  "member_qids": [
+    "Q175431"
+  ],
+  "official_websites": [
+    "http://www.blu.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "blu.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

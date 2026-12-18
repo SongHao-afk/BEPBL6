@@ -1,0 +1,114 @@
+{
+  "aliases": [
+    "Bank DNB",
+    "Bank DnB Nord",
+    "Bank DnB NORD Polska",
+    "Bank Inicjatyw Społeczno-Ekonomicznych",
+    "BISE",
+    "Dnb",
+    "DNB banka",
+    "DNB bankas",
+    "DnB NORD",
+    "DnB NORD Banka",
+    "DnB Nord bankas",
+    "DNB Pank",
+    "Dnbnord",
+    "Dun & Bradstreet",
+    "Lietuvos žemės ūkio bankas",
+    "دی‌ان‌بی نورد",
+    "ڈی این بی نورڈ"
+  ],
+  "all_legitimate_domains": [
+    "dnb.com"
+  ],
+  "direct_domains": [
+    "dnb.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dnb.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0f06f8910ce831361eca3304c431f7888eb4ce8b28a17a7c6692a45fcd2b9a26.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0f06f8910ce831361eca3304c431f7888eb4ce8b28a17a7c6692a45fcd2b9a26",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "DnB NORD",
+      "source_name": "legacy",
+      "source_qid": "Q806635",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0f06f8910ce831361eca3304c431f7888eb4ce8b28a17a7c6692a45fcd2b9a26.svg"
+    },
+    {
+      "asset_path": "logos/84711bfed5e5640e82a1f1f38f51eb2b7f92be38339ea611c990ed63b0f18dc0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "84711bfed5e5640e82a1f1f38f51eb2b7f92be38339ea611c990ed63b0f18dc0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "DnB NORD",
+      "source_name": "legacy",
+      "source_qid": "Q806635",
+      "source_role": "BASE",
+      "source_asset_path": "assets/84711bfed5e5640e82a1f1f38f51eb2b7f92be38339ea611c990ed63b0f18dc0.png"
+    },
+    {
+      "asset_path": "logos/fb5edf6d9760a242cd056fcf8cc8cdfcf837d2f6a5545054ddf06bdf29230c40.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fb5edf6d9760a242cd056fcf8cc8cdfcf837d2f6a5545054ddf06bdf29230c40",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "DnB NORD",
+      "source_name": "legacy",
+      "source_qid": "Q806635",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fb5edf6d9760a242cd056fcf8cc8cdfcf837d2f6a5545054ddf06bdf29230c40.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q806635",
+  "lookup_name": "DnB NORD",
+  "member_canonical_brand_ids": [
+    "qid:Q806635"
+  ],
+  "member_qids": [
+    "Q806635"
+  ],
+  "official_websites": [
+    "http://www.dnb.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dnb.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

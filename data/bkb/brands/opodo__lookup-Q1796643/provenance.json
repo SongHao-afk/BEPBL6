@@ -1,0 +1,23 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q1796643",
+  "member_canonical_brand_ids": [
+    "qid:Q1796643"
+  ],
+  "member_qids": [
+    "Q1796643"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.opodo.de/images/onefront/bluestone/OP/favicon.ico",
+      "asset_path": "logos/1563ac5ba3bc2bdc33266139574dffe160da816f03765e8a405c978b8a285d97.png"
+    }
+  ]
+}

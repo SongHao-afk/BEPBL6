@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "ionCube",
+    "یون‌کیوب"
+  ],
+  "all_legitimate_domains": [
+    "ioncube.com"
+  ],
+  "direct_domains": [
+    "ioncube.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ioncube.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/71bd4052021e5ac06c2bc6c7d1fddc82e5bc7c6eacf78b6801518160532b958f.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "71bd4052021e5ac06c2bc6c7d1fddc82e5bc7c6eacf78b6801518160532b958f",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "ionCube",
+      "source_name": "legacy",
+      "source_qid": "Q6062822",
+      "source_role": "BASE",
+      "source_asset_path": "assets/71bd4052021e5ac06c2bc6c7d1fddc82e5bc7c6eacf78b6801518160532b958f.webp"
+    },
+    {
+      "asset_path": "logos/849361e500987130d5014b8512d1c529943fb76f586b1d2750484493f566a916.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "849361e500987130d5014b8512d1c529943fb76f586b1d2750484493f566a916",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "ionCube",
+      "source_name": "legacy",
+      "source_qid": "Q6062822",
+      "source_role": "BASE",
+      "source_asset_path": "assets/849361e500987130d5014b8512d1c529943fb76f586b1d2750484493f566a916.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6062822",
+  "lookup_name": "ionCube",
+  "member_canonical_brand_ids": [
+    "qid:Q6062822"
+  ],
+  "member_qids": [
+    "Q6062822"
+  ],
+  "official_websites": [
+    "https://www.ioncube.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ioncube.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

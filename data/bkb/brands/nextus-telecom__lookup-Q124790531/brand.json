@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Nextus Telecom",
+    "NT"
+  ],
+  "all_legitimate_domains": [
+    "nextustelecom.com"
+  ],
+  "direct_domains": [
+    "nextustelecom.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nextustelecom.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/38b1059638921287fc913b1550fed291eb5f71adbee2780fca7b089680801274.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "38b1059638921287fc913b1550fed291eb5f71adbee2780fca7b089680801274",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q124790531",
+      "source_name": "legacy",
+      "source_qid": "Q124790531",
+      "source_role": "BASE",
+      "source_asset_path": "assets/38b1059638921287fc913b1550fed291eb5f71adbee2780fca7b089680801274.png"
+    },
+    {
+      "asset_path": "logos/f86f652f3a8ea2dfcaf6c60ec4017483374dc23c442a7ce6f088f04a56e164d8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f86f652f3a8ea2dfcaf6c60ec4017483374dc23c442a7ce6f088f04a56e164d8",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q124790531",
+      "source_name": "legacy",
+      "source_qid": "Q124790531",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f86f652f3a8ea2dfcaf6c60ec4017483374dc23c442a7ce6f088f04a56e164d8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124790531",
+  "lookup_name": "Nextus Telecom",
+  "member_canonical_brand_ids": [
+    "qid:Q124790531"
+  ],
+  "member_qids": [
+    "Q124790531"
+  ],
+  "official_websites": [
+    "https://www.nextustelecom.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nextustelecom.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

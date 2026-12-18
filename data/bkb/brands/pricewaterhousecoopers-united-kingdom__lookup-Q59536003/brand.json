@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "PricewaterhouseCoopers (Birleşik Krallık)",
+    "PricewaterhouseCoopers (Reino Unido)",
+    "PricewaterhouseCoopers (Royaume-Uni)",
+    "PricewaterhouseCoopers (United Kingdom)",
+    "PWC"
+  ],
+  "all_legitimate_domains": [
+    "pwc.co.uk"
+  ],
+  "direct_domains": [
+    "pwc.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pwc.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6bae0c2bf78192afc390f5c274bc0c2afe0576e9c98bad99d812585f42459e87.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "6bae0c2bf78192afc390f5c274bc0c2afe0576e9c98bad99d812585f42459e87",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "PricewaterhouseCoopers (United Kingdom)",
+      "source_name": "legacy",
+      "source_qid": "Q59536003",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6bae0c2bf78192afc390f5c274bc0c2afe0576e9c98bad99d812585f42459e87.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q59536003",
+  "lookup_name": "PricewaterhouseCoopers (United Kingdom)",
+  "member_canonical_brand_ids": [
+    "qid:Q59536003"
+  ],
+  "member_qids": [
+    "Q59536003"
+  ],
+  "official_websites": [
+    "https://www.pwc.co.uk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pwc.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

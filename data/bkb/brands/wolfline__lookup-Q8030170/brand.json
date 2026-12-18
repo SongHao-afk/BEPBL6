@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Wolfline"
+  ],
+  "all_legitimate_domains": [
+    "www2.acs.ncsu.edu"
+  ],
+  "direct_domains": [
+    "www2.acs.ncsu.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "www2.acs.ncsu.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/84bb0c7a1adf3cf01247aac7f749268abe8c3759a8dff99b93c91ba3eebdd18a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "84bb0c7a1adf3cf01247aac7f749268abe8c3759a8dff99b93c91ba3eebdd18a",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Wolfline",
+      "source_name": "legacy",
+      "source_qid": "Q8030170",
+      "source_role": "BASE",
+      "source_asset_path": "assets/84bb0c7a1adf3cf01247aac7f749268abe8c3759a8dff99b93c91ba3eebdd18a.svg"
+    },
+    {
+      "asset_path": "logos/95dd026b0878b224d096e8d7fbff64652fbb208267ef5af91cfa43a02c129238.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "95dd026b0878b224d096e8d7fbff64652fbb208267ef5af91cfa43a02c129238",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Wolfline",
+      "source_name": "legacy",
+      "source_qid": "Q8030170",
+      "source_role": "BASE",
+      "source_asset_path": "assets/95dd026b0878b224d096e8d7fbff64652fbb208267ef5af91cfa43a02c129238.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "0beb86ca4c2add48a54f49fd64bce1161acbfcd9f2953d23816bf479e9b6374c"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q8030170",
+  "lookup_name": "Wolfline",
+  "member_canonical_brand_ids": [
+    "qid:Q8030170"
+  ],
+  "member_qids": [
+    "Q8030170"
+  ],
+  "official_websites": [
+    "http://www2.acs.ncsu.edu/trans/transportation/wolfline/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ncsu.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

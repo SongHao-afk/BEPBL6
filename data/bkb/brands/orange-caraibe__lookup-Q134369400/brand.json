@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "GIE Portail Caraïbe",
+    "OCA",
+    "Orange Caraibe",
+    "Orange Caraïbes"
+  ],
+  "all_legitimate_domains": [
+    "caraibe.orange.fr"
+  ],
+  "direct_domains": [
+    "caraibe.orange.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "caraibe.orange.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1041e674fdc75529913b9ca0e6d45ea6cbbb3ad3c826a408ded5fbe4e89af133.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "1041e674fdc75529913b9ca0e6d45ea6cbbb3ad3c826a408ded5fbe4e89af133",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Orange Caraibe",
+      "source_name": "legacy",
+      "source_qid": "Q134369400",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1041e674fdc75529913b9ca0e6d45ea6cbbb3ad3c826a408ded5fbe4e89af133.png"
+    },
+    {
+      "asset_path": "logos/bbf59b75dcd10a167fb6f96721e4040c7cab23c943c71b4496671e49478ecb8d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "bbf59b75dcd10a167fb6f96721e4040c7cab23c943c71b4496671e49478ecb8d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Orange Caraibe",
+      "source_name": "legacy",
+      "source_qid": "Q134369400",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bbf59b75dcd10a167fb6f96721e4040c7cab23c943c71b4496671e49478ecb8d.png"
+    },
+    {
+      "asset_path": "logos/c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Orange Caraibe",
+      "source_name": "legacy",
+      "source_qid": "Q134369400",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q134369400",
+  "lookup_name": "Orange Caraibe",
+  "member_canonical_brand_ids": [
+    "qid:Q134369400"
+  ],
+  "member_qids": [
+    "Q134369400"
+  ],
+  "official_websites": [
+    "https://caraibe.orange.fr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "orange.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

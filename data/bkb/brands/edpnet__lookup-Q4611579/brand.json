@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "EDPnet"
+  ],
+  "all_legitimate_domains": [
+    "edpnet.be"
+  ],
+  "direct_domains": [
+    "edpnet.be"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "edpnet.be",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/696fc3b4bd64ab47783a7f69f9e811c5b1c39373a92d547022e58cdb35c46bba.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "696fc3b4bd64ab47783a7f69f9e811c5b1c39373a92d547022e58cdb35c46bba",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "EDPnet",
+      "source_name": "legacy",
+      "source_qid": "Q4611579",
+      "source_role": "BASE",
+      "source_asset_path": "assets/696fc3b4bd64ab47783a7f69f9e811c5b1c39373a92d547022e58cdb35c46bba.png"
+    },
+    {
+      "asset_path": "logos/dc799344c709e5eb0055e7c6ef009f56cd5674857de48364904a3f082ef824ed.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "dc799344c709e5eb0055e7c6ef009f56cd5674857de48364904a3f082ef824ed",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "EDPnet",
+      "source_name": "legacy",
+      "source_qid": "Q4611579",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dc799344c709e5eb0055e7c6ef009f56cd5674857de48364904a3f082ef824ed.svg"
+    },
+    {
+      "asset_path": "logos/eddae88bcb58adb96112419b0dc794120effd20bbd92038aa30a2ffbfcf42770.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "eddae88bcb58adb96112419b0dc794120effd20bbd92038aa30a2ffbfcf42770",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "EDPnet",
+      "source_name": "legacy",
+      "source_qid": "Q4611579",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eddae88bcb58adb96112419b0dc794120effd20bbd92038aa30a2ffbfcf42770.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4611579",
+  "lookup_name": "EDPnet",
+  "member_canonical_brand_ids": [
+    "qid:Q4611579"
+  ],
+  "member_qids": [
+    "Q4611579"
+  ],
+  "official_websites": [
+    "http://www.edpnet.be"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "edpnet.be"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

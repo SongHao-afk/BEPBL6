@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "West Marine",
+    "وست مرین",
+    "ویسٹ میرین"
+  ],
+  "all_legitimate_domains": [
+    "westmarine.com"
+  ],
+  "direct_domains": [
+    "westmarine.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "westmarine.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9b5567c8f1fe3966ffc34e8e2dc7e12d5e6fafaa8f850b6a5d1c35f88e2789a1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "9b5567c8f1fe3966ffc34e8e2dc7e12d5e6fafaa8f850b6a5d1c35f88e2789a1",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "West Marine",
+      "source_name": "legacy",
+      "source_qid": "Q7985852",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9b5567c8f1fe3966ffc34e8e2dc7e12d5e6fafaa8f850b6a5d1c35f88e2789a1.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7985852",
+  "lookup_name": "West Marine",
+  "member_canonical_brand_ids": [
+    "qid:Q7985852"
+  ],
+  "member_qids": [
+    "Q7985852"
+  ],
+  "official_websites": [
+    "https://www.westmarine.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "westmarine.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Bankhaus Gebr. Martin",
+    "Bankhaus Gebr. Martin AG",
+    "Bankhaus Gebrüder Martin"
+  ],
+  "all_legitimate_domains": [
+    "martinbank.de"
+  ],
+  "direct_domains": [
+    "martinbank.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "martinbank.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/32fcce59f1cd25e5e198b507e594c62a26092992c346a45c5f7507e9f0e873fc.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "32fcce59f1cd25e5e198b507e594c62a26092992c346a45c5f7507e9f0e873fc",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Q806757",
+      "source_name": "legacy",
+      "source_qid": "Q806757",
+      "source_role": "BASE",
+      "source_asset_path": "assets/32fcce59f1cd25e5e198b507e594c62a26092992c346a45c5f7507e9f0e873fc.jpg"
+    },
+    {
+      "asset_path": "logos/8546cd152b0ae007906430a020fd491ed964aded16a436462ebde366408a9a86.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8546cd152b0ae007906430a020fd491ed964aded16a436462ebde366408a9a86",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Q806757",
+      "source_name": "legacy",
+      "source_qid": "Q806757",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8546cd152b0ae007906430a020fd491ed964aded16a436462ebde366408a9a86.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q806757",
+  "lookup_name": "Bankhaus Gebr. Martin",
+  "member_canonical_brand_ids": [
+    "qid:Q806757"
+  ],
+  "member_qids": [
+    "Q806757"
+  ],
+  "official_websites": [
+    "http://www.martinbank.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "martinbank.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

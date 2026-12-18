@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "GitLab",
+    "Gitlab B.V.",
+    "GitLab Inc",
+    "GitLab Inc.",
+    "GitLab公司",
+    "شركة جيت لاب"
+  ],
+  "all_legitimate_domains": [
+    "about.gitlab.com"
+  ],
+  "direct_domains": [
+    "about.gitlab.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "about.gitlab.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1ed61e67b01c6a29ab377009364aed5135afadb39020f973377b0b06fa3f3d4b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1ed61e67b01c6a29ab377009364aed5135afadb39020f973377b0b06fa3f3d4b",
+      "source_extension": ".svg",
+      "source_file": "logo_12.svg",
+      "source_folder": "GitLab Inc",
+      "source_name": "legacy",
+      "source_qid": "Q55589254",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1ed61e67b01c6a29ab377009364aed5135afadb39020f973377b0b06fa3f3d4b.svg"
+    },
+    {
+      "asset_path": "logos/83f08fa5f90edf6405b6491e0235ec2890db35ae0942fd5ac54d0e463ebec971.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "83f08fa5f90edf6405b6491e0235ec2890db35ae0942fd5ac54d0e463ebec971",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "GitLab Inc",
+      "source_name": "legacy",
+      "source_qid": "Q55589254",
+      "source_role": "BASE",
+      "source_asset_path": "assets/83f08fa5f90edf6405b6491e0235ec2890db35ae0942fd5ac54d0e463ebec971.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q55589254",
+  "lookup_name": "GitLab Inc.",
+  "member_canonical_brand_ids": [
+    "qid:Q55589254"
+  ],
+  "member_qids": [
+    "Q55589254"
+  ],
+  "official_websites": [
+    "https://about.gitlab.com/company/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gitlab.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

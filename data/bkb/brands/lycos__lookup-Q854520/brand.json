@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Lycos",
+    "Lycos Chat",
+    "Lycos Europe",
+    "Lycos Inc",
+    "Lycos Inc.",
+    "Lycos Mail",
+    "Lycos Shopping",
+    "Lycos Webcenter",
+    "Lycos, Inc.",
+    "Lycos.com",
+    "Lycos.fr",
+    "Makelovenotspam.com",
+    "Tripod",
+    "لايكوس",
+    "لایکس",
+    "ലൈക്കോസ്",
+    "ライコス",
+    "ライコスジャパン",
+    "라이코스",
+    "라이코스 코리아"
+  ],
+  "all_legitimate_domains": [
+    "lycos.com"
+  ],
+  "direct_domains": [
+    "lycos.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lycos.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/482ef8d4e7c1384c4f1df02fc89472affb3adc9b5bb9396299b8777489875407.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "482ef8d4e7c1384c4f1df02fc89472affb3adc9b5bb9396299b8777489875407",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Lycos",
+      "source_name": "legacy",
+      "source_qid": "Q854520",
+      "source_role": "BASE",
+      "source_asset_path": "assets/482ef8d4e7c1384c4f1df02fc89472affb3adc9b5bb9396299b8777489875407.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q854520",
+  "lookup_name": "Lycos",
+  "member_canonical_brand_ids": [
+    "qid:Q854520"
+  ],
+  "member_qids": [
+    "Q854520"
+  ],
+  "official_websites": [
+    "https://www.lycos.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lycos.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

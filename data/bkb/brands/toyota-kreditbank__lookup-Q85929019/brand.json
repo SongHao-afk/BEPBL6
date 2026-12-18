@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Toyota Kreditbank"
+  ],
+  "all_legitimate_domains": [
+    "toyota.de"
+  ],
+  "direct_domains": [
+    "toyota.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "toyota.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0b62623c5f73867c6df32997502929161926627634e1c6ee20d2ed0e5a5b806f.png",
+      "sha256": "0b62623c5f73867c6df32997502929161926627634e1c6ee20d2ed0e5a5b806f",
+      "source_url": "https://www.toyota.de/etc.clientlibs/dxp/clientlibs/clientlib-toyota/resources/images/favicons/apple-touch-icon.png",
+      "source_page": "https://www.toyota.de/",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "asset_path": "logos/1036d298ffc883de4cf3b0a24ac641e9436d21e67ee72e43317fe5dcbb6d3a95.png",
+      "sha256": "1036d298ffc883de4cf3b0a24ac641e9436d21e67ee72e43317fe5dcbb6d3a95",
+      "source_url": "https://www.toyota.de/etc.clientlibs/dxp/clientlibs/clientlib-toyota/resources/images/favicons/favicon-32x32.png",
+      "source_page": "https://www.toyota.de/",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q85929019",
+  "lookup_name": "Toyota Kreditbank",
+  "member_canonical_brand_ids": [
+    "qid:Q85929019"
+  ],
+  "member_qids": [
+    "Q85929019"
+  ],
+  "official_websites": [
+    "https://www.toyota.de/finanzdienste/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "toyota.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "V-Bank"
+  ],
+  "all_legitimate_domains": [
+    "v-bank.com"
+  ],
+  "direct_domains": [
+    "v-bank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "v-bank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a6e2d5e764a1dfd4c85e95dfd38aeeba7b6c217ce32dc11b32f7d0e0834c7892.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a6e2d5e764a1dfd4c85e95dfd38aeeba7b6c217ce32dc11b32f7d0e0834c7892",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "V-Bank",
+      "source_name": "legacy",
+      "source_qid": "Q15852311",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a6e2d5e764a1dfd4c85e95dfd38aeeba7b6c217ce32dc11b32f7d0e0834c7892.svg"
+    },
+    {
+      "asset_path": "logos/a7dca1144bce03a69b54bdb4e50613284fb6b62b8b5c72c74052b6ee7ee73615.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a7dca1144bce03a69b54bdb4e50613284fb6b62b8b5c72c74052b6ee7ee73615",
+      "source_extension": ".jpg",
+      "source_file": "logo_10.jpg",
+      "source_folder": "V-Bank",
+      "source_name": "legacy",
+      "source_qid": "Q15852311",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a7dca1144bce03a69b54bdb4e50613284fb6b62b8b5c72c74052b6ee7ee73615.jpg"
+    },
+    {
+      "asset_path": "logos/fc67de51065f57cc41b321124532412bf91203dca6dd8661ec3850bfe095d292.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fc67de51065f57cc41b321124532412bf91203dca6dd8661ec3850bfe095d292",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "V-Bank",
+      "source_name": "legacy",
+      "source_qid": "Q15852311",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fc67de51065f57cc41b321124532412bf91203dca6dd8661ec3850bfe095d292.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q15852311",
+  "lookup_name": "V-Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q15852311"
+  ],
+  "member_qids": [
+    "Q15852311"
+  ],
+  "official_websites": [
+    "https://www.v-bank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "v-bank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

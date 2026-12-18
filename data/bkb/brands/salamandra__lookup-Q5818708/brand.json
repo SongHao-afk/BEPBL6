@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Ediciones Salamandra",
+    "PenguinLibros",
+    "Salamandra",
+    "サラマンドラ"
+  ],
+  "all_legitimate_domains": [
+    "penguinlibros.com"
+  ],
+  "direct_domains": [
+    "penguinlibros.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "penguinlibros.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0e1aa423b295cd59fcc1615ec133373f502b273140d6647620f43ac1d6b1bac3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "PNG",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "0e1aa423b295cd59fcc1615ec133373f502b273140d6647620f43ac1d6b1bac3",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Salamandra",
+      "source_name": "legacy",
+      "source_qid": "Q5818708",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0e1aa423b295cd59fcc1615ec133373f502b273140d6647620f43ac1d6b1bac3.png"
+    },
+    {
+      "asset_path": "logos/2b6f821dd06d0a898ae844c9c13a3ce8c7f07bf4a78322d0bded2a3f9445f810.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "PNG",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "2b6f821dd06d0a898ae844c9c13a3ce8c7f07bf4a78322d0bded2a3f9445f810",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Salamandra",
+      "source_name": "legacy",
+      "source_qid": "Q5818708",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2b6f821dd06d0a898ae844c9c13a3ce8c7f07bf4a78322d0bded2a3f9445f810.png"
+    },
+    {
+      "asset_path": "logos/7e428ba11345d848a338e0d0fedca569de31a8632296f1e2d9791383bd13320e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "PNG",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "7e428ba11345d848a338e0d0fedca569de31a8632296f1e2d9791383bd13320e",
+      "source_extension": ".jpg",
+      "source_file": "logo_04.jpg",
+      "source_folder": "Salamandra",
+      "source_name": "legacy",
+      "source_qid": "Q5818708",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7e428ba11345d848a338e0d0fedca569de31a8632296f1e2d9791383bd13320e.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5818708",
+  "lookup_name": "Salamandra",
+  "member_canonical_brand_ids": [
+    "qid:Q5818708"
+  ],
+  "member_qids": [
+    "Q5818708"
+  ],
+  "official_websites": [
+    "https://www.penguinlibros.com/es/11942-salamandra"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "penguinlibros.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

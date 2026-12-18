@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Beautiful Homes",
+    "Beautifulhomes",
+    "Society6"
+  ],
+  "all_legitimate_domains": [
+    "society6.com"
+  ],
+  "direct_domains": [
+    "society6.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "society6.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3d6e2349ef871f2c1e7c6b2005bc059b8dec0769fe52e9cf3f7c3fb40142e00f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3d6e2349ef871f2c1e7c6b2005bc059b8dec0769fe52e9cf3f7c3fb40142e00f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Beautiful Homes",
+      "source_name": "legacy",
+      "source_qid": "Q118903354",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3d6e2349ef871f2c1e7c6b2005bc059b8dec0769fe52e9cf3f7c3fb40142e00f.svg"
+    },
+    {
+      "asset_path": "logos/6dc1f44386bc5091c4c7631cf9574cb5b02e1bd10e7a8ee5939d01ceb7f1576d.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "6dc1f44386bc5091c4c7631cf9574cb5b02e1bd10e7a8ee5939d01ceb7f1576d",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Beautiful Homes",
+      "source_name": "legacy",
+      "source_qid": "Q118903354",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6dc1f44386bc5091c4c7631cf9574cb5b02e1bd10e7a8ee5939d01ceb7f1576d.webp"
+    },
+    {
+      "asset_path": "logos/9fc76d25708ce51c13a522f12f850daca1fde003e33960f9b0f76d2094dae41c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9fc76d25708ce51c13a522f12f850daca1fde003e33960f9b0f76d2094dae41c",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Beautiful Homes",
+      "source_name": "legacy",
+      "source_qid": "Q118903354",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9fc76d25708ce51c13a522f12f850daca1fde003e33960f9b0f76d2094dae41c.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q118903354",
+  "lookup_name": "Beautiful Homes",
+  "member_canonical_brand_ids": [
+    "qid:Q118903354"
+  ],
+  "member_qids": [
+    "Q118903354"
+  ],
+  "official_websites": [
+    "https://society6.com/beautifulhomes?curator=beautifulhomes"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "society6.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

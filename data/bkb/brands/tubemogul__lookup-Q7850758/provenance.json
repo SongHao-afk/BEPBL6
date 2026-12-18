@@ -1,0 +1,28 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q7850758",
+  "member_canonical_brand_ids": [
+    "qid:Q7850758"
+  ],
+  "member_qids": [
+    "Q7850758"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://advertising.adobe.com/static/img/auth/advertisingcloud.svg",
+      "asset_path": "logos/9d0d1279599b92e23afa600b7cc177d8f73259e2de687353887755c129189b73.svg"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://advertising.adobe.com/favicon.ico",
+      "asset_path": "logos/eeaca27d33524d4083f9afd9af480e2778a9800fa4bf7c84c384673f188ad008.png"
+    }
+  ]
+}

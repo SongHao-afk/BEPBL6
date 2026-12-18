@@ -1,0 +1,32 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q4130080",
+  "member_canonical_brand_ids": [
+    "qid:Q4130080"
+  ],
+  "member_qids": [
+    "Q4130080"
+  ],
+  "source_assets": [
+    "audit-20261023/50ac239ce73b6d5c0198442f40022402bcde099770082580f74f59af9e13d940.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/50ac239ce73b6d5c0198442f40022402bcde099770082580f74f59af9e13d940.png",
+          "source_url": "https://vrbank.com.vn/Uploads/Logo_LienKet/logo-VRB.png",
+          "source_page": "https://vrbank.com.vn"
+        }
+      ]
+    }
+  ]
+}

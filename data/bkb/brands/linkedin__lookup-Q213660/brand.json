@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "LinkedIn"
+  ],
+  "all_legitimate_domains": [
+    "linkedin.com"
+  ],
+  "direct_domains": [
+    "linkedin.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "linkedin.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE",
+      "source_url": "https://linkedin.com/",
+      "verification_sources": [
+        "https://www.wikidata.org/wiki/Q213660",
+        "http://www.linkedin.com/mobile"
+      ]
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/linkedin-official-app.jpg",
+      "sha256": "6152c5c1b43a3e538c319c32a04e39997f91e04bb61b8d53d2b05bd3ce1e98ed",
+      "canonical_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "format_status": "VERIFIED",
+      "extension_mismatch": false,
+      "quality_class": "LOGO",
+      "quality_reason": "OFFICIAL_APP_STORE_ICON",
+      "source_extension": ".jpg",
+      "source_file": "linkedin-official-app.jpg",
+      "source_folder": "https://apps.apple.com/us/app/linkedin-community-network/id288429040?uo=4",
+      "source_name": "official_app_store",
+      "source_qid": "Q213660",
+      "source_role": "BASE",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/1f/72/5d1f7261-47b9-65c7-a585-ddf4f0ecd0ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/linkedin-community-network/id288429040?uo=4",
+      "source_asset_path": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/1f/72/5d1f7261-47b9-65c7-a585-ddf4f0ecd0ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "width": 512,
+      "height": 512,
+      "app_name": "LinkedIn: Community & Network",
+      "publisher": "LinkedIn Corporation"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q213660",
+  "lookup_name": "LinkedIn",
+  "member_canonical_brand_ids": [
+    "qid:Q213660"
+  ],
+  "member_qids": [
+    "Q213660"
+  ],
+  "official_websites": [
+    "https://linkedin.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "linkedin.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "manual_review_20261025"
+}

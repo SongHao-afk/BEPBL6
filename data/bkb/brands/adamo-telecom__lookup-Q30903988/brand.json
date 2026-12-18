@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Adamo",
+    "Adamo Telecom"
+  ],
+  "all_legitimate_domains": [
+    "adamo.es"
+  ],
+  "direct_domains": [
+    "adamo.es"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "adamo.es",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/635175079d8c8333630b3cc017b2b2b54da65729a228f39b83be743ce03f60cf.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "635175079d8c8333630b3cc017b2b2b54da65729a228f39b83be743ce03f60cf",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Adamo Telecom",
+      "source_name": "legacy",
+      "source_qid": "Q30903988",
+      "source_role": "BASE",
+      "source_asset_path": "assets/635175079d8c8333630b3cc017b2b2b54da65729a228f39b83be743ce03f60cf.svg"
+    },
+    {
+      "asset_path": "logos/d847bcfa5be8a4bdc2faf8121e3ac18f0e41d25ff190de15ea77306db15a084e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d847bcfa5be8a4bdc2faf8121e3ac18f0e41d25ff190de15ea77306db15a084e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Adamo Telecom",
+      "source_name": "legacy",
+      "source_qid": "Q30903988",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d847bcfa5be8a4bdc2faf8121e3ac18f0e41d25ff190de15ea77306db15a084e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30903988",
+  "lookup_name": "Adamo Telecom",
+  "member_canonical_brand_ids": [
+    "qid:Q30903988"
+  ],
+  "member_qids": [
+    "Q30903988"
+  ],
+  "official_websites": [
+    "https://www.adamo.es"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "adamo.es"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

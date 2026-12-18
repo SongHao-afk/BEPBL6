@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Bank Śląski",
+    "ING Bank Slaski",
+    "ING Bank Śląski",
+    "ING Bank Śląski S.A.",
+    "آی‌ان‌جی بنک اسلاسکی"
+  ],
+  "all_legitimate_domains": [
+    "ing.pl"
+  ],
+  "direct_domains": [
+    "ing.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ing.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5800ff4f65b35cf926f5beea44dbc38a7ed1e2ec6980ada482fe0fde3a917346.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5800ff4f65b35cf926f5beea44dbc38a7ed1e2ec6980ada482fe0fde3a917346",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "ING Bank Śląski",
+      "source_name": "legacy",
+      "source_qid": "Q1410383",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5800ff4f65b35cf926f5beea44dbc38a7ed1e2ec6980ada482fe0fde3a917346.svg"
+    },
+    {
+      "asset_path": "logos/bb8bcf56f8230e9e046fe98763c93e916290737db3c9153a3f14beb8c535a4e1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "bb8bcf56f8230e9e046fe98763c93e916290737db3c9153a3f14beb8c535a4e1",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "ING Bank Śląski",
+      "source_name": "legacy",
+      "source_qid": "Q1410383",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bb8bcf56f8230e9e046fe98763c93e916290737db3c9153a3f14beb8c535a4e1.png"
+    },
+    {
+      "asset_path": "logos/e2b8d0f81880c3bda9637a025a2f0a867e726dad475c551f695cb51cf5a941b8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e2b8d0f81880c3bda9637a025a2f0a867e726dad475c551f695cb51cf5a941b8",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "ING Bank Śląski",
+      "source_name": "legacy",
+      "source_qid": "Q1410383",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e2b8d0f81880c3bda9637a025a2f0a867e726dad475c551f695cb51cf5a941b8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1410383",
+  "lookup_name": "ING Bank Śląski",
+  "member_canonical_brand_ids": [
+    "qid:Q1410383"
+  ],
+  "member_qids": [
+    "Q1410383"
+  ],
+  "official_websites": [
+    "https://ing.pl"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ing.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

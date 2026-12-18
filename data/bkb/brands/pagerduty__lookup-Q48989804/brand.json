@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "PagerDuty",
+    "PagerDuty, Inc.",
+    "pagerduty.com",
+    "پیجردیوتی"
+  ],
+  "all_legitimate_domains": [
+    "pagerduty.com"
+  ],
+  "direct_domains": [
+    "pagerduty.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pagerduty.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3933e3d47ac956ff57b886f480c6790740825a058a3ccd1b6101b46356759688.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3933e3d47ac956ff57b886f480c6790740825a058a3ccd1b6101b46356759688",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "PagerDuty",
+      "source_name": "legacy",
+      "source_qid": "Q48989804",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3933e3d47ac956ff57b886f480c6790740825a058a3ccd1b6101b46356759688.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q48989804",
+  "lookup_name": "PagerDuty",
+  "member_canonical_brand_ids": [
+    "qid:Q48989804"
+  ],
+  "member_qids": [
+    "Q48989804"
+  ],
+  "official_websites": [
+    "http://www.pagerduty.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pagerduty.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

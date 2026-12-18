@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Horiba",
+    "هوریبا",
+    "堀场制作所",
+    "堀場製作所"
+  ],
+  "all_legitimate_domains": [
+    "jp.horiba.com"
+  ],
+  "direct_domains": [
+    "jp.horiba.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jp.horiba.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0f5168cf92b5fab5d6acddc3b786a7487f6b4deca4f0c5cbe576e1e69b9a8b87.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0f5168cf92b5fab5d6acddc3b786a7487f6b4deca4f0c5cbe576e1e69b9a8b87",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Horiba",
+      "source_name": "legacy",
+      "source_qid": "Q176572",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0f5168cf92b5fab5d6acddc3b786a7487f6b4deca4f0c5cbe576e1e69b9a8b87.svg"
+    },
+    {
+      "asset_path": "logos/14ab4f702fde4ca9723db24070ed6ae4e78827ff2ad2a2bddcd01438c789739d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "14ab4f702fde4ca9723db24070ed6ae4e78827ff2ad2a2bddcd01438c789739d",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Horiba",
+      "source_name": "legacy",
+      "source_qid": "Q176572",
+      "source_role": "BASE",
+      "source_asset_path": "assets/14ab4f702fde4ca9723db24070ed6ae4e78827ff2ad2a2bddcd01438c789739d.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q176572",
+  "lookup_name": "Horiba",
+  "member_canonical_brand_ids": [
+    "qid:Q176572"
+  ],
+  "member_qids": [
+    "Q176572"
+  ],
+  "official_websites": [
+    "http://www.jp.horiba.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "horiba.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

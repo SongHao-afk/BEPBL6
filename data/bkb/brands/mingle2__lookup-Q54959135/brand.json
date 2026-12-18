@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "M2",
+    "Mingle2"
+  ],
+  "all_legitimate_domains": [
+    "mingle2.com"
+  ],
+  "direct_domains": [
+    "mingle2.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mingle2.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/924027d4fc45a1168f54c186cc106049a2002ddccb9b2541ce8ced9a0ac2f8ba.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "924027d4fc45a1168f54c186cc106049a2002ddccb9b2541ce8ced9a0ac2f8ba",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Mingle2",
+      "source_name": "legacy",
+      "source_qid": "Q54959135",
+      "source_role": "BASE",
+      "source_asset_path": "assets/924027d4fc45a1168f54c186cc106049a2002ddccb9b2541ce8ced9a0ac2f8ba.svg"
+    },
+    {
+      "asset_path": "logos/b8543089d6658a9560fddc7d1602605492dd5c091a879d52f8ed9a5df4196fc8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "b8543089d6658a9560fddc7d1602605492dd5c091a879d52f8ed9a5df4196fc8",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Mingle2",
+      "source_name": "legacy",
+      "source_qid": "Q54959135",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b8543089d6658a9560fddc7d1602605492dd5c091a879d52f8ed9a5df4196fc8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q54959135",
+  "lookup_name": "Mingle2",
+  "member_canonical_brand_ids": [
+    "qid:Q54959135"
+  ],
+  "member_qids": [
+    "Q54959135"
+  ],
+  "official_websites": [
+    "https://mingle2.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mingle2.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

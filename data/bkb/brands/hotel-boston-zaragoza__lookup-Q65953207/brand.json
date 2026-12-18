@@ -1,0 +1,105 @@
+{
+  "aliases": [
+    "Eurostars Boston",
+    "Hotel Boston",
+    "Hotel Boston Zaragoza"
+  ],
+  "all_legitimate_domains": [
+    "eurostarshotels.com"
+  ],
+  "direct_domains": [
+    "eurostarshotels.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "eurostarshotels.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1feee2acd4cb405eca918713c7084abeea5d044fd49151a22cbdacd4e8b4e026.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "1feee2acd4cb405eca918713c7084abeea5d044fd49151a22cbdacd4e8b4e026",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Hotel Boston Zaragoza",
+      "source_name": "legacy",
+      "source_qid": "Q65953207",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1feee2acd4cb405eca918713c7084abeea5d044fd49151a22cbdacd4e8b4e026.avif"
+    },
+    {
+      "asset_path": "logos/7ec679ee075af89b2c626c3654481d6aebd883ae19aa059126741cf84d8d5872.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7ec679ee075af89b2c626c3654481d6aebd883ae19aa059126741cf84d8d5872",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "Hotel Boston Zaragoza",
+      "source_name": "legacy",
+      "source_qid": "Q65953207",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7ec679ee075af89b2c626c3654481d6aebd883ae19aa059126741cf84d8d5872.avif"
+    },
+    {
+      "asset_path": "logos/fa7aff2836a1abbd054c958741cf6713c29207725f77bc08ce95eb366d1ee2a2.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "fa7aff2836a1abbd054c958741cf6713c29207725f77bc08ce95eb366d1ee2a2",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Hotel Boston Zaragoza",
+      "source_name": "legacy",
+      "source_qid": "Q65953207",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fa7aff2836a1abbd054c958741cf6713c29207725f77bc08ce95eb366d1ee2a2.avif"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b0ee5efaa4dbeda123812e7fd616e7ab6a518c1cf11fe3657c7b4253ddc6c6d1"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65953207",
+  "lookup_name": "Hotel Boston Zaragoza",
+  "member_canonical_brand_ids": [
+    "qid:Q65953207"
+  ],
+  "member_qids": [
+    "Q65953207"
+  ],
+  "official_websites": [
+    "https://www.eurostarshotels.com/eurostars-boston.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "eurostarshotels.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

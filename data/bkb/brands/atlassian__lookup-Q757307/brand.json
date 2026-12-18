@@ -1,0 +1,129 @@
+{
+  "aliases": [
+    "Atlassian",
+    "Atlassian Corporation",
+    "Atlassian France",
+    "Atlassian Pty Ltd",
+    "Atlassian. Pty Ltd",
+    "atlassian.com",
+    "Cenqua",
+    "אטלסיאן",
+    "أتلاسيان",
+    "اتلاسیان",
+    "アトラシアン",
+    "아틀라시안",
+    "애틀라시안"
+  ],
+  "all_legitimate_domains": [
+    "atlassian.com"
+  ],
+  "direct_domains": [
+    "atlassian.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "atlassian.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8c9754b04db6a916de72a96f769851838f12cd473704f700ec0ba96275a0b427.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8c9754b04db6a916de72a96f769851838f12cd473704f700ec0ba96275a0b427",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Atlassian",
+      "source_name": "legacy",
+      "source_qid": "Q757307",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8c9754b04db6a916de72a96f769851838f12cd473704f700ec0ba96275a0b427.svg"
+    },
+    {
+      "asset_path": "logos/b691ec6dc3b4016e03abdf470192cc2606edb755712d11840e35684e62707937.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b691ec6dc3b4016e03abdf470192cc2606edb755712d11840e35684e62707937",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Atlassian",
+      "source_name": "legacy",
+      "source_qid": "Q757307",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b691ec6dc3b4016e03abdf470192cc2606edb755712d11840e35684e62707937.svg"
+    },
+    {
+      "asset_path": "logos/b89c2c8f88c1705c89986a75441f091b057c1a086a54bf937292804484d5c885.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b89c2c8f88c1705c89986a75441f091b057c1a086a54bf937292804484d5c885",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Atlassian",
+      "source_name": "legacy",
+      "source_qid": "Q757307",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b89c2c8f88c1705c89986a75441f091b057c1a086a54bf937292804484d5c885.svg"
+    },
+    {
+      "asset_path": "logos/e3261e2f2208b8f9718191212189fb58217e8197f2732b80a5ce1ba1266cc00c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e3261e2f2208b8f9718191212189fb58217e8197f2732b80a5ce1ba1266cc00c",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Atlassian",
+      "source_name": "legacy",
+      "source_qid": "Q757307",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e3261e2f2208b8f9718191212189fb58217e8197f2732b80a5ce1ba1266cc00c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q757307",
+  "lookup_name": "Atlassian",
+  "member_canonical_brand_ids": [
+    "qid:Q757307"
+  ],
+  "member_qids": [
+    "Q757307"
+  ],
+  "official_websites": [
+    "https://www.atlassian.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "atlassian.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

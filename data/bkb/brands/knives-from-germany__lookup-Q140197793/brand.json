@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Knives from Germany"
+  ],
+  "all_legitimate_domains": [
+    "knives-from-germany.com"
+  ],
+  "direct_domains": [
+    "knives-from-germany.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "knives-from-germany.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a5119ce2d3b642d3a40bc4a1f829bc9a9b3a89f04b0dfb49acd4e52b5a4a6a09.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a5119ce2d3b642d3a40bc4a1f829bc9a9b3a89f04b0dfb49acd4e52b5a4a6a09",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Knives from Germany",
+      "source_name": "legacy",
+      "source_qid": "Q140197793",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a5119ce2d3b642d3a40bc4a1f829bc9a9b3a89f04b0dfb49acd4e52b5a4a6a09.avif"
+    },
+    {
+      "asset_path": "logos/a612069eea5dd2e22a2ad98c5163b05b3b142d6f639d8364fd694b7258f4b60c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "a612069eea5dd2e22a2ad98c5163b05b3b142d6f639d8364fd694b7258f4b60c",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Knives from Germany",
+      "source_name": "legacy",
+      "source_qid": "Q140197793",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a612069eea5dd2e22a2ad98c5163b05b3b142d6f639d8364fd694b7258f4b60c.webp"
+    },
+    {
+      "asset_path": "logos/bab90eb86e1ac6d32b1098b6a57f9482fcc4bc86033a4bd94e0b5418a506d70d.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "bab90eb86e1ac6d32b1098b6a57f9482fcc4bc86033a4bd94e0b5418a506d70d",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Knives from Germany",
+      "source_name": "legacy",
+      "source_qid": "Q140197793",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bab90eb86e1ac6d32b1098b6a57f9482fcc4bc86033a4bd94e0b5418a506d70d.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140197793",
+  "lookup_name": "Knives from Germany",
+  "member_canonical_brand_ids": [
+    "qid:Q140197793"
+  ],
+  "member_qids": [
+    "Q140197793"
+  ],
+  "official_websites": [
+    "https://www.knives-from-germany.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "knives-from-germany.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Tiny Forest SJ",
+    "Tiny Forest Store",
+    "tinyforestsj",
+    "タイニー・フォレストSJ",
+    "タイニー・フォレスト・ストア"
+  ],
+  "all_legitimate_domains": [
+    "tinyforeststore.com"
+  ],
+  "direct_domains": [
+    "tinyforeststore.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tinyforeststore.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6b20610673b573af5757d9c77ce90e643d686ac1240fab86ac8d3a734b285b7f.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "6b20610673b573af5757d9c77ce90e643d686ac1240fab86ac8d3a734b285b7f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Tiny Forest SJ",
+      "source_name": "legacy",
+      "source_qid": "Q113613697",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6b20610673b573af5757d9c77ce90e643d686ac1240fab86ac8d3a734b285b7f.webp"
+    },
+    {
+      "asset_path": "logos/d9ddce4aed1880686c69e6f90dc40628be2cead764a92cbcab768c867ecae6dc.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d9ddce4aed1880686c69e6f90dc40628be2cead764a92cbcab768c867ecae6dc",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Tiny Forest SJ",
+      "source_name": "legacy",
+      "source_qid": "Q113613697",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d9ddce4aed1880686c69e6f90dc40628be2cead764a92cbcab768c867ecae6dc.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q113613697",
+  "lookup_name": "Tiny Forest SJ",
+  "member_canonical_brand_ids": [
+    "qid:Q113613697"
+  ],
+  "member_qids": [
+    "Q113613697"
+  ],
+  "official_websites": [
+    "https://tinyforeststore.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tinyforeststore.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Landesbetrieb Straßenwesen",
+    "Landesbetrieb Straßenwesen Brandenburg",
+    "LS"
+  ],
+  "all_legitimate_domains": [
+    "ls.brandenburg.de"
+  ],
+  "direct_domains": [
+    "ls.brandenburg.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ls.brandenburg.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0f12e19d02d9afe7dc7cee81c778353b19f98ca608f8c151b859d2726c42d0dd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "0f12e19d02d9afe7dc7cee81c778353b19f98ca608f8c151b859d2726c42d0dd",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Landesbetrieb Straßenwesen Brandenburg",
+      "source_name": "legacy",
+      "source_qid": "Q1562587",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0f12e19d02d9afe7dc7cee81c778353b19f98ca608f8c151b859d2726c42d0dd.png"
+    },
+    {
+      "asset_path": "logos/93c96a933ead3114ab5969da16e5adee303a3f81ed2157c140625e21c2399dee.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "93c96a933ead3114ab5969da16e5adee303a3f81ed2157c140625e21c2399dee",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Landesbetrieb Straßenwesen Brandenburg",
+      "source_name": "legacy",
+      "source_qid": "Q1562587",
+      "source_role": "BASE",
+      "source_asset_path": "assets/93c96a933ead3114ab5969da16e5adee303a3f81ed2157c140625e21c2399dee.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1562587",
+  "lookup_name": "Landesbetrieb Straßenwesen Brandenburg",
+  "member_canonical_brand_ids": [
+    "qid:Q1562587"
+  ],
+  "member_qids": [
+    "Q1562587"
+  ],
+  "official_websites": [
+    "https://www.ls.brandenburg.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "brandenburg.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

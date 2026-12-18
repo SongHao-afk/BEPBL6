@@ -1,0 +1,38 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q7455675",
+  "member_canonical_brand_ids": [
+    "qid:Q7455675"
+  ],
+  "member_qids": [
+    "Q7455675"
+  ],
+  "source_assets": [
+    "audit-20261023/d34dff6b0af77a1500af2481800fe85991680b507d334d508c3f5b23cbb22092.png",
+    "audit-20261023/248fe9c9db87aa39ca66e48500e75c2471a9b7f063e86e8587bc1dd790285502.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/d34dff6b0af77a1500af2481800fe85991680b507d334d508c3f5b23cbb22092.png",
+          "source_url": "https://servicecu.org/images/default-source/default-album/sculogo_blue.png?sfvrsn=151ed47e_1",
+          "source_page": "https://servicecu.org"
+        },
+        {
+          "asset_path": "logos/248fe9c9db87aa39ca66e48500e75c2471a9b7f063e86e8587bc1dd790285502.png",
+          "source_url": "https://servicecu.org/images/default-source/default-album/g52-white.png?sfvrsn=567b63a9_1",
+          "source_page": "https://servicecu.org"
+        }
+      ]
+    }
+  ]
+}

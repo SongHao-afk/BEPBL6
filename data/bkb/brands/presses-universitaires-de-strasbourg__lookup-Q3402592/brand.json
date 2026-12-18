@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Presses universitaires de Strasbourg",
+    "Presses universitaires de Strasbourg - Maison d'édition scientifique",
+    "PUS - UNISTRA"
+  ],
+  "all_legitimate_domains": [
+    "pus.unistra.fr"
+  ],
+  "direct_domains": [
+    "pus.unistra.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pus.unistra.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/57b07e8e426eb6f28bb99edacb2f2e74f719377434d30878d1f26395f74e0f92.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "57b07e8e426eb6f28bb99edacb2f2e74f719377434d30878d1f26395f74e0f92",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Presses universitaires de Strasbourg",
+      "source_name": "legacy",
+      "source_qid": "Q3402592",
+      "source_role": "BASE",
+      "source_asset_path": "assets/57b07e8e426eb6f28bb99edacb2f2e74f719377434d30878d1f26395f74e0f92.svg"
+    },
+    {
+      "asset_path": "logos/772eb7bd525124f943e805795235520f9c17d00971a31285003ff05aa86ab8d2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "772eb7bd525124f943e805795235520f9c17d00971a31285003ff05aa86ab8d2",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Presses universitaires de Strasbourg",
+      "source_name": "legacy",
+      "source_qid": "Q3402592",
+      "source_role": "BASE",
+      "source_asset_path": "assets/772eb7bd525124f943e805795235520f9c17d00971a31285003ff05aa86ab8d2.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3402592",
+  "lookup_name": "Presses universitaires de Strasbourg",
+  "member_canonical_brand_ids": [
+    "qid:Q3402592"
+  ],
+  "member_qids": [
+    "Q3402592"
+  ],
+  "official_websites": [
+    "http://pus.unistra.fr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "unistra.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

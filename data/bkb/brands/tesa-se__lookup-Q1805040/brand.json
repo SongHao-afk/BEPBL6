@@ -1,0 +1,89 @@
+{
+  "aliases": [
+    "Tesa",
+    "TESA (Beiersdorf)",
+    "tesa SE",
+    "סלוטייפ",
+    "تسا اس‌ئی",
+    "सेलोटेप",
+    "セロハンテープ",
+    "セロファンテープ",
+    "セロファン粘着テープ",
+    "テープディスペンサー",
+    "德莎"
+  ],
+  "all_legitimate_domains": [
+    "tesa.com"
+  ],
+  "direct_domains": [
+    "tesa.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tesa.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5c088730d823f883b732871ce62d9a5fe08e87d62eeab1662c96b9eae56864d0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5c088730d823f883b732871ce62d9a5fe08e87d62eeab1662c96b9eae56864d0",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "tesa SE",
+      "source_name": "legacy",
+      "source_qid": "Q1805040",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5c088730d823f883b732871ce62d9a5fe08e87d62eeab1662c96b9eae56864d0.svg"
+    },
+    {
+      "asset_path": "logos/db16c1c9c50f0ee13255542054eaa0ce4d8ef963c71743ca503488c9c69b9a7b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "db16c1c9c50f0ee13255542054eaa0ce4d8ef963c71743ca503488c9c69b9a7b",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "tesa SE",
+      "source_name": "legacy",
+      "source_qid": "Q1805040",
+      "source_role": "BASE",
+      "source_asset_path": "assets/db16c1c9c50f0ee13255542054eaa0ce4d8ef963c71743ca503488c9c69b9a7b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1805040",
+  "lookup_name": "tesa SE",
+  "member_canonical_brand_ids": [
+    "qid:Q1805040"
+  ],
+  "member_qids": [
+    "Q1805040"
+  ],
+  "official_websites": [
+    "http://www.tesa.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tesa.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

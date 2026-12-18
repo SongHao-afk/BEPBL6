@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "Aon",
+    "Aon (perusahaan)",
+    "Aon (syarikat)",
+    "Aon Corporation",
+    "Aon plc",
+    "Aon(회사)",
+    "ایون (کمپنی)",
+    "ای‌اوان",
+    "شركة أي أو أن للتأمين",
+    "エーオン",
+    "怡安集团",
+    "怡安集團"
+  ],
+  "all_legitimate_domains": [
+    "aon.com"
+  ],
+  "direct_domains": [
+    "aon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a8384bad5f3bf33939bb82474fb955cb37075087776e4d2697eed398426b5ef8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a8384bad5f3bf33939bb82474fb955cb37075087776e4d2697eed398426b5ef8",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Aon plc",
+      "source_name": "legacy",
+      "source_qid": "Q739518",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a8384bad5f3bf33939bb82474fb955cb37075087776e4d2697eed398426b5ef8.png"
+    },
+    {
+      "asset_path": "logos/ac2000daa63e4ea29b4b1f649b98612e7de7e9591330b310db29a50d67ac582d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ac2000daa63e4ea29b4b1f649b98612e7de7e9591330b310db29a50d67ac582d",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Aon plc",
+      "source_name": "legacy",
+      "source_qid": "Q739518",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ac2000daa63e4ea29b4b1f649b98612e7de7e9591330b310db29a50d67ac582d.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q739518",
+  "lookup_name": "Aon plc",
+  "member_canonical_brand_ids": [
+    "qid:Q739518"
+  ],
+  "member_qids": [
+    "Q739518"
+  ],
+  "official_websites": [
+    "https://www.aon.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "aon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "ADAC",
+    "ADAC e.V.",
+    "Allgemeine Deutsche Automobil-Club",
+    "Allgemeiner Deutscher Automobil Club",
+    "Allgemeiner Deutscher Automobil-Club",
+    "Allgemeiner Deutscher Automobil-Club e. V.",
+    "Allgemeiner Deutscher Automobil-Club e.V.",
+    "General German Automobile Club",
+    "Německý autoklub",
+    "Автомобилски сојуз на Германија",
+    "Всеобщий германский автоклуб",
+    "Всеобщий немецкий автомобильный клуб",
+    "Генеральний німецький автомобільний клуб",
+    "Загальнонімецький автомобільний клуб",
+    "آداک",
+    "أداك",
+    "ドイツ自動車連盟",
+    "全德汽车俱乐部",
+    "德国汽车协会",
+    "독일 자동차 연맹"
+  ],
+  "all_legitimate_domains": [
+    "adac.de"
+  ],
+  "direct_domains": [
+    "adac.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "adac.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/04938db250a51cb8af091f33d71fe57faaaeebf5ec6568cd54ca8838848ddd75.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "04938db250a51cb8af091f33d71fe57faaaeebf5ec6568cd54ca8838848ddd75",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "ADAC",
+      "source_name": "legacy",
+      "source_qid": "Q289953",
+      "source_role": "BASE",
+      "source_asset_path": "assets/04938db250a51cb8af091f33d71fe57faaaeebf5ec6568cd54ca8838848ddd75.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q289953",
+  "lookup_name": "ADAC",
+  "member_canonical_brand_ids": [
+    "qid:Q289953"
+  ],
+  "member_qids": [
+    "Q289953"
+  ],
+  "official_websites": [
+    "https://www.adac.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "adac.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

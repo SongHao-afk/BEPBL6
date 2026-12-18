@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "AC Hotels",
+    "AC Hotels by Marriott",
+    "AC Hotels by Marriott | Book Your Stay",
+    "ACホテルズ",
+    "ACホテル・バイ・マリオット",
+    "ای‌سی هتلز"
+  ],
+  "all_legitimate_domains": [
+    "ac-hotels.marriott.com"
+  ],
+  "direct_domains": [
+    "ac-hotels.marriott.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ac-hotels.marriott.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a46e87228718a7846b82e63f216f9b03c921ed1677521dd3c789f3d9caab02d0.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "a46e87228718a7846b82e63f216f9b03c921ed1677521dd3c789f3d9caab02d0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "AC Hotels",
+      "source_name": "legacy",
+      "source_qid": "Q5653536",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a46e87228718a7846b82e63f216f9b03c921ed1677521dd3c789f3d9caab02d0.webp"
+    },
+    {
+      "asset_path": "logos/ac14638b6760b24fb48e688d20cd8b9f50a4b4d76efb3509a879d03e6b21d357.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ac14638b6760b24fb48e688d20cd8b9f50a4b4d76efb3509a879d03e6b21d357",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "AC Hotels",
+      "source_name": "legacy",
+      "source_qid": "Q5653536",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ac14638b6760b24fb48e688d20cd8b9f50a4b4d76efb3509a879d03e6b21d357.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5653536",
+  "lookup_name": "AC Hotels",
+  "member_canonical_brand_ids": [
+    "qid:Q5653536"
+  ],
+  "member_qids": [
+    "Q5653536"
+  ],
+  "official_websites": [
+    "https://ac-hotels.marriott.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "marriott.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

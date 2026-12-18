@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "mora",
+    "mora music",
+    "mora qualitas",
+    "mora.jp",
+    "Mōra",
+    "مورا",
+    "モーラ"
+  ],
+  "all_legitimate_domains": [
+    "mora.jp"
+  ],
+  "direct_domains": [
+    "mora.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mora.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/bc9384ac3dac08f7e27fbc64c1cf6ecc005f26e2a2b3248189ff9a06b4339fa6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "bc9384ac3dac08f7e27fbc64c1cf6ecc005f26e2a2b3248189ff9a06b4339fa6",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "mora",
+      "source_name": "legacy",
+      "source_qid": "Q368256",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bc9384ac3dac08f7e27fbc64c1cf6ecc005f26e2a2b3248189ff9a06b4339fa6.svg"
+    },
+    {
+      "asset_path": "logos/ca9f2cb3d5057796e8700d4b925d762adc320e79a1cf235f1884d3302fad841d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ca9f2cb3d5057796e8700d4b925d762adc320e79a1cf235f1884d3302fad841d",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "mora",
+      "source_name": "legacy",
+      "source_qid": "Q368256",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ca9f2cb3d5057796e8700d4b925d762adc320e79a1cf235f1884d3302fad841d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q368256",
+  "lookup_name": "mora",
+  "member_canonical_brand_ids": [
+    "qid:Q368256"
+  ],
+  "member_qids": [
+    "Q368256"
+  ],
+  "official_websites": [
+    "https://mora.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mora.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

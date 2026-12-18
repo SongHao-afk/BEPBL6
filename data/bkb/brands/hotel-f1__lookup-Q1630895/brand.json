@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Hotel F1",
+    "Hotel Formule 1",
+    "hotelF1",
+    "هتل‌اف۱",
+    "一級方程式酒店",
+    "一级方程式酒店"
+  ],
+  "all_legitimate_domains": [
+    "hotelf1.accor.com"
+  ],
+  "direct_domains": [
+    "hotelf1.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hotelf1.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d809135bde4f93b4a92975cef78cc38cd59434d46ebe25a9dc0fb06b4723e74f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d809135bde4f93b4a92975cef78cc38cd59434d46ebe25a9dc0fb06b4723e74f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Hotel F1",
+      "source_name": "legacy",
+      "source_qid": "Q1630895",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d809135bde4f93b4a92975cef78cc38cd59434d46ebe25a9dc0fb06b4723e74f.svg"
+    },
+    {
+      "asset_path": "logos/ff6345d7fff0a1288851f0302b99be2b01efeff8773445d0835d3a6f94abc31b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ff6345d7fff0a1288851f0302b99be2b01efeff8773445d0835d3a6f94abc31b",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Hotel F1",
+      "source_name": "legacy",
+      "source_qid": "Q1630895",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ff6345d7fff0a1288851f0302b99be2b01efeff8773445d0835d3a6f94abc31b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1630895",
+  "lookup_name": "Hotel F1",
+  "member_canonical_brand_ids": [
+    "qid:Q1630895"
+  ],
+  "member_qids": [
+    "Q1630895"
+  ],
+  "official_websites": [
+    "https://hotelf1.accor.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

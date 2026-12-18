@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Bank of Dongguan",
+    "بنك دونغقوان",
+    "東莞銀行"
+  ],
+  "all_legitimate_domains": [
+    "dongguanbank.cn"
+  ],
+  "direct_domains": [
+    "dongguanbank.cn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dongguanbank.cn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ff13fa9625ec04f4fb1bfe092d1bb3ff57a10def3f9bf35c6e29ed7bddf2c7c2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ff13fa9625ec04f4fb1bfe092d1bb3ff57a10def3f9bf35c6e29ed7bddf2c7c2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Bank of Dongguan",
+      "source_name": "legacy",
+      "source_qid": "Q11103957",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ff13fa9625ec04f4fb1bfe092d1bb3ff57a10def3f9bf35c6e29ed7bddf2c7c2.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11103957",
+  "lookup_name": "Bank of Dongguan",
+  "member_canonical_brand_ids": [
+    "qid:Q11103957"
+  ],
+  "member_qids": [
+    "Q11103957"
+  ],
+  "official_websites": [
+    "http://www.dongguanbank.cn",
+    "https://www.dongguanbank.cn/en/index/index.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dongguanbank.cn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

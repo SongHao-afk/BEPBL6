@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Siemens Financial Services",
+    "Siemens Financial Services GmbH",
+    "Siemens SFS",
+    "סימנס שירותים פיננסים",
+    "زیمنس فایننشیال",
+    "سیمنز فنانشل سروسز",
+    "シーメンス・フィナンシャル・サービス",
+    "西門子金融服務"
+  ],
+  "all_legitimate_domains": [
+    "siemens.de"
+  ],
+  "direct_domains": [
+    "siemens.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "siemens.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/eb613a001ee052b1ec7cc2f002a4783bc98e2f102b24393f7c21eaa3c33e37cf.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "eb613a001ee052b1ec7cc2f002a4783bc98e2f102b24393f7c21eaa3c33e37cf",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Siemens Financial Services",
+      "source_name": "legacy",
+      "source_qid": "Q1671060",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eb613a001ee052b1ec7cc2f002a4783bc98e2f102b24393f7c21eaa3c33e37cf.svg"
+    },
+    {
+      "asset_path": "logos/f1f46ce572ca17d4b0a282da8d48350224ac06035271acfcfc67cc2b44be23f5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "f1f46ce572ca17d4b0a282da8d48350224ac06035271acfcfc67cc2b44be23f5",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Siemens Financial Services",
+      "source_name": "legacy",
+      "source_qid": "Q1671060",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f1f46ce572ca17d4b0a282da8d48350224ac06035271acfcfc67cc2b44be23f5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1671060",
+  "lookup_name": "Siemens Financial Services",
+  "member_canonical_brand_ids": [
+    "qid:Q1671060"
+  ],
+  "member_qids": [
+    "Q1671060"
+  ],
+  "official_websites": [
+    "http://www.siemens.de/finance"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "siemens.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

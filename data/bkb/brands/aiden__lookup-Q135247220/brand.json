@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Aiden",
+    "Aiden Hotels"
+  ],
+  "all_legitimate_domains": [
+    "aiden.bestwestern.com"
+  ],
+  "direct_domains": [
+    "aiden.bestwestern.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aiden.bestwestern.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3abe1632d7281b08a5bd436fe3e08e7162242a46320744a47cad67eeb618b493.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3abe1632d7281b08a5bd436fe3e08e7162242a46320744a47cad67eeb618b493",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Aiden",
+      "source_name": "legacy",
+      "source_qid": "Q135247220",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3abe1632d7281b08a5bd436fe3e08e7162242a46320744a47cad67eeb618b493.svg"
+    },
+    {
+      "asset_path": "logos/ddc428d344fb11c0b9bb170eb3c07ab3c801a2d0b3cb11916fa9d04544677485.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ddc428d344fb11c0b9bb170eb3c07ab3c801a2d0b3cb11916fa9d04544677485",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "Aiden",
+      "source_name": "legacy",
+      "source_qid": "Q135247220",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ddc428d344fb11c0b9bb170eb3c07ab3c801a2d0b3cb11916fa9d04544677485.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q135247220",
+  "lookup_name": "Aiden",
+  "member_canonical_brand_ids": [
+    "qid:Q135247220"
+  ],
+  "member_qids": [
+    "Q135247220"
+  ],
+  "official_websites": [
+    "https://aiden.bestwestern.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bestwestern.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

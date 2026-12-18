@@ -1,0 +1,40 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q123361035",
+  "member_canonical_brand_ids": [
+    "qid:Q123361035"
+  ],
+  "member_qids": [
+    "Q123361035"
+  ],
+  "source_assets": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/4e/12/e04e12ac-6e63-e89b-db2c-7a6c4c1b074a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q123361035",
+      "revision_id": 2554738343,
+      "languages": [
+        "en",
+        "vi"
+      ]
+    }
+  ],
+  "logo_sources": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/4e/12/e04e12ac-6e63-e89b-db2c-7a6c4c1b074a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "page": "https://apps.apple.com/us/app/grok-ai/id6670324846"
+    }
+  ],
+  "notes": [
+    "Pending user review; not imported into BKB.",
+    "Only the primary service hostname is included; parent company domains are not blanket-authorized.",
+    "Logo bytes preserved; no feature vectors.",
+    "Grok 3 is a version-specific alias from Wikidata. Grok AI is the official App Store name.",
+    "Official downloadable brand ZIP returned HTTP 403; used official App Store icon linked by x.ai instead."
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "aliases": [
+    "CCNQ",
+    "Commision de la capitale nationale du Québec",
+    "Commission de la capitale nationale du Quebec",
+    "Commission de la capitale nationale du Québec",
+    "National Capital Commission of Quebec"
+  ],
+  "all_legitimate_domains": [
+    "capitale.gouv.qc.ca"
+  ],
+  "direct_domains": [
+    "capitale.gouv.qc.ca"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "capitale.gouv.qc.ca",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/253f865a668b5a2c2d299852025edf3b656a76cf8c9ddc04421f6d91307ba4c6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "253f865a668b5a2c2d299852025edf3b656a76cf8c9ddc04421f6d91307ba4c6",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Commission de la capitale nationale du Québec",
+      "source_name": "legacy",
+      "source_qid": "Q2986483",
+      "source_role": "BASE",
+      "source_asset_path": "assets/253f865a668b5a2c2d299852025edf3b656a76cf8c9ddc04421f6d91307ba4c6.png"
+    },
+    {
+      "asset_path": "logos/53d3f173933cee5eb34d73e3d5b6a9c29c5c52b6019cc06c9be549eb646ea9eb.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "53d3f173933cee5eb34d73e3d5b6a9c29c5c52b6019cc06c9be549eb646ea9eb",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Commission de la capitale nationale du Québec",
+      "source_name": "legacy",
+      "source_qid": "Q2986483",
+      "source_role": "BASE",
+      "source_asset_path": "assets/53d3f173933cee5eb34d73e3d5b6a9c29c5c52b6019cc06c9be549eb646ea9eb.png"
+    },
+    {
+      "asset_path": "logos/8a49eb7c91356dadcbaaeb45d9a711175f4965e1d5df20f932c23b0ead21a729.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "8a49eb7c91356dadcbaaeb45d9a711175f4965e1d5df20f932c23b0ead21a729",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Commission de la capitale nationale du Québec",
+      "source_name": "legacy",
+      "source_qid": "Q2986483",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8a49eb7c91356dadcbaaeb45d9a711175f4965e1d5df20f932c23b0ead21a729.webp"
+    },
+    {
+      "asset_path": "logos/ecc67f41b70f8dca659bf8ce4b8daf0d96f27b799d534082e37c046cffeff37c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ecc67f41b70f8dca659bf8ce4b8daf0d96f27b799d534082e37c046cffeff37c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Commission de la capitale nationale du Québec",
+      "source_name": "legacy",
+      "source_qid": "Q2986483",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ecc67f41b70f8dca659bf8ce4b8daf0d96f27b799d534082e37c046cffeff37c.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2986483",
+  "lookup_name": "Commission de la capitale nationale du Québec",
+  "member_canonical_brand_ids": [
+    "qid:Q2986483"
+  ],
+  "member_qids": [
+    "Q2986483"
+  ],
+  "official_websites": [
+    "https://www.capitale.gouv.qc.ca/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gouv.qc.ca"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

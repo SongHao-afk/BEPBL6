@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Bygghemma Finland Oy",
+    "Taloon.com"
+  ],
+  "all_legitimate_domains": [
+    "taloon.com"
+  ],
+  "direct_domains": [
+    "taloon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "taloon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3323fa86606620f87c7c29690cd3ad5c0f56daedef4b2e51821f3130e5c033f3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "3323fa86606620f87c7c29690cd3ad5c0f56daedef4b2e51821f3130e5c033f3",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Taloon.com",
+      "source_name": "legacy",
+      "source_qid": "Q65245192",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3323fa86606620f87c7c29690cd3ad5c0f56daedef4b2e51821f3130e5c033f3.png"
+    },
+    {
+      "asset_path": "logos/335f0799b58fc7a09b48b7c0ce1beb45e3ab9b4e0087b5289559ea5782cc393e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "335f0799b58fc7a09b48b7c0ce1beb45e3ab9b4e0087b5289559ea5782cc393e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Taloon.com",
+      "source_name": "legacy",
+      "source_qid": "Q65245192",
+      "source_role": "BASE",
+      "source_asset_path": "assets/335f0799b58fc7a09b48b7c0ce1beb45e3ab9b4e0087b5289559ea5782cc393e.svg"
+    },
+    {
+      "asset_path": "logos/ba7c3b0b17381ea1ba480188bc0150feab5504a283ac95afec5ec9eaaed54497.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "ba7c3b0b17381ea1ba480188bc0150feab5504a283ac95afec5ec9eaaed54497",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Taloon.com",
+      "source_name": "legacy",
+      "source_qid": "Q65245192",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ba7c3b0b17381ea1ba480188bc0150feab5504a283ac95afec5ec9eaaed54497.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65245192",
+  "lookup_name": "Taloon.com",
+  "member_canonical_brand_ids": [
+    "qid:Q65245192"
+  ],
+  "member_qids": [
+    "Q65245192"
+  ],
+  "official_websites": [
+    "https://www.taloon.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "taloon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

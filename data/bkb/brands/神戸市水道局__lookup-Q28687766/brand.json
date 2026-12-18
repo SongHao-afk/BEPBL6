@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "神戸市水道局"
+  ],
+  "all_legitimate_domains": [
+    "city.kobe.lg.jp"
+  ],
+  "direct_domains": [
+    "city.kobe.lg.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "city.kobe.lg.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a31ecdabf718f458dd29ac99a8f988f97aeda0465ee783a9a5f49464ccb8e259.png",
+      "sha256": "a31ecdabf718f458dd29ac99a8f988f97aeda0465ee783a9a5f49464ccb8e259",
+      "source_url": "https://www.city.kobe.lg.jp/shared/site_rn2025/images/favicon/favicon.ico",
+      "source_page": "https://www.city.kobe.lg.jp",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "asset_path": "logos/bcb742c834daaeca9375f3a30198533f3dee158a79eda0d375bffde91984d136.png",
+      "sha256": "bcb742c834daaeca9375f3a30198533f3dee158a79eda0d375bffde91984d136",
+      "source_url": "https://www.city.kobe.lg.jp/shared/site_rn2025/images/favicon/apple-touch-icon-precomposed.png",
+      "source_page": "https://www.city.kobe.lg.jp",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q28687766",
+  "lookup_name": "神戸市水道局",
+  "member_canonical_brand_ids": [
+    "qid:Q28687766"
+  ],
+  "member_qids": [
+    "Q28687766"
+  ],
+  "official_websites": [
+    "https://www.city.kobe.lg.jp/z/suidokyoku/index.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kobe.lg.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Saga Cruises"
+  ],
+  "all_legitimate_domains": [
+    "travel.saga.co.uk"
+  ],
+  "direct_domains": [
+    "travel.saga.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "travel.saga.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5171b7248775415387fad8608ad5e27406f8f24d30ed65ad8c8b09a47f8c3626.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5171b7248775415387fad8608ad5e27406f8f24d30ed65ad8c8b09a47f8c3626",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Saga Cruises",
+      "source_name": "legacy",
+      "source_qid": "Q7398892",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5171b7248775415387fad8608ad5e27406f8f24d30ed65ad8c8b09a47f8c3626.png"
+    },
+    {
+      "asset_path": "logos/622774d850d9e22b8fe9218e639674963c12aca4667972f73b6bf6ceb2b15365.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "622774d850d9e22b8fe9218e639674963c12aca4667972f73b6bf6ceb2b15365",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Saga Cruises",
+      "source_name": "legacy",
+      "source_qid": "Q7398892",
+      "source_role": "BASE",
+      "source_asset_path": "assets/622774d850d9e22b8fe9218e639674963c12aca4667972f73b6bf6ceb2b15365.webp"
+    },
+    {
+      "asset_path": "logos/c86c1304694b6d029cb8adb78b15c2bc1d025f205d8afac6990d023a7fdf91be.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c86c1304694b6d029cb8adb78b15c2bc1d025f205d8afac6990d023a7fdf91be",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Saga Cruises",
+      "source_name": "legacy",
+      "source_qid": "Q7398892",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c86c1304694b6d029cb8adb78b15c2bc1d025f205d8afac6990d023a7fdf91be.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7398892",
+  "lookup_name": "Saga Cruises",
+  "member_canonical_brand_ids": [
+    "qid:Q7398892"
+  ],
+  "member_qids": [
+    "Q7398892"
+  ],
+  "official_websites": [
+    "http://travel.saga.co.uk/ocean-cruises.aspx"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "saga.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

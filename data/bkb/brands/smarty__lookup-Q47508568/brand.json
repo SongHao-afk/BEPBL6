@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "SMARTY"
+  ],
+  "all_legitimate_domains": [
+    "smarty.co.uk"
+  ],
+  "direct_domains": [
+    "smarty.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "smarty.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7f7118ec332b3c937216ee9680b94f51848542ca95d82349587ba0cf202d0dc4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7f7118ec332b3c937216ee9680b94f51848542ca95d82349587ba0cf202d0dc4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "SMARTY",
+      "source_name": "legacy",
+      "source_qid": "Q47508568",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7f7118ec332b3c937216ee9680b94f51848542ca95d82349587ba0cf202d0dc4.png"
+    },
+    {
+      "asset_path": "logos/e338683fa12c755e944bdae3234e206f9156a6458dad819ed8e96b36e56196db.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e338683fa12c755e944bdae3234e206f9156a6458dad819ed8e96b36e56196db",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "SMARTY",
+      "source_name": "legacy",
+      "source_qid": "Q47508568",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e338683fa12c755e944bdae3234e206f9156a6458dad819ed8e96b36e56196db.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "53b967d8481dc3c3b99d90834ec12a23d75669b840ac5bb410b95e3de641ff01"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q47508568",
+  "lookup_name": "SMARTY",
+  "member_canonical_brand_ids": [
+    "qid:Q47508568"
+  ],
+  "member_qids": [
+    "Q47508568"
+  ],
+  "official_websites": [
+    "https://www.smarty.co.uk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "smarty.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Child & Co.",
+    "NatWest Group",
+    "チャイルド&Co."
+  ],
+  "all_legitimate_domains": [
+    "rbs.com"
+  ],
+  "direct_domains": [
+    "rbs.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rbs.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5664ae3726f90d9af7a2c90439982580acdb64ff4aeeae62cdc1afe2d8fa4e41.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5664ae3726f90d9af7a2c90439982580acdb64ff4aeeae62cdc1afe2d8fa4e41",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Child & Co",
+      "source_name": "legacy",
+      "source_qid": "Q5097688",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5664ae3726f90d9af7a2c90439982580acdb64ff4aeeae62cdc1afe2d8fa4e41.png"
+    },
+    {
+      "asset_path": "logos/68f9e65ee37a2ade93eb26549a2c4b7fdd3e5386d5ec9abfea6c4ef1e22e3ff6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "68f9e65ee37a2ade93eb26549a2c4b7fdd3e5386d5ec9abfea6c4ef1e22e3ff6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Child & Co",
+      "source_name": "legacy",
+      "source_qid": "Q5097688",
+      "source_role": "BASE",
+      "source_asset_path": "assets/68f9e65ee37a2ade93eb26549a2c4b7fdd3e5386d5ec9abfea6c4ef1e22e3ff6.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5097688",
+  "lookup_name": "Child & Co.",
+  "member_canonical_brand_ids": [
+    "qid:Q5097688"
+  ],
+  "member_qids": [
+    "Q5097688"
+  ],
+  "official_websites": [
+    "https://www.rbs.com/rbs/our-brands/child---co.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rbs.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

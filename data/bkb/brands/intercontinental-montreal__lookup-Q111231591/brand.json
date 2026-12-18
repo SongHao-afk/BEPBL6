@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "IC Montréal",
+    "InterContinental Montreal",
+    "InterContinental Montréal"
+  ],
+  "all_legitimate_domains": [
+    "montreal.intercontinental.com"
+  ],
+  "direct_domains": [
+    "montreal.intercontinental.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "montreal.intercontinental.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e54847683d69697605b70df1482a8ca0aacd33bfde2a9a97433a9aeb74179c43.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e54847683d69697605b70df1482a8ca0aacd33bfde2a9a97433a9aeb74179c43",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "InterContinental Montreal",
+      "source_name": "legacy",
+      "source_qid": "Q111231591",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e54847683d69697605b70df1482a8ca0aacd33bfde2a9a97433a9aeb74179c43.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111231591",
+  "lookup_name": "InterContinental Montreal",
+  "member_canonical_brand_ids": [
+    "qid:Q111231591"
+  ],
+  "member_qids": [
+    "Q111231591"
+  ],
+  "official_websites": [
+    "https://montreal.intercontinental.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "intercontinental.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

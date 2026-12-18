@@ -1,0 +1,118 @@
+{
+  "aliases": [
+    "Wooga",
+    "Wooga GmbH"
+  ],
+  "all_legitimate_domains": [
+    "wooga.com"
+  ],
+  "direct_domains": [
+    "wooga.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wooga.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/29287c889f9316b8de9ccf85134e570100ce53cb89b3fc03457e906b4d786ed0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "29287c889f9316b8de9ccf85134e570100ce53cb89b3fc03457e906b4d786ed0",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Wooga",
+      "source_name": "legacy",
+      "source_qid": "Q974657",
+      "source_role": "BASE",
+      "source_asset_path": "assets/29287c889f9316b8de9ccf85134e570100ce53cb89b3fc03457e906b4d786ed0.png"
+    },
+    {
+      "asset_path": "logos/5f51023139622d22ea1bc8aca2764761232f6b13f4be75be6b70daabb1e87da1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5f51023139622d22ea1bc8aca2764761232f6b13f4be75be6b70daabb1e87da1",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Wooga",
+      "source_name": "legacy",
+      "source_qid": "Q974657",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5f51023139622d22ea1bc8aca2764761232f6b13f4be75be6b70daabb1e87da1.png"
+    },
+    {
+      "asset_path": "logos/6a080414abf0c66736329353a8369ad88a309f975ac9ade2fe273592bdc6873c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "6a080414abf0c66736329353a8369ad88a309f975ac9ade2fe273592bdc6873c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Wooga",
+      "source_name": "legacy",
+      "source_qid": "Q974657",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6a080414abf0c66736329353a8369ad88a309f975ac9ade2fe273592bdc6873c.svg"
+    },
+    {
+      "asset_path": "logos/d2462c9c3ba4db380a75d09a5bc42045948cdb2a1a87b070ec8e60770a6667bf.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d2462c9c3ba4db380a75d09a5bc42045948cdb2a1a87b070ec8e60770a6667bf",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Wooga",
+      "source_name": "legacy",
+      "source_qid": "Q974657",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d2462c9c3ba4db380a75d09a5bc42045948cdb2a1a87b070ec8e60770a6667bf.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q974657",
+  "lookup_name": "Wooga",
+  "member_canonical_brand_ids": [
+    "qid:Q974657"
+  ],
+  "member_qids": [
+    "Q974657"
+  ],
+  "official_websites": [
+    "https://www.wooga.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wooga.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Banca della Marca"
+  ],
+  "all_legitimate_domains": [
+    "bancadellamarca.it"
+  ],
+  "direct_domains": [
+    "bancadellamarca.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bancadellamarca.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/09e3e08955dd18a4d228f03e3aada26ee423de529417df7163d3dcf82c49ec16.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "09e3e08955dd18a4d228f03e3aada26ee423de529417df7163d3dcf82c49ec16",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Banca della Marca",
+      "source_name": "legacy",
+      "source_qid": "Q127505127",
+      "source_role": "BASE",
+      "source_asset_path": "assets/09e3e08955dd18a4d228f03e3aada26ee423de529417df7163d3dcf82c49ec16.svg"
+    },
+    {
+      "asset_path": "logos/6d7f0c00bc6bb4935e05f540db934410eb72bfd7bd624982b73a4cbf48a32e25.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "6d7f0c00bc6bb4935e05f540db934410eb72bfd7bd624982b73a4cbf48a32e25",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Banca della Marca",
+      "source_name": "legacy",
+      "source_qid": "Q127505127",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6d7f0c00bc6bb4935e05f540db934410eb72bfd7bd624982b73a4cbf48a32e25.jpg"
+    },
+    {
+      "asset_path": "logos/ed8e8d00866ed2970995a01af0a026e7a2f6d4816e7518b21b02d420b7c17ad0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ed8e8d00866ed2970995a01af0a026e7a2f6d4816e7518b21b02d420b7c17ad0",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Banca della Marca",
+      "source_name": "legacy",
+      "source_qid": "Q127505127",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ed8e8d00866ed2970995a01af0a026e7a2f6d4816e7518b21b02d420b7c17ad0.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q127505127",
+  "lookup_name": "Banca della Marca",
+  "member_canonical_brand_ids": [
+    "qid:Q127505127"
+  ],
+  "member_qids": [
+    "Q127505127"
+  ],
+  "official_websites": [
+    "https://www.bancadellamarca.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bancadellamarca.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Zara Home",
+    "Зара Хоум",
+    "ザラホーム"
+  ],
+  "all_legitimate_domains": [
+    "zarahome.com"
+  ],
+  "direct_domains": [
+    "zarahome.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "zarahome.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3cf9315b327a28d22f587be81783647b3f20ec3c73c0eb68abaada624146415f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3cf9315b327a28d22f587be81783647b3f20ec3c73c0eb68abaada624146415f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Zara Home",
+      "source_name": "legacy",
+      "source_qid": "Q3114054",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3cf9315b327a28d22f587be81783647b3f20ec3c73c0eb68abaada624146415f.svg"
+    },
+    {
+      "asset_path": "logos/68eb4ab1145dbec739fac354be865e7e3f35613089a419e72661bd6aa314602b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "68eb4ab1145dbec739fac354be865e7e3f35613089a419e72661bd6aa314602b",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Zara Home",
+      "source_name": "legacy",
+      "source_qid": "Q3114054",
+      "source_role": "BASE",
+      "source_asset_path": "assets/68eb4ab1145dbec739fac354be865e7e3f35613089a419e72661bd6aa314602b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3114054",
+  "lookup_name": "Zara Home",
+  "member_canonical_brand_ids": [
+    "qid:Q3114054"
+  ],
+  "member_qids": [
+    "Q3114054"
+  ],
+  "official_websites": [
+    "https://www.zarahome.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "zarahome.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

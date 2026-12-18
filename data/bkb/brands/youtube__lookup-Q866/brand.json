@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "YouTube",
+    "youtu.be",
+    "www.youtube.com",
+    "Youtube.com",
+    "YouTube.com",
+    "YT"
+  ],
+  "all_legitimate_domains": [
+    "youtube.com"
+  ],
+  "direct_domains": [
+    "youtube.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "youtube.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE",
+      "source_url": "https://youtube.com/",
+      "verification_sources": [
+        "https://www.wikidata.org/wiki/Q866",
+        "https://www.youtube.com"
+      ]
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/youtube-official-app.jpg",
+      "sha256": "efecf5a52afc0cf3dbadc007192ee46ff7723c05b651fb9d975fe34c32e132f6",
+      "canonical_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "format_status": "VERIFIED",
+      "extension_mismatch": false,
+      "quality_class": "LOGO",
+      "quality_reason": "OFFICIAL_APP_STORE_ICON",
+      "source_extension": ".jpg",
+      "source_file": "youtube-official-app.jpg",
+      "source_folder": "https://apps.apple.com/us/app/youtube/id544007664?uo=4",
+      "source_name": "official_app_store",
+      "source_qid": "Q866",
+      "source_role": "BASE",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/1f/1e/111f1e29-ab13-355b-4ed2-b1b97abc2200/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/youtube/id544007664?uo=4",
+      "source_asset_path": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/1f/1e/111f1e29-ab13-355b-4ed2-b1b97abc2200/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "width": 512,
+      "height": 512,
+      "app_name": "YouTube",
+      "publisher": "Google LLC"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "17180d30fb34ce19b67615e6ff4ac842dc1cdcb7880103a1d4e8ad79354e7606"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q866",
+  "lookup_name": "YouTube",
+  "member_canonical_brand_ids": [
+    "qid:Q866"
+  ],
+  "member_qids": [
+    "Q866"
+  ],
+  "official_websites": [
+    "https://youtube.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "youtube.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "manual_review_20261025"
+}

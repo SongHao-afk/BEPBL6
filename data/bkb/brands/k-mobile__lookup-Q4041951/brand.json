@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Excess",
+    "K-Card",
+    "K-Mobile",
+    "KaR-Tel",
+    "КаР-Тел",
+    "ТОО «КаР-Тел»"
+  ],
+  "all_legitimate_domains": [
+    "beeline.kz"
+  ],
+  "direct_domains": [
+    "beeline.kz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "beeline.kz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e5efa78378142106194197a0a2e43a39ff07cddaa16f36547c8b58a9ba6fa7af.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e5efa78378142106194197a0a2e43a39ff07cddaa16f36547c8b58a9ba6fa7af",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "K-Mobile",
+      "source_name": "legacy",
+      "source_qid": "Q4041951",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e5efa78378142106194197a0a2e43a39ff07cddaa16f36547c8b58a9ba6fa7af.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4041951",
+  "lookup_name": "K-Mobile",
+  "member_canonical_brand_ids": [
+    "qid:Q4041951"
+  ],
+  "member_qids": [
+    "Q4041951"
+  ],
+  "official_websites": [
+    "http://www.beeline.kz/ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "beeline.kz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

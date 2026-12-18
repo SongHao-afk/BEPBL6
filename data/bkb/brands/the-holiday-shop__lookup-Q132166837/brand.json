@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "The Holiday Shop",
+    "The Holiday Shop SA, The Official Holiday Shop"
+  ],
+  "all_legitimate_domains": [
+    "theholidayshop.co.za"
+  ],
+  "direct_domains": [
+    "theholidayshop.co.za"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "theholidayshop.co.za",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a6fe3b648609106dd22a8b32ad395690a1ed5a43d0ef4785f4510a8ccdb1675e.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a6fe3b648609106dd22a8b32ad395690a1ed5a43d0ef4785f4510a8ccdb1675e",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "The Holiday Shop",
+      "source_name": "legacy",
+      "source_qid": "Q132166837",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a6fe3b648609106dd22a8b32ad395690a1ed5a43d0ef4785f4510a8ccdb1675e.webp"
+    },
+    {
+      "asset_path": "logos/a75188c412f7a7a4cb4d3b3e788bf25302e0e50a01130e246b82ee2e537e0c58.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a75188c412f7a7a4cb4d3b3e788bf25302e0e50a01130e246b82ee2e537e0c58",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "The Holiday Shop",
+      "source_name": "legacy",
+      "source_qid": "Q132166837",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a75188c412f7a7a4cb4d3b3e788bf25302e0e50a01130e246b82ee2e537e0c58.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q132166837",
+  "lookup_name": "The Holiday Shop",
+  "member_canonical_brand_ids": [
+    "qid:Q132166837"
+  ],
+  "member_qids": [
+    "Q132166837"
+  ],
+  "official_websites": [
+    "https://www.theholidayshop.co.za"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "theholidayshop.co.za"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

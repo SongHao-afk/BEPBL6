@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Universal Merchant Bank"
+  ],
+  "all_legitimate_domains": [
+    "myumbbank.com"
+  ],
+  "direct_domains": [
+    "myumbbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "myumbbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b023e3f65f6a0d98e80a40044bc8b92660f4f7ebd6550e0d61e40fb20ce66be9"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q19604603",
+  "lookup_name": "Universal Merchant Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q19604603"
+  ],
+  "member_qids": [
+    "Q19604603"
+  ],
+  "official_websites": [
+    "https://www.myumbbank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "myumbbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

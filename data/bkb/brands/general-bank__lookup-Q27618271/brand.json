@@ -1,0 +1,126 @@
+{
+  "aliases": [
+    "Banco Genera Panama",
+    "Banco General",
+    "General Bank",
+    "一般銀行",
+    "一般银行"
+  ],
+  "all_legitimate_domains": [
+    "bgeneral.com"
+  ],
+  "direct_domains": [
+    "bgeneral.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bgeneral.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/50d67b1eec4e1920e6bf495a5ea74090827b66c7ee8e684df8adae6b49d0bb21.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "50d67b1eec4e1920e6bf495a5ea74090827b66c7ee8e684df8adae6b49d0bb21",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "General Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27618271",
+      "source_role": "BASE",
+      "source_asset_path": "assets/50d67b1eec4e1920e6bf495a5ea74090827b66c7ee8e684df8adae6b49d0bb21.png"
+    },
+    {
+      "asset_path": "logos/88caab128013987f880039698dc6ecd5137844b61c44429670228e46ae472148.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "88caab128013987f880039698dc6ecd5137844b61c44429670228e46ae472148",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "General Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27618271",
+      "source_role": "BASE",
+      "source_asset_path": "assets/88caab128013987f880039698dc6ecd5137844b61c44429670228e46ae472148.png"
+    },
+    {
+      "asset_path": "logos/a2884e1d338cf2f762453709452405fc976f21c278b9d70ca37b648d122a74e5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a2884e1d338cf2f762453709452405fc976f21c278b9d70ca37b648d122a74e5",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "General Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27618271",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a2884e1d338cf2f762453709452405fc976f21c278b9d70ca37b648d122a74e5.png"
+    },
+    {
+      "asset_path": "logos/d0d8dff9ac03416a6615319fe7f49e8fff7cc32afa8fc13201c8ffe5820c8802.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d0d8dff9ac03416a6615319fe7f49e8fff7cc32afa8fc13201c8ffe5820c8802",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "General Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27618271",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d0d8dff9ac03416a6615319fe7f49e8fff7cc32afa8fc13201c8ffe5820c8802.webp"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "c4ff0d7e0d4464b17e6a398fab9713c8f5072142261c863ac62fc49ffb902232"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27618271",
+  "lookup_name": "General Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q27618271"
+  ],
+  "member_qids": [
+    "Q27618271"
+  ],
+  "official_websites": [
+    "https://www.bgeneral.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bgeneral.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

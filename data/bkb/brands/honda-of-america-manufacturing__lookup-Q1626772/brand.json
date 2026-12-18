@@ -1,0 +1,118 @@
+{
+  "aliases": [
+    "Honda of America Manufacturing",
+    "Honda of America Mfg."
+  ],
+  "all_legitimate_domains": [
+    "ohio.honda.com"
+  ],
+  "direct_domains": [
+    "ohio.honda.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ohio.honda.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/06ae7de06c4efd0ac32eb5bb95b66795ad32fa1515649c275f1324b54d297263.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "06ae7de06c4efd0ac32eb5bb95b66795ad32fa1515649c275f1324b54d297263",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Honda of America Manufacturing",
+      "source_name": "legacy",
+      "source_qid": "Q1626772",
+      "source_role": "BASE",
+      "source_asset_path": "assets/06ae7de06c4efd0ac32eb5bb95b66795ad32fa1515649c275f1324b54d297263.png"
+    },
+    {
+      "asset_path": "logos/37e0fa193f27c4865ad8644bf0526cd89f750e2eaa5ff6ce6d5a2f0feedb4b3f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "37e0fa193f27c4865ad8644bf0526cd89f750e2eaa5ff6ce6d5a2f0feedb4b3f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Honda of America Manufacturing",
+      "source_name": "legacy",
+      "source_qid": "Q1626772",
+      "source_role": "BASE",
+      "source_asset_path": "assets/37e0fa193f27c4865ad8644bf0526cd89f750e2eaa5ff6ce6d5a2f0feedb4b3f.png"
+    },
+    {
+      "asset_path": "logos/50a95aeaa8d2edebc5b1265e77f64f650b1f31621fb6be67806803371b448ac2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "50a95aeaa8d2edebc5b1265e77f64f650b1f31621fb6be67806803371b448ac2",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Honda of America Manufacturing",
+      "source_name": "legacy",
+      "source_qid": "Q1626772",
+      "source_role": "BASE",
+      "source_asset_path": "assets/50a95aeaa8d2edebc5b1265e77f64f650b1f31621fb6be67806803371b448ac2.svg"
+    },
+    {
+      "asset_path": "logos/688e24e95ac68717fabcceb2ab4a4b0d979d45eee79e035fa840eb3a202c12d0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "688e24e95ac68717fabcceb2ab4a4b0d979d45eee79e035fa840eb3a202c12d0",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Honda of America Manufacturing",
+      "source_name": "legacy",
+      "source_qid": "Q1626772",
+      "source_role": "BASE",
+      "source_asset_path": "assets/688e24e95ac68717fabcceb2ab4a4b0d979d45eee79e035fa840eb3a202c12d0.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1626772",
+  "lookup_name": "Honda of America Manufacturing",
+  "member_canonical_brand_ids": [
+    "qid:Q1626772"
+  ],
+  "member_qids": [
+    "Q1626772"
+  ],
+  "official_websites": [
+    "http://www.ohio.honda.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "honda.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

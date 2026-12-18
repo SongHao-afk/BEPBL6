@@ -1,0 +1,107 @@
+{
+  "aliases": [
+    "Bancos SunTrust",
+    "SunTrust Banks",
+    "SunTrust Banks, Inc.",
+    "سان‌تراست بانک",
+    "سن ٹرسٹ",
+    "सनट्रस्ट बैंक्स",
+    "サントラスト・バンクス",
+    "サントラスト銀行",
+    "太阳信托银行",
+    "太陽信托銀行"
+  ],
+  "all_legitimate_domains": [
+    "suntrust.com"
+  ],
+  "direct_domains": [
+    "suntrust.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "suntrust.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/706d054c185a6c4ca57f488ea81339c81d6128ec4928a6dd0361b134b4ff7dc4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "706d054c185a6c4ca57f488ea81339c81d6128ec4928a6dd0361b134b4ff7dc4",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "SunTrust Banks",
+      "source_name": "legacy",
+      "source_qid": "Q181507",
+      "source_role": "BASE",
+      "source_asset_path": "assets/706d054c185a6c4ca57f488ea81339c81d6128ec4928a6dd0361b134b4ff7dc4.svg"
+    },
+    {
+      "asset_path": "logos/af324142bb4ed248149cf55609b520f335d9a4f1a5bf4a7307ce0d30c34ff9cd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "af324142bb4ed248149cf55609b520f335d9a4f1a5bf4a7307ce0d30c34ff9cd",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "SunTrust Banks",
+      "source_name": "legacy",
+      "source_qid": "Q181507",
+      "source_role": "BASE",
+      "source_asset_path": "assets/af324142bb4ed248149cf55609b520f335d9a4f1a5bf4a7307ce0d30c34ff9cd.svg"
+    },
+    {
+      "asset_path": "logos/ff098c451f2f9581bdc2c18af2377bce77b7761029561b0f6fa2344486096254.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ff098c451f2f9581bdc2c18af2377bce77b7761029561b0f6fa2344486096254",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "SunTrust Banks",
+      "source_name": "legacy",
+      "source_qid": "Q181507",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ff098c451f2f9581bdc2c18af2377bce77b7761029561b0f6fa2344486096254.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q181507",
+  "lookup_name": "SunTrust Banks",
+  "member_canonical_brand_ids": [
+    "qid:Q181507"
+  ],
+  "member_qids": [
+    "Q181507"
+  ],
+  "official_websites": [
+    "https://www.suntrust.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "suntrust.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

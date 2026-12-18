@@ -1,0 +1,122 @@
+{
+  "aliases": [
+    "Netcraft",
+    "Netcraft Ltd",
+    "Netcraft公司",
+    "Неткрафт",
+    "نت‌کرفت",
+    "ネットクラフト"
+  ],
+  "all_legitimate_domains": [
+    "netcraft.com"
+  ],
+  "direct_domains": [
+    "netcraft.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "netcraft.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4c061dbcc4c0077a93a8273a7c8a03e0d629c755080e8a85c21f926834f76aee.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4c061dbcc4c0077a93a8273a7c8a03e0d629c755080e8a85c21f926834f76aee",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Netcraft",
+      "source_name": "legacy",
+      "source_qid": "Q681027",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4c061dbcc4c0077a93a8273a7c8a03e0d629c755080e8a85c21f926834f76aee.avif"
+    },
+    {
+      "asset_path": "logos/b4a7cca268db9c95b04f6795a7b2990ba29d89d6e1c8cc0c7ea084f02bdf5e93.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b4a7cca268db9c95b04f6795a7b2990ba29d89d6e1c8cc0c7ea084f02bdf5e93",
+      "source_extension": ".jpg",
+      "source_file": "logo_04.jpg",
+      "source_folder": "Netcraft",
+      "source_name": "legacy",
+      "source_qid": "Q681027",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b4a7cca268db9c95b04f6795a7b2990ba29d89d6e1c8cc0c7ea084f02bdf5e93.jpg"
+    },
+    {
+      "asset_path": "logos/c28cfcfd3986a7049ad938e51af16de8adc0308d8271f820bfb10bfe26d46322.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c28cfcfd3986a7049ad938e51af16de8adc0308d8271f820bfb10bfe26d46322",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Netcraft",
+      "source_name": "legacy",
+      "source_qid": "Q681027",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c28cfcfd3986a7049ad938e51af16de8adc0308d8271f820bfb10bfe26d46322.svg"
+    },
+    {
+      "asset_path": "logos/f9337ed2189250f8e5cc62c0e7bc574545178b6924531b5341715b51e109e9ec.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f9337ed2189250f8e5cc62c0e7bc574545178b6924531b5341715b51e109e9ec",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Netcraft",
+      "source_name": "legacy",
+      "source_qid": "Q681027",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f9337ed2189250f8e5cc62c0e7bc574545178b6924531b5341715b51e109e9ec.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q681027",
+  "lookup_name": "Netcraft",
+  "member_canonical_brand_ids": [
+    "qid:Q681027"
+  ],
+  "member_qids": [
+    "Q681027"
+  ],
+  "official_websites": [
+    "https://www.netcraft.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "netcraft.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

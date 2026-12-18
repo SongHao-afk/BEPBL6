@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Barata Banko",
+    "Hindiston banki",
+    "Indian Bank",
+    "Ngân hàng Ấn Độ",
+    "البنك الهندي",
+    "انڈین بینک",
+    "ایندین بنک",
+    "इंडियन बँक",
+    "इंडियन बैंक",
+    "ইণ্ডিয়ান বেংক",
+    "ইন্ডিয়ান ব্যাঙ্ক",
+    "ਇੰਡੀਅਨ ਬੈਂਕ",
+    "ઇન્ડિયન બેંક",
+    "இந்தியன் வங்கி",
+    "ఇండియన్ బ్యాంకు",
+    "ಇಂಡಿಯನ್ ಬ್ಯಾಂಕ್",
+    "ഇന്ത്യൻ ബാങ്ക്",
+    "インディアンバンク",
+    "インド銀行",
+    "印度銀行",
+    "印度银行",
+    "ꯏꯟꯗꯤꯌꯥꯟ ꯕꯦꯡꯛ"
+  ],
+  "all_legitimate_domains": [
+    "indianbank.bank.in"
+  ],
+  "direct_domains": [
+    "indianbank.bank.in"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "indianbank.bank.in",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4674af061002eecf7d9a6064a7467a116ee8c6d66b86f395903a96a730ae3e5b.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4674af061002eecf7d9a6064a7467a116ee8c6d66b86f395903a96a730ae3e5b",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Indian Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2003789",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4674af061002eecf7d9a6064a7467a116ee8c6d66b86f395903a96a730ae3e5b.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2003789",
+  "lookup_name": "Indian Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q2003789"
+  ],
+  "member_qids": [
+    "Q2003789"
+  ],
+  "official_websites": [
+    "https://indianbank.bank.in/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bank.in"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

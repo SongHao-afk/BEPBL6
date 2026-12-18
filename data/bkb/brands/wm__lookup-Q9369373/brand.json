@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Waste Management",
+    "WM"
+  ],
+  "all_legitimate_domains": [
+    "wm.com"
+  ],
+  "direct_domains": [
+    "wm.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wm.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b4949965147ad8c2272faaf0eec31aa7be9445d1a2dbc9e824b2d244432f49ac.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b4949965147ad8c2272faaf0eec31aa7be9445d1a2dbc9e824b2d244432f49ac",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "WM",
+      "source_name": "legacy",
+      "source_qid": "Q9369373",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b4949965147ad8c2272faaf0eec31aa7be9445d1a2dbc9e824b2d244432f49ac.svg"
+    },
+    {
+      "asset_path": "logos/d1645c1a48354a31fa79e19430ddd6ded6e5d8c15af65869482e2d981a04afa2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d1645c1a48354a31fa79e19430ddd6ded6e5d8c15af65869482e2d981a04afa2",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "WM",
+      "source_name": "legacy",
+      "source_qid": "Q9369373",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d1645c1a48354a31fa79e19430ddd6ded6e5d8c15af65869482e2d981a04afa2.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q9369373",
+  "lookup_name": "WM",
+  "member_canonical_brand_ids": [
+    "qid:Q9369373"
+  ],
+  "member_qids": [
+    "Q9369373"
+  ],
+  "official_websites": [
+    "https://wm.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wm.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

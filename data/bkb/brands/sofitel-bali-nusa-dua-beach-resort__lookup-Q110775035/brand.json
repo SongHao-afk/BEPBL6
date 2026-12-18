@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Accor",
+    "Accor Live Limitless",
+    "Sofitel Bali Nusa Dua Beach",
+    "Sofitel Bali Nusa Dua Beach Resort",
+    "Sofitel Luxury Hotel"
+  ],
+  "all_legitimate_domains": [
+    "all.accor.com"
+  ],
+  "direct_domains": [
+    "all.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "all.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ae5ff39ea852b8ff2aec39585da04ac5cd5dcc7751549ffb7fcde07b42407ddb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "ae5ff39ea852b8ff2aec39585da04ac5cd5dcc7751549ffb7fcde07b42407ddb",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Sofitel Bali Nusa Dua Beach Resort",
+      "source_name": "legacy",
+      "source_qid": "Q110775035",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ae5ff39ea852b8ff2aec39585da04ac5cd5dcc7751549ffb7fcde07b42407ddb.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q110775035",
+  "lookup_name": "Sofitel Bali Nusa Dua Beach Resort",
+  "member_canonical_brand_ids": [
+    "qid:Q110775035"
+  ],
+  "member_qids": [
+    "Q110775035"
+  ],
+  "official_websites": [
+    "https://all.accor.com/lien_externe.svlt",
+    "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=9078&merchantid=seo-maps-ID-9078&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps&y_source=1_MTUzNjExNDAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

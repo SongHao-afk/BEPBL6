@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Telecom Australia",
+    "Telstra",
+    "Telstra Australia",
+    "Telstra Corp",
+    "Telstra Corporation",
+    "Telstra Corporation Limited",
+    "TELSTRA CORPORATION LIMITED.",
+    "טלסטרה",
+    "تلسترا",
+    "ٹیلسٹرا",
+    "เทลสตรา",
+    "テルストラ",
+    "澳信公司",
+    "澳大利亚电信",
+    "澳大利亚电信公司",
+    "澳大利亚电讯",
+    "澳大利亞電信",
+    "澳州电信公司",
+    "澳洲电信公司",
+    "澳洲電信",
+    "澳洲電訊",
+    "澳电信公司",
+    "텔스트라"
+  ],
+  "all_legitimate_domains": [
+    "telstra.com.au"
+  ],
+  "direct_domains": [
+    "telstra.com.au"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "telstra.com.au",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/188d9c644f930743a48894d7527ee9906e8f41099042c4b9411ee49fe88e41b6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "188d9c644f930743a48894d7527ee9906e8f41099042c4b9411ee49fe88e41b6",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Telstra",
+      "source_name": "legacy",
+      "source_qid": "Q721162",
+      "source_role": "BASE",
+      "source_asset_path": "assets/188d9c644f930743a48894d7527ee9906e8f41099042c4b9411ee49fe88e41b6.png"
+    },
+    {
+      "asset_path": "logos/74824c9467af9ad31fa64e00d5d062078f0e583f6866a320571070087802741c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "74824c9467af9ad31fa64e00d5d062078f0e583f6866a320571070087802741c",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Telstra",
+      "source_name": "legacy",
+      "source_qid": "Q721162",
+      "source_role": "BASE",
+      "source_asset_path": "assets/74824c9467af9ad31fa64e00d5d062078f0e583f6866a320571070087802741c.png"
+    },
+    {
+      "asset_path": "logos/84ae24ad44b9ffe109ea6a7627f0bdc27b9e82adf102d582f8ae285497d307e5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "84ae24ad44b9ffe109ea6a7627f0bdc27b9e82adf102d582f8ae285497d307e5",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Telstra",
+      "source_name": "legacy",
+      "source_qid": "Q721162",
+      "source_role": "BASE",
+      "source_asset_path": "assets/84ae24ad44b9ffe109ea6a7627f0bdc27b9e82adf102d582f8ae285497d307e5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q721162",
+  "lookup_name": "Telstra",
+  "member_canonical_brand_ids": [
+    "qid:Q721162"
+  ],
+  "member_qids": [
+    "Q721162"
+  ],
+  "official_websites": [
+    "https://www.telstra.com.au"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "telstra.com.au"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

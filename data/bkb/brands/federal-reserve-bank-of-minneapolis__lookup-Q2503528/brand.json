@@ -1,0 +1,92 @@
+{
+  "aliases": [
+    "Banc de la Reserva Federal de Minneapolis",
+    "Banco de la Reserva Federal de Mineápolis",
+    "Federal Reserve Bank of Minneapolis",
+    "Federal Reserve Bank of Minneapolis Ninth Federal Reserve District",
+    "FRB Minneapolis",
+    "Minneapolis Fed",
+    "Федеральний резервний банк Міннеаполіса",
+    "Федеральный резервный банк Миннеаполиса",
+    "بانک فدرال رزرو مینیاپولیس",
+    "ミネアポリス連邦準備銀行",
+    "ミネアポリス連銀",
+    "明尼阿波利斯联邦储备银行",
+    "明尼阿波利斯聯邦儲備銀行",
+    "미니애폴리스 연방준비은행"
+  ],
+  "all_legitimate_domains": [
+    "minneapolisfed.org"
+  ],
+  "direct_domains": [
+    "minneapolisfed.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "minneapolisfed.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2eb2e6ed45b8ad1198d35b827fcab985c588954a2ad56acffeba123aeec9c343.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2eb2e6ed45b8ad1198d35b827fcab985c588954a2ad56acffeba123aeec9c343",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Federal Reserve Bank of Minneapolis",
+      "source_name": "legacy",
+      "source_qid": "Q2503528",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2eb2e6ed45b8ad1198d35b827fcab985c588954a2ad56acffeba123aeec9c343.png"
+    },
+    {
+      "asset_path": "logos/7ab1386f36a8f1ac41b5b471cf0f120a06a6c6f23a4f01b1218557a9a0455349.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7ab1386f36a8f1ac41b5b471cf0f120a06a6c6f23a4f01b1218557a9a0455349",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Federal Reserve Bank of Minneapolis",
+      "source_name": "legacy",
+      "source_qid": "Q2503528",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7ab1386f36a8f1ac41b5b471cf0f120a06a6c6f23a4f01b1218557a9a0455349.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2503528",
+  "lookup_name": "Federal Reserve Bank of Minneapolis",
+  "member_canonical_brand_ids": [
+    "qid:Q2503528"
+  ],
+  "member_qids": [
+    "Q2503528"
+  ],
+  "official_websites": [
+    "https://www.minneapolisfed.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "minneapolisfed.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

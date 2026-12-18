@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Clydesdale Bank plc"
+  ],
+  "all_legitimate_domains": [
+    "cbonline.co.uk"
+  ],
+  "direct_domains": [
+    "cbonline.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cbonline.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d88a9d8c1dffefb2c74ba82bb4fc87cf6d2d9bd88ba30d0366864abf4f19dd72.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d88a9d8c1dffefb2c74ba82bb4fc87cf6d2d9bd88ba30d0366864abf4f19dd72",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Clydesdale Bank plc",
+      "source_name": "legacy",
+      "source_qid": "Q81463056",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d88a9d8c1dffefb2c74ba82bb4fc87cf6d2d9bd88ba30d0366864abf4f19dd72.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q81463056",
+  "lookup_name": "Clydesdale Bank plc",
+  "member_canonical_brand_ids": [
+    "qid:Q81463056"
+  ],
+  "member_qids": [
+    "Q81463056"
+  ],
+  "official_websites": [
+    "https://www.cbonline.co.uk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cbonline.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

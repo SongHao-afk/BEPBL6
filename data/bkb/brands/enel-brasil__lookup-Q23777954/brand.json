@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Enel Brasil"
+  ],
+  "all_legitimate_domains": [
+    "enel.com.br"
+  ],
+  "direct_domains": [
+    "enel.com.br"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "enel.com.br",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/334bec9a7a0253a40389c847e2545a033033190364c6e2e0200a0572be44e2e9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "334bec9a7a0253a40389c847e2545a033033190364c6e2e0200a0572be44e2e9",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Enel Brasil",
+      "source_name": "legacy",
+      "source_qid": "Q23777954",
+      "source_role": "BASE",
+      "source_asset_path": "assets/334bec9a7a0253a40389c847e2545a033033190364c6e2e0200a0572be44e2e9.png"
+    },
+    {
+      "asset_path": "logos/779f1d6139f0399326a19f6f5c137dec8f8bae847a0de0b174b54922e3264401.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "779f1d6139f0399326a19f6f5c137dec8f8bae847a0de0b174b54922e3264401",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Enel Brasil",
+      "source_name": "legacy",
+      "source_qid": "Q23777954",
+      "source_role": "BASE",
+      "source_asset_path": "assets/779f1d6139f0399326a19f6f5c137dec8f8bae847a0de0b174b54922e3264401.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q23777954",
+  "lookup_name": "Enel Brasil",
+  "member_canonical_brand_ids": [
+    "qid:Q23777954"
+  ],
+  "member_qids": [
+    "Q23777954"
+  ],
+  "official_websites": [
+    "http://www.enel.com.br/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "enel.com.br"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

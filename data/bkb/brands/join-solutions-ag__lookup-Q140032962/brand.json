@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "JOIN",
+    "JOIN Solutions AG",
+    "join.com"
+  ],
+  "all_legitimate_domains": [
+    "join.com"
+  ],
+  "direct_domains": [
+    "join.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "join.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3bbd51f5aa9d5e98a6f1dae1f9559390a03666cbd7d09bbd5a9d26ecc3637fd6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "3bbd51f5aa9d5e98a6f1dae1f9559390a03666cbd7d09bbd5a9d26ecc3637fd6",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "JOIN Solutions AG",
+      "source_name": "legacy",
+      "source_qid": "Q140032962",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3bbd51f5aa9d5e98a6f1dae1f9559390a03666cbd7d09bbd5a9d26ecc3637fd6.png"
+    },
+    {
+      "asset_path": "logos/7122a72320962d218f2a00da006e1a84112c50fc575c65d90d0ac2ddee8f79b6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7122a72320962d218f2a00da006e1a84112c50fc575c65d90d0ac2ddee8f79b6",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "JOIN Solutions AG",
+      "source_name": "legacy",
+      "source_qid": "Q140032962",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7122a72320962d218f2a00da006e1a84112c50fc575c65d90d0ac2ddee8f79b6.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "a74670d49c9801213dc8d4ddfda3669453f3b8c9273814b5d9e33a12a677de85"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140032962",
+  "lookup_name": "JOIN Solutions AG",
+  "member_canonical_brand_ids": [
+    "qid:Q140032962"
+  ],
+  "member_qids": [
+    "Q140032962"
+  ],
+  "official_websites": [
+    "https://join.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "join.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

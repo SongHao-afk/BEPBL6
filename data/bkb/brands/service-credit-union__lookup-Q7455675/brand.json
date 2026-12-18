@@ -1,0 +1,76 @@
+{
+  "aliases": [
+    "Service Credit Union",
+    "Service Federal Credit Union"
+  ],
+  "all_legitimate_domains": [
+    "servicecu.org"
+  ],
+  "direct_domains": [
+    "servicecu.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "servicecu.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d34dff6b0af77a1500af2481800fe85991680b507d334d508c3f5b23cbb22092.png",
+      "sha256": "d34dff6b0af77a1500af2481800fe85991680b507d334d508c3f5b23cbb22092",
+      "detected_format": "PNG",
+      "canonical_content_type": "image/png",
+      "declared_content_type": "image/png",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/d34dff6b0af77a1500af2481800fe85991680b507d334d508c3f5b23cbb22092.png",
+      "source_url": "https://servicecu.org/images/default-source/default-album/sculogo_blue.png?sfvrsn=151ed47e_1",
+      "source_page": "https://servicecu.org"
+    },
+    {
+      "asset_path": "logos/248fe9c9db87aa39ca66e48500e75c2471a9b7f063e86e8587bc1dd790285502.png",
+      "sha256": "248fe9c9db87aa39ca66e48500e75c2471a9b7f063e86e8587bc1dd790285502",
+      "detected_format": "PNG",
+      "canonical_content_type": "image/png",
+      "declared_content_type": "image/png",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/248fe9c9db87aa39ca66e48500e75c2471a9b7f063e86e8587bc1dd790285502.png",
+      "source_url": "https://servicecu.org/images/default-source/default-album/g52-white.png?sfvrsn=567b63a9_1",
+      "source_page": "https://servicecu.org"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7455675",
+  "lookup_name": "Service Credit Union",
+  "member_canonical_brand_ids": [
+    "qid:Q7455675"
+  ],
+  "member_qids": [
+    "Q7455675"
+  ],
+  "official_websites": [
+    "https://servicecu.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "servicecu.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

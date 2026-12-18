@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "UCO Banca",
+    "UCO Bank",
+    "UCO银行",
+    "بانک یوسی‌او",
+    "یو سی او بینک",
+    "युको बँक",
+    "यूको बैंक",
+    "ইউকো বেংক",
+    "ইউকো ব্যাঙ্ক",
+    "யூகோ வங்கி",
+    "యూకో బ్యాంక్",
+    "ಯುಕೋ ಬ್ಯಾಂಕ್",
+    "യൂക്കോ ബാങ്ക്"
+  ],
+  "all_legitimate_domains": [
+    "uco.bank.in"
+  ],
+  "direct_domains": [
+    "uco.bank.in"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "uco.bank.in",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5f726212723ee419773a45f6c06c96eab657df31f16d42f0ca35ea59412dc09e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5f726212723ee419773a45f6c06c96eab657df31f16d42f0ca35ea59412dc09e",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "UCO Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2005310",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5f726212723ee419773a45f6c06c96eab657df31f16d42f0ca35ea59412dc09e.png"
+    },
+    {
+      "asset_path": "logos/8c44e5d73679dbc11e942cc89d504f48d3132f7cda29a682efba685627c86d3a.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8c44e5d73679dbc11e942cc89d504f48d3132f7cda29a682efba685627c86d3a",
+      "source_extension": ".jpg",
+      "source_file": "logo_11.jpg",
+      "source_folder": "UCO Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2005310",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8c44e5d73679dbc11e942cc89d504f48d3132f7cda29a682efba685627c86d3a.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2005310",
+  "lookup_name": "UCO Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q2005310"
+  ],
+  "member_qids": [
+    "Q2005310"
+  ],
+  "official_websites": [
+    "https://www.uco.bank.in/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bank.in"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

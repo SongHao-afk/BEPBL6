@@ -1,0 +1,74 @@
+{
+  "aliases": [
+    "Ed Plaza & Janés",
+    "Ed. Plaza & Janés",
+    "Ediciones Plaza & Janés",
+    "Editorial Plaza & Janés",
+    "PenguinLibros",
+    "Plaza & Janes",
+    "Plaza & Janes Editores",
+    "Plaza & Janés",
+    "Plaza & Janés Ed",
+    "Plaza & Janés Ed.",
+    "Plaza & Janés Ediciones",
+    "Plaza & Janés Editores",
+    "Plaza & Janés Editorial",
+    "Plaza y Janes",
+    "Plaza y Janés"
+  ],
+  "all_legitimate_domains": [
+    "penguinlibros.com"
+  ],
+  "direct_domains": [
+    "penguinlibros.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "penguinlibros.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d735a6bdb7e27144eb3c8d1cc563779abddde5f514837d76d2ca2437a1c19d04.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "PNG",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "d735a6bdb7e27144eb3c8d1cc563779abddde5f514837d76d2ca2437a1c19d04",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Plaza & Janés",
+      "source_name": "legacy",
+      "source_qid": "Q6079378",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d735a6bdb7e27144eb3c8d1cc563779abddde5f514837d76d2ca2437a1c19d04.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6079378",
+  "lookup_name": "Plaza & Janés",
+  "member_canonical_brand_ids": [
+    "qid:Q6079378"
+  ],
+  "member_qids": [
+    "Q6079378"
+  ],
+  "official_websites": [
+    "https://www.penguinlibros.com/es/11349-plaza-janes"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "penguinlibros.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

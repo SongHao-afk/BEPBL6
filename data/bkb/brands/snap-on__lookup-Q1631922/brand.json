@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Snap-on",
+    "Snap-on Tools",
+    "اسنپ-آن",
+    "سنیپ-آن",
+    "スナップオン",
+    "ブルーポイント"
+  ],
+  "all_legitimate_domains": [
+    "snapon.com"
+  ],
+  "direct_domains": [
+    "snapon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "snapon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/126ac6c503ecaf01470b91a4cb20c5c963d3677c0167926d30597ddb693726c2.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "126ac6c503ecaf01470b91a4cb20c5c963d3677c0167926d30597ddb693726c2",
+      "source_extension": ".gif",
+      "source_file": "logo_03.gif",
+      "source_folder": "Snap-on",
+      "source_name": "legacy",
+      "source_qid": "Q1631922",
+      "source_role": "BASE",
+      "source_asset_path": "assets/126ac6c503ecaf01470b91a4cb20c5c963d3677c0167926d30597ddb693726c2.gif"
+    },
+    {
+      "asset_path": "logos/92375ad0a091eab2979bebce2af085776310ba9f432bbb3df194d1ff60b09d03.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "92375ad0a091eab2979bebce2af085776310ba9f432bbb3df194d1ff60b09d03",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Snap-on",
+      "source_name": "legacy",
+      "source_qid": "Q1631922",
+      "source_role": "BASE",
+      "source_asset_path": "assets/92375ad0a091eab2979bebce2af085776310ba9f432bbb3df194d1ff60b09d03.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1631922",
+  "lookup_name": "Snap-on",
+  "member_canonical_brand_ids": [
+    "qid:Q1631922"
+  ],
+  "member_qids": [
+    "Q1631922"
+  ],
+  "official_websites": [
+    "http://www.snapon.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "snapon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

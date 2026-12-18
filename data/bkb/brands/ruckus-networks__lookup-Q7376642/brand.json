@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Ruckus",
+    "Ruckus Networks",
+    "Ruckus Wireless",
+    "Ruckus Wireless, Inc.",
+    "ラッカス・ワイヤレス"
+  ],
+  "all_legitimate_domains": [
+    "ruckuswireless.com"
+  ],
+  "direct_domains": [
+    "ruckuswireless.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ruckuswireless.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/083761ff14aa916e68cb2a94fa83f5814ae67c0516b6b4b6ec064ddddaa47815.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "083761ff14aa916e68cb2a94fa83f5814ae67c0516b6b4b6ec064ddddaa47815",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Ruckus Networks",
+      "source_name": "legacy",
+      "source_qid": "Q7376642",
+      "source_role": "BASE",
+      "source_asset_path": "assets/083761ff14aa916e68cb2a94fa83f5814ae67c0516b6b4b6ec064ddddaa47815.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "388ae88bf70925c9c09a7b15a439061eb35d04d370385d0deb866275cd6d59ef"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7376642",
+  "lookup_name": "Ruckus Networks",
+  "member_canonical_brand_ids": [
+    "qid:Q7376642"
+  ],
+  "member_qids": [
+    "Q7376642"
+  ],
+  "official_websites": [
+    "http://www.ruckuswireless.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ruckuswireless.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

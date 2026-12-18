@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Blackbaud",
+    "بلکباد",
+    "بلیک باڈ"
+  ],
+  "all_legitimate_domains": [
+    "blackbaud.com"
+  ],
+  "direct_domains": [
+    "blackbaud.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "blackbaud.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/70657aa539bae9becb546e6d10b6a3be44b540c8cd6100556249e40dcc657e5b.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "70657aa539bae9becb546e6d10b6a3be44b540c8cd6100556249e40dcc657e5b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Blackbaud",
+      "source_name": "legacy",
+      "source_qid": "Q4922539",
+      "source_role": "BASE",
+      "source_asset_path": "assets/70657aa539bae9becb546e6d10b6a3be44b540c8cd6100556249e40dcc657e5b.avif"
+    },
+    {
+      "asset_path": "logos/808d1493ea60768c93a01031a13a58462dcef226ac41c616f20f2d9719a3f1b3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "808d1493ea60768c93a01031a13a58462dcef226ac41c616f20f2d9719a3f1b3",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Blackbaud",
+      "source_name": "legacy",
+      "source_qid": "Q4922539",
+      "source_role": "BASE",
+      "source_asset_path": "assets/808d1493ea60768c93a01031a13a58462dcef226ac41c616f20f2d9719a3f1b3.png"
+    },
+    {
+      "asset_path": "logos/9d3bf165253a8b2d8acca5c1eb4d2d7a60a110f75cb7afd14d83a195479631ec.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9d3bf165253a8b2d8acca5c1eb4d2d7a60a110f75cb7afd14d83a195479631ec",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Blackbaud",
+      "source_name": "legacy",
+      "source_qid": "Q4922539",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9d3bf165253a8b2d8acca5c1eb4d2d7a60a110f75cb7afd14d83a195479631ec.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4922539",
+  "lookup_name": "Blackbaud",
+  "member_canonical_brand_ids": [
+    "qid:Q4922539"
+  ],
+  "member_qids": [
+    "Q4922539"
+  ],
+  "official_websites": [
+    "https://www.blackbaud.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "blackbaud.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

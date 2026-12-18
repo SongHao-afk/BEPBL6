@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Sonera",
+    "Sonera Oyj",
+    "Sonera-Yhtymä Oyj",
+    "Telecom Finland",
+    "Telecom Finland Oy",
+    "Telia Finland",
+    "TeliaSonera Finland",
+    "TeliaSonera Finland Oyj",
+    "텔리아 핀란드"
+  ],
+  "all_legitimate_domains": [
+    "telia.fi"
+  ],
+  "direct_domains": [
+    "telia.fi"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "telia.fi",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2d2b1a2c5de30ebcb1f3f891b9423ffd87100f7a77b080efc89809eb6469846e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "2d2b1a2c5de30ebcb1f3f891b9423ffd87100f7a77b080efc89809eb6469846e",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Telia Finland",
+      "source_name": "legacy",
+      "source_qid": "Q3359335",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2d2b1a2c5de30ebcb1f3f891b9423ffd87100f7a77b080efc89809eb6469846e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3359335",
+  "lookup_name": "Telia Finland",
+  "member_canonical_brand_ids": [
+    "qid:Q3359335"
+  ],
+  "member_qids": [
+    "Q3359335"
+  ],
+  "official_websites": [
+    "https://www.telia.fi/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "telia.fi"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

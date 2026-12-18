@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "The UPS Store",
+    "UPS Store",
+    "UPS商店",
+    "دی یو پی ایس اسٹور",
+    "متجر UPS",
+    "優比速商店"
+  ],
+  "all_legitimate_domains": [
+    "theupsstore.com"
+  ],
+  "direct_domains": [
+    "theupsstore.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "theupsstore.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/03f0f80b119b234c4cad08761e61c8a7769dc23eb7d57d93934779476f634c27.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "03f0f80b119b234c4cad08761e61c8a7769dc23eb7d57d93934779476f634c27",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "The UPS Store",
+      "source_name": "legacy",
+      "source_qid": "Q7771029",
+      "source_role": "BASE",
+      "source_asset_path": "assets/03f0f80b119b234c4cad08761e61c8a7769dc23eb7d57d93934779476f634c27.avif"
+    },
+    {
+      "asset_path": "logos/4d8f19c8e81c510ec1972fc4e13e17dd8ca86be4696e94b0927b1e99fdaaa148.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4d8f19c8e81c510ec1972fc4e13e17dd8ca86be4696e94b0927b1e99fdaaa148",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "The UPS Store",
+      "source_name": "legacy",
+      "source_qid": "Q7771029",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4d8f19c8e81c510ec1972fc4e13e17dd8ca86be4696e94b0927b1e99fdaaa148.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7771029",
+  "lookup_name": "The UPS Store",
+  "member_canonical_brand_ids": [
+    "qid:Q7771029"
+  ],
+  "member_qids": [
+    "Q7771029"
+  ],
+  "official_websites": [
+    "https://www.theupsstore.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "theupsstore.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

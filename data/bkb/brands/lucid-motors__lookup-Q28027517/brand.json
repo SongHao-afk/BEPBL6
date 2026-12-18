@@ -1,0 +1,88 @@
+{
+  "aliases": [
+    "Atieva",
+    "Lucid",
+    "Lucid Group, Inc.",
+    "Lucid Motors",
+    "Лусид Мотърс",
+    "آتيفيا",
+    "لوسد موتورز",
+    "ルシード・モータース",
+    "路西德汽车",
+    "루시드 모터스"
+  ],
+  "all_legitimate_domains": [
+    "lucidmotors.com"
+  ],
+  "direct_domains": [
+    "lucidmotors.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lucidmotors.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0ebe8d15a3c287b4e3608609e4ba80cc43429cacb41ac7d9a45cde376df440a1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "0ebe8d15a3c287b4e3608609e4ba80cc43429cacb41ac7d9a45cde376df440a1",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Lucid Motors",
+      "source_name": "legacy",
+      "source_qid": "Q28027517",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0ebe8d15a3c287b4e3608609e4ba80cc43429cacb41ac7d9a45cde376df440a1.png"
+    },
+    {
+      "asset_path": "logos/6877bc164d1bb98e8cef421ebc507175ecbe487556445d53bc69f595c76014d9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6877bc164d1bb98e8cef421ebc507175ecbe487556445d53bc69f595c76014d9",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Lucid Motors",
+      "source_name": "legacy",
+      "source_qid": "Q28027517",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6877bc164d1bb98e8cef421ebc507175ecbe487556445d53bc69f595c76014d9.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q28027517",
+  "lookup_name": "Lucid Motors",
+  "member_canonical_brand_ids": [
+    "qid:Q28027517"
+  ],
+  "member_qids": [
+    "Q28027517"
+  ],
+  "official_websites": [
+    "https://lucidmotors.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lucidmotors.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

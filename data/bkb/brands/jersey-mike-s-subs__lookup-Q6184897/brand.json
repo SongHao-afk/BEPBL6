@@ -1,0 +1,126 @@
+{
+  "aliases": [
+    "Jersey Mike",
+    "Jersey Mike Subs",
+    "Jersey Mike's Subs",
+    "Jersey Mikes",
+    "ג'רזי מייק'ס סאבס",
+    "ג'רזי מייקס",
+    "ג'רזי מייקס סאבס",
+    "جيرسي مايك",
+    "जर्सी माईक्स सब्स",
+    "ジャージー マイクス サブ"
+  ],
+  "all_legitimate_domains": [
+    "jerseymikes.com"
+  ],
+  "direct_domains": [
+    "jerseymikes.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jerseymikes.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/17d12950af29108eac2dd98f17a17c04d8832d3de6999e4bf6d7710b086726bf.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "17d12950af29108eac2dd98f17a17c04d8832d3de6999e4bf6d7710b086726bf",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Jersey Mike's Subs",
+      "source_name": "legacy",
+      "source_qid": "Q6184897",
+      "source_role": "BASE",
+      "source_asset_path": "assets/17d12950af29108eac2dd98f17a17c04d8832d3de6999e4bf6d7710b086726bf.png"
+    },
+    {
+      "asset_path": "logos/3c67216775d8c2d68adf43b167a7a8df3099a42b3ffaf73daa9fca295b395eff.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3c67216775d8c2d68adf43b167a7a8df3099a42b3ffaf73daa9fca295b395eff",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Jersey Mike's Subs",
+      "source_name": "legacy",
+      "source_qid": "Q6184897",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3c67216775d8c2d68adf43b167a7a8df3099a42b3ffaf73daa9fca295b395eff.svg"
+    },
+    {
+      "asset_path": "logos/d380e7b24b8adbffc4d278de505d9dec1474b2271b523dbd558c0be1e0e7eae8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d380e7b24b8adbffc4d278de505d9dec1474b2271b523dbd558c0be1e0e7eae8",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Jersey Mike's Subs",
+      "source_name": "legacy",
+      "source_qid": "Q6184897",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d380e7b24b8adbffc4d278de505d9dec1474b2271b523dbd558c0be1e0e7eae8.svg"
+    },
+    {
+      "asset_path": "logos/f72f5533b64316ad9ca80a1256d59d514e14b2adbd4906af8482833f6845ef03.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f72f5533b64316ad9ca80a1256d59d514e14b2adbd4906af8482833f6845ef03",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Jersey Mike's Subs",
+      "source_name": "legacy",
+      "source_qid": "Q6184897",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f72f5533b64316ad9ca80a1256d59d514e14b2adbd4906af8482833f6845ef03.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6184897",
+  "lookup_name": "Jersey Mike's Subs",
+  "member_canonical_brand_ids": [
+    "qid:Q6184897"
+  ],
+  "member_qids": [
+    "Q6184897"
+  ],
+  "official_websites": [
+    "https://www.jerseymikes.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "jerseymikes.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

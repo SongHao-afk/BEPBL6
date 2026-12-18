@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Lemonade",
+    "Lemonade inc",
+    "Lemonade Inc.",
+    "Lemonade Insurance Company",
+    "Lemonade, Inc.",
+    "למונייד",
+    "لموناد",
+    "レモネード",
+    "檸檬水公司",
+    "레모네이드"
+  ],
+  "all_legitimate_domains": [
+    "lemonade.com"
+  ],
+  "direct_domains": [
+    "lemonade.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lemonade.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/45169defbe756cc649eee3e5338f4691e216162777d72ced293dbdcfce02fe6f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "45169defbe756cc649eee3e5338f4691e216162777d72ced293dbdcfce02fe6f",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Lemonade",
+      "source_name": "legacy",
+      "source_qid": "Q37019245",
+      "source_role": "BASE",
+      "source_asset_path": "assets/45169defbe756cc649eee3e5338f4691e216162777d72ced293dbdcfce02fe6f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q37019245",
+  "lookup_name": "Lemonade",
+  "member_canonical_brand_ids": [
+    "qid:Q37019245"
+  ],
+  "member_qids": [
+    "Q37019245"
+  ],
+  "official_websites": [
+    "https://www.lemonade.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lemonade.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

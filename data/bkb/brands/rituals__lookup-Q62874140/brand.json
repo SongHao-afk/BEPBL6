@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Rituales",
+    "Rituals",
+    "Rituals (Kosmetikgeschäft)",
+    "Rituals...",
+    "仪式",
+    "儀式"
+  ],
+  "all_legitimate_domains": [
+    "rituals.com"
+  ],
+  "direct_domains": [
+    "rituals.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rituals.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/02f2a6e7dc144c5fc960f07de2b31302f8c6167429d48d0fb1a57802ac86ecc6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "02f2a6e7dc144c5fc960f07de2b31302f8c6167429d48d0fb1a57802ac86ecc6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Rituals",
+      "source_name": "legacy",
+      "source_qid": "Q62874140",
+      "source_role": "BASE",
+      "source_asset_path": "assets/02f2a6e7dc144c5fc960f07de2b31302f8c6167429d48d0fb1a57802ac86ecc6.svg"
+    },
+    {
+      "asset_path": "logos/5832f0e7c25083bc27b24db16dc6d0a29c63df58266370bad569dab01dae98ff.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "5832f0e7c25083bc27b24db16dc6d0a29c63df58266370bad569dab01dae98ff",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Rituals",
+      "source_name": "legacy",
+      "source_qid": "Q62874140",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5832f0e7c25083bc27b24db16dc6d0a29c63df58266370bad569dab01dae98ff.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q62874140",
+  "lookup_name": "Rituals",
+  "member_canonical_brand_ids": [
+    "qid:Q62874140"
+  ],
+  "member_qids": [
+    "Q62874140"
+  ],
+  "official_websites": [
+    "https://www.rituals.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rituals.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

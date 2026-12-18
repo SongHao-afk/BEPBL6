@@ -1,0 +1,93 @@
+{
+  "aliases": [
+    "Altys",
+    "Pluxee",
+    "Sodexho",
+    "Sodexho Alliance",
+    "Sodexho Oy",
+    "Sodexo",
+    "Sodexo Group",
+    "Sodexo Oy",
+    "Sodexo SA",
+    "سوديكسو",
+    "سودکسو",
+    "সোডেক্সো",
+    "ソデクソ",
+    "索迪斯",
+    "소덱소"
+  ],
+  "all_legitimate_domains": [
+    "sodexo.com"
+  ],
+  "direct_domains": [
+    "sodexo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sodexo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0a7648e0371704e583baabe44da9df6c0a9eb74c849d8eb50bf8d96b7b4fa890.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "0a7648e0371704e583baabe44da9df6c0a9eb74c849d8eb50bf8d96b7b4fa890",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Sodexo",
+      "source_name": "legacy",
+      "source_qid": "Q1475554",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0a7648e0371704e583baabe44da9df6c0a9eb74c849d8eb50bf8d96b7b4fa890.png"
+    },
+    {
+      "asset_path": "logos/50a1d8ae0e1774208f9a76ee3e0ce8688392052eac80bae19a17bb038067204c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "50a1d8ae0e1774208f9a76ee3e0ce8688392052eac80bae19a17bb038067204c",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Sodexo",
+      "source_name": "legacy",
+      "source_qid": "Q1475554",
+      "source_role": "BASE",
+      "source_asset_path": "assets/50a1d8ae0e1774208f9a76ee3e0ce8688392052eac80bae19a17bb038067204c.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1475554",
+  "lookup_name": "Sodexo",
+  "member_canonical_brand_ids": [
+    "qid:Q1475554"
+  ],
+  "member_qids": [
+    "Q1475554"
+  ],
+  "official_websites": [
+    "https://www.sodexo.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sodexo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Banex Microfinance Bank Limited"
+  ],
+  "all_legitimate_domains": [
+    "banexmfb.com"
+  ],
+  "direct_domains": [
+    "banexmfb.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "banexmfb.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8a9be8d9041e42ecef88b1a626f96106b4d011dd3df720539d753bdd54c78795.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8a9be8d9041e42ecef88b1a626f96106b4d011dd3df720539d753bdd54c78795",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Banex Microfinance Bank Limited",
+      "source_name": "legacy",
+      "source_qid": "Q140834847",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8a9be8d9041e42ecef88b1a626f96106b4d011dd3df720539d753bdd54c78795.png"
+    },
+    {
+      "asset_path": "logos/be31de324419b356a89c01d6cd097866cb4667e5b6113b5a67d1714e03fea7b1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "be31de324419b356a89c01d6cd097866cb4667e5b6113b5a67d1714e03fea7b1",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Banex Microfinance Bank Limited",
+      "source_name": "legacy",
+      "source_qid": "Q140834847",
+      "source_role": "BASE",
+      "source_asset_path": "assets/be31de324419b356a89c01d6cd097866cb4667e5b6113b5a67d1714e03fea7b1.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140834847",
+  "lookup_name": "Banex Microfinance Bank Limited",
+  "member_canonical_brand_ids": [
+    "qid:Q140834847"
+  ],
+  "member_qids": [
+    "Q140834847"
+  ],
+  "official_websites": [
+    "https://banexmfb.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "banexmfb.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

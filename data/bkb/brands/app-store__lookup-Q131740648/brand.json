@@ -1,0 +1,134 @@
+{
+  "aliases": [
+    "App Store",
+    "App Store (Apple)",
+    "App Store (iOS)",
+    "App Store (iPadOS)",
+    "App Store（iOS）",
+    "Apple App Store",
+    "Apps",
+    "Appstore",
+    "com.apple.AppStore",
+    "GrapheneOS App Store",
+    "GrapheneOS Apps",
+    "IOS App Store",
+    "iPadOS App Store",
+    "iTunes App Store",
+    "Ап стор",
+    "אפסטור",
+    "آب ستور",
+    "آپ ستور",
+    "ئاپ ستۆر",
+    "اپ استور",
+    "ایپ سُٹور",
+    "ایپ سٹور",
+    "অ্যাপ স্টোর",
+    "এপ ষ্টোৰ",
+    "এপ্‌ল এপ ষ্টোৰ",
+    "ఆప్ స్టోర్",
+    "ആപ്പ് സ്റ്റോർ",
+    "แอปสตอร์",
+    "アップストア",
+    "应用商店",
+    "苹果商城",
+    "苹果应用商店",
+    "蘋果商城",
+    "애플 앱 스토어",
+    "애플 앱스토어",
+    "앱 스토어",
+    "앱스토어"
+  ],
+  "all_legitimate_domains": [
+    "apps.grapheneos.org"
+  ],
+  "direct_domains": [
+    "apps.grapheneos.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "apps.grapheneos.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2b1f55b3188482c5ab23c5542ae6ca877d9af56f75db239f304b2ce9257893b6.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "2b1f55b3188482c5ab23c5542ae6ca877d9af56f75db239f304b2ce9257893b6",
+      "source_extension": ".webp",
+      "source_file": "logo_04.webp",
+      "source_folder": "App Store",
+      "source_name": "legacy",
+      "source_qid": "Q131740648",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2b1f55b3188482c5ab23c5542ae6ca877d9af56f75db239f304b2ce9257893b6.webp"
+    },
+    {
+      "asset_path": "logos/780febcc8d0b7e05a0fc2689698efb8f686b16d77255a3ae9b14f73f3a9ffad2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "780febcc8d0b7e05a0fc2689698efb8f686b16d77255a3ae9b14f73f3a9ffad2",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "App Store",
+      "source_name": "legacy",
+      "source_qid": "Q131740648",
+      "source_role": "BASE",
+      "source_asset_path": "assets/780febcc8d0b7e05a0fc2689698efb8f686b16d77255a3ae9b14f73f3a9ffad2.svg"
+    },
+    {
+      "asset_path": "logos/e33253b7d8140c097b23afd94a4ba0329cca598f145087cac45a654d56e9b7cb.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e33253b7d8140c097b23afd94a4ba0329cca598f145087cac45a654d56e9b7cb",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "App Store",
+      "source_name": "legacy",
+      "source_qid": "Q131740648",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e33253b7d8140c097b23afd94a4ba0329cca598f145087cac45a654d56e9b7cb.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q131740648",
+  "lookup_name": "App Store",
+  "member_canonical_brand_ids": [
+    "qid:Q131740648"
+  ],
+  "member_qids": [
+    "Q131740648"
+  ],
+  "official_websites": [
+    "https://apps.grapheneos.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "grapheneos.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

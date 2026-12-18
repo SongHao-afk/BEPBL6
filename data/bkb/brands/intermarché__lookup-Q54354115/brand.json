@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "Intermarché",
+    "magasin Intermarché de Privas"
+  ],
+  "all_legitimate_domains": [
+    "intermarche.com"
+  ],
+  "direct_domains": [
+    "intermarche.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "intermarche.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "01fc1f809269e420327f81c6d103ab1f60ebbf6a83dec8d48850d0980775e9a7"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q54354115",
+  "lookup_name": "Intermarché",
+  "member_canonical_brand_ids": [
+    "qid:Q54354115"
+  ],
+  "member_qids": [
+    "Q54354115"
+  ],
+  "official_websites": [
+    "https://www.intermarche.com/home/magasins/accueil/ardeche/privas-10264.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "intermarche.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

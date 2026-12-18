@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "North Carolina Office of Archives and History"
+  ],
+  "all_legitimate_domains": [
+    "dncr.nc.gov"
+  ],
+  "direct_domains": [
+    "dncr.nc.gov"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dncr.nc.gov",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/27a215845082e389c19409e453a92fb6957f0e1bc6f0ffe5a98bd92b750a8d2a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "27a215845082e389c19409e453a92fb6957f0e1bc6f0ffe5a98bd92b750a8d2a",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "North Carolina Office of Archives and History",
+      "source_name": "legacy",
+      "source_qid": "Q136430653",
+      "source_role": "BASE",
+      "source_asset_path": "assets/27a215845082e389c19409e453a92fb6957f0e1bc6f0ffe5a98bd92b750a8d2a.png"
+    },
+    {
+      "asset_path": "logos/81d3caac6cebc6663960cbb82d7d39b58014bf4348904e5b36caa79b68fb0d8b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "81d3caac6cebc6663960cbb82d7d39b58014bf4348904e5b36caa79b68fb0d8b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "North Carolina Office of Archives and History",
+      "source_name": "legacy",
+      "source_qid": "Q136430653",
+      "source_role": "BASE",
+      "source_asset_path": "assets/81d3caac6cebc6663960cbb82d7d39b58014bf4348904e5b36caa79b68fb0d8b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q136430653",
+  "lookup_name": "North Carolina Office of Archives and History",
+  "member_canonical_brand_ids": [
+    "qid:Q136430653"
+  ],
+  "member_qids": [
+    "Q136430653"
+  ],
+  "official_websites": [
+    "https://www.dncr.nc.gov/explore/history-culture/office-archives-and-history"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nc.gov"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

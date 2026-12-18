@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Bell Home Hub",
+    "Bell Home Hub 2000",
+    "Bell Home Hub 3000",
+    "Bell Hub Internet",
+    "Bell Internet",
+    "Bell Sympatico",
+    "Sympatico",
+    "بیل انٹرنیٹ"
+  ],
+  "all_legitimate_domains": [
+    "bell.ca"
+  ],
+  "direct_domains": [
+    "bell.ca"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bell.ca",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/564c1245e700c1dbd44f73b2d7a95610f26b33827999d03f37ca6dcdec475672.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "564c1245e700c1dbd44f73b2d7a95610f26b33827999d03f37ca6dcdec475672",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Bell Internet",
+      "source_name": "legacy",
+      "source_qid": "Q2894586",
+      "source_role": "BASE",
+      "source_asset_path": "assets/564c1245e700c1dbd44f73b2d7a95610f26b33827999d03f37ca6dcdec475672.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2894586",
+  "lookup_name": "Bell Internet",
+  "member_canonical_brand_ids": [
+    "qid:Q2894586"
+  ],
+  "member_qids": [
+    "Q2894586"
+  ],
+  "official_websites": [
+    "https://www.bell.ca/Bell_Internet",
+    "https://www.bell.ca/Services_Internet"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bell.ca"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

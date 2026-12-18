@@ -1,0 +1,125 @@
+{
+  "aliases": [
+    "New Yorker",
+    "New Yorker (компанія)",
+    "New Yorker (одежда)",
+    "NewYorker",
+    "НеуЁркер",
+    "Њујоркер",
+    "ՆյուՅորքեր",
+    "نیویورکر",
+    "ニューヨーカー"
+  ],
+  "all_legitimate_domains": [
+    "newyorker.de"
+  ],
+  "direct_domains": [
+    "newyorker.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "newyorker.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2866de64ceebb60ab4333033f443b55ce815d47666553a5b870b2311ff35dcf6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2866de64ceebb60ab4333033f443b55ce815d47666553a5b870b2311ff35dcf6",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "New Yorker",
+      "source_name": "legacy",
+      "source_qid": "Q706421",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2866de64ceebb60ab4333033f443b55ce815d47666553a5b870b2311ff35dcf6.png"
+    },
+    {
+      "asset_path": "logos/2b79b0e8b729cb7b6222dcd9963a04bd3b8eecd303fc3c6c240baebbbc9846ca.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2b79b0e8b729cb7b6222dcd9963a04bd3b8eecd303fc3c6c240baebbbc9846ca",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "New Yorker",
+      "source_name": "legacy",
+      "source_qid": "Q706421",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2b79b0e8b729cb7b6222dcd9963a04bd3b8eecd303fc3c6c240baebbbc9846ca.png"
+    },
+    {
+      "asset_path": "logos/c2d93b370a04e068f0e928c237cef675f76130655f86004346e81a7e1ea08f27.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c2d93b370a04e068f0e928c237cef675f76130655f86004346e81a7e1ea08f27",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "New Yorker",
+      "source_name": "legacy",
+      "source_qid": "Q706421",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c2d93b370a04e068f0e928c237cef675f76130655f86004346e81a7e1ea08f27.png"
+    },
+    {
+      "asset_path": "logos/e0e26fc5f92da5f9916c777f9de204b2d75d59f162c704ccf6168ad0c2a9ab98.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e0e26fc5f92da5f9916c777f9de204b2d75d59f162c704ccf6168ad0c2a9ab98",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "New Yorker",
+      "source_name": "legacy",
+      "source_qid": "Q706421",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e0e26fc5f92da5f9916c777f9de204b2d75d59f162c704ccf6168ad0c2a9ab98.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q706421",
+  "lookup_name": "New Yorker",
+  "member_canonical_brand_ids": [
+    "qid:Q706421"
+  ],
+  "member_qids": [
+    "Q706421"
+  ],
+  "official_websites": [
+    "https://www.newyorker.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "newyorker.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

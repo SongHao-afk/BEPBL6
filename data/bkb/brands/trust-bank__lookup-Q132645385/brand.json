@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Trust Bank",
+    "Trustbank",
+    "Trustbank Singapore",
+    "优信銀行"
+  ],
+  "all_legitimate_domains": [
+    "trustbank.sg"
+  ],
+  "direct_domains": [
+    "trustbank.sg"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "trustbank.sg",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/79723c03fbc5da0de580a8dfb51ff3659e65d0e4961c068091a191f431d58f4e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "79723c03fbc5da0de580a8dfb51ff3659e65d0e4961c068091a191f431d58f4e",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Trust Bank",
+      "source_name": "legacy",
+      "source_qid": "Q132645385",
+      "source_role": "BASE",
+      "source_asset_path": "assets/79723c03fbc5da0de580a8dfb51ff3659e65d0e4961c068091a191f431d58f4e.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "ce1ce85af54a5e2e1c0f5b2eaa33625a67727d5ad59d7a007dfde84fc3c2e1d6"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q132645385",
+  "lookup_name": "Trust Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q132645385"
+  ],
+  "member_qids": [
+    "Q132645385"
+  ],
+  "official_websites": [
+    "https://trustbank.sg/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "trustbank.sg"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

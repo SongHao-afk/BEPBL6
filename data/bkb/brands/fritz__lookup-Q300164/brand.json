@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Audio Visuelles Marketing",
+    "AVM",
+    "Fritz!",
+    "ای‌وی‌ام",
+    "فرٹز!"
+  ],
+  "all_legitimate_domains": [
+    "fritz.com"
+  ],
+  "direct_domains": [
+    "fritz.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fritz.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9b6f75e4aa06eae4745658d1427533ff3ff0a4e0b6f5c30411131ca69ccb5f83.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "9b6f75e4aa06eae4745658d1427533ff3ff0a4e0b6f5c30411131ca69ccb5f83",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Fritz!",
+      "source_name": "legacy",
+      "source_qid": "Q300164",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9b6f75e4aa06eae4745658d1427533ff3ff0a4e0b6f5c30411131ca69ccb5f83.svg"
+    },
+    {
+      "asset_path": "logos/d44606e40a1ea3c5314215759ae9423b4fd01c542a618a2e97f8a6a030f4dc5e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d44606e40a1ea3c5314215759ae9423b4fd01c542a618a2e97f8a6a030f4dc5e",
+      "source_extension": ".svg",
+      "source_file": "logo_13.svg",
+      "source_folder": "Fritz!",
+      "source_name": "legacy",
+      "source_qid": "Q300164",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d44606e40a1ea3c5314215759ae9423b4fd01c542a618a2e97f8a6a030f4dc5e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q300164",
+  "lookup_name": "Fritz!",
+  "member_canonical_brand_ids": [
+    "qid:Q300164"
+  ],
+  "member_qids": [
+    "Q300164"
+  ],
+  "official_websites": [
+    "https://www.fritz.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fritz.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

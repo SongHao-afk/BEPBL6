@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "La Miocherie",
+    "lamiocherie.fr"
+  ],
+  "all_legitimate_domains": [
+    "lamiocherie.fr"
+  ],
+  "direct_domains": [
+    "lamiocherie.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lamiocherie.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/64a75427f574d92c3115851c0629cd56d3ae7c97fb2630ac5cddc43b2172db91.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "64a75427f574d92c3115851c0629cd56d3ae7c97fb2630ac5cddc43b2172db91",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q139070938",
+      "source_name": "legacy",
+      "source_qid": "Q139070938",
+      "source_role": "BASE",
+      "source_asset_path": "assets/64a75427f574d92c3115851c0629cd56d3ae7c97fb2630ac5cddc43b2172db91.webp"
+    },
+    {
+      "asset_path": "logos/f1a76381f1cce6a61f3eec880dfb8ac8a2a282bb24b36834790db61c1ef3ec35.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f1a76381f1cce6a61f3eec880dfb8ac8a2a282bb24b36834790db61c1ef3ec35",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q139070938",
+      "source_name": "legacy",
+      "source_qid": "Q139070938",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f1a76381f1cce6a61f3eec880dfb8ac8a2a282bb24b36834790db61c1ef3ec35.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139070938",
+  "lookup_name": "La Miocherie",
+  "member_canonical_brand_ids": [
+    "qid:Q139070938"
+  ],
+  "member_qids": [
+    "Q139070938"
+  ],
+  "official_websites": [
+    "https://www.lamiocherie.fr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lamiocherie.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

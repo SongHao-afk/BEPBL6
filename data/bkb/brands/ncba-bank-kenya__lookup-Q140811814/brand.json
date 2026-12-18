@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "NCBA Bank",
+    "NCBA Bank Kenya",
+    "NCBA Group"
+  ],
+  "all_legitimate_domains": [
+    "ncbagroup.com"
+  ],
+  "direct_domains": [
+    "ncbagroup.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ncbagroup.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ad2da0b6bb0d18ea349d0540fdaa4ff74a242a42dc6c9131962f053e8dcea1d0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ad2da0b6bb0d18ea349d0540fdaa4ff74a242a42dc6c9131962f053e8dcea1d0",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "NCBA Bank Kenya",
+      "source_name": "legacy",
+      "source_qid": "Q140811814",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ad2da0b6bb0d18ea349d0540fdaa4ff74a242a42dc6c9131962f053e8dcea1d0.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "1bcb37faa3159f12ce2b368e1938f59e57293bae9d51eaf12ef798b09221fd06"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140811814",
+  "lookup_name": "NCBA Bank Kenya",
+  "member_canonical_brand_ids": [
+    "qid:Q140811814"
+  ],
+  "member_qids": [
+    "Q140811814"
+  ],
+  "official_websites": [
+    "https://ncbagroup.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ncbagroup.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

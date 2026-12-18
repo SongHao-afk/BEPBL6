@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "AppExchange",
+    "Salesforce AppExchange"
+  ],
+  "all_legitimate_domains": [
+    "appexchange.salesforce.com"
+  ],
+  "direct_domains": [
+    "appexchange.salesforce.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "appexchange.salesforce.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/Screenshot 2026-11-06 214424.png",
+      "sha256": "8c129801b0ad3554f070fc41ab131f0bb1506b63b48fd86813459b263b1b68cd"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q115754955",
+  "lookup_name": "AppExchange",
+  "member_canonical_brand_ids": [
+    "qid:Q115754955"
+  ],
+  "member_qids": [
+    "Q115754955"
+  ],
+  "official_websites": [
+    "https://appexchange.salesforce.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "salesforce.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

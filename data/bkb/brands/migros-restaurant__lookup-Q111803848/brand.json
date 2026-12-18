@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "Migros Restaurant",
+    "Migros-Restaurant",
+    "Restaurant Migros",
+    "Ristorante Migros"
+  ],
+  "all_legitimate_domains": [
+    "gastro.migros.ch"
+  ],
+  "direct_domains": [
+    "gastro.migros.ch"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gastro.migros.ch",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3344a71aeff0d2977f193c3df2ee56ab8ea00b2578ce5f2d4465f4e8cc47647e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "3344a71aeff0d2977f193c3df2ee56ab8ea00b2578ce5f2d4465f4e8cc47647e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Migros Restaurant",
+      "source_name": "legacy",
+      "source_qid": "Q111803848",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3344a71aeff0d2977f193c3df2ee56ab8ea00b2578ce5f2d4465f4e8cc47647e.svg"
+    },
+    {
+      "asset_path": "logos/b7dcee50d60934587fb2c9df99c286280b979ad118010d747519cd742ca8bf7d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b7dcee50d60934587fb2c9df99c286280b979ad118010d747519cd742ca8bf7d",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Migros Restaurant",
+      "source_name": "legacy",
+      "source_qid": "Q111803848",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b7dcee50d60934587fb2c9df99c286280b979ad118010d747519cd742ca8bf7d.svg"
+    },
+    {
+      "asset_path": "logos/facec5f08d30a37b707d223665c5c6c898c42a24c573469b1c01ca4480e86916.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "facec5f08d30a37b707d223665c5c6c898c42a24c573469b1c01ca4480e86916",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Migros Restaurant",
+      "source_name": "legacy",
+      "source_qid": "Q111803848",
+      "source_role": "BASE",
+      "source_asset_path": "assets/facec5f08d30a37b707d223665c5c6c898c42a24c573469b1c01ca4480e86916.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111803848",
+  "lookup_name": "Migros Restaurant",
+  "member_canonical_brand_ids": [
+    "qid:Q111803848"
+  ],
+  "member_qids": [
+    "Q111803848"
+  ],
+  "official_websites": [
+    "https://gastro.migros.ch/de/restaurant-take-away.html",
+    "https://gastro.migros.ch/fr/restaurant-take-away.html",
+    "https://gastro.migros.ch/it/ristorante-take-away.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "migros.ch"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,77 @@
+{
+  "aliases": [
+    "SolarWinds"
+  ],
+  "all_legitimate_domains": [
+    "solarwinds.com"
+  ],
+  "direct_domains": [
+    "solarwinds.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "solarwinds.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "MANUAL_REVIEW"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3cddd520a55047c23fded5b71ba1ce2ebad475c68f5ddf618c06aa0568d824ff.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3cddd520a55047c23fded5b71ba1ce2ebad475c68f5ddf618c06aa0568d824ff",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Samanage",
+      "source_name": "legacy",
+      "source_qid": "Q19768232",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3cddd520a55047c23fded5b71ba1ce2ebad475c68f5ddf618c06aa0568d824ff.webp"
+    },
+    {
+      "asset_path": "logos/fbdb8325a3290e8cf68db4ee8cdb40e16a40efea831e3158362cc40f7b75615c.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "fbdb8325a3290e8cf68db4ee8cdb40e16a40efea831e3158362cc40f7b75615c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Samanage",
+      "source_name": "legacy",
+      "source_qid": "Q19768232",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fbdb8325a3290e8cf68db4ee8cdb40e16a40efea831e3158362cc40f7b75615c.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q19768232",
+  "lookup_name": "SolarWinds",
+  "member_canonical_brand_ids": [
+    "qid:Q19768232"
+  ],
+  "member_qids": [
+    "Q19768232"
+  ],
+  "official_websites": [
+    "https://solarwinds.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

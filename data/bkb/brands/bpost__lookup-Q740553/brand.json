@@ -1,0 +1,118 @@
+{
+  "aliases": [
+    "Administratie van de Post",
+    "Administration de la Poste",
+    "Belgian Post Group",
+    "bpost",
+    "De Post",
+    "De Post/La Poste",
+    "Die Post",
+    "Dinas Pos Belgia",
+    "Directie van Posterijen",
+    "Direction Générale des Postes",
+    "La Poste",
+    "Les Postes",
+    "Post",
+    "Regie der Posterijen",
+    "Régie des Postes",
+    "بريد بلجيكا",
+    "بی پوسٹ",
+    "بی‌پست",
+    "ベルギー郵便局",
+    "ベルギー郵政",
+    "比利时邮政"
+  ],
+  "all_legitimate_domains": [
+    "bpost.be"
+  ],
+  "direct_domains": [
+    "bpost.be"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bpost.be",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c13aec2730e6ec8f1e2d85a20dc9da4c474191463f057482f5c865582f75a71a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c13aec2730e6ec8f1e2d85a20dc9da4c474191463f057482f5c865582f75a71a",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "bpost",
+      "source_name": "legacy",
+      "source_qid": "Q740553",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c13aec2730e6ec8f1e2d85a20dc9da4c474191463f057482f5c865582f75a71a.svg"
+    },
+    {
+      "asset_path": "logos/d3439e7fd24e59234d8273fa83a667dad168a1fba79eeb53505a6a5372e96871.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d3439e7fd24e59234d8273fa83a667dad168a1fba79eeb53505a6a5372e96871",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "bpost",
+      "source_name": "legacy",
+      "source_qid": "Q740553",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d3439e7fd24e59234d8273fa83a667dad168a1fba79eeb53505a6a5372e96871.svg"
+    },
+    {
+      "asset_path": "logos/f06920d8dfd624112ddfc4ee0f55143697d2f79dccf38d74d4d18ccb53715e8f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f06920d8dfd624112ddfc4ee0f55143697d2f79dccf38d74d4d18ccb53715e8f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "bpost",
+      "source_name": "legacy",
+      "source_qid": "Q740553",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f06920d8dfd624112ddfc4ee0f55143697d2f79dccf38d74d4d18ccb53715e8f.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q740553",
+  "lookup_name": "bpost",
+  "member_canonical_brand_ids": [
+    "qid:Q740553"
+  ],
+  "member_qids": [
+    "Q740553"
+  ],
+  "official_websites": [
+    "https://www.bpost.be/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bpost.be"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

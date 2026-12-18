@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Hansen Transmissions",
+    "ZF Wind Power"
+  ],
+  "all_legitimate_domains": [
+    "zf.com"
+  ],
+  "direct_domains": [
+    "zf.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "zf.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/660297decb186f2343bb5fdb623b91c47336902b4fe78399acd476c44e52337f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "660297decb186f2343bb5fdb623b91c47336902b4fe78399acd476c44e52337f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Hansen Transmissions",
+      "source_name": "legacy",
+      "source_qid": "Q1583765",
+      "source_role": "BASE",
+      "source_asset_path": "assets/660297decb186f2343bb5fdb623b91c47336902b4fe78399acd476c44e52337f.svg"
+    },
+    {
+      "asset_path": "logos/e1113063741e88faf33d09f4cd7692486ddc24a0e2f43741cde1554c60b2743d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "e1113063741e88faf33d09f4cd7692486ddc24a0e2f43741cde1554c60b2743d",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Hansen Transmissions",
+      "source_name": "legacy",
+      "source_qid": "Q1583765",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e1113063741e88faf33d09f4cd7692486ddc24a0e2f43741cde1554c60b2743d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1583765",
+  "lookup_name": "Hansen Transmissions",
+  "member_canonical_brand_ids": [
+    "qid:Q1583765"
+  ],
+  "member_qids": [
+    "Q1583765"
+  ],
+  "official_websites": [
+    "http://www.zf.com/windpower"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "zf.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

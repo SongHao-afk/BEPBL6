@@ -1,0 +1,49 @@
+{
+  "aliases": [
+    "Great Taste",
+    "味の大王",
+    "味之大王",
+    "아지노다이오"
+  ],
+  "all_legitimate_domains": [
+    "blog.livedoor.jp"
+  ],
+  "direct_domains": [
+    "blog.livedoor.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "blog.livedoor.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "1195a0f532027e37e37ae939a9dedcb22255a5d3a7d7381ec0441e37a3bec078"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20042950",
+  "lookup_name": "Great Taste",
+  "member_canonical_brand_ids": [
+    "qid:Q20042950"
+  ],
+  "member_qids": [
+    "Q20042950"
+  ],
+  "official_websites": [
+    "http://blog.livedoor.jp/dendousi"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "livedoor.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,33 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q140363817",
+  "member_canonical_brand_ids": [
+    "qid:Q140363817"
+  ],
+  "member_qids": [
+    "Q140363817"
+  ],
+  "source_assets": [
+    "assets/0cc62456ff0f79af83e197aaf524395973f8d78965b3eed94709ce610fad973d.webp",
+    "assets/2fef07c28997f899fa4fbfcbf02cb809d09754a2f8037bf3a329d704ffe379a7.webp",
+    "assets/4025b137a157ac1acce58efa4073ad596e9305fb1176ff7b7a8b1531e21fd1ef.webp",
+    "assets/43851735ba2fbd5649a89ae06e7c760c5910adfc59aa04a5e1f5cec346dfa11d.svg",
+    "assets/637ecc17b4f131cf38af1897426ceee224e9a0b601cc781a7a084674a1142864.webp",
+    "assets/b220f3b4e4bd171930aa51748bde7b4af6fc9fa7eb94dbcc086f4bad6a12f2d0.webp",
+    "assets/bfe0cc2d165511832330d0524b2b6f21766aadc79633b367262a3d577c5fdf50.webp",
+    "assets/c96b97f84f665edff0ee356f229001365468a9442e207da393a1ee1fc086681d.webp",
+    "assets/d69172f1056cbdcd93f921d84b0e6fe7b3821c81b486da20d0d44544e766386d.webp"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://reemawy.com/cdn/shop/files/11_favicon_white.png?crop=center&height=32&v=1782303881&width=32",
+      "asset_path": "logos/fcc5c3527cabe3e11368c6400d58e0ffe85c282d2f18bf510773a294b8b1879b.png"
+    }
+  ]
+}

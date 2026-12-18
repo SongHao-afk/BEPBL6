@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Salling Bank"
+  ],
+  "all_legitimate_domains": [
+    "sallingbank.dk"
+  ],
+  "direct_domains": [
+    "sallingbank.dk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sallingbank.dk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/356ed96985e6544402b369ac5ca46abb70ba3e6374340bf42d156bdd726d910a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "356ed96985e6544402b369ac5ca46abb70ba3e6374340bf42d156bdd726d910a",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Salling Bank",
+      "source_name": "legacy",
+      "source_qid": "Q12334383",
+      "source_role": "BASE",
+      "source_asset_path": "assets/356ed96985e6544402b369ac5ca46abb70ba3e6374340bf42d156bdd726d910a.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "9d150f2ce20bc67eb26a8118b49b5206b3325fa54b050e5cfb7fb6655f29767c"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12334383",
+  "lookup_name": "Salling Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q12334383"
+  ],
+  "member_qids": [
+    "Q12334383"
+  ],
+  "official_websites": [
+    "https://www.sallingbank.dk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sallingbank.dk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Panastore",
+    "Panastore Online",
+    "Panastoreonline"
+  ],
+  "all_legitimate_domains": [
+    "panastoreonline.co.uk"
+  ],
+  "direct_domains": [
+    "panastoreonline.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "panastoreonline.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c8eb439193d315bebb58f2f2131a9d414898f3f0e0737bba87e86dcd480b97de.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c8eb439193d315bebb58f2f2131a9d414898f3f0e0737bba87e86dcd480b97de",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Panastore",
+      "source_name": "legacy",
+      "source_qid": "Q140009807",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c8eb439193d315bebb58f2f2131a9d414898f3f0e0737bba87e86dcd480b97de.webp"
+    },
+    {
+      "asset_path": "logos/fe838a9d5629fb31a831921960d841ad3ff831454a8f7cb3497cb658fc0ce391.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "fe838a9d5629fb31a831921960d841ad3ff831454a8f7cb3497cb658fc0ce391",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Panastore",
+      "source_name": "legacy",
+      "source_qid": "Q140009807",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fe838a9d5629fb31a831921960d841ad3ff831454a8f7cb3497cb658fc0ce391.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140009807",
+  "lookup_name": "Panastore",
+  "member_canonical_brand_ids": [
+    "qid:Q140009807"
+  ],
+  "member_qids": [
+    "Q140009807"
+  ],
+  "official_websites": [
+    "https://www.panastoreonline.co.uk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "panastoreonline.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

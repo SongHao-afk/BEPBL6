@@ -1,0 +1,119 @@
+{
+  "aliases": [
+    "K Mart",
+    "K-Mart",
+    "K-Mart Corporation",
+    "Kmart",
+    "Kmart Corporation",
+    "Kマート (アメリカ合衆国)",
+    "K商場",
+    "קיי מארט",
+    "קיי-מארט",
+    "קיי-מרט",
+    "קיימארט",
+    "קיימרט",
+    "קמארט",
+    "كي مارت",
+    "کی‌مارت",
+    "کے مارٹ",
+    "केमार्ट",
+    "克瑪特",
+    "凱馬特",
+    "凱馬特公司",
+    "百貨商場",
+    "케이마트"
+  ],
+  "all_legitimate_domains": [
+    "kmart.com"
+  ],
+  "direct_domains": [
+    "kmart.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kmart.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7c1159a0d5abc09a3ccc473f816536736473752818df7631dc2249c2f9a1fd17.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7c1159a0d5abc09a3ccc473f816536736473752818df7631dc2249c2f9a1fd17",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Kmart",
+      "source_name": "legacy",
+      "source_qid": "Q1753080",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7c1159a0d5abc09a3ccc473f816536736473752818df7631dc2249c2f9a1fd17.svg"
+    },
+    {
+      "asset_path": "logos/dd24954e80362b0bd49c9057157fc2acf6b75ba9d917f33e8def5f6a8a2f6c3d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "dd24954e80362b0bd49c9057157fc2acf6b75ba9d917f33e8def5f6a8a2f6c3d",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Kmart",
+      "source_name": "legacy",
+      "source_qid": "Q1753080",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dd24954e80362b0bd49c9057157fc2acf6b75ba9d917f33e8def5f6a8a2f6c3d.svg"
+    },
+    {
+      "asset_path": "logos/e6d7ab2e580524263aecf9bc6ade2d82c18f895512901d1db841abce24397046.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e6d7ab2e580524263aecf9bc6ade2d82c18f895512901d1db841abce24397046",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Kmart",
+      "source_name": "legacy",
+      "source_qid": "Q1753080",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e6d7ab2e580524263aecf9bc6ade2d82c18f895512901d1db841abce24397046.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1753080",
+  "lookup_name": "Kmart",
+  "member_canonical_brand_ids": [
+    "qid:Q1753080"
+  ],
+  "member_qids": [
+    "Q1753080"
+  ],
+  "official_websites": [
+    "https://www.kmart.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kmart.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "Turtle Beach",
+    "Turtle Beach Corporation",
+    "Turtle Beach Systems",
+    "ترتل بیچ",
+    "ٹرٹل بیچ کارپوریشن",
+    "터틀 비치 코퍼레이션"
+  ],
+  "all_legitimate_domains": [
+    "turtlebeach.com"
+  ],
+  "direct_domains": [
+    "turtlebeach.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "turtlebeach.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6f8a0f49b4280f391ce8f12f4cf97fd436292161582beee17dc754ec9fac1329.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "6f8a0f49b4280f391ce8f12f4cf97fd436292161582beee17dc754ec9fac1329",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Turtle Beach Systems",
+      "source_name": "legacy",
+      "source_qid": "Q7856379",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6f8a0f49b4280f391ce8f12f4cf97fd436292161582beee17dc754ec9fac1329.webp"
+    },
+    {
+      "asset_path": "logos/859bf4bd220e526a2e2c83ba1024f8563b40c060a23b186cb89dc127a5d36bc5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "859bf4bd220e526a2e2c83ba1024f8563b40c060a23b186cb89dc127a5d36bc5",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Turtle Beach Systems",
+      "source_name": "legacy",
+      "source_qid": "Q7856379",
+      "source_role": "BASE",
+      "source_asset_path": "assets/859bf4bd220e526a2e2c83ba1024f8563b40c060a23b186cb89dc127a5d36bc5.svg"
+    },
+    {
+      "asset_path": "logos/b363890c1c5544aac97ec622fc5a2f82af9b3ddf917bd89b2bc976de6c1e8108.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b363890c1c5544aac97ec622fc5a2f82af9b3ddf917bd89b2bc976de6c1e8108",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Turtle Beach Systems",
+      "source_name": "legacy",
+      "source_qid": "Q7856379",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b363890c1c5544aac97ec622fc5a2f82af9b3ddf917bd89b2bc976de6c1e8108.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7856379",
+  "lookup_name": "Turtle Beach Systems",
+  "member_canonical_brand_ids": [
+    "qid:Q7856379"
+  ],
+  "member_qids": [
+    "Q7856379"
+  ],
+  "official_websites": [
+    "https://www.turtlebeach.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "turtlebeach.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

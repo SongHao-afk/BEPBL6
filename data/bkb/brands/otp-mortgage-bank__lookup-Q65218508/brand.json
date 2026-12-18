@@ -1,0 +1,52 @@
+{
+  "aliases": [
+    "OTP Jelzálogbank",
+    "OTP Mortgage Bank"
+  ],
+  "all_legitimate_domains": [
+    "otpbank.hu"
+  ],
+  "direct_domains": [
+    "otpbank.hu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "otpbank.hu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/f9b4e545e6def0cf89d9f50a2d15855d3066d59c8cfde3bb79c3b869a31199e6.png",
+      "sha256": "f9b4e545e6def0cf89d9f50a2d15855d3066d59c8cfde3bb79c3b869a31199e6",
+      "source_url": "https://www.otpbank.hu/favicon.ico",
+      "source_page": "https://www.otpbank.hu/portal/hu/maganszemelyek",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65218508",
+  "lookup_name": "OTP Mortgage Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q65218508"
+  ],
+  "member_qids": [
+    "Q65218508"
+  ],
+  "official_websites": [
+    "https://www.otpbank.hu/otpjelzalogbank/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "otpbank.hu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

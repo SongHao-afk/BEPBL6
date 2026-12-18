@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Shinhan Card",
+    "شنہان کارڈ",
+    "新韓卡",
+    "신한카드"
+  ],
+  "all_legitimate_domains": [
+    "shinhancard.com"
+  ],
+  "direct_domains": [
+    "shinhancard.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "shinhancard.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1818ad53b6ad9733b689916867d448ca9aa4de39f2ae218f752d7e1e1ed563b7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "1818ad53b6ad9733b689916867d448ca9aa4de39f2ae218f752d7e1e1ed563b7",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Shinhan Card",
+      "source_name": "legacy",
+      "source_qid": "Q7497509",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1818ad53b6ad9733b689916867d448ca9aa4de39f2ae218f752d7e1e1ed563b7.png"
+    },
+    {
+      "asset_path": "logos/2fc1ae57ba419c09f77444115d07d9c184181a0dd5cfc295fd336bf49d784af1.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "2fc1ae57ba419c09f77444115d07d9c184181a0dd5cfc295fd336bf49d784af1",
+      "source_extension": ".gif",
+      "source_file": "logo_03.gif",
+      "source_folder": "Shinhan Card",
+      "source_name": "legacy",
+      "source_qid": "Q7497509",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2fc1ae57ba419c09f77444115d07d9c184181a0dd5cfc295fd336bf49d784af1.gif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7497509",
+  "lookup_name": "Shinhan Card",
+  "member_canonical_brand_ids": [
+    "qid:Q7497509"
+  ],
+  "member_qids": [
+    "Q7497509"
+  ],
+  "official_websites": [
+    "https://www.shinhancard.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "shinhancard.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,75 @@
+{
+  "aliases": [
+    "Capital Bank",
+    "Capital Bank Haiti",
+    "Capital Bank S.A.",
+    "Capital Bank SA",
+    "Capital Bank, S.A."
+  ],
+  "all_legitimate_domains": [
+    "capitalbankhaiti.biz",
+    "capitalbankhaiti.com"
+  ],
+  "direct_domains": [
+    "capitalbankhaiti.biz",
+    "capitalbankhaiti.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "capitalbankhaiti.biz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "capitalbankhaiti.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6a910bf8f818fbe9be0592ed309b307f8086d19a884636ce4e0defdfe63c4a7b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "6a910bf8f818fbe9be0592ed309b307f8086d19a884636ce4e0defdfe63c4a7b",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Capital Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2937381",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6a910bf8f818fbe9be0592ed309b307f8086d19a884636ce4e0defdfe63c4a7b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2937381",
+  "lookup_name": "Capital Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q2937381"
+  ],
+  "member_qids": [
+    "Q2937381"
+  ],
+  "official_websites": [
+    "http://www.capitalbankhaiti.com",
+    "https://www.capitalbankhaiti.biz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "capitalbankhaiti.biz",
+    "capitalbankhaiti.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

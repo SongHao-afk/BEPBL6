@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "PagBank",
+    "PagBank S.A.",
+    "PagSeguro",
+    "پگسگورو"
+  ],
+  "all_legitimate_domains": [
+    "pagseguro.uol.com.br"
+  ],
+  "direct_domains": [
+    "pagseguro.uol.com.br"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pagseguro.uol.com.br",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/01d6745ca3c047597e2d84c0d92ae92ebf1997612c5769f9df518b973dc13705.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "01d6745ca3c047597e2d84c0d92ae92ebf1997612c5769f9df518b973dc13705",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "PagBank",
+      "source_name": "legacy",
+      "source_qid": "Q7124128",
+      "source_role": "BASE",
+      "source_asset_path": "assets/01d6745ca3c047597e2d84c0d92ae92ebf1997612c5769f9df518b973dc13705.svg"
+    },
+    {
+      "asset_path": "logos/156ed43707304090cb78738d54938b71e68a60e4f6b4130592b9984ae4415d08.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "156ed43707304090cb78738d54938b71e68a60e4f6b4130592b9984ae4415d08",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "PagBank",
+      "source_name": "legacy",
+      "source_qid": "Q7124128",
+      "source_role": "BASE",
+      "source_asset_path": "assets/156ed43707304090cb78738d54938b71e68a60e4f6b4130592b9984ae4415d08.png"
+    },
+    {
+      "asset_path": "logos/6e1b8c1cef6914f1f1379d7a357e1f5db7d744ef281cf83ddba383f06abc460e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "6e1b8c1cef6914f1f1379d7a357e1f5db7d744ef281cf83ddba383f06abc460e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "PagBank",
+      "source_name": "legacy",
+      "source_qid": "Q7124128",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6e1b8c1cef6914f1f1379d7a357e1f5db7d744ef281cf83ddba383f06abc460e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7124128",
+  "lookup_name": "PagBank",
+  "member_canonical_brand_ids": [
+    "qid:Q7124128"
+  ],
+  "member_qids": [
+    "Q7124128"
+  ],
+  "official_websites": [
+    "https://pagseguro.uol.com.br"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "uol.com.br"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

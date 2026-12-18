@@ -1,0 +1,76 @@
+{
+  "aliases": [
+    "Magic Kingdom",
+    "Magic Kingdom Park",
+    "Regnum Magicum",
+    "The Magic Kingdom",
+    "Чаробно краљевство",
+    "ממלכת הקסם",
+    "جادوئي بادشاهت",
+    "مملكة السحر",
+    "پادشاهی جادویی",
+    "เดอะแมจิกคิงดอม",
+    "แมจิกคิงดอม",
+    "แมจิกคิงดอมพาร์ก",
+    "マジックキングダム",
+    "マジック・キングダム",
+    "神奇王国",
+    "神奇王國",
+    "매직 킹덤"
+  ],
+  "all_legitimate_domains": [
+    "disneyworld.disney.go.com"
+  ],
+  "direct_domains": [
+    "disneyworld.disney.go.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "disneyworld.disney.go.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/03cc07d36ffe8e9fadbcd1f47d1d61ad0c2dc2238f4dbe643e92cdbc1b42ca70.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "03cc07d36ffe8e9fadbcd1f47d1d61ad0c2dc2238f4dbe643e92cdbc1b42ca70",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Magic Kingdom",
+      "source_name": "legacy",
+      "source_qid": "Q1324340",
+      "source_role": "BASE",
+      "source_asset_path": "assets/03cc07d36ffe8e9fadbcd1f47d1d61ad0c2dc2238f4dbe643e92cdbc1b42ca70.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1324340",
+  "lookup_name": "Magic Kingdom",
+  "member_canonical_brand_ids": [
+    "qid:Q1324340"
+  ],
+  "member_qids": [
+    "Q1324340"
+  ],
+  "official_websites": [
+    "https://disneyworld.disney.go.com/destinations/magic-kingdom/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "go.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

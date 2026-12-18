@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Zoetis",
+    "Zoetis Inc.",
+    "زوتیس",
+    "ゾエティス",
+    "硕腾",
+    "碩騰"
+  ],
+  "all_legitimate_domains": [
+    "zoetis.com"
+  ],
+  "direct_domains": [
+    "zoetis.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "zoetis.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1d96751cfb61aacc92d173bd56f72b2e779f024feee409b73f1487cea4902081.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1d96751cfb61aacc92d173bd56f72b2e779f024feee409b73f1487cea4902081",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Zoetis",
+      "source_name": "legacy",
+      "source_qid": "Q8073337",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1d96751cfb61aacc92d173bd56f72b2e779f024feee409b73f1487cea4902081.svg"
+    },
+    {
+      "asset_path": "logos/eff77211d889dcea38f8ad502a7382bbf338b768aa358b72dc9a9f99518e0eb2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "eff77211d889dcea38f8ad502a7382bbf338b768aa358b72dc9a9f99518e0eb2",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Zoetis",
+      "source_name": "legacy",
+      "source_qid": "Q8073337",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eff77211d889dcea38f8ad502a7382bbf338b768aa358b72dc9a9f99518e0eb2.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q8073337",
+  "lookup_name": "Zoetis",
+  "member_canonical_brand_ids": [
+    "qid:Q8073337"
+  ],
+  "member_qids": [
+    "Q8073337"
+  ],
+  "official_websites": [
+    "http://www.zoetis.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "zoetis.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

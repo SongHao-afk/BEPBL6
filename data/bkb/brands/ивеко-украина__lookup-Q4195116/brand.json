@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "ИВЕКО-КрАЗ",
+    "ИВЕКО-Украина"
+  ],
+  "all_legitimate_domains": [
+    "web.iveco.com"
+  ],
+  "direct_domains": [
+    "web.iveco.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "web.iveco.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "3692165483d8f7fca6042714c3be38ac2090d048363a8992835c2b38396482b6"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4195116",
+  "lookup_name": "ИВЕКО-Украина",
+  "member_canonical_brand_ids": [
+    "qid:Q4195116"
+  ],
+  "member_qids": [
+    "Q4195116"
+  ],
+  "official_websites": [
+    "http://web.iveco.com/ukraine/Pages/homepage.aspx"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "iveco.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

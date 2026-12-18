@@ -1,0 +1,133 @@
+{
+  "aliases": [
+    "Via",
+    "Via Rail",
+    "VIA Rail Canada",
+    "VIA Rail Canada Inc",
+    "VIA Rail Canada Inc.",
+    "VIA Rail Kanada",
+    "VIA 철도",
+    "VIAレール",
+    "VIA鉄道",
+    "Via鐵路",
+    "VIA철도",
+    "فيا رايل كندا",
+    "加拿大維亞鐵路",
+    "維亞鐵路",
+    "维亚铁路",
+    "비아레일"
+  ],
+  "all_legitimate_domains": [
+    "viarail.ca"
+  ],
+  "direct_domains": [
+    "viarail.ca"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "viarail.ca",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4f53597f828f249ff4652b7dc63ecb2cb9421313afff6d2d12e6090b431ee16f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4f53597f828f249ff4652b7dc63ecb2cb9421313afff6d2d12e6090b431ee16f",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Via Rail",
+      "source_name": "legacy",
+      "source_qid": "Q876720",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4f53597f828f249ff4652b7dc63ecb2cb9421313afff6d2d12e6090b431ee16f.svg"
+    },
+    {
+      "asset_path": "logos/5861f33524170971164d3bd1eb2ae3355f63912403ffbebbddafa7a383352104.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5861f33524170971164d3bd1eb2ae3355f63912403ffbebbddafa7a383352104",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Via Rail",
+      "source_name": "legacy",
+      "source_qid": "Q876720",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5861f33524170971164d3bd1eb2ae3355f63912403ffbebbddafa7a383352104.svg"
+    },
+    {
+      "asset_path": "logos/923c1ae58cb2c1e5f36c4921ecfc4592f75b304cef75c37443211fd2998528bd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "923c1ae58cb2c1e5f36c4921ecfc4592f75b304cef75c37443211fd2998528bd",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Via Rail",
+      "source_name": "legacy",
+      "source_qid": "Q876720",
+      "source_role": "BASE",
+      "source_asset_path": "assets/923c1ae58cb2c1e5f36c4921ecfc4592f75b304cef75c37443211fd2998528bd.png"
+    },
+    {
+      "asset_path": "logos/eb264c045676487c76998ea47b13cf63f4f62eb46a3863763d30fba87fd4de25.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "eb264c045676487c76998ea47b13cf63f4f62eb46a3863763d30fba87fd4de25",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Via Rail",
+      "source_name": "legacy",
+      "source_qid": "Q876720",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eb264c045676487c76998ea47b13cf63f4f62eb46a3863763d30fba87fd4de25.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q876720",
+  "lookup_name": "Via Rail",
+  "member_canonical_brand_ids": [
+    "qid:Q876720"
+  ],
+  "member_qids": [
+    "Q876720"
+  ],
+  "official_websites": [
+    "https://www.viarail.ca/en",
+    "https://www.viarail.ca/fr"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "viarail.ca"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

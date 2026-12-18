@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "Bamiyan",
+    "Bamiyan (連鎖餐廳)",
+    "บอมียอน",
+    "バーミヤン",
+    "バーミヤン (レストランチェーン)",
+    "巴米扬 (餐厅)"
+  ],
+  "all_legitimate_domains": [
+    "skylark.co.jp"
+  ],
+  "direct_domains": [
+    "skylark.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "skylark.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/18016c105c300da912527391c6d55f694df4753069ed15e8269b972700abeaef.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "18016c105c300da912527391c6d55f694df4753069ed15e8269b972700abeaef",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Bamiyan",
+      "source_name": "legacy",
+      "source_qid": "Q11328598",
+      "source_role": "BASE",
+      "source_asset_path": "assets/18016c105c300da912527391c6d55f694df4753069ed15e8269b972700abeaef.png"
+    },
+    {
+      "asset_path": "logos/208bb4b43e25e89a1a6ba51a1f24a719b0ebf5d5aa622345761130e4c1dff16a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "208bb4b43e25e89a1a6ba51a1f24a719b0ebf5d5aa622345761130e4c1dff16a",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Bamiyan",
+      "source_name": "legacy",
+      "source_qid": "Q11328598",
+      "source_role": "BASE",
+      "source_asset_path": "assets/208bb4b43e25e89a1a6ba51a1f24a719b0ebf5d5aa622345761130e4c1dff16a.png"
+    },
+    {
+      "asset_path": "logos/3994b8f2e8d02a4a69773370b30ac379d9142c73751a5e54ee48995652ba09fe.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "3994b8f2e8d02a4a69773370b30ac379d9142c73751a5e54ee48995652ba09fe",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Bamiyan",
+      "source_name": "legacy",
+      "source_qid": "Q11328598",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3994b8f2e8d02a4a69773370b30ac379d9142c73751a5e54ee48995652ba09fe.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11328598",
+  "lookup_name": "Bamiyan",
+  "member_canonical_brand_ids": [
+    "qid:Q11328598"
+  ],
+  "member_qids": [
+    "Q11328598"
+  ],
+  "official_websites": [
+    "https://www.skylark.co.jp/bamiyan/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "skylark.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

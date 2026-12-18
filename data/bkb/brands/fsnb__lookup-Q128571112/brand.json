@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Fort Sill National Bank",
+    "FSNB"
+  ],
+  "all_legitimate_domains": [
+    "fsnb.com"
+  ],
+  "direct_domains": [
+    "fsnb.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fsnb.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8ac8f94d2a2770a0288214cdb58034216fdc08913f8d4f4b7a578fc85216aeb5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8ac8f94d2a2770a0288214cdb58034216fdc08913f8d4f4b7a578fc85216aeb5",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "FSNB",
+      "source_name": "legacy",
+      "source_qid": "Q128571112",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8ac8f94d2a2770a0288214cdb58034216fdc08913f8d4f4b7a578fc85216aeb5.png"
+    },
+    {
+      "asset_path": "logos/d523c1cb6bbc0ec26e17a800fee80834de38f8b0f2010a7b226c7351c77a5f5f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d523c1cb6bbc0ec26e17a800fee80834de38f8b0f2010a7b226c7351c77a5f5f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "FSNB",
+      "source_name": "legacy",
+      "source_qid": "Q128571112",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d523c1cb6bbc0ec26e17a800fee80834de38f8b0f2010a7b226c7351c77a5f5f.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q128571112",
+  "lookup_name": "FSNB",
+  "member_canonical_brand_ids": [
+    "qid:Q128571112"
+  ],
+  "member_qids": [
+    "Q128571112"
+  ],
+  "official_websites": [
+    "https://fsnb.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fsnb.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

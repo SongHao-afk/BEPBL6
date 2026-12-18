@@ -1,0 +1,41 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q112946828",
+  "member_canonical_brand_ids": [
+    "qid:Q112946828"
+  ],
+  "member_qids": [
+    "Q112946828"
+  ],
+  "source_assets": [
+    "assets/11f25d60f2dcfb0d740051171782781476edf036a9dbd4ab4b3e32b24f0952c0.jpg",
+    "assets/12a10cfde8134d88cf6796ffb8c539903aa2811aee3c90d9263cc171952ee438.jpg",
+    "assets/20c996543f4333b3a188cf1c3e48a31ac2ba32a7bbeac9a41714e9c3cab1db6b.jpg",
+    "assets/3c0e03e70a7313bc3d2f791a91fae90c21393e5866a0e0f0b46ee54b95c275a2.jpg",
+    "assets/f8fdac97df35eb891ca43476812fbc5a39c49d931d21e4c35be2052f935fe047.jpg",
+    "assets/fcf78240dffb6ca1b5775a5d2a5c5eefd695b0cb349e85d7e88963df60a5d79f.jpg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [
+        "logos/065831e854b73d9e52c05fbb60e99d99a019e40e7376674283b15ba4f6a3f7b2.png",
+        "logos/b52ec3b10c38c13861d14b4bb13d92cc97325410961eabeec15bfb315b8d550f.png",
+        "logos/e75b4ff5e81ae72cd90cf412150e47b7b73cdedcc1231c804f5d4ee9e1318a5a.png",
+        "logos/f746bbb96081413463d276934fb73f88fb19542b871c33be5659c6596ce870cf.png"
+      ],
+      "added_sources": []
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://seeproduction.blogspot.com/favicon.ico",
+      "asset_path": "logos/172dc8d3cbc07e2187e8febd4b20ab7e6da99eb946c19e17cf44813cbb78dc7c.png"
+    }
+  ]
+}

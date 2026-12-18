@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Been Verified",
+    "BeenVerified",
+    "BeenVerified.com"
+  ],
+  "all_legitimate_domains": [
+    "beenverified.com"
+  ],
+  "direct_domains": [
+    "beenverified.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "beenverified.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e82d66c0be038202298ae3bb31a7db2fc7560df415d4297f3411a008ff42a170.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e82d66c0be038202298ae3bb31a7db2fc7560df415d4297f3411a008ff42a170",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "BeenVerified",
+      "source_name": "legacy",
+      "source_qid": "Q16243673",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e82d66c0be038202298ae3bb31a7db2fc7560df415d4297f3411a008ff42a170.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/Screenshot 2026-10-17 210852.png",
+      "sha256": "ee0b91d9680b6673b86c30c32ea68c2bd0f28d1a4307d53906f04a4115c270e3"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q16243673",
+  "lookup_name": "BeenVerified",
+  "member_canonical_brand_ids": [
+    "qid:Q16243673"
+  ],
+  "member_qids": [
+    "Q16243673"
+  ],
+  "official_websites": [
+    "https://www.beenverified.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "beenverified.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

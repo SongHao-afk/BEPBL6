@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Rutgers Campus Buses",
+    "ラトガーズ大学キャンパスバス",
+    "罗格斯大学校车",
+    "羅格斯大學校園巴士"
+  ],
+  "all_legitimate_domains": [
+    "rudots.rutgers.edu"
+  ],
+  "direct_domains": [
+    "rudots.rutgers.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rudots.rutgers.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/aa7d373735b65edab060c2fc3eb044a2186b10be8e54e332fa9f412f70c537ee.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "aa7d373735b65edab060c2fc3eb044a2186b10be8e54e332fa9f412f70c537ee",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Rutgers Campus Buses",
+      "source_name": "legacy",
+      "source_qid": "Q7382782",
+      "source_role": "BASE",
+      "source_asset_path": "assets/aa7d373735b65edab060c2fc3eb044a2186b10be8e54e332fa9f412f70c537ee.png"
+    },
+    {
+      "asset_path": "logos/d4eb968e8ce1c47b6bdcc2de45ea3fad2d58878083618ee9f3e13c68cc29b2eb.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d4eb968e8ce1c47b6bdcc2de45ea3fad2d58878083618ee9f3e13c68cc29b2eb",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Rutgers Campus Buses",
+      "source_name": "legacy",
+      "source_qid": "Q7382782",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d4eb968e8ce1c47b6bdcc2de45ea3fad2d58878083618ee9f3e13c68cc29b2eb.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7382782",
+  "lookup_name": "Rutgers Campus Buses",
+  "member_canonical_brand_ids": [
+    "qid:Q7382782"
+  ],
+  "member_qids": [
+    "Q7382782"
+  ],
+  "official_websites": [
+    "http://rudots.rutgers.edu/campusbuses.shtml"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rutgers.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

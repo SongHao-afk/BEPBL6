@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "National Cooperative Bank",
+    "NCB",
+    "البنك الوطني التعاوني",
+    "தேசிய கூட்டுறவு வங்கி"
+  ],
+  "all_legitimate_domains": [
+    "ncb.coop"
+  ],
+  "direct_domains": [
+    "ncb.coop"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ncb.coop",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b42c56950ac96461e61353ca0a9dea900bfc230981cc6665c58423df20b10d06.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b42c56950ac96461e61353ca0a9dea900bfc230981cc6665c58423df20b10d06",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "National Cooperative Bank",
+      "source_name": "legacy",
+      "source_qid": "Q30324580",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b42c56950ac96461e61353ca0a9dea900bfc230981cc6665c58423df20b10d06.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "6cc7147014dd77816797cb6a9bd37c75305ffbfbaa53af0724fc36c751c736e6"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30324580",
+  "lookup_name": "National Cooperative Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q30324580"
+  ],
+  "member_qids": [
+    "Q30324580"
+  ],
+  "official_websites": [
+    "https://ncb.coop"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ncb.coop"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

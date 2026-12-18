@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Promart",
+    "Promart Homecenter"
+  ],
+  "all_legitimate_domains": [
+    "promart.pe"
+  ],
+  "direct_domains": [
+    "promart.pe"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "promart.pe",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/11f82f1bf9b39d64331f0c63c35e885acbae5424d88d056652a9b9c14d7f864f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "11f82f1bf9b39d64331f0c63c35e885acbae5424d88d056652a9b9c14d7f864f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Promart Homecenter",
+      "source_name": "legacy",
+      "source_qid": "Q17626095",
+      "source_role": "BASE",
+      "source_asset_path": "assets/11f82f1bf9b39d64331f0c63c35e885acbae5424d88d056652a9b9c14d7f864f.png"
+    },
+    {
+      "asset_path": "logos/40be8e9ba620ac258c54383756cec581fde3daedbf9396979b1c6d91435210c4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "40be8e9ba620ac258c54383756cec581fde3daedbf9396979b1c6d91435210c4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Promart Homecenter",
+      "source_name": "legacy",
+      "source_qid": "Q17626095",
+      "source_role": "BASE",
+      "source_asset_path": "assets/40be8e9ba620ac258c54383756cec581fde3daedbf9396979b1c6d91435210c4.png"
+    },
+    {
+      "asset_path": "logos/69ed85cb73926ab7b51c7d76f7a51f3592613fc38de62d26f0e77ce28e903bae.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "69ed85cb73926ab7b51c7d76f7a51f3592613fc38de62d26f0e77ce28e903bae",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Promart Homecenter",
+      "source_name": "legacy",
+      "source_qid": "Q17626095",
+      "source_role": "BASE",
+      "source_asset_path": "assets/69ed85cb73926ab7b51c7d76f7a51f3592613fc38de62d26f0e77ce28e903bae.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17626095",
+  "lookup_name": "Promart Homecenter",
+  "member_canonical_brand_ids": [
+    "qid:Q17626095"
+  ],
+  "member_qids": [
+    "Q17626095"
+  ],
+  "official_websites": [
+    "https://www.promart.pe/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "promart.pe"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

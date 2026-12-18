@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "King's Printer for British Columbia",
+    "Queen's Printer for British Columbia"
+  ],
+  "all_legitimate_domains": [
+    "www2.gov.bc.ca"
+  ],
+  "direct_domains": [
+    "www2.gov.bc.ca"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "www2.gov.bc.ca",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/387fc5f90b68ac8e7db0fe3d960068efa93a8eaadd03c2594ad0cbc042bad46d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "387fc5f90b68ac8e7db0fe3d960068efa93a8eaadd03c2594ad0cbc042bad46d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "King's Printer for British Columbia",
+      "source_name": "legacy",
+      "source_qid": "Q139557164",
+      "source_role": "BASE",
+      "source_asset_path": "assets/387fc5f90b68ac8e7db0fe3d960068efa93a8eaadd03c2594ad0cbc042bad46d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139557164",
+  "lookup_name": "King's Printer for British Columbia",
+  "member_canonical_brand_ids": [
+    "qid:Q139557164"
+  ],
+  "member_qids": [
+    "Q139557164"
+  ],
+  "official_websites": [
+    "https://www2.gov.bc.ca/gov/content/bc-procurement-resources/buy-for-government/goods-and-services-catalogue/kings-printer"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gov.bc.ca"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

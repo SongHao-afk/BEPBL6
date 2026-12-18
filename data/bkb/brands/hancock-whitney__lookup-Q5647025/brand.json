@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Hancock Bank",
+    "Hancock Whitney",
+    "Hancock Whitney Bank",
+    "Hancock Whitney Corp.",
+    "Whitney Bank",
+    "هنکوک ویتنی"
+  ],
+  "all_legitimate_domains": [
+    "hancockwhitney.com"
+  ],
+  "direct_domains": [
+    "hancockwhitney.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hancockwhitney.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/feea33cffab200f7cc729b6621a2b11f1f23c2b9e2c8117adec099d2184e26e1.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "feea33cffab200f7cc729b6621a2b11f1f23c2b9e2c8117adec099d2184e26e1",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Hancock Whitney",
+      "source_name": "legacy",
+      "source_qid": "Q5647025",
+      "source_role": "BASE",
+      "source_asset_path": "assets/feea33cffab200f7cc729b6621a2b11f1f23c2b9e2c8117adec099d2184e26e1.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5647025",
+  "lookup_name": "Hancock Whitney",
+  "member_canonical_brand_ids": [
+    "qid:Q5647025"
+  ],
+  "member_qids": [
+    "Q5647025"
+  ],
+  "official_websites": [
+    "https://www.hancockwhitney.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hancockwhitney.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

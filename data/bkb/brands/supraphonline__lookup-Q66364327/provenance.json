@@ -1,0 +1,45 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q66364327",
+  "member_canonical_brand_ids": [
+    "qid:Q66364327"
+  ],
+  "member_qids": [
+    "Q66364327"
+  ],
+  "source_assets": [
+    "assets/511441a16638efbdde4285df28352c7660614761a95464aab6bc1a46b923926b.jpg",
+    "assets/7f5f06de0812d8e5df312bf90b8b78d9db589d5b66c6eb1722bbc18beba529ad.jpg",
+    "assets/ceba1e5b8833b92a7e9d47fbd4090af93cdd8d9748012460fb397230a9a05906.jpg",
+    "assets/d92261408b1bf0bfe7043176657ec30767c1fd2a1fc63e22a41a68cbe7b0fe37.jpg",
+    "assets/de0478a1293c93515f244e7e02f2e689070d2ad2f70905e27f9fadd85fb9fabc.png",
+    "assets/f1fc0019e53e5ec2aa7aa01814da5507ab32efb30bfe3f58258418fb6090c738.jpg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.supraphonline.cz/icons/apple-touch-icon.png",
+      "asset_path": "logos/de0478a1293c93515f244e7e02f2e689070d2ad2f70905e27f9fadd85fb9fabc.png"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.supraphonline.cz/icons/favicon-32x32.png",
+      "asset_path": "logos/9fefed58cc60a5849071b0adb670209f297360a02e723f3c84f2035a7d06b6be.png"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.supraphonline.cz/icons/favicon-16x16.png",
+      "asset_path": "logos/8cad21c00029b94ff5a119505aa9e23893f86bd9e20b5fe90de6ff3b2d50be07.png"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.supraphonline.cz/icons/apple-touch-icon.png",
+      "asset_path": "logos/de0478a1293c93515f244e7e02f2e689070d2ad2f70905e27f9fadd85fb9fabc.png"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Citizens First Bank"
+  ],
+  "all_legitimate_domains": [
+    "mycitizensfirst.com"
+  ],
+  "direct_domains": [
+    "mycitizensfirst.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mycitizensfirst.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/35dc8954658e2116b4fee9cc3e9c043f126359c0cb6682df44f2d8e1beb4cd2d.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "35dc8954658e2116b4fee9cc3e9c043f126359c0cb6682df44f2d8e1beb4cd2d",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Citizens First Bank",
+      "source_name": "legacy",
+      "source_qid": "Q65071989",
+      "source_role": "BASE",
+      "source_asset_path": "assets/35dc8954658e2116b4fee9cc3e9c043f126359c0cb6682df44f2d8e1beb4cd2d.webp"
+    },
+    {
+      "asset_path": "logos/7a66c52617b5e33ef1ab0c65d076c025cf02800085ab51dd71dc15674d0a6f98.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7a66c52617b5e33ef1ab0c65d076c025cf02800085ab51dd71dc15674d0a6f98",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Citizens First Bank",
+      "source_name": "legacy",
+      "source_qid": "Q65071989",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7a66c52617b5e33ef1ab0c65d076c025cf02800085ab51dd71dc15674d0a6f98.webp"
+    },
+    {
+      "asset_path": "logos/abecb0db0747883bb8176f4cb9540cd3c79ca1cdd5058bb15f4d22ddce8914e6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "abecb0db0747883bb8176f4cb9540cd3c79ca1cdd5058bb15f4d22ddce8914e6",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Citizens First Bank",
+      "source_name": "legacy",
+      "source_qid": "Q65071989",
+      "source_role": "BASE",
+      "source_asset_path": "assets/abecb0db0747883bb8176f4cb9540cd3c79ca1cdd5058bb15f4d22ddce8914e6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q65071989",
+  "lookup_name": "Citizens First Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q65071989"
+  ],
+  "member_qids": [
+    "Q65071989"
+  ],
+  "official_websites": [
+    "http://mycitizensfirst.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mycitizensfirst.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

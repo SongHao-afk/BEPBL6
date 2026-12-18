@@ -1,0 +1,87 @@
+{
+  "aliases": [
+    "Smallpdf",
+    "Smallpdf AG",
+    "Smallpdf GmbH",
+    "Smallpdf.com"
+  ],
+  "all_legitimate_domains": [
+    "smallpdf.com"
+  ],
+  "direct_domains": [
+    "smallpdf.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "smallpdf.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/550b04b1ef34be8d2e0a502619a694012a4dc3818dd3e76f3e246081545b1fee.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "550b04b1ef34be8d2e0a502619a694012a4dc3818dd3e76f3e246081545b1fee",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Smallpdf",
+      "source_name": "legacy",
+      "source_qid": "Q35169868",
+      "source_role": "BASE",
+      "source_asset_path": "assets/550b04b1ef34be8d2e0a502619a694012a4dc3818dd3e76f3e246081545b1fee.png"
+    },
+    {
+      "asset_path": "logos/733fc51aa5d0ece9023d4dc3eed096d56b960f473a705f22f40b90417859f302.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "733fc51aa5d0ece9023d4dc3eed096d56b960f473a705f22f40b90417859f302",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Smallpdf",
+      "source_name": "legacy",
+      "source_qid": "Q35169868",
+      "source_role": "BASE",
+      "source_asset_path": "assets/733fc51aa5d0ece9023d4dc3eed096d56b960f473a705f22f40b90417859f302.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "03f5b44a5dafbc455b8c7c297993d3483d78aca5b0f6857ca2af610804e10b64"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q35169868",
+  "lookup_name": "Smallpdf",
+  "member_canonical_brand_ids": [
+    "qid:Q35169868"
+  ],
+  "member_qids": [
+    "Q35169868"
+  ],
+  "official_websites": [
+    "https://smallpdf.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "smallpdf.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

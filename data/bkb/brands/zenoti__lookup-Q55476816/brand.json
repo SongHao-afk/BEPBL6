@@ -1,0 +1,136 @@
+{
+  "aliases": [
+    "Zenoti"
+  ],
+  "all_legitimate_domains": [
+    "zenoti.com"
+  ],
+  "direct_domains": [
+    "zenoti.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "zenoti.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0d7efe504bf0ad5a0077e52bdc85165755970cfbf4e56097d9a745218e69b787.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "0d7efe504bf0ad5a0077e52bdc85165755970cfbf4e56097d9a745218e69b787",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Zenoti",
+      "source_name": "legacy",
+      "source_qid": "Q55476816",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0d7efe504bf0ad5a0077e52bdc85165755970cfbf4e56097d9a745218e69b787.png"
+    },
+    {
+      "asset_path": "logos/57579df93ebb148224d9c837d4ad3857236ba5217caf2145efe5a3c1f2f3e8f7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "57579df93ebb148224d9c837d4ad3857236ba5217caf2145efe5a3c1f2f3e8f7",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Zenoti",
+      "source_name": "legacy",
+      "source_qid": "Q55476816",
+      "source_role": "BASE",
+      "source_asset_path": "assets/57579df93ebb148224d9c837d4ad3857236ba5217caf2145efe5a3c1f2f3e8f7.png"
+    },
+    {
+      "asset_path": "logos/8215273086457851fd26e1fbd97b834f334d7560d2b97af9ad6012b2063e8f5c.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8215273086457851fd26e1fbd97b834f334d7560d2b97af9ad6012b2063e8f5c",
+      "source_extension": ".jpg",
+      "source_file": "logo_08.jpg",
+      "source_folder": "Zenoti",
+      "source_name": "legacy",
+      "source_qid": "Q55476816",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8215273086457851fd26e1fbd97b834f334d7560d2b97af9ad6012b2063e8f5c.jpg"
+    },
+    {
+      "asset_path": "logos/83cdc4e980246ea7991aba2faaab5579df437827c463b45ff2e1515b3fe57539.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "83cdc4e980246ea7991aba2faaab5579df437827c463b45ff2e1515b3fe57539",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Zenoti",
+      "source_name": "legacy",
+      "source_qid": "Q55476816",
+      "source_role": "BASE",
+      "source_asset_path": "assets/83cdc4e980246ea7991aba2faaab5579df437827c463b45ff2e1515b3fe57539.svg"
+    },
+    {
+      "asset_path": "logos/b9356179a82b4920d3c6bc59c302564bcf073e247139a5bc46966da110605579.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "b9356179a82b4920d3c6bc59c302564bcf073e247139a5bc46966da110605579",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Zenoti",
+      "source_name": "legacy",
+      "source_qid": "Q55476816",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b9356179a82b4920d3c6bc59c302564bcf073e247139a5bc46966da110605579.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q55476816",
+  "lookup_name": "Zenoti",
+  "member_canonical_brand_ids": [
+    "qid:Q55476816"
+  ],
+  "member_qids": [
+    "Q55476816"
+  ],
+  "official_websites": [
+    "https://www.zenoti.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "zenoti.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

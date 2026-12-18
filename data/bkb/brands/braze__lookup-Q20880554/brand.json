@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "Appboy",
+    "Braze",
+    "بریز اینک"
+  ],
+  "all_legitimate_domains": [
+    "braze.com"
+  ],
+  "direct_domains": [
+    "braze.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "braze.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/Screenshot 2026-10-17 203217.png",
+      "sha256": "99107bce0379efd27c6cc2945ea45165b07a61adc9b746c962f649942b6fe207"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20880554",
+  "lookup_name": "Braze",
+  "member_canonical_brand_ids": [
+    "qid:Q20880554"
+  ],
+  "member_qids": [
+    "Q20880554"
+  ],
+  "official_websites": [
+    "https://www.braze.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "braze.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,117 @@
+{
+  "aliases": [
+    "BP Europa SE"
+  ],
+  "all_legitimate_domains": [
+    "bp.com"
+  ],
+  "direct_domains": [
+    "bp.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bp.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/68532cd7e3546faddb5ce30af3e3285006ff4772ee38c21089883d74998c7789.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "68532cd7e3546faddb5ce30af3e3285006ff4772ee38c21089883d74998c7789",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "BP Europa SE",
+      "source_name": "legacy",
+      "source_qid": "Q20659273",
+      "source_role": "BASE",
+      "source_asset_path": "assets/68532cd7e3546faddb5ce30af3e3285006ff4772ee38c21089883d74998c7789.svg"
+    },
+    {
+      "asset_path": "logos/9f926a4ad3b7354cef5f25dd44baba90deb6de24ddd9cf38e35acb018fcfd33f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9f926a4ad3b7354cef5f25dd44baba90deb6de24ddd9cf38e35acb018fcfd33f",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "BP Europa SE",
+      "source_name": "legacy",
+      "source_qid": "Q20659273",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9f926a4ad3b7354cef5f25dd44baba90deb6de24ddd9cf38e35acb018fcfd33f.png"
+    },
+    {
+      "asset_path": "logos/a5a10a8fbd469d4462898f66a8eb604b079fa6645d21792fe79fb8f5e77e9899.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a5a10a8fbd469d4462898f66a8eb604b079fa6645d21792fe79fb8f5e77e9899",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "BP Europa SE",
+      "source_name": "legacy",
+      "source_qid": "Q20659273",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a5a10a8fbd469d4462898f66a8eb604b079fa6645d21792fe79fb8f5e77e9899.svg"
+    },
+    {
+      "asset_path": "logos/e9fc9bcacb9378413ce52d76c7a263367f6b77943f1ce775bc223ab7655d5fc2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e9fc9bcacb9378413ce52d76c7a263367f6b77943f1ce775bc223ab7655d5fc2",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "BP Europa SE",
+      "source_name": "legacy",
+      "source_qid": "Q20659273",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e9fc9bcacb9378413ce52d76c7a263367f6b77943f1ce775bc223ab7655d5fc2.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20659273",
+  "lookup_name": "BP Europa SE",
+  "member_canonical_brand_ids": [
+    "qid:Q20659273"
+  ],
+  "member_qids": [
+    "Q20659273"
+  ],
+  "official_websites": [
+    "https://www.bp.com/de_de/germany/home/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bp.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Psyonix",
+    "Psyonix Inc.",
+    "سایونیکس",
+    "سيونيكس"
+  ],
+  "all_legitimate_domains": [
+    "psyonix.com"
+  ],
+  "direct_domains": [
+    "psyonix.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "psyonix.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/87e17906c53a1aa75d7b0369d3cc5d6b278b636d4e3a427c79d74176d2c063e1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "87e17906c53a1aa75d7b0369d3cc5d6b278b636d4e3a427c79d74176d2c063e1",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Psyonix",
+      "source_name": "legacy",
+      "source_qid": "Q18345499",
+      "source_role": "BASE",
+      "source_asset_path": "assets/87e17906c53a1aa75d7b0369d3cc5d6b278b636d4e3a427c79d74176d2c063e1.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q18345499",
+  "lookup_name": "Psyonix",
+  "member_canonical_brand_ids": [
+    "qid:Q18345499"
+  ],
+  "member_qids": [
+    "Q18345499"
+  ],
+  "official_websites": [
+    "http://psyonix.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "psyonix.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "Proton",
+    "Proton (kompani zvicerane)",
+    "Proton AG",
+    "Proton Technologies",
+    "Proton Technologies AG",
+    "Proton科技股份公司",
+    "بروتون أيه جي",
+    "प्रोटॉन एजी",
+    "プロトン",
+    "プロトン・テクノロジーズ",
+    "质子科技",
+    "프로톤",
+    "프로톤 AG"
+  ],
+  "all_legitimate_domains": [
+    "proton.me"
+  ],
+  "direct_domains": [
+    "proton.me"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "proton.me",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/200a94c4a515fce42e9ea4abe750bbf97ba06cdf880b4048735acef014d275cc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "200a94c4a515fce42e9ea4abe750bbf97ba06cdf880b4048735acef014d275cc",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Proton",
+      "source_name": "legacy",
+      "source_qid": "Q30537036",
+      "source_role": "BASE",
+      "source_asset_path": "assets/200a94c4a515fce42e9ea4abe750bbf97ba06cdf880b4048735acef014d275cc.svg"
+    },
+    {
+      "asset_path": "logos/559df64855695a3e856312eda2c6910a34e5d86000ba0f21e105f2ccd5eaa3b2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "559df64855695a3e856312eda2c6910a34e5d86000ba0f21e105f2ccd5eaa3b2",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Proton",
+      "source_name": "legacy",
+      "source_qid": "Q30537036",
+      "source_role": "BASE",
+      "source_asset_path": "assets/559df64855695a3e856312eda2c6910a34e5d86000ba0f21e105f2ccd5eaa3b2.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30537036",
+  "lookup_name": "Proton",
+  "member_canonical_brand_ids": [
+    "qid:Q30537036"
+  ],
+  "member_qids": [
+    "Q30537036"
+  ],
+  "official_websites": [
+    "https://proton.me"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "proton.me"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

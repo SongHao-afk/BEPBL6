@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "OCN",
+    "Open Computer Network",
+    "OpenComputerNetwork",
+    "オープンコンピュータネットワーク"
+  ],
+  "all_legitimate_domains": [
+    "ocn.ne.jp"
+  ],
+  "direct_domains": [
+    "ocn.ne.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ocn.ne.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/767207444d100f8526a3b18de325c3d94027ed5fa861d3204f6ed25dc867f760.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "767207444d100f8526a3b18de325c3d94027ed5fa861d3204f6ed25dc867f760",
+      "source_extension": ".gif",
+      "source_file": "logo_01.gif",
+      "source_folder": "Open Computer Network",
+      "source_name": "legacy",
+      "source_qid": "Q7095987",
+      "source_role": "BASE",
+      "source_asset_path": "assets/767207444d100f8526a3b18de325c3d94027ed5fa861d3204f6ed25dc867f760.gif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7095987",
+  "lookup_name": "Open Computer Network",
+  "member_canonical_brand_ids": [
+    "qid:Q7095987"
+  ],
+  "member_qids": [
+    "Q7095987"
+  ],
+  "official_websites": [
+    "https://www.ocn.ne.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ocn.ne.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

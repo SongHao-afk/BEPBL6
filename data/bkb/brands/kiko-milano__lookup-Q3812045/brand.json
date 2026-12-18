@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "KIKO",
+    "Kiko Cosmetics",
+    "KIKO FRANCE",
+    "Kiko makeup",
+    "Kiko Milano"
+  ],
+  "all_legitimate_domains": [
+    "kikocosmetics.com"
+  ],
+  "direct_domains": [
+    "kikocosmetics.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kikocosmetics.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/14d8cc9b1c583f3dbfd2effdae1416dd74a3a71287d755dab0fb30b2a0d78daa.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "14d8cc9b1c583f3dbfd2effdae1416dd74a3a71287d755dab0fb30b2a0d78daa",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Kiko Milano",
+      "source_name": "legacy",
+      "source_qid": "Q3812045",
+      "source_role": "BASE",
+      "source_asset_path": "assets/14d8cc9b1c583f3dbfd2effdae1416dd74a3a71287d755dab0fb30b2a0d78daa.svg"
+    },
+    {
+      "asset_path": "logos/1574afdc1c3155170a7365be7aacf3669f7daa12bf1b6fbdd928f443a84657c4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1574afdc1c3155170a7365be7aacf3669f7daa12bf1b6fbdd928f443a84657c4",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Kiko Milano",
+      "source_name": "legacy",
+      "source_qid": "Q3812045",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1574afdc1c3155170a7365be7aacf3669f7daa12bf1b6fbdd928f443a84657c4.svg"
+    },
+    {
+      "asset_path": "logos/4dec8024cc6396eff52aa66f174ffe2f99c57e9b0c5ab3c3683c64d9234b1cc8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4dec8024cc6396eff52aa66f174ffe2f99c57e9b0c5ab3c3683c64d9234b1cc8",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Kiko Milano",
+      "source_name": "legacy",
+      "source_qid": "Q3812045",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4dec8024cc6396eff52aa66f174ffe2f99c57e9b0c5ab3c3683c64d9234b1cc8.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3812045",
+  "lookup_name": "Kiko Milano",
+  "member_canonical_brand_ids": [
+    "qid:Q3812045"
+  ],
+  "member_qids": [
+    "Q3812045"
+  ],
+  "official_websites": [
+    "https://www.kikocosmetics.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kikocosmetics.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

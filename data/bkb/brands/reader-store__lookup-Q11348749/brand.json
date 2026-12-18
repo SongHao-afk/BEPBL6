@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Reader Store",
+    "リーダーストア"
+  ],
+  "all_legitimate_domains": [
+    "ebookstore.sony.jp"
+  ],
+  "direct_domains": [
+    "ebookstore.sony.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ebookstore.sony.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/04a9c4831624cee751e926f8a5ed0d18f4a21340b6320d89c2d2a83543f414ec.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "04a9c4831624cee751e926f8a5ed0d18f4a21340b6320d89c2d2a83543f414ec",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Reader Store",
+      "source_name": "legacy",
+      "source_qid": "Q11348749",
+      "source_role": "BASE",
+      "source_asset_path": "assets/04a9c4831624cee751e926f8a5ed0d18f4a21340b6320d89c2d2a83543f414ec.webp"
+    },
+    {
+      "asset_path": "logos/80eed75291abe862c11178df4519c9e662b5e4d497ae2472c62efcbd9a1c2130.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "80eed75291abe862c11178df4519c9e662b5e4d497ae2472c62efcbd9a1c2130",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Reader Store",
+      "source_name": "legacy",
+      "source_qid": "Q11348749",
+      "source_role": "BASE",
+      "source_asset_path": "assets/80eed75291abe862c11178df4519c9e662b5e4d497ae2472c62efcbd9a1c2130.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11348749",
+  "lookup_name": "Reader Store",
+  "member_canonical_brand_ids": [
+    "qid:Q11348749"
+  ],
+  "member_qids": [
+    "Q11348749"
+  ],
+  "official_websites": [
+    "https://ebookstore.sony.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sony.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

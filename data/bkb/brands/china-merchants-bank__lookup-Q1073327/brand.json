@@ -1,0 +1,94 @@
+{
+  "aliases": [
+    "China Merchants Bank",
+    "Merchants Bank",
+    "æåé¶è¡å®ç½",
+    "æè¡å®ç½",
+    "Çin Tüccarlar Bankası",
+    "بانک بازرگانان چین",
+    "بنك التجار الصيني",
+    "چائنا مرچنٹس بینک",
+    "中国招商銀行",
+    "招商銀行",
+    "招商银行",
+    "招商银行股份有限公司",
+    "招行",
+    "자오상은행",
+    "중국초상은행",
+    "초상은행"
+  ],
+  "all_legitimate_domains": [
+    "cmbchina.com"
+  ],
+  "direct_domains": [
+    "cmbchina.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cmbchina.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8e463429075b9c33fb45d26bee28ae9903c6a0c803bd6e57898595321e08137b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8e463429075b9c33fb45d26bee28ae9903c6a0c803bd6e57898595321e08137b",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "China Merchants Bank",
+      "source_name": "legacy",
+      "source_qid": "Q1073327",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8e463429075b9c33fb45d26bee28ae9903c6a0c803bd6e57898595321e08137b.webp"
+    },
+    {
+      "asset_path": "logos/b2ec0c8b871ed1ad66192259ac1bcef79bcf69e399386187339becda30cca215.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b2ec0c8b871ed1ad66192259ac1bcef79bcf69e399386187339becda30cca215",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "China Merchants Bank",
+      "source_name": "legacy",
+      "source_qid": "Q1073327",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b2ec0c8b871ed1ad66192259ac1bcef79bcf69e399386187339becda30cca215.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1073327",
+  "lookup_name": "China Merchants Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q1073327"
+  ],
+  "member_qids": [
+    "Q1073327"
+  ],
+  "official_websites": [
+    "https://www.cmbchina.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cmbchina.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

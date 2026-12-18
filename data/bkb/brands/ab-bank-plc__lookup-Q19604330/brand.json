@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "AB Bank Limited",
+    "AB Bank PLC",
+    "Arab Bangladesh Bank",
+    "بنك إيه بي",
+    "এবি ব্যাংক পিএলসি"
+  ],
+  "all_legitimate_domains": [
+    "abbl.com"
+  ],
+  "direct_domains": [
+    "abbl.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "abbl.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/262e0405973d163eb469543e7de845c51663cc963098e40f81436ea578036241.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/x-icon",
+      "detected_format": "PNG",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "262e0405973d163eb469543e7de845c51663cc963098e40f81436ea578036241",
+      "source_extension": ".ico",
+      "source_file": "logo_01.ico",
+      "source_folder": "AB_Bank_PLC",
+      "source_name": "person_filtered",
+      "source_qid": "Q19604330",
+      "source_role": "FILTERED",
+      "source_asset_path": "assets/262e0405973d163eb469543e7de845c51663cc963098e40f81436ea578036241.png"
+    },
+    {
+      "asset_path": "logos/42dd179407874033b648d0d8fb23d6f5f78077cd4f8e18d5539091e47feaa255.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "42dd179407874033b648d0d8fb23d6f5f78077cd4f8e18d5539091e47feaa255",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "AB_Bank_PLC",
+      "source_name": "person_filtered",
+      "source_qid": "Q19604330",
+      "source_role": "FILTERED",
+      "source_asset_path": "assets/42dd179407874033b648d0d8fb23d6f5f78077cd4f8e18d5539091e47feaa255.png"
+    },
+    {
+      "asset_path": "logos/831bef2fb148f2d25d8538aed9665deb6eac3161446ccb56a8e11ecf91d22ad6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "831bef2fb148f2d25d8538aed9665deb6eac3161446ccb56a8e11ecf91d22ad6",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "AB_Bank_PLC",
+      "source_name": "person_filtered",
+      "source_qid": "Q19604330",
+      "source_role": "FILTERED",
+      "source_asset_path": "assets/831bef2fb148f2d25d8538aed9665deb6eac3161446ccb56a8e11ecf91d22ad6.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q19604330",
+  "lookup_name": "AB Bank PLC",
+  "member_canonical_brand_ids": [
+    "qid:Q19604330"
+  ],
+  "member_qids": [
+    "Q19604330"
+  ],
+  "official_websites": [
+    "https://abbl.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "abbl.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

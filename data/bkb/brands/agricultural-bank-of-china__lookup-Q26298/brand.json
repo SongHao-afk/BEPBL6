@@ -1,0 +1,111 @@
+{
+  "aliases": [
+    "ABC",
+    "ABĈ",
+    "AgBank",
+    "Agricultural Bank of China",
+    "Agricultural Bank of China Limited",
+    "Agrikultura Banko de Ĉinio",
+    "Banca Agricolă a Chinei",
+    "Banco Agricola de China",
+    "Banco Agrícola da China",
+    "Banco Agrícola de China",
+    "Bangko Agrikultural kan Tsina",
+    "Bank Pertanian Cina",
+    "banque agricole de Chine",
+    "Ngân hàng Nông nghiệp Trung Quốc",
+    "Txinako Nekazaritza Bankua",
+    "Xitoy qishloq xo'jaligi banki",
+    "Zhongguo-Nongye-Yinhang",
+    "Zhōngguó Nóngyè Yínháng",
+    "Çin Ziraat Bankası",
+    "Хятадын хөдөө аж ахуйн банк",
+    "בנק סין לחקלאות",
+    "البنك الزراعي الصيني",
+    "ایگریکلچرل بینک آف چائنا",
+    "بانک کشاورزی چین",
+    "এগ্রিকালচারাল ব্যাঙ্ক অফ চীন",
+    "ჩინეთის სოფლის მეურნეობის ბანკი",
+    "中国农业银行",
+    "中国农业银行股份有限公司",
+    "中国農業銀行",
+    "中國農業銀行",
+    "中國農業銀行股份有限公司",
+    "农行",
+    "중국농업은행"
+  ],
+  "all_legitimate_domains": [
+    "abchina.com"
+  ],
+  "direct_domains": [
+    "abchina.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "abchina.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5ef2d14d8945281a4011ab2251d751b96eec196cda49c2c6668519d9c5ecdf6d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5ef2d14d8945281a4011ab2251d751b96eec196cda49c2c6668519d9c5ecdf6d",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Agricultural Bank of China",
+      "source_name": "legacy",
+      "source_qid": "Q26298",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5ef2d14d8945281a4011ab2251d751b96eec196cda49c2c6668519d9c5ecdf6d.png"
+    },
+    {
+      "asset_path": "logos/b0dc140a8bb52abcc1c13a523b010afad76a94af3e270d1fef1b47e15cba57cf.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b0dc140a8bb52abcc1c13a523b010afad76a94af3e270d1fef1b47e15cba57cf",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Agricultural Bank of China",
+      "source_name": "legacy",
+      "source_qid": "Q26298",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b0dc140a8bb52abcc1c13a523b010afad76a94af3e270d1fef1b47e15cba57cf.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q26298",
+  "lookup_name": "Agricultural Bank of China",
+  "member_canonical_brand_ids": [
+    "qid:Q26298"
+  ],
+  "member_qids": [
+    "Q26298"
+  ],
+  "official_websites": [
+    "https://www.abchina.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "abchina.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

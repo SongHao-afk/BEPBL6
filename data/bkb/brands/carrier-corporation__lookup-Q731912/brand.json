@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Carrier",
+    "Carrier (şirket)",
+    "Carrier Corp",
+    "Carrier Corporation",
+    "CARRIER CORPORATION (Palm Beach Gardens, FL)",
+    "Carrier Global",
+    "קרייר גלובל",
+    "تكييف كاريير",
+    "شركة كارير",
+    "شرکت کرییر",
+    "كارير",
+    "ميراكو كاريير",
+    "کیریئر گلوبل",
+    "แคเรียร์ โกลบอล",
+    "キヤリア",
+    "キヤリア (空調設備メーカー)",
+    "开利全球公司",
+    "开利公司",
+    "开瑞尔公司",
+    "美国开利公司",
+    "美國開利公司",
+    "開瑞爾公司",
+    "캐리어"
+  ],
+  "all_legitimate_domains": [
+    "corporate.carrier.com"
+  ],
+  "direct_domains": [
+    "corporate.carrier.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "corporate.carrier.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/480571592d14e2f0f1739f5fa3d8996d9f72f87c62dd7e2606a0e42b90025aac.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "480571592d14e2f0f1739f5fa3d8996d9f72f87c62dd7e2606a0e42b90025aac",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Carrier Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q731912",
+      "source_role": "BASE",
+      "source_asset_path": "assets/480571592d14e2f0f1739f5fa3d8996d9f72f87c62dd7e2606a0e42b90025aac.png"
+    },
+    {
+      "asset_path": "logos/c15399b118dbe651c76cafc9b52825881e92c3636b781c339ab894b79214d662.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c15399b118dbe651c76cafc9b52825881e92c3636b781c339ab894b79214d662",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Carrier Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q731912",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c15399b118dbe651c76cafc9b52825881e92c3636b781c339ab894b79214d662.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q731912",
+  "lookup_name": "Carrier Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q731912"
+  ],
+  "member_qids": [
+    "Q731912"
+  ],
+  "official_websites": [
+    "https://www.corporate.carrier.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "carrier.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

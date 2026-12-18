@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "stamps.com",
+    "استمپ.کام",
+    "اسٹیمپس ڈاٹ کام"
+  ],
+  "all_legitimate_domains": [
+    "stamps.com"
+  ],
+  "direct_domains": [
+    "stamps.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "stamps.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4f7d5f6ba776f8246bdeea7a9b08eed3b601f80736dcb701957485147a9a11de.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4f7d5f6ba776f8246bdeea7a9b08eed3b601f80736dcb701957485147a9a11de",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "stamps.com",
+      "source_name": "legacy",
+      "source_qid": "Q7597506",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4f7d5f6ba776f8246bdeea7a9b08eed3b601f80736dcb701957485147a9a11de.svg"
+    },
+    {
+      "asset_path": "logos/9f846a4d7e51025162f913ba3891afcb6558c7e64b5ac53b8532218fe3531919.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "9f846a4d7e51025162f913ba3891afcb6558c7e64b5ac53b8532218fe3531919",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "stamps.com",
+      "source_name": "legacy",
+      "source_qid": "Q7597506",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9f846a4d7e51025162f913ba3891afcb6558c7e64b5ac53b8532218fe3531919.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7597506",
+  "lookup_name": "stamps.com",
+  "member_canonical_brand_ids": [
+    "qid:Q7597506"
+  ],
+  "member_qids": [
+    "Q7597506"
+  ],
+  "official_websites": [
+    "http://www.stamps.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "stamps.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

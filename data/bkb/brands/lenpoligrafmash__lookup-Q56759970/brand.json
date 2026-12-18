@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Leningradskiy zavod poligraficheskih mashin",
+    "Lenpoligrafmash",
+    "Ленполиграфмаш"
+  ],
+  "all_legitimate_domains": [
+    "lpm.spb.ru"
+  ],
+  "direct_domains": [
+    "lpm.spb.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lpm.spb.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/72e9aee19c67ff619d6698b9cb692d97ab809822bfecb9fa00b0ef3c5fdf7a78.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "72e9aee19c67ff619d6698b9cb692d97ab809822bfecb9fa00b0ef3c5fdf7a78",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Lenpoligrafmash",
+      "source_name": "legacy",
+      "source_qid": "Q56759970",
+      "source_role": "BASE",
+      "source_asset_path": "assets/72e9aee19c67ff619d6698b9cb692d97ab809822bfecb9fa00b0ef3c5fdf7a78.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "fff82d46f6bc3d0badd5e0e9eb19c051331bb6ec7e4078114d2bbef44e580166"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q56759970",
+  "lookup_name": "Lenpoligrafmash",
+  "member_canonical_brand_ids": [
+    "qid:Q56759970"
+  ],
+  "member_qids": [
+    "Q56759970"
+  ],
+  "official_websites": [
+    "http://lpm.spb.ru"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "spb.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

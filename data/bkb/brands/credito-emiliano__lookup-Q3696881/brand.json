@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Credem",
+    "Credem Banca",
+    "Credito Emiliano",
+    "Credito Emiliano S.p.A.",
+    "Gruppo Bancario Credito Emiliano - Credem",
+    "Кредито Еміліяно",
+    "اميليانو للائتمان",
+    "کردیتو امیلیانو"
+  ],
+  "all_legitimate_domains": [
+    "credem.it"
+  ],
+  "direct_domains": [
+    "credem.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "credem.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/446cd9af1e5addd6baccbec17cb921a81ebe868b00c79c4d677e007d8f9929f1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "446cd9af1e5addd6baccbec17cb921a81ebe868b00c79c4d677e007d8f9929f1",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Credito Emiliano",
+      "source_name": "legacy",
+      "source_qid": "Q3696881",
+      "source_role": "BASE",
+      "source_asset_path": "assets/446cd9af1e5addd6baccbec17cb921a81ebe868b00c79c4d677e007d8f9929f1.svg"
+    },
+    {
+      "asset_path": "logos/b0f75d26d4f82c3508faeb57b98ea0099ff6c502cce0c8fe86cccf113aa974ad.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b0f75d26d4f82c3508faeb57b98ea0099ff6c502cce0c8fe86cccf113aa974ad",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Credito Emiliano",
+      "source_name": "legacy",
+      "source_qid": "Q3696881",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b0f75d26d4f82c3508faeb57b98ea0099ff6c502cce0c8fe86cccf113aa974ad.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3696881",
+  "lookup_name": "Credito Emiliano",
+  "member_canonical_brand_ids": [
+    "qid:Q3696881"
+  ],
+  "member_qids": [
+    "Q3696881"
+  ],
+  "official_websites": [
+    "https://www.credem.it"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "credem.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Solapur Janata Sahakari Bank"
+  ],
+  "all_legitimate_domains": [
+    "sjsbbank.com"
+  ],
+  "direct_domains": [
+    "sjsbbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sjsbbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/cce8568e0c4c4b1eb5afcae0f3a626ef568fb64de42bfa2942755d932342cb43.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "cce8568e0c4c4b1eb5afcae0f3a626ef568fb64de42bfa2942755d932342cb43",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Solapur Janata Sahakari Bank",
+      "source_name": "legacy",
+      "source_qid": "Q76448657",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cce8568e0c4c4b1eb5afcae0f3a626ef568fb64de42bfa2942755d932342cb43.png"
+    },
+    {
+      "asset_path": "logos/f4cfdccf3d7d95bad84c441dd6adb95973e9ae36cebe974374b4b231799eb212.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "f4cfdccf3d7d95bad84c441dd6adb95973e9ae36cebe974374b4b231799eb212",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Solapur Janata Sahakari Bank",
+      "source_name": "legacy",
+      "source_qid": "Q76448657",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f4cfdccf3d7d95bad84c441dd6adb95973e9ae36cebe974374b4b231799eb212.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q76448657",
+  "lookup_name": "Solapur Janata Sahakari Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q76448657"
+  ],
+  "member_qids": [
+    "Q76448657"
+  ],
+  "official_websites": [
+    "https://sjsbbank.com/index.php?parent=91"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sjsbbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

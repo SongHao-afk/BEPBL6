@@ -1,0 +1,96 @@
+{
+  "aliases": [
+    "AIQ",
+    "AirAsia",
+    "FD",
+    "Thai Air Asia",
+    "Thai AirAsia",
+    "אייר אסיה תאי",
+    "تای ایراسیا",
+    "تھائی ائیرایشیا",
+    "طيران أسيا",
+    "থাই এয়ারএশিয়া",
+    "ไทยแอร์เอเชีย",
+    "ထိုင်းအဲအေးရှား လေကြောင်းလိုင်း",
+    "タイ・エアアジア",
+    "泰亞航空公司",
+    "泰国亚洲航空",
+    "泰國亞洲航空",
+    "타이 에어 아시아",
+    "타이 에어아시아"
+  ],
+  "all_legitimate_domains": [
+    "airasia.com"
+  ],
+  "direct_domains": [
+    "airasia.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "airasia.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/153e84c1dd277a044040889550577f90b730b583e85c7a1010aa963f4e802c7e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "153e84c1dd277a044040889550577f90b730b583e85c7a1010aa963f4e802c7e",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Thai AirAsia",
+      "source_name": "legacy",
+      "source_qid": "Q1148568",
+      "source_role": "BASE",
+      "source_asset_path": "assets/153e84c1dd277a044040889550577f90b730b583e85c7a1010aa963f4e802c7e.svg"
+    },
+    {
+      "asset_path": "logos/6b6f23f5fe6b00993de3d33551ee754ed946d776793707669ae454ad5d6789b9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "HIGH_FREQUENCY_BRAND_LOGO",
+      "sha256": "6b6f23f5fe6b00993de3d33551ee754ed946d776793707669ae454ad5d6789b9",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Thai AirAsia",
+      "source_name": "legacy",
+      "source_qid": "Q1148568",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6b6f23f5fe6b00993de3d33551ee754ed946d776793707669ae454ad5d6789b9.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1148568",
+  "lookup_name": "Thai AirAsia",
+  "member_canonical_brand_ids": [
+    "qid:Q1148568"
+  ],
+  "member_qids": [
+    "Q1148568"
+  ],
+  "official_websites": [
+    "http://www.airasia.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "airasia.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

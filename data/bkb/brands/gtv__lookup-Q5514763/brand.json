@@ -1,0 +1,92 @@
+{
+  "aliases": [
+    "Global TV",
+    "Global TV 6",
+    "GTV",
+    "GTV 9",
+    "MNC play",
+    "MNC play -6",
+    "MNC. 9",
+    "Nine.com.au",
+    "メルボルン"
+  ],
+  "all_legitimate_domains": [
+    "ninemsn.com.au"
+  ],
+  "direct_domains": [
+    "ninemsn.com.au"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ninemsn.com.au",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2ba2ac1d76e22676c938888e7f704f56a585802a99a9610102a419bbfd00b21f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2ba2ac1d76e22676c938888e7f704f56a585802a99a9610102a419bbfd00b21f",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "GTV",
+      "source_name": "legacy",
+      "source_qid": "Q5514763",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2ba2ac1d76e22676c938888e7f704f56a585802a99a9610102a419bbfd00b21f.png"
+    },
+    {
+      "asset_path": "logos/5ccecee7a9c216bb097a063290129a8b8b20fceea51bed47b6cbc6127874923f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5ccecee7a9c216bb097a063290129a8b8b20fceea51bed47b6cbc6127874923f",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "GTV",
+      "source_name": "legacy",
+      "source_qid": "Q5514763",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5ccecee7a9c216bb097a063290129a8b8b20fceea51bed47b6cbc6127874923f.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "35cfa7d69090304ea51f2fdfe496b3bd5ff12f607e27ba57569d7690453e55d1"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5514763",
+  "lookup_name": "GTV",
+  "member_canonical_brand_ids": [
+    "qid:Q5514763"
+  ],
+  "member_qids": [
+    "Q5514763"
+  ],
+  "official_websites": [
+    "http://www.ninemsn.com.au/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ninemsn.com.au"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

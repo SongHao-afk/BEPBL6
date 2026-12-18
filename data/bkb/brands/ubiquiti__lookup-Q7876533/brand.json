@@ -1,0 +1,88 @@
+{
+  "aliases": [
+    "Ubiquiti",
+    "Ubiquiti Inc.",
+    "Ubiquiti Netværk",
+    "Ubiquiti Networks",
+    "UBNT",
+    "UI.com",
+    "اوبیکوتی",
+    "يوبيكويتي نيتوركس",
+    "یوبیکویتی نیتورکس",
+    "優比快科技"
+  ],
+  "all_legitimate_domains": [
+    "ui.com"
+  ],
+  "direct_domains": [
+    "ui.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ui.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e309e439bb36ed762342dd1249578654f5526645731e14ce8d240513aed2e737.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e309e439bb36ed762342dd1249578654f5526645731e14ce8d240513aed2e737",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Ubiquiti",
+      "source_name": "legacy",
+      "source_qid": "Q7876533",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e309e439bb36ed762342dd1249578654f5526645731e14ce8d240513aed2e737.svg"
+    },
+    {
+      "asset_path": "logos/f7e7f13507a1d0930c5d983426657cf2628360f090e6f3a4dffe7687a8b7600d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f7e7f13507a1d0930c5d983426657cf2628360f090e6f3a4dffe7687a8b7600d",
+      "source_extension": ".png",
+      "source_file": "logo_12.png",
+      "source_folder": "Ubiquiti",
+      "source_name": "legacy",
+      "source_qid": "Q7876533",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f7e7f13507a1d0930c5d983426657cf2628360f090e6f3a4dffe7687a8b7600d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7876533",
+  "lookup_name": "Ubiquiti",
+  "member_canonical_brand_ids": [
+    "qid:Q7876533"
+  ],
+  "member_qids": [
+    "Q7876533"
+  ],
+  "official_websites": [
+    "https://www.ui.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ui.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

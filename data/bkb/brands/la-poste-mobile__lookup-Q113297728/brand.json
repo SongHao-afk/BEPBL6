@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Debitel",
+    "Débitel",
+    "La Poste Mobile",
+    "Ma Puce",
+    "Simpleo",
+    "Simpleo Mobile",
+    "Simplicime"
+  ],
+  "all_legitimate_domains": [
+    "lapostemobile.fr"
+  ],
+  "direct_domains": [
+    "lapostemobile.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lapostemobile.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/05f45c4708bdacd6c6b0de494822e8542577c4e2a344fc67f2108dadcfe2812e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "05f45c4708bdacd6c6b0de494822e8542577c4e2a344fc67f2108dadcfe2812e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "La Poste Mobile",
+      "source_name": "legacy",
+      "source_qid": "Q113297728",
+      "source_role": "BASE",
+      "source_asset_path": "assets/05f45c4708bdacd6c6b0de494822e8542577c4e2a344fc67f2108dadcfe2812e.svg"
+    },
+    {
+      "asset_path": "logos/370962ef19bf2d6f908b5620a74523c020e9ae9107e9d370df33019873d7972b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "370962ef19bf2d6f908b5620a74523c020e9ae9107e9d370df33019873d7972b",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "La Poste Mobile",
+      "source_name": "legacy",
+      "source_qid": "Q113297728",
+      "source_role": "BASE",
+      "source_asset_path": "assets/370962ef19bf2d6f908b5620a74523c020e9ae9107e9d370df33019873d7972b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q113297728",
+  "lookup_name": "La Poste Mobile",
+  "member_canonical_brand_ids": [
+    "qid:Q113297728"
+  ],
+  "member_qids": [
+    "Q113297728"
+  ],
+  "official_websites": [
+    "https://www.lapostemobile.fr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lapostemobile.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,121 @@
+{
+  "aliases": [
+    "Migros",
+    "Migros Turkiga",
+    "Мигрос",
+    "میقروس تورک",
+    "میگروس ترک"
+  ],
+  "all_legitimate_domains": [
+    "migros.com.tr"
+  ],
+  "direct_domains": [
+    "migros.com.tr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "migros.com.tr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3d882d59c138290fe5f9b9e4226e96f27ca05fdcd443009a7dee4d691f9eb1ef.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3d882d59c138290fe5f9b9e4226e96f27ca05fdcd443009a7dee4d691f9eb1ef",
+      "source_extension": ".webp",
+      "source_file": "logo_04.webp",
+      "source_folder": "Migros",
+      "source_name": "legacy",
+      "source_qid": "Q1754510",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3d882d59c138290fe5f9b9e4226e96f27ca05fdcd443009a7dee4d691f9eb1ef.webp"
+    },
+    {
+      "asset_path": "logos/52b16500ca1681507993f290aea28c1c86468524a442873c5269388919b112f6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "52b16500ca1681507993f290aea28c1c86468524a442873c5269388919b112f6",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Migros",
+      "source_name": "legacy",
+      "source_qid": "Q1754510",
+      "source_role": "BASE",
+      "source_asset_path": "assets/52b16500ca1681507993f290aea28c1c86468524a442873c5269388919b112f6.svg"
+    },
+    {
+      "asset_path": "logos/6f13a6b3526c7079b51e7497914558c52904b32db5b8b52ddb70ce3fb6c87ae5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "application/octet-stream",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "6f13a6b3526c7079b51e7497914558c52904b32db5b8b52ddb70ce3fb6c87ae5",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Migros",
+      "source_name": "legacy",
+      "source_qid": "Q1754510",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6f13a6b3526c7079b51e7497914558c52904b32db5b8b52ddb70ce3fb6c87ae5.png"
+    },
+    {
+      "asset_path": "logos/d59841930e81cafbb6c41a92d9c57c62af3935b0efb7ef42bd2f288253920cce.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d59841930e81cafbb6c41a92d9c57c62af3935b0efb7ef42bd2f288253920cce",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Migros",
+      "source_name": "legacy",
+      "source_qid": "Q1754510",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d59841930e81cafbb6c41a92d9c57c62af3935b0efb7ef42bd2f288253920cce.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1754510",
+  "lookup_name": "Migros",
+  "member_canonical_brand_ids": [
+    "qid:Q1754510"
+  ],
+  "member_qids": [
+    "Q1754510"
+  ],
+  "official_websites": [
+    "https://www.migros.com.tr"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "migros.com.tr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

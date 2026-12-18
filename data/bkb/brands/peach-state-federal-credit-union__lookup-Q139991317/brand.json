@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Peach State Federal Credit Union"
+  ],
+  "all_legitimate_domains": [
+    "peachstatefcu.org"
+  ],
+  "direct_domains": [
+    "peachstatefcu.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "peachstatefcu.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8de47b1672ef45ee3bfd40a0c0f64b2f3aedacf51d600db2b188661da5893c36.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "8de47b1672ef45ee3bfd40a0c0f64b2f3aedacf51d600db2b188661da5893c36",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Peach State Federal Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q139991317",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8de47b1672ef45ee3bfd40a0c0f64b2f3aedacf51d600db2b188661da5893c36.webp"
+    },
+    {
+      "asset_path": "logos/e7e6c90fa201683079d4da6e22d006c732fd4cd1a9e26ccd85091e811c7ef77b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e7e6c90fa201683079d4da6e22d006c732fd4cd1a9e26ccd85091e811c7ef77b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Peach State Federal Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q139991317",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e7e6c90fa201683079d4da6e22d006c732fd4cd1a9e26ccd85091e811c7ef77b.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139991317",
+  "lookup_name": "Peach State Federal Credit Union",
+  "member_canonical_brand_ids": [
+    "qid:Q139991317"
+  ],
+  "member_qids": [
+    "Q139991317"
+  ],
+  "official_websites": [
+    "https://www.peachstatefcu.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "peachstatefcu.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

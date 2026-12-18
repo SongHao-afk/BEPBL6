@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Free",
+    "فری اس‌ای"
+  ],
+  "all_legitimate_domains": [
+    "free.fr"
+  ],
+  "direct_domains": [
+    "free.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "free.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3bf2b5d74245d8c62ed1d7bccfbaf8555595229631365f4474f504524e102279.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3bf2b5d74245d8c62ed1d7bccfbaf8555595229631365f4474f504524e102279",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Free",
+      "source_name": "legacy",
+      "source_qid": "Q2467627",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3bf2b5d74245d8c62ed1d7bccfbaf8555595229631365f4474f504524e102279.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2467627",
+  "lookup_name": "Free",
+  "member_canonical_brand_ids": [
+    "qid:Q2467627"
+  ],
+  "member_qids": [
+    "Q2467627"
+  ],
+  "official_websites": [
+    "https://www.free.fr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "free.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

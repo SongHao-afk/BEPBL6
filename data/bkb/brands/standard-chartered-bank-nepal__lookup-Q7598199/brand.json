@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Standard Chartered Bank Limited",
+    "Standard Chartered Bank Nepal",
+    "Standard Chartered Bank Nepal Lt",
+    "Standard Chartered Nepal",
+    "स्टाण्डर्ड चार्टर्ड बैंक नेपाल लिमिटेड",
+    "स्ट्याण्डर्ड चार्टर्ड बैंक नेपाल"
+  ],
+  "all_legitimate_domains": [
+    "sc.com"
+  ],
+  "direct_domains": [
+    "sc.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sc.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/770ca40ec75718e5d005a889a06750894a4beaab416cef1b21bf2b2f95245928.png",
+      "sha256": "770ca40ec75718e5d005a889a06750894a4beaab416cef1b21bf2b2f95245928",
+      "detected_format": "PNG",
+      "canonical_content_type": "image/png",
+      "declared_content_type": "image/png",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "source_role": "BASE",
+      "source_asset_path": "audit-20261023/770ca40ec75718e5d005a889a06750894a4beaab416cef1b21bf2b2f95245928.png",
+      "source_url": "https://www.sc.com/favicon.ico",
+      "source_page": "https://www.sc.com/"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "45f262b442b44985be325af5c65b1c1f47450b6346090ca04c52217374500368"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7598199",
+  "lookup_name": "Standard Chartered Bank Nepal",
+  "member_canonical_brand_ids": [
+    "qid:Q7598199"
+  ],
+  "member_qids": [
+    "Q7598199"
+  ],
+  "official_websites": [
+    "https://www.sc.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sc.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

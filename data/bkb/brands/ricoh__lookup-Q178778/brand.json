@@ -1,0 +1,125 @@
+{
+  "aliases": [
+    "Kabushiki-gaisha Rikō",
+    "Ricoh",
+    "Ricoh Company Ltd.",
+    "RICOH COMPANY, LTD. (Tokyo)",
+    "ריקו",
+    "ريكوه",
+    "رکو",
+    "ریکو",
+    "ڕیکۆ",
+    "ริโก้",
+    "ริโคห์",
+    "リコー",
+    "リコーグループ",
+    "株式会社リコー",
+    "理光",
+    "理研光学工業",
+    "理研感光紙",
+    "리코"
+  ],
+  "all_legitimate_domains": [
+    "jp.ricoh.com",
+    "ricoh.com"
+  ],
+  "direct_domains": [
+    "jp.ricoh.com",
+    "ricoh.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jp.ricoh.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "ricoh.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8508bb3b741c70b535606af079758cd64471fce481f4ae3d67f134fc8798981b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8508bb3b741c70b535606af079758cd64471fce481f4ae3d67f134fc8798981b",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Ricoh",
+      "source_name": "legacy",
+      "source_qid": "Q178778",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8508bb3b741c70b535606af079758cd64471fce481f4ae3d67f134fc8798981b.svg"
+    },
+    {
+      "asset_path": "logos/a37aeef599f345a9a477c4d1cc4f526aba7f55f2518d27c62b7d967704db47a4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a37aeef599f345a9a477c4d1cc4f526aba7f55f2518d27c62b7d967704db47a4",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Ricoh",
+      "source_name": "legacy",
+      "source_qid": "Q178778",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a37aeef599f345a9a477c4d1cc4f526aba7f55f2518d27c62b7d967704db47a4.svg"
+    },
+    {
+      "asset_path": "logos/c4c6662f37cb6fe6ed0af2f4f6387c355cfcd2e776c30a2547f853fb498f8582.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "c4c6662f37cb6fe6ed0af2f4f6387c355cfcd2e776c30a2547f853fb498f8582",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Ricoh",
+      "source_name": "legacy",
+      "source_qid": "Q178778",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c4c6662f37cb6fe6ed0af2f4f6387c355cfcd2e776c30a2547f853fb498f8582.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q178778",
+  "lookup_name": "Ricoh",
+  "member_canonical_brand_ids": [
+    "qid:Q178778"
+  ],
+  "member_qids": [
+    "Q178778"
+  ],
+  "official_websites": [
+    "http://www.ricoh.com/",
+    "https://jp.ricoh.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ricoh.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

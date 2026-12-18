@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Bard High School Early College",
+    "BHSEC"
+  ],
+  "all_legitimate_domains": [
+    "bhsec.bard.edu"
+  ],
+  "direct_domains": [
+    "bhsec.bard.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bhsec.bard.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6a525b1a728259fc0041435447b623c753c2c385b9739a77caf70841a314a7a5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6a525b1a728259fc0041435447b623c753c2c385b9739a77caf70841a314a7a5",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Bard High School Early College",
+      "source_name": "legacy",
+      "source_qid": "Q141248375",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6a525b1a728259fc0041435447b623c753c2c385b9739a77caf70841a314a7a5.svg"
+    },
+    {
+      "asset_path": "logos/a8fde154ece68809d45efce1d9890a00392770de0069933f849a115d4cc68984.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a8fde154ece68809d45efce1d9890a00392770de0069933f849a115d4cc68984",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Bard High School Early College",
+      "source_name": "legacy",
+      "source_qid": "Q141248375",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a8fde154ece68809d45efce1d9890a00392770de0069933f849a115d4cc68984.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q141248375",
+  "lookup_name": "Bard High School Early College",
+  "member_canonical_brand_ids": [
+    "qid:Q141248375"
+  ],
+  "member_qids": [
+    "Q141248375"
+  ],
+  "official_websites": [
+    "https://bhsec.bard.edu/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bard.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

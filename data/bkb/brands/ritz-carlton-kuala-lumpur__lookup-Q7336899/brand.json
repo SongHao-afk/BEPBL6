@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Ritz-Carlton Kuala Lumpur",
+    "The Ritz-Carlton, Kuala Lumpur",
+    "ريتز كارلتون كوالالمبور"
+  ],
+  "all_legitimate_domains": [
+    "ritzcarlton.com"
+  ],
+  "direct_domains": [
+    "ritzcarlton.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ritzcarlton.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/05d007a63b6f2dcb490177c7fa337dd172fa74ec01c8d353927cc9773fbf5920.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "05d007a63b6f2dcb490177c7fa337dd172fa74ec01c8d353927cc9773fbf5920",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Ritz-Carlton Kuala Lumpur",
+      "source_name": "legacy",
+      "source_qid": "Q7336899",
+      "source_role": "BASE",
+      "source_asset_path": "assets/05d007a63b6f2dcb490177c7fa337dd172fa74ec01c8d353927cc9773fbf5920.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "96fe8dba001e5626cd24ff4242be7fba6d48395eb97d7dd62c548fe435941966"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7336899",
+  "lookup_name": "Ritz-Carlton Kuala Lumpur",
+  "member_canonical_brand_ids": [
+    "qid:Q7336899"
+  ],
+  "member_qids": [
+    "Q7336899"
+  ],
+  "official_websites": [
+    "https://www.ritzcarlton.com/en/hotels/malaysia/kuala-lumpur/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ritzcarlton.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

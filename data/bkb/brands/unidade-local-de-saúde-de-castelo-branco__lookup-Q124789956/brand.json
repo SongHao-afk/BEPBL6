@@ -1,0 +1,49 @@
+{
+  "aliases": [
+    "ULS Castelo Branco",
+    "ULS de Castelo Branco",
+    "ULSCB",
+    "Unidade Local de Saúde de Castelo Branco"
+  ],
+  "all_legitimate_domains": [
+    "ulscb.min-saude.pt"
+  ],
+  "direct_domains": [
+    "ulscb.min-saude.pt"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ulscb.min-saude.pt",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "c0b3299eb5bc9c4a0d0736714280ebeaa340f17ca273f7a666ec59c275ac0e34"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124789956",
+  "lookup_name": "Unidade Local de Saúde de Castelo Branco",
+  "member_canonical_brand_ids": [
+    "qid:Q124789956"
+  ],
+  "member_qids": [
+    "Q124789956"
+  ],
+  "official_websites": [
+    "https://www.ulscb.min-saude.pt/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "min-saude.pt"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

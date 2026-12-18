@@ -1,0 +1,113 @@
+{
+  "aliases": [
+    "Chevrolet",
+    "Chevrolet division of General Motors Corporation",
+    "Chevy",
+    "Shevrolet",
+    "Șevrolet",
+    "Шевроле",
+    "Шевролет",
+    "שבי",
+    "שברולט",
+    "שעווראָלעט",
+    "شورلت",
+    "شورولت",
+    "شيفرليه",
+    "شيفرولية",
+    "شيفروليه",
+    "شيڤرولي",
+    "شیورلیٹ",
+    "شیورلے",
+    "شیڤرۆلێت",
+    "शेवरोलेट",
+    "शेवी",
+    "शेव्रोले",
+    "सेभ्रोलेट",
+    "ਸ਼ੈਵਰੋਲੇ",
+    "చేవ్రొలెట్",
+    "ಚೆವ್ರೊಲೆಟ್",
+    "ഷെവർലെ",
+    "เชฟโรเลต",
+    "ချက်ဗ်ရိုလက်",
+    "シボレー",
+    "シボレー・C・シリーズ",
+    "雪佛兰",
+    "雪佛蘭",
+    "쉐보레",
+    "시보레"
+  ],
+  "all_legitimate_domains": [
+    "chevrolet.com"
+  ],
+  "direct_domains": [
+    "chevrolet.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "chevrolet.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0d779a3701736b172d441731d07aa6d759fd721d86d54492e3b39816625b2f93.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0d779a3701736b172d441731d07aa6d759fd721d86d54492e3b39816625b2f93",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Chevrolet",
+      "source_name": "legacy",
+      "source_qid": "Q29570",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0d779a3701736b172d441731d07aa6d759fd721d86d54492e3b39816625b2f93.avif"
+    },
+    {
+      "asset_path": "logos/61bb88aa4a910fa76e584ed1d461345a888c276f882a65f5ac8055e00c9d33ed.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "61bb88aa4a910fa76e584ed1d461345a888c276f882a65f5ac8055e00c9d33ed",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Chevrolet",
+      "source_name": "legacy",
+      "source_qid": "Q29570",
+      "source_role": "BASE",
+      "source_asset_path": "assets/61bb88aa4a910fa76e584ed1d461345a888c276f882a65f5ac8055e00c9d33ed.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q29570",
+  "lookup_name": "Chevrolet",
+  "member_canonical_brand_ids": [
+    "qid:Q29570"
+  ],
+  "member_qids": [
+    "Q29570"
+  ],
+  "official_websites": [
+    "https://www.chevrolet.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "chevrolet.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

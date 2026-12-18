@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "1 & 1 Ionos",
+    "1&1",
+    "1&1 Internet",
+    "1&1 Internet AG",
+    "1&1 Ionos",
+    "1&1 Ionos España",
+    "1&1 Ionos SE",
+    "1and1 Internet",
+    "Ionos",
+    "IONOS Inc.",
+    "IONOS SE",
+    "یونوس"
+  ],
+  "all_legitimate_domains": [
+    "ionos.com"
+  ],
+  "direct_domains": [
+    "ionos.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ionos.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5ef26be333066b153e62bc061694fb0089516bcabe9f46721898569683d45171.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "5ef26be333066b153e62bc061694fb0089516bcabe9f46721898569683d45171",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Ionos",
+      "source_name": "legacy",
+      "source_qid": "Q882107",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5ef26be333066b153e62bc061694fb0089516bcabe9f46721898569683d45171.svg"
+    },
+    {
+      "asset_path": "logos/c50e77a71bb5088ed830a4db5204ce91849442d6a423798560a4998ae9102954.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "c50e77a71bb5088ed830a4db5204ce91849442d6a423798560a4998ae9102954",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Ionos",
+      "source_name": "legacy",
+      "source_qid": "Q882107",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c50e77a71bb5088ed830a4db5204ce91849442d6a423798560a4998ae9102954.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q882107",
+  "lookup_name": "Ionos",
+  "member_canonical_brand_ids": [
+    "qid:Q882107"
+  ],
+  "member_qids": [
+    "Q882107"
+  ],
+  "official_websites": [
+    "https://www.ionos.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ionos.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

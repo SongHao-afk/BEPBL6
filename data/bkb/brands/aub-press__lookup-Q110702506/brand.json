@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "American University of Beirut Press",
+    "AUB Press"
+  ],
+  "all_legitimate_domains": [
+    "press.aub.edu.lb"
+  ],
+  "direct_domains": [
+    "press.aub.edu.lb"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "press.aub.edu.lb",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2851606e1220ed62873ac774060c674011dda1952e1a3b1b731cbb3ff3f7f5f2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "2851606e1220ed62873ac774060c674011dda1952e1a3b1b731cbb3ff3f7f5f2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "AUB Press",
+      "source_name": "legacy",
+      "source_qid": "Q110702506",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2851606e1220ed62873ac774060c674011dda1952e1a3b1b731cbb3ff3f7f5f2.png"
+    },
+    {
+      "asset_path": "logos/c049bf606911b1a5ff20bf0a7ea3f06403cb4090010af7d6f9edc2cd2ca730ca.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c049bf606911b1a5ff20bf0a7ea3f06403cb4090010af7d6f9edc2cd2ca730ca",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "AUB Press",
+      "source_name": "legacy",
+      "source_qid": "Q110702506",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c049bf606911b1a5ff20bf0a7ea3f06403cb4090010af7d6f9edc2cd2ca730ca.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q110702506",
+  "lookup_name": "AUB Press",
+  "member_canonical_brand_ids": [
+    "qid:Q110702506"
+  ],
+  "member_qids": [
+    "Q110702506"
+  ],
+  "official_websites": [
+    "https://press.aub.edu.lb/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "aub.edu.lb"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

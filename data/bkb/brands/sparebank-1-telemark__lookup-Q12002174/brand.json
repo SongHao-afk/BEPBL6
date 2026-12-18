@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "SpareBank 1 Telemark"
+  ],
+  "all_legitimate_domains": [
+    "sb1telemark.no"
+  ],
+  "direct_domains": [
+    "sb1telemark.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sb1telemark.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/823a3091e9f404fc060409ae20e33278e56380cd7b48cf39fd284dc70a6f5a43.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "823a3091e9f404fc060409ae20e33278e56380cd7b48cf39fd284dc70a6f5a43",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "SpareBank 1 Telemark",
+      "source_name": "legacy",
+      "source_qid": "Q12002174",
+      "source_role": "BASE",
+      "source_asset_path": "assets/823a3091e9f404fc060409ae20e33278e56380cd7b48cf39fd284dc70a6f5a43.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12002174",
+  "lookup_name": "SpareBank 1 Telemark",
+  "member_canonical_brand_ids": [
+    "qid:Q12002174"
+  ],
+  "member_qids": [
+    "Q12002174"
+  ],
+  "official_websites": [
+    "http://sb1telemark.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sb1telemark.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

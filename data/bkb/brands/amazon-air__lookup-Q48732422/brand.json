@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Amazon Air",
+    "אמזון אייר",
+    "آمازون ایر",
+    "アマゾン・エア",
+    "亚马逊航空",
+    "亞馬遜航空",
+    "아마존 에어"
+  ],
+  "all_legitimate_domains": [
+    "amazon.jobs"
+  ],
+  "direct_domains": [
+    "amazon.jobs"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "amazon.jobs",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b606c1d853d6eb17a1f142489ca13f5d27fd499d065c989bda4cd99aef6212ac.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b606c1d853d6eb17a1f142489ca13f5d27fd499d065c989bda4cd99aef6212ac",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Amazon Air",
+      "source_name": "legacy",
+      "source_qid": "Q48732422",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b606c1d853d6eb17a1f142489ca13f5d27fd499d065c989bda4cd99aef6212ac.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q48732422",
+  "lookup_name": "Amazon Air",
+  "member_canonical_brand_ids": [
+    "qid:Q48732422"
+  ],
+  "member_qids": [
+    "Q48732422"
+  ],
+  "official_websites": [
+    "https://www.amazon.jobs/en/teams/airplanes"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amazon.jobs"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

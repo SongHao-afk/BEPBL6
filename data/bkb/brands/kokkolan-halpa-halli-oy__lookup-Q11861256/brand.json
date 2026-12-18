@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Halpa-Halli",
+    "HalpaHalli",
+    "Kokkolan Halpa-Halli Oy"
+  ],
+  "all_legitimate_domains": [
+    "halpahalli.fi"
+  ],
+  "direct_domains": [
+    "halpahalli.fi"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "halpahalli.fi",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/05df97ff85c0f3670c47d1e0d0e1a4175a66878eb617ed2c84d96dbb4d23370e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "05df97ff85c0f3670c47d1e0d0e1a4175a66878eb617ed2c84d96dbb4d23370e",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Kokkolan Halpa-Halli Oy",
+      "source_name": "legacy",
+      "source_qid": "Q11861256",
+      "source_role": "BASE",
+      "source_asset_path": "assets/05df97ff85c0f3670c47d1e0d0e1a4175a66878eb617ed2c84d96dbb4d23370e.png"
+    },
+    {
+      "asset_path": "logos/2a90e7cd6c84b3718950d24e4658a68007d1d8c0a1c171d1562c2d990c686ae2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2a90e7cd6c84b3718950d24e4658a68007d1d8c0a1c171d1562c2d990c686ae2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Kokkolan Halpa-Halli Oy",
+      "source_name": "legacy",
+      "source_qid": "Q11861256",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2a90e7cd6c84b3718950d24e4658a68007d1d8c0a1c171d1562c2d990c686ae2.png"
+    },
+    {
+      "asset_path": "logos/4473aeaf1e9bde2df2f034cf3a8fc0908d00410145ac6603ecacdda6a7fb1d14.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "4473aeaf1e9bde2df2f034cf3a8fc0908d00410145ac6603ecacdda6a7fb1d14",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Kokkolan Halpa-Halli Oy",
+      "source_name": "legacy",
+      "source_qid": "Q11861256",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4473aeaf1e9bde2df2f034cf3a8fc0908d00410145ac6603ecacdda6a7fb1d14.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11861256",
+  "lookup_name": "Kokkolan Halpa-Halli Oy",
+  "member_canonical_brand_ids": [
+    "qid:Q11861256"
+  ],
+  "member_qids": [
+    "Q11861256"
+  ],
+  "official_websites": [
+    "https://www.halpahalli.fi/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "halpahalli.fi"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

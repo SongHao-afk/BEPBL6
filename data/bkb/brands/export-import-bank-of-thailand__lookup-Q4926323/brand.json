@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "EXIM Bank of Thailand",
+    "Export-Import Bank of Thailand",
+    "بنك التصدير والاستيراد التايلاندي",
+    "ธนาคารเพื่อการส่งออกและนำเข้าแห่งประเทศไทย",
+    "เอ็กซิมแบงค์",
+    "タイ輸出入銀行",
+    "泰国进出口银行",
+    "泰國輸出入銀行",
+    "泰國進出口銀行",
+    "泰王国进出口银行"
+  ],
+  "all_legitimate_domains": [
+    "exim.go.th"
+  ],
+  "direct_domains": [
+    "exim.go.th"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "exim.go.th",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e8fd7ed6b5bbe0100b778edfa3786e0fbcb81583fcaf230b0a9cbd092c547273.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e8fd7ed6b5bbe0100b778edfa3786e0fbcb81583fcaf230b0a9cbd092c547273",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Export-Import Bank of Thailand",
+      "source_name": "legacy",
+      "source_qid": "Q4926323",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e8fd7ed6b5bbe0100b778edfa3786e0fbcb81583fcaf230b0a9cbd092c547273.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4926323",
+  "lookup_name": "Export-Import Bank of Thailand",
+  "member_canonical_brand_ids": [
+    "qid:Q4926323"
+  ],
+  "member_qids": [
+    "Q4926323"
+  ],
+  "official_websites": [
+    "https://www.exim.go.th/en"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "exim.go.th"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

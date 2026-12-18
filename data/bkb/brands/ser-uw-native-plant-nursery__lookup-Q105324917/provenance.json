@@ -1,0 +1,44 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q105324917",
+  "member_canonical_brand_ids": [
+    "qid:Q105324917"
+  ],
+  "member_qids": [
+    "Q105324917"
+  ],
+  "source_assets": [
+    "audit-20261023/b18ea3155d1e3e91a4fe9307ccd78ddb3a8acb09184b4203c023bf23b53d5516.png",
+    "audit-20261023/f80e5d084e63c1c0cbdf7faa66bd94c53ff1042dac78d573b69a41f5e709af04.png",
+    "audit-20261023/12e7a073cd0423b66dc831bb90c09e7b237656918a4bef0f1864fe9549484597.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/b18ea3155d1e3e91a4fe9307ccd78ddb3a8acb09184b4203c023bf23b53d5516.png",
+          "source_url": "https://sites.uw.edu/wp-content/themes/uw_wp_theme/favicon.ico",
+          "source_page": "https://sites.uw.edu"
+        },
+        {
+          "asset_path": "logos/f80e5d084e63c1c0cbdf7faa66bd94c53ff1042dac78d573b69a41f5e709af04.png",
+          "source_url": "https://bpb-us-e1.wpmucdn.com/sites.uw.edu/dist/c/1/files/2017/06/cropped-Screen-Shot-2017-06-02-at-3.30.37-PM-28l45vc-e1496443130863-32x32.png",
+          "source_page": "https://sites.uw.edu"
+        },
+        {
+          "asset_path": "logos/12e7a073cd0423b66dc831bb90c09e7b237656918a4bef0f1864fe9549484597.png",
+          "source_url": "https://bpb-us-e1.wpmucdn.com/sites.uw.edu/dist/c/1/files/2017/06/cropped-Screen-Shot-2017-06-02-at-3.30.37-PM-28l45vc-e1496443130863-192x192.png",
+          "source_page": "https://sites.uw.edu"
+        }
+      ]
+    }
+  ]
+}

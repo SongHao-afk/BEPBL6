@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Hotel de la Cité",
+    "Hotel de la Cité (Carcassona)",
+    "Hôtel de la Cité",
+    "Hôtel de la Cité Carcassonne - MGallery",
+    "ホテル デ ラ シテ カルカソンヌ Mギャラリー"
+  ],
+  "all_legitimate_domains": [
+    "mgallery.accor.com"
+  ],
+  "direct_domains": [
+    "mgallery.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mgallery.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/16029b6aabf2fd4fad9597d276159dc8f039b0428cc25735c0601d5da71a00cf.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "16029b6aabf2fd4fad9597d276159dc8f039b0428cc25735c0601d5da71a00cf",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Hôtel de la Cité",
+      "source_name": "legacy",
+      "source_qid": "Q22976283",
+      "source_role": "BASE",
+      "source_asset_path": "assets/16029b6aabf2fd4fad9597d276159dc8f039b0428cc25735c0601d5da71a00cf.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q22976283",
+  "lookup_name": "Hôtel de la Cité",
+  "member_canonical_brand_ids": [
+    "qid:Q22976283"
+  ],
+  "member_qids": [
+    "Q22976283"
+  ],
+  "official_websites": [
+    "https://mgallery.accor.com/fr/hotels/8613.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Editorial Mondadori",
+    "Mondadori",
+    "Penguin Random House Grupu Editorial",
+    "Random Century",
+    "Random House",
+    "Random House Mondadori",
+    "Выпадковы дом",
+    "Рандом хаус",
+    "Рандъм Хаус",
+    "ראנדום האוס",
+    "רנדום האוס",
+    "راندوم هاوس",
+    "رندم هاوس",
+    "رینڈم ہاؤس",
+    "ڕاندۆم ھاوس",
+    "रँडम हाउस",
+    "ランダムハウス",
+    "兰登书屋",
+    "德國出版社",
+    "藍燈書屋",
+    "蘭登書屋",
+    "랜덤 하우스",
+    "랜덤하우스"
+  ],
+  "all_legitimate_domains": [
+    "randomhouse.com"
+  ],
+  "direct_domains": [
+    "randomhouse.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "randomhouse.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b8a34d2b2987e21f70d0c3d81a61dcf8eed102b3e3f667db30572da3dfcc731d.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b8a34d2b2987e21f70d0c3d81a61dcf8eed102b3e3f667db30572da3dfcc731d",
+      "source_extension": ".gif",
+      "source_file": "logo_06.gif",
+      "source_folder": "Random House",
+      "source_name": "legacy",
+      "source_qid": "Q744182",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b8a34d2b2987e21f70d0c3d81a61dcf8eed102b3e3f667db30572da3dfcc731d.gif"
+    },
+    {
+      "asset_path": "logos/c8c49ead0aada04c65f1c1800b49010365556413589e01a5a98a30dd825b6770.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "c8c49ead0aada04c65f1c1800b49010365556413589e01a5a98a30dd825b6770",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Random House",
+      "source_name": "legacy",
+      "source_qid": "Q744182",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c8c49ead0aada04c65f1c1800b49010365556413589e01a5a98a30dd825b6770.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q744182",
+  "lookup_name": "Random House",
+  "member_canonical_brand_ids": [
+    "qid:Q744182"
+  ],
+  "member_qids": [
+    "Q744182"
+  ],
+  "official_websites": [
+    "http://www.randomhouse.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "randomhouse.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

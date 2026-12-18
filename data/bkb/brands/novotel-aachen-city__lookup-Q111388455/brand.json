@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Accor Live Limitless",
+    "Novotel Aachen City"
+  ],
+  "all_legitimate_domains": [
+    "all.accor.com"
+  ],
+  "direct_domains": [
+    "all.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "all.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9585d1ab5247122b7561a7f3d839531bf570e63ce85ecb728b06967eb476f63e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "9585d1ab5247122b7561a7f3d839531bf570e63ce85ecb728b06967eb476f63e",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Novotel Aachen City",
+      "source_name": "legacy",
+      "source_qid": "Q111388455",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9585d1ab5247122b7561a7f3d839531bf570e63ce85ecb728b06967eb476f63e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111388455",
+  "lookup_name": "Novotel Aachen City",
+  "member_canonical_brand_ids": [
+    "qid:Q111388455"
+  ],
+  "member_qids": [
+    "Q111388455"
+  ],
+  "official_websites": [
+    "https://all.accor.com/hotel/3557/index.de.shtml"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

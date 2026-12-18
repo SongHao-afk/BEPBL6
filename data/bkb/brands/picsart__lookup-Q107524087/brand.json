@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Picsart",
+    "PicsArt, Inc.",
+    "Պիքսարտ",
+    "پیکسارت",
+    "ಪಿಕ್ಸ್ ಆರ್ಟ್"
+  ],
+  "all_legitimate_domains": [
+    "picsart.com"
+  ],
+  "direct_domains": [
+    "picsart.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "picsart.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/33775ce83ad0f021bb75f1a91ffba11b7cab70f764867da8da53bbc8c328cdaf.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "33775ce83ad0f021bb75f1a91ffba11b7cab70f764867da8da53bbc8c328cdaf",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Picsart",
+      "source_name": "legacy",
+      "source_qid": "Q107524087",
+      "source_role": "BASE",
+      "source_asset_path": "assets/33775ce83ad0f021bb75f1a91ffba11b7cab70f764867da8da53bbc8c328cdaf.svg"
+    },
+    {
+      "asset_path": "logos/8ef170b9ea63176954092b6b0e810c4366881027c4e66f2bda36bd241e8ca79f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8ef170b9ea63176954092b6b0e810c4366881027c4e66f2bda36bd241e8ca79f",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Picsart",
+      "source_name": "legacy",
+      "source_qid": "Q107524087",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8ef170b9ea63176954092b6b0e810c4366881027c4e66f2bda36bd241e8ca79f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q107524087",
+  "lookup_name": "Picsart",
+  "member_canonical_brand_ids": [
+    "qid:Q107524087"
+  ],
+  "member_qids": [
+    "Q107524087"
+  ],
+  "official_websites": [
+    "https://picsart.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "picsart.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

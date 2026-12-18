@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "New Retro",
+    "Newretro",
+    "NewRetro.Net"
+  ],
+  "all_legitimate_domains": [
+    "newretro.net"
+  ],
+  "direct_domains": [
+    "newretro.net"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "newretro.net",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5839a1f055c6cfb6c405d205d4fa3571393a1c21724a500702a25b180c658113.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "5839a1f055c6cfb6c405d205d4fa3571393a1c21724a500702a25b180c658113",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "NewRetro.Net",
+      "source_name": "legacy",
+      "source_qid": "Q140472941",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5839a1f055c6cfb6c405d205d4fa3571393a1c21724a500702a25b180c658113.avif"
+    },
+    {
+      "asset_path": "logos/64580dc6dd7cca7f5340c262f5a9d39fde9a3d0e5f32fc215b197a29ce1066d7.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "64580dc6dd7cca7f5340c262f5a9d39fde9a3d0e5f32fc215b197a29ce1066d7",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "NewRetro.Net",
+      "source_name": "legacy",
+      "source_qid": "Q140472941",
+      "source_role": "BASE",
+      "source_asset_path": "assets/64580dc6dd7cca7f5340c262f5a9d39fde9a3d0e5f32fc215b197a29ce1066d7.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140472941",
+  "lookup_name": "NewRetro.Net",
+  "member_canonical_brand_ids": [
+    "qid:Q140472941"
+  ],
+  "member_qids": [
+    "Q140472941"
+  ],
+  "official_websites": [
+    "https://newretro.net"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "newretro.net"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

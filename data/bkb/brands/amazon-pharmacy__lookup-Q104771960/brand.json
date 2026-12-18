@@ -1,0 +1,138 @@
+{
+  "aliases": [
+    "Amazon Pharmacy",
+    "আমাজন ফার্মেসি",
+    "アマゾン薬局"
+  ],
+  "all_legitimate_domains": [
+    "pharmacy.amazon.com"
+  ],
+  "direct_domains": [
+    "pharmacy.amazon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pharmacy.amazon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/101992ee9bbc9b981cd5a31d0e4b7499863f8d99727a6701e87039141b62b99c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "101992ee9bbc9b981cd5a31d0e4b7499863f8d99727a6701e87039141b62b99c",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Amazon Pharmacy",
+      "source_name": "legacy",
+      "source_qid": "Q104771960",
+      "source_role": "BASE",
+      "source_asset_path": "assets/101992ee9bbc9b981cd5a31d0e4b7499863f8d99727a6701e87039141b62b99c.png"
+    },
+    {
+      "asset_path": "logos/169d7582fd0a897f7427a7a2aeaa581aee45fdaa235e88abc1edd2e9dc8a5ec0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "169d7582fd0a897f7427a7a2aeaa581aee45fdaa235e88abc1edd2e9dc8a5ec0",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Amazon Pharmacy",
+      "source_name": "legacy",
+      "source_qid": "Q104771960",
+      "source_role": "BASE",
+      "source_asset_path": "assets/169d7582fd0a897f7427a7a2aeaa581aee45fdaa235e88abc1edd2e9dc8a5ec0.svg"
+    },
+    {
+      "asset_path": "logos/34b448bf69dbd54a58a19a826a98629f4cf7e5406391ac676908dfe7bf5b16cf.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "34b448bf69dbd54a58a19a826a98629f4cf7e5406391ac676908dfe7bf5b16cf",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Amazon Pharmacy",
+      "source_name": "legacy",
+      "source_qid": "Q104771960",
+      "source_role": "BASE",
+      "source_asset_path": "assets/34b448bf69dbd54a58a19a826a98629f4cf7e5406391ac676908dfe7bf5b16cf.png"
+    },
+    {
+      "asset_path": "logos/8f8fc5a5d547cfdc519d16d568854b415832bfad43b7f97acd47301ed969aac1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "8f8fc5a5d547cfdc519d16d568854b415832bfad43b7f97acd47301ed969aac1",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Amazon Pharmacy",
+      "source_name": "legacy",
+      "source_qid": "Q104771960",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f8fc5a5d547cfdc519d16d568854b415832bfad43b7f97acd47301ed969aac1.png"
+    },
+    {
+      "asset_path": "logos/ede2499628881138513715ffc18eca787cd706a3f81723f24782d45a96a46e42.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ede2499628881138513715ffc18eca787cd706a3f81723f24782d45a96a46e42",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Amazon Pharmacy",
+      "source_name": "legacy",
+      "source_qid": "Q104771960",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ede2499628881138513715ffc18eca787cd706a3f81723f24782d45a96a46e42.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q104771960",
+  "lookup_name": "Amazon Pharmacy",
+  "member_canonical_brand_ids": [
+    "qid:Q104771960"
+  ],
+  "member_qids": [
+    "Q104771960"
+  ],
+  "official_websites": [
+    "https://pharmacy.amazon.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amazon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

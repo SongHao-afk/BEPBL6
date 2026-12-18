@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "NANI Kaitenkohinabe Osu",
+    "NANI回転小火鍋 大須本店"
+  ],
+  "all_legitimate_domains": [
+    "kaitenhinabe.owst.jp"
+  ],
+  "direct_domains": [
+    "kaitenhinabe.owst.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kaitenhinabe.owst.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/af67261d39b048dfeea3eca08024a62fe262f434985c03f736b71295bf173b3f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "af67261d39b048dfeea3eca08024a62fe262f434985c03f736b71295bf173b3f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "NANI Kaitenkohinabe Osu",
+      "source_name": "legacy",
+      "source_qid": "Q112496715",
+      "source_role": "BASE",
+      "source_asset_path": "assets/af67261d39b048dfeea3eca08024a62fe262f434985c03f736b71295bf173b3f.png"
+    },
+    {
+      "asset_path": "logos/d1df9b60bd150fdc80123e1f38950ad07308c0b6ea0d9a0f92234c0bc0884226.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d1df9b60bd150fdc80123e1f38950ad07308c0b6ea0d9a0f92234c0bc0884226",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "NANI Kaitenkohinabe Osu",
+      "source_name": "legacy",
+      "source_qid": "Q112496715",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d1df9b60bd150fdc80123e1f38950ad07308c0b6ea0d9a0f92234c0bc0884226.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112496715",
+  "lookup_name": "NANI Kaitenkohinabe Osu",
+  "member_canonical_brand_ids": [
+    "qid:Q112496715"
+  ],
+  "member_qids": [
+    "Q112496715"
+  ],
+  "official_websites": [
+    "https://kaitenhinabe.owst.jp"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "owst.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

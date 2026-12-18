@@ -1,0 +1,28 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q128452637",
+  "member_canonical_brand_ids": [
+    "qid:Q128452637"
+  ],
+  "member_qids": [
+    "Q128452637"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://o.qoo-img.com/statics.qoo-app.com/cdn/img/mobile-logo.v-97a85f.png",
+      "asset_path": "logos/9089c3fda948d4ffa76c164fe7bdfb1b0ece8d88e1b000b2862ff8f2bbd04650.webp"
+    },
+    {
+      "date": "2026-10-23",
+      "added_source": "https://o.qoo-img.com/storage.qoo-app.com/brand/v3/icons/icon-192.png",
+      "asset_path": "logos/2010bdc4a779d363f72aa76f59861baf269fab8ed0995758ab7a9b9ae181ed56.webp"
+    }
+  ]
+}

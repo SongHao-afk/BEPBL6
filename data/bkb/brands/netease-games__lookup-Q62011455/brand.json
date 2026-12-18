@@ -1,0 +1,72 @@
+{
+  "aliases": [
+    "Hangzhou NetEase Leihuo Technology Co., Ltd.",
+    "NetEase Game",
+    "NetEase Games",
+    "NetEase Interactive Entertainment Limited",
+    "NetEaseGame",
+    "neteasegames",
+    "نت إيز غيمز",
+    "ネットイーズ・ゲームズ",
+    "網易遊戯",
+    "網易遊戲",
+    "网易游戏",
+    "网易游戏Zen工作室",
+    "雷火"
+  ],
+  "all_legitimate_domains": [
+    "gamer.163.com"
+  ],
+  "direct_domains": [
+    "gamer.163.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gamer.163.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0fd65e4cb39a4cfce671cf188715231f0091a7db306f52209d313eb17076e50a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "0fd65e4cb39a4cfce671cf188715231f0091a7db306f52209d313eb17076e50a",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "NetEase Games",
+      "source_name": "legacy",
+      "source_qid": "Q62011455",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0fd65e4cb39a4cfce671cf188715231f0091a7db306f52209d313eb17076e50a.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q62011455",
+  "lookup_name": "NetEase Games",
+  "member_canonical_brand_ids": [
+    "qid:Q62011455"
+  ],
+  "member_qids": [
+    "Q62011455"
+  ],
+  "official_websites": [
+    "http://gamer.163.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "163.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

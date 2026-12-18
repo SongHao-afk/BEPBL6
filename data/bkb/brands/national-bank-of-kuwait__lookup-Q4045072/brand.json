@@ -1,0 +1,92 @@
+{
+  "aliases": [
+    "Banco Nacional de Kuwait",
+    "National Bank of Kuwait",
+    "NBK",
+    "NBK Group",
+    "Национальный банк Кувейта",
+    "הבנק הלאומי של כווית",
+    "البنك الوطني الكويتي",
+    "بانک ملی کویت",
+    "بنك الكويت الوطني",
+    "نیشنل بینک آف کویت",
+    "クウェート国立銀行",
+    "科威特国民银行",
+    "科威特國民銀行",
+    "쿠웨이트 국립 은행"
+  ],
+  "all_legitimate_domains": [
+    "nbk.com"
+  ],
+  "direct_domains": [
+    "nbk.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nbk.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7fc7570cba52870b314e85b35a49efe3de1d32ac31dfe4da80866f2633ab1cb1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7fc7570cba52870b314e85b35a49efe3de1d32ac31dfe4da80866f2633ab1cb1",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "National Bank of Kuwait",
+      "source_name": "legacy",
+      "source_qid": "Q4045072",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7fc7570cba52870b314e85b35a49efe3de1d32ac31dfe4da80866f2633ab1cb1.png"
+    },
+    {
+      "asset_path": "logos/e724b15588ccf66318aac6bdad54fa14aeab02235caa10223af57baa657f0d3a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e724b15588ccf66318aac6bdad54fa14aeab02235caa10223af57baa657f0d3a",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "National Bank of Kuwait",
+      "source_name": "legacy",
+      "source_qid": "Q4045072",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e724b15588ccf66318aac6bdad54fa14aeab02235caa10223af57baa657f0d3a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4045072",
+  "lookup_name": "National Bank of Kuwait",
+  "member_canonical_brand_ids": [
+    "qid:Q4045072"
+  ],
+  "member_qids": [
+    "Q4045072"
+  ],
+  "official_websites": [
+    "https://nbk.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nbk.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

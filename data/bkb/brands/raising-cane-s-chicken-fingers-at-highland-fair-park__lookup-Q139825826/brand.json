@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Raising Cane's Chicken Fingers at Highland & Fair Park"
+  ],
+  "all_legitimate_domains": [
+    "locations.raisingcanes.com"
+  ],
+  "direct_domains": [
+    "locations.raisingcanes.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "locations.raisingcanes.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/fdcc7a12bf89db38aab5e34e44e646a85c510b9c7c854fa84bb4630f0ca22297.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "fdcc7a12bf89db38aab5e34e44e646a85c510b9c7c854fa84bb4630f0ca22297",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Raising Cane's Chicken Fingers at Highland & Fair Park",
+      "source_name": "legacy",
+      "source_qid": "Q139825826",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fdcc7a12bf89db38aab5e34e44e646a85c510b9c7c854fa84bb4630f0ca22297.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139825826",
+  "lookup_name": "Raising Cane's Chicken Fingers at Highland & Fair Park",
+  "member_canonical_brand_ids": [
+    "qid:Q139825826"
+  ],
+  "member_qids": [
+    "Q139825826"
+  ],
+  "official_websites": [
+    "https://locations.raisingcanes.com/ar/jonesboro/2511-e-highland-dr"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "raisingcanes.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

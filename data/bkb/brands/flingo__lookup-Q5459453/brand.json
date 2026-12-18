@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Flingo",
+    "samba.tv",
+    "سامبا تي في",
+    "サンバTV",
+    "桑巴電視"
+  ],
+  "all_legitimate_domains": [
+    "samba.tv"
+  ],
+  "direct_domains": [
+    "samba.tv"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "samba.tv",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1cbc6dcefc848ae8993c70a8663db10f35a04a15c4df3017f8fb7b8178adc1ad.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1cbc6dcefc848ae8993c70a8663db10f35a04a15c4df3017f8fb7b8178adc1ad",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Flingo",
+      "source_name": "legacy",
+      "source_qid": "Q5459453",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1cbc6dcefc848ae8993c70a8663db10f35a04a15c4df3017f8fb7b8178adc1ad.png"
+    },
+    {
+      "asset_path": "logos/58945a698a3a3b7da292fb3bc491adc4a31c613549c94d8784b4a1dec3ed4d67.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "58945a698a3a3b7da292fb3bc491adc4a31c613549c94d8784b4a1dec3ed4d67",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Flingo",
+      "source_name": "legacy",
+      "source_qid": "Q5459453",
+      "source_role": "BASE",
+      "source_asset_path": "assets/58945a698a3a3b7da292fb3bc491adc4a31c613549c94d8784b4a1dec3ed4d67.avif"
+    },
+    {
+      "asset_path": "logos/9c3b2af71ebc35b2478181414570a8148ec8e6b0e98ef4f2a618e0783f85662b.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9c3b2af71ebc35b2478181414570a8148ec8e6b0e98ef4f2a618e0783f85662b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Flingo",
+      "source_name": "legacy",
+      "source_qid": "Q5459453",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9c3b2af71ebc35b2478181414570a8148ec8e6b0e98ef4f2a618e0783f85662b.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5459453",
+  "lookup_name": "Flingo",
+  "member_canonical_brand_ids": [
+    "qid:Q5459453"
+  ],
+  "member_qids": [
+    "Q5459453"
+  ],
+  "official_websites": [
+    "http://samba.tv"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "samba.tv"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

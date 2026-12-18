@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Alex Bank"
+  ],
+  "all_legitimate_domains": [
+    "alex.bank"
+  ],
+  "direct_domains": [
+    "alex.bank"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "alex.bank",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3640cfdd96a3875bae14701eca9e4141fa6955286f32d043abe986a909180189.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3640cfdd96a3875bae14701eca9e4141fa6955286f32d043abe986a909180189",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Alex Bank",
+      "source_name": "legacy",
+      "source_qid": "Q113540885",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3640cfdd96a3875bae14701eca9e4141fa6955286f32d043abe986a909180189.svg"
+    },
+    {
+      "asset_path": "logos/cb68cabc44c533a7e5b8e433abcf1a92b53fa12106c93b9157792d2b63fbd227.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "cb68cabc44c533a7e5b8e433abcf1a92b53fa12106c93b9157792d2b63fbd227",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Alex Bank",
+      "source_name": "legacy",
+      "source_qid": "Q113540885",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cb68cabc44c533a7e5b8e433abcf1a92b53fa12106c93b9157792d2b63fbd227.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q113540885",
+  "lookup_name": "Alex Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q113540885"
+  ],
+  "member_qids": [
+    "Q113540885"
+  ],
+  "official_websites": [
+    "https://www.alex.bank"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "alex.bank"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

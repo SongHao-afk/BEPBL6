@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Square Enix Holdings",
+    "SQUARE ENIX HOLDINGS CO., LTD.",
+    "Square Enix החזקות",
+    "スクウェア・エニックス・ホールディングス",
+    "史克威爾艾尼克斯控股"
+  ],
+  "all_legitimate_domains": [
+    "hd.square-enix.com"
+  ],
+  "direct_domains": [
+    "hd.square-enix.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hd.square-enix.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/42de03f147e2a7092cf1061462cc5f261b60bcf18927ece4aaef99266b79ad86.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "42de03f147e2a7092cf1061462cc5f261b60bcf18927ece4aaef99266b79ad86",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Square Enix Holdings",
+      "source_name": "legacy",
+      "source_qid": "Q11311474",
+      "source_role": "BASE",
+      "source_asset_path": "assets/42de03f147e2a7092cf1061462cc5f261b60bcf18927ece4aaef99266b79ad86.jpg"
+    },
+    {
+      "asset_path": "logos/51c00118e01529b8a0071c604a099ccd533ed871a00ac1a0a9e7e372ac713534.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "51c00118e01529b8a0071c604a099ccd533ed871a00ac1a0a9e7e372ac713534",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Square Enix Holdings",
+      "source_name": "legacy",
+      "source_qid": "Q11311474",
+      "source_role": "BASE",
+      "source_asset_path": "assets/51c00118e01529b8a0071c604a099ccd533ed871a00ac1a0a9e7e372ac713534.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11311474",
+  "lookup_name": "Square Enix Holdings",
+  "member_canonical_brand_ids": [
+    "qid:Q11311474"
+  ],
+  "member_qids": [
+    "Q11311474"
+  ],
+  "official_websites": [
+    "https://www.hd.square-enix.com/eng/",
+    "https://www.hd.square-enix.com/jpn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "square-enix.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

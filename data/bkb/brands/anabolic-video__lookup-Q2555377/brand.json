@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Anabolic Video",
+    "ئەنابۆلیک ڤیدیۆ",
+    "انابولک ویڈیو"
+  ],
+  "all_legitimate_domains": [
+    "anabolic.com"
+  ],
+  "direct_domains": [
+    "anabolic.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "anabolic.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7772bb1a8c193e70704a05196e39090fc958990f8f77344adce39e53e58501aa.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "7772bb1a8c193e70704a05196e39090fc958990f8f77344adce39e53e58501aa",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Anabolic Video",
+      "source_name": "legacy",
+      "source_qid": "Q2555377",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7772bb1a8c193e70704a05196e39090fc958990f8f77344adce39e53e58501aa.png"
+    },
+    {
+      "asset_path": "logos/febf31dd6c525901a73c77a465f9ef78c6d43b134c4dd2667f1fcffcce2a9004.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "febf31dd6c525901a73c77a465f9ef78c6d43b134c4dd2667f1fcffcce2a9004",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Anabolic Video",
+      "source_name": "legacy",
+      "source_qid": "Q2555377",
+      "source_role": "BASE",
+      "source_asset_path": "assets/febf31dd6c525901a73c77a465f9ef78c6d43b134c4dd2667f1fcffcce2a9004.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2555377",
+  "lookup_name": "Anabolic Video",
+  "member_canonical_brand_ids": [
+    "qid:Q2555377"
+  ],
+  "member_qids": [
+    "Q2555377"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/20130315021511/http://www.anabolic.com:80"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Monclick"
+  ],
+  "all_legitimate_domains": [
+    "monclick.it"
+  ],
+  "direct_domains": [
+    "monclick.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "monclick.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "14baf857a1cbd266a255631ad7f02168f4684fa9324cb4ce4d1542d5327d4004"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q123058749",
+  "lookup_name": "Monclick",
+  "member_canonical_brand_ids": [
+    "qid:Q123058749"
+  ],
+  "member_qids": [
+    "Q123058749"
+  ],
+  "official_websites": [
+    "https://www.monclick.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "monclick.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

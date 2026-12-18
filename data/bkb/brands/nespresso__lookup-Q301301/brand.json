@@ -1,0 +1,70 @@
+{
+  "aliases": [
+    "Nespresso",
+    "Nestlé Nespresso",
+    "Nestlé Nespresso S.A.",
+    "Неспресо",
+    "Неспрессо",
+    "נספרסו",
+    "نسبرسو",
+    "نسپرسو",
+    "ネスプレッソ",
+    "奈斯派索",
+    "네스프레소"
+  ],
+  "all_legitimate_domains": [
+    "nespresso.com"
+  ],
+  "direct_domains": [
+    "nespresso.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nespresso.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1cc6c82f0da861f6119ab52eb990c8446ef9a20fab7a3b6cae8fc96d59ef9840.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1cc6c82f0da861f6119ab52eb990c8446ef9a20fab7a3b6cae8fc96d59ef9840",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Nespresso",
+      "source_name": "legacy",
+      "source_qid": "Q301301",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1cc6c82f0da861f6119ab52eb990c8446ef9a20fab7a3b6cae8fc96d59ef9840.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q301301",
+  "lookup_name": "Nespresso",
+  "member_canonical_brand_ids": [
+    "qid:Q301301"
+  ],
+  "member_qids": [
+    "Q301301"
+  ],
+  "official_websites": [
+    "https://www.nespresso.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nespresso.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

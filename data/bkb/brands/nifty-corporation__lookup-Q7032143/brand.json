@@ -1,0 +1,73 @@
+{
+  "aliases": [
+    "@nifty",
+    "@nifty AnimeFan",
+    "BuzzPulse",
+    "InfoWeb",
+    "Nifty",
+    "Nifty Corporation",
+    "ココログ",
+    "ニフティ",
+    "ニフティ株式会社"
+  ],
+  "all_legitimate_domains": [
+    "nifty.co.jp"
+  ],
+  "direct_domains": [
+    "nifty.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nifty.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b9f84c29b5d47e84c0e8d59f83398615a02f96ee28d027c2630c2b4814b58ef3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b9f84c29b5d47e84c0e8d59f83398615a02f96ee28d027c2630c2b4814b58ef3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Nifty Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q7032143",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b9f84c29b5d47e84c0e8d59f83398615a02f96ee28d027c2630c2b4814b58ef3.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "9523b42dd5735cddc1471d9d23db68d60774422ef3b4c0d59d6b197ab58a13a9"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7032143",
+  "lookup_name": "Nifty Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q7032143"
+  ],
+  "member_qids": [
+    "Q7032143"
+  ],
+  "official_websites": [
+    "http://www.nifty.co.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nifty.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Orange",
+    "Orange Belgica",
+    "Orange Belgie",
+    "Orange Belgique",
+    "Orange Belgium",
+    "Orange België",
+    "Orange Bélgica",
+    "Orange比利时",
+    "Orange比利時",
+    "אורנג' בלגיה",
+    "اورنج بلژیک",
+    "اورنج بیلجیم",
+    "オレンジベルギー"
+  ],
+  "all_legitimate_domains": [
+    "corporate.orange.be",
+    "orange.be"
+  ],
+  "direct_domains": [
+    "corporate.orange.be",
+    "orange.be"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "corporate.orange.be",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "orange.be",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Orange Belgium",
+      "source_name": "legacy",
+      "source_qid": "Q24038997",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c835dde7ad5c2a610cd5c70775d62dde3e2e369c41ac341a6c453bc4729d44ff.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q24038997",
+  "lookup_name": "Orange Belgium",
+  "member_canonical_brand_ids": [
+    "qid:Q24038997"
+  ],
+  "member_qids": [
+    "Q24038997"
+  ],
+  "official_websites": [
+    "https://corporate.orange.be/",
+    "https://www.orange.be/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "orange.be"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

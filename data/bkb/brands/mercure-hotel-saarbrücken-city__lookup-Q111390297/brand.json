@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Accor Live Limitless",
+    "Mercure Hotel Saarbrücken City"
+  ],
+  "all_legitimate_domains": [
+    "all.accor.com"
+  ],
+  "direct_domains": [
+    "all.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "all.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5d7f5072b955080d3a30840327488f24249572134e03cbecaa603ad48b33ffc5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "5d7f5072b955080d3a30840327488f24249572134e03cbecaa603ad48b33ffc5",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Mercure Hotel Saarbrücken City",
+      "source_name": "legacy",
+      "source_qid": "Q111390297",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5d7f5072b955080d3a30840327488f24249572134e03cbecaa603ad48b33ffc5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111390297",
+  "lookup_name": "Mercure Hotel Saarbrücken City",
+  "member_canonical_brand_ids": [
+    "qid:Q111390297"
+  ],
+  "member_qids": [
+    "Q111390297"
+  ],
+  "official_websites": [
+    "https://all.accor.com/hotel/1307/index.de.shtml"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

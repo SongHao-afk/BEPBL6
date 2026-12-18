@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Sigfox",
+    "Sigfox 0G Technology",
+    "سيج فوكس",
+    "سیگفاکس"
+  ],
+  "all_legitimate_domains": [
+    "sigfox.com"
+  ],
+  "direct_domains": [
+    "sigfox.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sigfox.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2b353c6326fe71fe03140da7a783c4241bfdc3eb4c8803daf44229407c9c3fa3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2b353c6326fe71fe03140da7a783c4241bfdc3eb4c8803daf44229407c9c3fa3",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Sigfox",
+      "source_name": "legacy",
+      "source_qid": "Q18415353",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2b353c6326fe71fe03140da7a783c4241bfdc3eb4c8803daf44229407c9c3fa3.png"
+    },
+    {
+      "asset_path": "logos/9cedd705e5f9f8b5db2651e2dc69fc81baf5aa63558ed0575049648612dadd1d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "9cedd705e5f9f8b5db2651e2dc69fc81baf5aa63558ed0575049648612dadd1d",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Sigfox",
+      "source_name": "legacy",
+      "source_qid": "Q18415353",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9cedd705e5f9f8b5db2651e2dc69fc81baf5aa63558ed0575049648612dadd1d.png"
+    },
+    {
+      "asset_path": "logos/a591f43b5d8e9979a5bfaa5c12d4cf76d74a9f8569d845af506435afcd97f434.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "a591f43b5d8e9979a5bfaa5c12d4cf76d74a9f8569d845af506435afcd97f434",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Sigfox",
+      "source_name": "legacy",
+      "source_qid": "Q18415353",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a591f43b5d8e9979a5bfaa5c12d4cf76d74a9f8569d845af506435afcd97f434.webp"
+    },
+    {
+      "asset_path": "logos/d2aaa81cdcf2add16010ad193d46ca5082a1a3fe4b24ccee5760c9fd4d35e0c5.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d2aaa81cdcf2add16010ad193d46ca5082a1a3fe4b24ccee5760c9fd4d35e0c5",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "Sigfox",
+      "source_name": "legacy",
+      "source_qid": "Q18415353",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d2aaa81cdcf2add16010ad193d46ca5082a1a3fe4b24ccee5760c9fd4d35e0c5.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q18415353",
+  "lookup_name": "Sigfox",
+  "member_canonical_brand_ids": [
+    "qid:Q18415353"
+  ],
+  "member_qids": [
+    "Q18415353"
+  ],
+  "official_websites": [
+    "http://www.sigfox.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sigfox.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

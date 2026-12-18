@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "Globalstar",
+    "Глобалстар",
+    "گلوبال‌استار",
+    "グローバルスター",
+    "全球星",
+    "글로벌스타"
+  ],
+  "all_legitimate_domains": [
+    "globalstar.com"
+  ],
+  "direct_domains": [
+    "globalstar.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "globalstar.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b19d9500610e4b1c3c497a8f108fa9c5905f79bf78440cd2939ab219f2d95e52.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "b19d9500610e4b1c3c497a8f108fa9c5905f79bf78440cd2939ab219f2d95e52",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Globalstar",
+      "source_name": "legacy",
+      "source_qid": "Q1202533",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b19d9500610e4b1c3c497a8f108fa9c5905f79bf78440cd2939ab219f2d95e52.webp"
+    },
+    {
+      "asset_path": "logos/d7d662b9d0f8f2409e6993ec17c9a50fc748782913d353ec9b0c81aea41c8181.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d7d662b9d0f8f2409e6993ec17c9a50fc748782913d353ec9b0c81aea41c8181",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Globalstar",
+      "source_name": "legacy",
+      "source_qid": "Q1202533",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d7d662b9d0f8f2409e6993ec17c9a50fc748782913d353ec9b0c81aea41c8181.png"
+    },
+    {
+      "asset_path": "logos/db1d6c29c62f86eb18fa58a7792c609c2f59d3e7e312b74871a2673c8c482939.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "db1d6c29c62f86eb18fa58a7792c609c2f59d3e7e312b74871a2673c8c482939",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Globalstar",
+      "source_name": "legacy",
+      "source_qid": "Q1202533",
+      "source_role": "BASE",
+      "source_asset_path": "assets/db1d6c29c62f86eb18fa58a7792c609c2f59d3e7e312b74871a2673c8c482939.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1202533",
+  "lookup_name": "Globalstar",
+  "member_canonical_brand_ids": [
+    "qid:Q1202533"
+  ],
+  "member_qids": [
+    "Q1202533"
+  ],
+  "official_websites": [
+    "http://globalstar.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "globalstar.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

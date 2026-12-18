@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    ".m",
+    ".masterhost",
+    ".mastername",
+    "Masterhost",
+    "Мастерхост"
+  ],
+  "all_legitimate_domains": [
+    "masterhost.ru"
+  ],
+  "direct_domains": [
+    "masterhost.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "masterhost.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/094ee86a738de45110960b767945ad94956990a8de464d0b6c1b35d6ab306c2f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "094ee86a738de45110960b767945ad94956990a8de464d0b6c1b35d6ab306c2f",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Q4284373",
+      "source_name": "legacy",
+      "source_qid": "Q4284373",
+      "source_role": "BASE",
+      "source_asset_path": "assets/094ee86a738de45110960b767945ad94956990a8de464d0b6c1b35d6ab306c2f.png"
+    },
+    {
+      "asset_path": "logos/3961937a16e6817d15be72f3d6418b869af8e4ea2c24a8b66aca9b18d575a1c7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3961937a16e6817d15be72f3d6418b869af8e4ea2c24a8b66aca9b18d575a1c7",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Q4284373",
+      "source_name": "legacy",
+      "source_qid": "Q4284373",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3961937a16e6817d15be72f3d6418b869af8e4ea2c24a8b66aca9b18d575a1c7.svg"
+    },
+    {
+      "asset_path": "logos/d68468ae7ff9d0bd7e0adec4088d7b713a630a9a26b4b1d68dac5a162be8d900.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d68468ae7ff9d0bd7e0adec4088d7b713a630a9a26b4b1d68dac5a162be8d900",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q4284373",
+      "source_name": "legacy",
+      "source_qid": "Q4284373",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d68468ae7ff9d0bd7e0adec4088d7b713a630a9a26b4b1d68dac5a162be8d900.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4284373",
+  "lookup_name": "Мастерхост",
+  "member_canonical_brand_ids": [
+    "qid:Q4284373"
+  ],
+  "member_qids": [
+    "Q4284373"
+  ],
+  "official_websites": [
+    "http://www.masterhost.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "masterhost.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

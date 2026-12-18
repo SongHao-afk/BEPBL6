@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "Blair House",
+    "Casa Blair",
+    "Dinh Blair",
+    "President's Guest House",
+    "Будинок Блера",
+    "בית בלייר",
+    "בלייר האוס",
+    "بلیئر ہاؤس",
+    "ブレアハウス",
+    "布莱尔国宾馆",
+    "布莱尔宫",
+    "布莱尔宾馆",
+    "布萊爾宮"
+  ],
+  "all_legitimate_domains": [
+    "state.gov"
+  ],
+  "direct_domains": [
+    "state.gov"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "state.gov",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3435206d85e55da7a8e19d341a76514fb884589ab06fc60bcb450acd782a8f40.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3435206d85e55da7a8e19d341a76514fb884589ab06fc60bcb450acd782a8f40",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Blair House",
+      "source_name": "legacy",
+      "source_qid": "Q881182",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3435206d85e55da7a8e19d341a76514fb884589ab06fc60bcb450acd782a8f40.png"
+    },
+    {
+      "asset_path": "logos/a6420bf7fa0b8d7f97ff0c908c16884071a699c17d6e80adce5cbd28ce8d696d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a6420bf7fa0b8d7f97ff0c908c16884071a699c17d6e80adce5cbd28ce8d696d",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Blair House",
+      "source_name": "legacy",
+      "source_qid": "Q881182",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a6420bf7fa0b8d7f97ff0c908c16884071a699c17d6e80adce5cbd28ce8d696d.png"
+    },
+    {
+      "asset_path": "logos/b91ade51134aabc820bbf911a4bc40eb7890db01719e79225d039debf67aba3b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b91ade51134aabc820bbf911a4bc40eb7890db01719e79225d039debf67aba3b",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Blair House",
+      "source_name": "legacy",
+      "source_qid": "Q881182",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b91ade51134aabc820bbf911a4bc40eb7890db01719e79225d039debf67aba3b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q881182",
+  "lookup_name": "Blair House",
+  "member_canonical_brand_ids": [
+    "qid:Q881182"
+  ],
+  "member_qids": [
+    "Q881182"
+  ],
+  "official_websites": [
+    "https://www.state.gov/bureaus-offices/secretary-of-state/office-of-the-chief-of-protocol/blair-house-division/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "state.gov"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

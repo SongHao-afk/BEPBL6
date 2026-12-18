@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Hotel Parc Beaumont MGallery Collection",
+    "Hotel Parc Beaumont Pau - MGallery",
+    "Hôtel Parc-Beaumont",
+    "ホテル パルク ボーモン ポー Mギャラリー"
+  ],
+  "all_legitimate_domains": [
+    "mgallery.accor.com"
+  ],
+  "direct_domains": [
+    "mgallery.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mgallery.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8937c974ae976477fa8844d54b6734331be21a09848c97d8c7292820bbec1f9f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8937c974ae976477fa8844d54b6734331be21a09848c97d8c7292820bbec1f9f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Hotel Parc Beaumont MGallery Collection",
+      "source_name": "legacy",
+      "source_qid": "Q97167360",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8937c974ae976477fa8844d54b6734331be21a09848c97d8c7292820bbec1f9f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q97167360",
+  "lookup_name": "Hotel Parc Beaumont MGallery Collection",
+  "member_canonical_brand_ids": [
+    "qid:Q97167360"
+  ],
+  "member_qids": [
+    "Q97167360"
+  ],
+  "official_websites": [
+    "https://mgallery.accor.com/fr/hotels/8612.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

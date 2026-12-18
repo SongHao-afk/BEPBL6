@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Morefun Studio"
+  ],
+  "all_legitimate_domains": [
+    "morefun.qq.com"
+  ],
+  "direct_domains": [
+    "morefun.qq.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "morefun.qq.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b68122092881703340bb43a02d3d69aeb773f196b16eaf9f4b2294dd2673afd9.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b68122092881703340bb43a02d3d69aeb773f196b16eaf9f4b2294dd2673afd9",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "Q122763259",
+      "source_name": "legacy",
+      "source_qid": "Q122763259",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b68122092881703340bb43a02d3d69aeb773f196b16eaf9f4b2294dd2673afd9.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q122763259",
+  "lookup_name": "Morefun Studio",
+  "member_canonical_brand_ids": [
+    "qid:Q122763259"
+  ],
+  "member_qids": [
+    "Q122763259"
+  ],
+  "official_websites": [
+    "https://morefun.qq.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "qq.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

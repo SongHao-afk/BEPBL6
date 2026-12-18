@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Wube",
+    "Wube software",
+    "Wube Software Ltd.",
+    "Wube Software Ltd. odštěpný závod"
+  ],
+  "all_legitimate_domains": [
+    "factorio.com"
+  ],
+  "direct_domains": [
+    "factorio.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "factorio.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e32543ed3405788f1ddd1ad6c6ce575ab4abce9af8417fc8c0436a06e05fbb9f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e32543ed3405788f1ddd1ad6c6ce575ab4abce9af8417fc8c0436a06e05fbb9f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Wube software",
+      "source_name": "legacy",
+      "source_qid": "Q26720075",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e32543ed3405788f1ddd1ad6c6ce575ab4abce9af8417fc8c0436a06e05fbb9f.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q26720075",
+  "lookup_name": "Wube software",
+  "member_canonical_brand_ids": [
+    "qid:Q26720075"
+  ],
+  "member_qids": [
+    "Q26720075"
+  ],
+  "official_websites": [
+    "https://www.factorio.com/game/about"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "factorio.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

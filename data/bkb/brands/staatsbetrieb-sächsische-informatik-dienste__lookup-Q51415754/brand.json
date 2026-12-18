@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "SID",
+    "Staatsbetrieb Sächsische Informatik Dienste"
+  ],
+  "all_legitimate_domains": [
+    "sid.sachsen.de"
+  ],
+  "direct_domains": [
+    "sid.sachsen.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sid.sachsen.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/16b018b614c7c694d46ca56fd121fb80b9d2b98739556ec78f235142621dd151.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "16b018b614c7c694d46ca56fd121fb80b9d2b98739556ec78f235142621dd151",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Staatsbetrieb Sächsische Informatik Dienste",
+      "source_name": "legacy",
+      "source_qid": "Q51415754",
+      "source_role": "BASE",
+      "source_asset_path": "assets/16b018b614c7c694d46ca56fd121fb80b9d2b98739556ec78f235142621dd151.svg"
+    },
+    {
+      "asset_path": "logos/c58c63bbe7da055a8d8db60661c7f32215ef214b1f1b07f03f97a2effdf40d99.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "c58c63bbe7da055a8d8db60661c7f32215ef214b1f1b07f03f97a2effdf40d99",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Staatsbetrieb Sächsische Informatik Dienste",
+      "source_name": "legacy",
+      "source_qid": "Q51415754",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c58c63bbe7da055a8d8db60661c7f32215ef214b1f1b07f03f97a2effdf40d99.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q51415754",
+  "lookup_name": "Staatsbetrieb Sächsische Informatik Dienste",
+  "member_canonical_brand_ids": [
+    "qid:Q51415754"
+  ],
+  "member_qids": [
+    "Q51415754"
+  ],
+  "official_websites": [
+    "http://www.sid.sachsen.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sachsen.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

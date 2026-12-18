@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Wickr"
+  ],
+  "all_legitimate_domains": [
+    "wickr.com"
+  ],
+  "direct_domains": [
+    "wickr.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wickr.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "b9669b64b2b55f000eb20f08dc0ea2b171f4656d9f04067c79243cc0d9337dcb"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q72320400",
+  "lookup_name": "Wickr",
+  "member_canonical_brand_ids": [
+    "qid:Q72320400"
+  ],
+  "member_qids": [
+    "Q72320400"
+  ],
+  "official_websites": [
+    "https://wickr.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wickr.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

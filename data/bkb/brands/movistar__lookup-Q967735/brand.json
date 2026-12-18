@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Movistar",
+    "Movistar España",
+    "Movistar Spain",
+    "Telefonica Moviles",
+    "מוביסטאר",
+    "موفيستار إسبانيا",
+    "مووی‌استار",
+    "モビスター",
+    "移动之星"
+  ],
+  "all_legitimate_domains": [
+    "movistar.es"
+  ],
+  "direct_domains": [
+    "movistar.es"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "movistar.es",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/fb74f3ef4b598c26abc2991a41200a00ed45dcf50ea102c3b707320837da827a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "fb74f3ef4b598c26abc2991a41200a00ed45dcf50ea102c3b707320837da827a",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Movistar",
+      "source_name": "legacy",
+      "source_qid": "Q967735",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fb74f3ef4b598c26abc2991a41200a00ed45dcf50ea102c3b707320837da827a.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q967735",
+  "lookup_name": "Movistar",
+  "member_canonical_brand_ids": [
+    "qid:Q967735"
+  ],
+  "member_qids": [
+    "Q967735"
+  ],
+  "official_websites": [
+    "https://www.movistar.es/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "movistar.es"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Banco central de la india",
+    "Centra Banko de Barato",
+    "Central Bank of India",
+    "The Central Bank of India, Limited",
+    "Ústřední banka Indie",
+    "Центральный банк Индии",
+    "البنك المركزي الهندي",
+    "سنترال بنک ایندیا",
+    "سینٹرل بینک آف انڈیا",
+    "भारतीय सेंट्रल बँक",
+    "सेंट्रल बँक ऑफ इंडिया",
+    "सेंट्रल बाँक ऑफ इंडिया",
+    "सेण्ट्रल बैंक ऑफ़ इण्डिया",
+    "सेन्ट्रल बैंक ऑफ इंडिया",
+    "চেন্ট্ৰেল বেংক অৱ ইণ্ডিয়া",
+    "সেন্ট্রাল ব্যাঙ্ক অফ ইন্ডিয়া",
+    "ਸੈਂਟਰਲ ਬੈਂਕ ਆਫ਼ ਇੰਡੀਆ",
+    "இந்திய மத்திய வங்கி",
+    "సెంట్రల్ బ్యాంక్ ఆఫ్ ఇండియా",
+    "ಸೆಂಟ್ರಲ್ ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ",
+    "ᱥᱮᱱᱴᱨᱟᱞ ᱵᱮᱸᱠ ᱚᱯᱷ ᱤᱱᱰᱤᱭᱟ",
+    "インド中央銀行",
+    "印度中央銀行",
+    "印度中央银行"
+  ],
+  "all_legitimate_domains": [
+    "centralbank.bank.in"
+  ],
+  "direct_domains": [
+    "centralbank.bank.in"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "centralbank.bank.in",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/48f8cd4bf39d6097154c5d84f63918172e46879135f673f4ad98383549feae8b.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "48f8cd4bf39d6097154c5d84f63918172e46879135f673f4ad98383549feae8b",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Central Bank of India",
+      "source_name": "legacy",
+      "source_qid": "Q2007090",
+      "source_role": "BASE",
+      "source_asset_path": "assets/48f8cd4bf39d6097154c5d84f63918172e46879135f673f4ad98383549feae8b.jpg"
+    },
+    {
+      "asset_path": "logos/6bf751884c4a01253c57f2050f7890493238bfd8c8a4ab5a41b24f6c0115359e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": true,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "PNG",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "6bf751884c4a01253c57f2050f7890493238bfd8c8a4ab5a41b24f6c0115359e",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Central Bank of India",
+      "source_name": "legacy",
+      "source_qid": "Q2007090",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6bf751884c4a01253c57f2050f7890493238bfd8c8a4ab5a41b24f6c0115359e.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2007090",
+  "lookup_name": "Central Bank of India",
+  "member_canonical_brand_ids": [
+    "qid:Q2007090"
+  ],
+  "member_qids": [
+    "Q2007090"
+  ],
+  "official_websites": [
+    "https://centralbank.bank.in/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bank.in"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

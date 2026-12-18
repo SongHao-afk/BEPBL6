@@ -1,0 +1,124 @@
+{
+  "aliases": [
+    "NICE",
+    "Nice Ltd",
+    "NICE Ltd.",
+    "NICE Systems",
+    "נייס",
+    "נייס מערכות",
+    "نائیس",
+    "نایس سیستمز"
+  ],
+  "all_legitimate_domains": [
+    "nice.com"
+  ],
+  "direct_domains": [
+    "nice.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nice.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6bb1ba0faa201df852070516f86fc69a899a8466c8596503c48362296dfb8710.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6bb1ba0faa201df852070516f86fc69a899a8466c8596503c48362296dfb8710",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Nice Ltd",
+      "source_name": "legacy",
+      "source_qid": "Q2091479",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6bb1ba0faa201df852070516f86fc69a899a8466c8596503c48362296dfb8710.svg"
+    },
+    {
+      "asset_path": "logos/737792595b3e73f27fc6ce7e44c49429512fc5914842417daad7d6233203de77.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "737792595b3e73f27fc6ce7e44c49429512fc5914842417daad7d6233203de77",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Nice Ltd",
+      "source_name": "legacy",
+      "source_qid": "Q2091479",
+      "source_role": "BASE",
+      "source_asset_path": "assets/737792595b3e73f27fc6ce7e44c49429512fc5914842417daad7d6233203de77.svg"
+    },
+    {
+      "asset_path": "logos/814be944699089b1c3ca8ca4ea0ca67f5381fa27c76f95d0bcfa858c83cfd480.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "814be944699089b1c3ca8ca4ea0ca67f5381fa27c76f95d0bcfa858c83cfd480",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Nice Ltd",
+      "source_name": "legacy",
+      "source_qid": "Q2091479",
+      "source_role": "BASE",
+      "source_asset_path": "assets/814be944699089b1c3ca8ca4ea0ca67f5381fa27c76f95d0bcfa858c83cfd480.png"
+    },
+    {
+      "asset_path": "logos/f0e4d0586ed5434917f0ce076fee6e23d245fd7061817a697e2b013a4be8296b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f0e4d0586ed5434917f0ce076fee6e23d245fd7061817a697e2b013a4be8296b",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Nice Ltd",
+      "source_name": "legacy",
+      "source_qid": "Q2091479",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f0e4d0586ed5434917f0ce076fee6e23d245fd7061817a697e2b013a4be8296b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2091479",
+  "lookup_name": "Nice Ltd",
+  "member_canonical_brand_ids": [
+    "qid:Q2091479"
+  ],
+  "member_qids": [
+    "Q2091479"
+  ],
+  "official_websites": [
+    "https://www.nice.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nice.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

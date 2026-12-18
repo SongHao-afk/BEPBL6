@@ -1,0 +1,49 @@
+{
+  "aliases": [
+    "Proxi",
+    "Proxi Super",
+    "بركسي",
+    "بروكسي"
+  ],
+  "all_legitimate_domains": [
+    "franchise.carrefour.com"
+  ],
+  "direct_domains": [
+    "franchise.carrefour.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "franchise.carrefour.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "0403961b32a85823b26c443b6ca5737c96388836ac16cc9826b8ef35f32ce00b"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3408522",
+  "lookup_name": "Proxi",
+  "member_canonical_brand_ids": [
+    "qid:Q3408522"
+  ],
+  "member_qids": [
+    "Q3408522"
+  ],
+  "official_websites": [
+    "https://franchise.carrefour.com/nos-formats-carrefour-proximite-proxi-concept"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "carrefour.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

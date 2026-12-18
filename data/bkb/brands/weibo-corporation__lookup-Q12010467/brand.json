@@ -1,0 +1,53 @@
+{
+  "aliases": [
+    "Weibo",
+    "Weibo Corporation",
+    "ويبو_(شركة)",
+    "ویئبو",
+    "北京微梦创科网络技术有限公司",
+    "微博",
+    "웨이보",
+    "웨이보 (기업)"
+  ],
+  "all_legitimate_domains": [
+    "weibo.com"
+  ],
+  "direct_domains": [
+    "weibo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "weibo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "278dd907e844884c9a3c927027057d3e48b92f71df9ced6721bce8d8b63f6176"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12010467",
+  "lookup_name": "Weibo Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q12010467"
+  ],
+  "member_qids": [
+    "Q12010467"
+  ],
+  "official_websites": [
+    "https://www.weibo.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "weibo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

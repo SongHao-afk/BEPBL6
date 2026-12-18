@@ -1,0 +1,70 @@
+{
+  "aliases": [
+    "ICL",
+    "Institut de Literatura Txeca de l'Acadèmia Txeca de Ciències",
+    "Institute of Czech Literature, Czech Academy of Sciences",
+    "Instytut Literatury Czeskiej Akademii Nauk Czech",
+    "Instytut Literatury Czeskiej Akademii Nauk Republiki Czeskiej",
+    "Ústav pro českou literaturu (Česká akademie věd a umění)",
+    "Ústav pro českou literaturu Akademie věd České republiky, v. v. i.",
+    "Ústav pro českou literaturu AV ČR",
+    "Ústav pro českou literaturu AV ČR, v. v. i.",
+    "ÚČL",
+    "Институт чешской литературы АН Чехии"
+  ],
+  "all_legitimate_domains": [
+    "ucl.cas.cz"
+  ],
+  "direct_domains": [
+    "ucl.cas.cz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ucl.cas.cz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4c190037f6ea61b311e09763925de672bba6f2d30171cba46ebd00db42f73817.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "4c190037f6ea61b311e09763925de672bba6f2d30171cba46ebd00db42f73817",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Institute of Czech Literature, Czech Academy of Sciences",
+      "source_name": "legacy",
+      "source_qid": "Q11087699",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4c190037f6ea61b311e09763925de672bba6f2d30171cba46ebd00db42f73817.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11087699",
+  "lookup_name": "Institute of Czech Literature, Czech Academy of Sciences",
+  "member_canonical_brand_ids": [
+    "qid:Q11087699"
+  ],
+  "member_qids": [
+    "Q11087699"
+  ],
+  "official_websites": [
+    "http://www.ucl.cas.cz"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cas.cz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

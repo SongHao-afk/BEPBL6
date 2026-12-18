@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Công ty Cổ phần Hàng không VietJet",
+    "VietJet",
+    "VietJet Air",
+    "VietJet Airline",
+    "VietJet Airlines",
+    "VietJet Aviation Joint Stock Company",
+    "VJ",
+    "VJC",
+    "Вијетџет ер",
+    "וייטג'ט אייר",
+    "خطوط فيت جيت",
+    "طيران أسيا فيت جيت",
+    "ویت‌جت ایر",
+    "ভিয়েতজেট এয়ার",
+    "เวียดเจ็ทแอร์",
+    "ຫວຽດເຈັດແອ",
+    "ベトジェットエア",
+    "越南喷射航空",
+    "越南噴射航空",
+    "越捷航空",
+    "비엣제트 항공",
+    "비엣젯 항공"
+  ],
+  "all_legitimate_domains": [
+    "vietjetair.com"
+  ],
+  "direct_domains": [
+    "vietjetair.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vietjetair.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b08e08b6fa1a91323a0e771e17a6cc73177a6d146fe4c9d3d3c8d2c85254cbf2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b08e08b6fa1a91323a0e771e17a6cc73177a6d146fe4c9d3d3c8d2c85254cbf2",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "VietJet Air",
+      "source_name": "legacy",
+      "source_qid": "Q853878",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b08e08b6fa1a91323a0e771e17a6cc73177a6d146fe4c9d3d3c8d2c85254cbf2.svg"
+    },
+    {
+      "asset_path": "logos/d698b71c2edd039f6101e04e4e3acfd99c28c061a9f0ecfe85d5919474860c05.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d698b71c2edd039f6101e04e4e3acfd99c28c061a9f0ecfe85d5919474860c05",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "VietJet Air",
+      "source_name": "legacy",
+      "source_qid": "Q853878",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d698b71c2edd039f6101e04e4e3acfd99c28c061a9f0ecfe85d5919474860c05.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q853878",
+  "lookup_name": "VietJet Air",
+  "member_canonical_brand_ids": [
+    "qid:Q853878"
+  ],
+  "member_qids": [
+    "Q853878"
+  ],
+  "official_websites": [
+    "http://www.vietjetair.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vietjetair.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

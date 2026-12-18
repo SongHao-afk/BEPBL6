@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Two Lions"
+  ],
+  "all_legitimate_domains": [
+    "amazonpublishing.amazon.com"
+  ],
+  "direct_domains": [
+    "amazonpublishing.amazon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "amazonpublishing.amazon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c57bc8f1b75874e915569daf0a97e364efe728cccab99b904c3b6e672d8c8df7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "c57bc8f1b75874e915569daf0a97e364efe728cccab99b904c3b6e672d8c8df7",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Two Lions",
+      "source_name": "legacy",
+      "source_qid": "Q114656750",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c57bc8f1b75874e915569daf0a97e364efe728cccab99b904c3b6e672d8c8df7.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q114656750",
+  "lookup_name": "Two Lions",
+  "member_canonical_brand_ids": [
+    "qid:Q114656750"
+  ],
+  "member_qids": [
+    "Q114656750"
+  ],
+  "official_websites": [
+    "https://amazonpublishing.amazon.com/two-lions.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amazon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

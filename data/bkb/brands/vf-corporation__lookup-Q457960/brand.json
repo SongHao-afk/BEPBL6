@@ -1,0 +1,106 @@
+{
+  "aliases": [
+    "Vanity Fair Mills",
+    "VF",
+    "VF Corporation",
+    "VFコーポレーション",
+    "شرکت وی‌اف",
+    "في إف كوربوريشن",
+    "وی ایف کارپوریشن",
+    "وی‌اف قورومو",
+    "威富公司"
+  ],
+  "all_legitimate_domains": [
+    "vfc.com"
+  ],
+  "direct_domains": [
+    "vfc.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "vfc.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0c10216d2b043404d69cf7efb2d0361364d20a93b8f5aeb18324e03c44f6d3aa.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0c10216d2b043404d69cf7efb2d0361364d20a93b8f5aeb18324e03c44f6d3aa",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "VF Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q457960",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0c10216d2b043404d69cf7efb2d0361364d20a93b8f5aeb18324e03c44f6d3aa.svg"
+    },
+    {
+      "asset_path": "logos/88e0b676f63bb47ce537816f4501f9fc2a1bb04b8cccd67dcaabfde4cd8a7510.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "88e0b676f63bb47ce537816f4501f9fc2a1bb04b8cccd67dcaabfde4cd8a7510",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "VF Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q457960",
+      "source_role": "BASE",
+      "source_asset_path": "assets/88e0b676f63bb47ce537816f4501f9fc2a1bb04b8cccd67dcaabfde4cd8a7510.svg"
+    },
+    {
+      "asset_path": "logos/b43f86a5c30bd1c364958168a4959559dc4341ffcbe06bdce62ce5c9d9d7da8b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b43f86a5c30bd1c364958168a4959559dc4341ffcbe06bdce62ce5c9d9d7da8b",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "VF Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q457960",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b43f86a5c30bd1c364958168a4959559dc4341ffcbe06bdce62ce5c9d9d7da8b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q457960",
+  "lookup_name": "VF Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q457960"
+  ],
+  "member_qids": [
+    "Q457960"
+  ],
+  "official_websites": [
+    "https://vfc.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vfc.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

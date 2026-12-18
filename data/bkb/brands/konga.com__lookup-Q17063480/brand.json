@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Konga",
+    "konga.com",
+    "Konga.com Online Shopping Limited",
+    "nextvitamins.com"
+  ],
+  "all_legitimate_domains": [
+    "konga.com"
+  ],
+  "direct_domains": [
+    "konga.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "konga.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/07e0e5f68f9144133c5829644c1f077560471074918ab5595f84753894829983.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "07e0e5f68f9144133c5829644c1f077560471074918ab5595f84753894829983",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "konga.com",
+      "source_name": "legacy",
+      "source_qid": "Q17063480",
+      "source_role": "BASE",
+      "source_asset_path": "assets/07e0e5f68f9144133c5829644c1f077560471074918ab5595f84753894829983.webp"
+    },
+    {
+      "asset_path": "logos/27667373b7b16a12173a52d002c25559444b73dbbc4607aca87db61862e82920.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "27667373b7b16a12173a52d002c25559444b73dbbc4607aca87db61862e82920",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "konga.com",
+      "source_name": "legacy",
+      "source_qid": "Q17063480",
+      "source_role": "BASE",
+      "source_asset_path": "assets/27667373b7b16a12173a52d002c25559444b73dbbc4607aca87db61862e82920.webp"
+    },
+    {
+      "asset_path": "logos/3e2330e5034f86f4e71627d0a7ae69db37c90e4de3ef948f401cd1d54b06c9ec.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3e2330e5034f86f4e71627d0a7ae69db37c90e4de3ef948f401cd1d54b06c9ec",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "konga.com",
+      "source_name": "legacy",
+      "source_qid": "Q17063480",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3e2330e5034f86f4e71627d0a7ae69db37c90e4de3ef948f401cd1d54b06c9ec.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17063480",
+  "lookup_name": "konga.com",
+  "member_canonical_brand_ids": [
+    "qid:Q17063480"
+  ],
+  "member_qids": [
+    "Q17063480"
+  ],
+  "official_websites": [
+    "http://www.konga.com/",
+    "https://www.konga.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "konga.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

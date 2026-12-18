@@ -1,0 +1,89 @@
+{
+  "aliases": [
+    "Fluke",
+    "Fluke Corporation",
+    "Fluke Industrial",
+    "Fluke Networks",
+    "Корпорация Fluke",
+    "Корпорация Флюк",
+    "فلوک کارپوریشن",
+    "فلوک کورپوریشن",
+    "フルーク",
+    "福禄克",
+    "플루크"
+  ],
+  "all_legitimate_domains": [
+    "fluke.com"
+  ],
+  "direct_domains": [
+    "fluke.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fluke.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6bcf8ad59d51211e093787a8fb5598b9f42a1473630baf429e7e00525bbdc48c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6bcf8ad59d51211e093787a8fb5598b9f42a1473630baf429e7e00525bbdc48c",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Fluke Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q1434157",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6bcf8ad59d51211e093787a8fb5598b9f42a1473630baf429e7e00525bbdc48c.svg"
+    },
+    {
+      "asset_path": "logos/91a5893bbcdc5d92ed4da27fcbce72d3fd9602d1e2c05b96c1dd621b795e4084.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "91a5893bbcdc5d92ed4da27fcbce72d3fd9602d1e2c05b96c1dd621b795e4084",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Fluke Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q1434157",
+      "source_role": "BASE",
+      "source_asset_path": "assets/91a5893bbcdc5d92ed4da27fcbce72d3fd9602d1e2c05b96c1dd621b795e4084.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1434157",
+  "lookup_name": "Fluke Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q1434157"
+  ],
+  "member_qids": [
+    "Q1434157"
+  ],
+  "official_websites": [
+    "http://www.fluke.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fluke.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

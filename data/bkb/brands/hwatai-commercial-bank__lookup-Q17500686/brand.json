@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Hoâ-thài Gîn-hâng",
+    "Hoâ-thài Siong-gia̍p Gîn-hâng",
+    "Hwatai Bank",
+    "Hwatai Commercial Bank",
+    "臺北市第二信用合作社",
+    "華泰商業銀行",
+    "華泰銀行"
+  ],
+  "all_legitimate_domains": [
+    "hwataibank.com.tw"
+  ],
+  "direct_domains": [
+    "hwataibank.com.tw"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hwataibank.com.tw",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/20957a9488b35738522e093c3a3d68341ac3ca2890f05fdcaad19d4324af8d0b.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "20957a9488b35738522e093c3a3d68341ac3ca2890f05fdcaad19d4324af8d0b",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Hwatai Commercial Bank",
+      "source_name": "legacy",
+      "source_qid": "Q17500686",
+      "source_role": "BASE",
+      "source_asset_path": "assets/20957a9488b35738522e093c3a3d68341ac3ca2890f05fdcaad19d4324af8d0b.jpg"
+    },
+    {
+      "asset_path": "logos/66da3f9576066af948bb01c25c727b8883d0d771d428d3984ffccadc0ff3d2a1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "66da3f9576066af948bb01c25c727b8883d0d771d428d3984ffccadc0ff3d2a1",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Hwatai Commercial Bank",
+      "source_name": "legacy",
+      "source_qid": "Q17500686",
+      "source_role": "BASE",
+      "source_asset_path": "assets/66da3f9576066af948bb01c25c727b8883d0d771d428d3984ffccadc0ff3d2a1.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17500686",
+  "lookup_name": "Hwatai Commercial Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q17500686"
+  ],
+  "member_qids": [
+    "Q17500686"
+  ],
+  "official_websites": [
+    "https://www.hwataibank.com.tw/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hwataibank.com.tw"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

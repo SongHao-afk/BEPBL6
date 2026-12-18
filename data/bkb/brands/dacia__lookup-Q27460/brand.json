@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Automobile Dacia",
+    "Automobile Dacia S.A.",
+    "Automóbile Dacia",
+    "Dacia",
+    "Dacia (automerk)",
+    "Dacia (azienda)",
+    "Dacia (aŭtomarko)",
+    "Dacija",
+    "Renault Group",
+    "S.C. Automobile Dacia S.A.",
+    "SC Automobile Dacia SA",
+    "Дачия",
+    "Дачија",
+    "Дачыя",
+    "דאַסיאַ (אַוטאָמאָבילע)",
+    "דאצ'יה",
+    "آٹوموبائل ڈاسیا",
+    "داسيا",
+    "داشيا",
+    "داچیا",
+    "ダチア",
+    "达契亚汽车",
+    "達契亞汽車",
+    "다치아"
+  ],
+  "all_legitimate_domains": [
+    "renaultgroup.com"
+  ],
+  "direct_domains": [
+    "renaultgroup.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "renaultgroup.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c8d45605410e666fd38cba4dd1640b0b272a60be7c40a3638446a6e49b03c6ee.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c8d45605410e666fd38cba4dd1640b0b272a60be7c40a3638446a6e49b03c6ee",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Dacia",
+      "source_name": "legacy",
+      "source_qid": "Q27460",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c8d45605410e666fd38cba4dd1640b0b272a60be7c40a3638446a6e49b03c6ee.svg"
+    },
+    {
+      "asset_path": "logos/ef6c622214f9c769b5453375d405b98d274d63eda5c78b765d1f08c9b6a0b9e0.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ef6c622214f9c769b5453375d405b98d274d63eda5c78b765d1f08c9b6a0b9e0",
+      "source_extension": ".jpg",
+      "source_file": "logo_04.jpg",
+      "source_folder": "Dacia",
+      "source_name": "legacy",
+      "source_qid": "Q27460",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ef6c622214f9c769b5453375d405b98d274d63eda5c78b765d1f08c9b6a0b9e0.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27460",
+  "lookup_name": "Dacia",
+  "member_canonical_brand_ids": [
+    "qid:Q27460"
+  ],
+  "member_qids": [
+    "Q27460"
+  ],
+  "official_websites": [
+    "https://www.renaultgroup.com/en/our-brands/dacia"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "renaultgroup.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

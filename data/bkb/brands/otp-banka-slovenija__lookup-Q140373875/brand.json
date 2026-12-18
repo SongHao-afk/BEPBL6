@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "OTP Bank",
+    "OTP Bank Slovenia",
+    "OTP banka d.d.",
+    "OTP banka Slovenija"
+  ],
+  "all_legitimate_domains": [
+    "otpbanka.si"
+  ],
+  "direct_domains": [
+    "otpbanka.si"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "otpbanka.si",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/256cfd3ceb87cc06cbce0e4d0a956e2e94bdf18ae1d60274a95180069854ea16.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "256cfd3ceb87cc06cbce0e4d0a956e2e94bdf18ae1d60274a95180069854ea16",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "OTP banka Slovenija",
+      "source_name": "legacy",
+      "source_qid": "Q140373875",
+      "source_role": "BASE",
+      "source_asset_path": "assets/256cfd3ceb87cc06cbce0e4d0a956e2e94bdf18ae1d60274a95180069854ea16.svg"
+    },
+    {
+      "asset_path": "logos/5639ffeae1fd23ecc04371b19c276df6a295cd06acde895ea592615d9ac509ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5639ffeae1fd23ecc04371b19c276df6a295cd06acde895ea592615d9ac509ed",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "OTP banka Slovenija",
+      "source_name": "legacy",
+      "source_qid": "Q140373875",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5639ffeae1fd23ecc04371b19c276df6a295cd06acde895ea592615d9ac509ed.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140373875",
+  "lookup_name": "OTP banka Slovenija",
+  "member_canonical_brand_ids": [
+    "qid:Q140373875"
+  ],
+  "member_qids": [
+    "Q140373875"
+  ],
+  "official_websites": [
+    "https://www.otpbanka.si/osebni"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "otpbanka.si"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

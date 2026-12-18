@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "British Nuclear Group",
+    "Sellafield Ltd",
+    "سیلافیلڈ لمیٹڈ",
+    "شركة سيلافيلد المحدودة",
+    "セラフィールド (企業)"
+  ],
+  "all_legitimate_domains": [
+    "gov.uk"
+  ],
+  "direct_domains": [
+    "gov.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gov.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d716708a4ccc044d8e71f17dfb8ee0b8ee061edd0e21d8b9249b7383474ec3fb.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d716708a4ccc044d8e71f17dfb8ee0b8ee061edd0e21d8b9249b7383474ec3fb",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Sellafield Ltd",
+      "source_name": "legacy",
+      "source_qid": "Q2925739",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d716708a4ccc044d8e71f17dfb8ee0b8ee061edd0e21d8b9249b7383474ec3fb.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2925739",
+  "lookup_name": "Sellafield Ltd",
+  "member_canonical_brand_ids": [
+    "qid:Q2925739"
+  ],
+  "member_qids": [
+    "Q2925739"
+  ],
+  "official_websites": [
+    "https://www.gov.uk/government/organisations/sellafield-ltd"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gov.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

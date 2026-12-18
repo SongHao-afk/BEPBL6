@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Epic Malta",
+    "Telecell Malta",
+    "Vodafone Malta",
+    "וודאפון מטלה"
+  ],
+  "all_legitimate_domains": [
+    "epic.com.mt"
+  ],
+  "direct_domains": [
+    "epic.com.mt"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "epic.com.mt",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/aedd1a35b29f4681fbbbcfcee93dcee3dfebe7acd1cb4187f0e950086ba82c1f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "aedd1a35b29f4681fbbbcfcee93dcee3dfebe7acd1cb4187f0e950086ba82c1f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Epic Malta",
+      "source_name": "legacy",
+      "source_qid": "Q7939288",
+      "source_role": "BASE",
+      "source_asset_path": "assets/aedd1a35b29f4681fbbbcfcee93dcee3dfebe7acd1cb4187f0e950086ba82c1f.png"
+    },
+    {
+      "asset_path": "logos/d19ba57191292723b163647c87babf1b70747c6c7258c30d1614c88c7dfc6e78.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d19ba57191292723b163647c87babf1b70747c6c7258c30d1614c88c7dfc6e78",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Epic Malta",
+      "source_name": "legacy",
+      "source_qid": "Q7939288",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d19ba57191292723b163647c87babf1b70747c6c7258c30d1614c88c7dfc6e78.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7939288",
+  "lookup_name": "Epic Malta",
+  "member_canonical_brand_ids": [
+    "qid:Q7939288"
+  ],
+  "member_qids": [
+    "Q7939288"
+  ],
+  "official_websites": [
+    "https://www.epic.com.mt/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "epic.com.mt"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

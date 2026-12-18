@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Banka PAGI",
+    "בנק פועלי אגודת ישראל"
+  ],
+  "all_legitimate_domains": [
+    "pagi.co.il"
+  ],
+  "direct_domains": [
+    "pagi.co.il"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pagi.co.il",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/973ba4b0f926552f28a8518384ef176fb5161cfc3b96de5698881593644559a0.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "973ba4b0f926552f28a8518384ef176fb5161cfc3b96de5698881593644559a0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q7187895",
+      "source_name": "legacy",
+      "source_qid": "Q7187895",
+      "source_role": "BASE",
+      "source_asset_path": "assets/973ba4b0f926552f28a8518384ef176fb5161cfc3b96de5698881593644559a0.webp"
+    },
+    {
+      "asset_path": "logos/bc97a2571796392f88b90146bffc2ba38f7e45176465556ec71b219c417a8919.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "bc97a2571796392f88b90146bffc2ba38f7e45176465556ec71b219c417a8919",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q7187895",
+      "source_name": "legacy",
+      "source_qid": "Q7187895",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bc97a2571796392f88b90146bffc2ba38f7e45176465556ec71b219c417a8919.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7187895",
+  "lookup_name": "Banka PAGI",
+  "member_canonical_brand_ids": [
+    "qid:Q7187895"
+  ],
+  "member_qids": [
+    "Q7187895"
+  ],
+  "official_websites": [
+    "http://pagi.co.il"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pagi.co.il"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

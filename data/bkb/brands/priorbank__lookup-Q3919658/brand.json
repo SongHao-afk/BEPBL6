@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "Priorbank",
+    "Белорусский инновационный банк",
+    "Минский инновационный банк",
+    "Приорбанк",
+    "Прыорбанк",
+    "Прыёрбанк",
+    "Пріорбанк"
+  ],
+  "all_legitimate_domains": [
+    "priorbank.by"
+  ],
+  "direct_domains": [
+    "priorbank.by"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "priorbank.by",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2f99f85baa4c36b92628023f1d038738cda1437ea902efa91c35953b97c7800e.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2f99f85baa4c36b92628023f1d038738cda1437ea902efa91c35953b97c7800e",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Priorbank",
+      "source_name": "legacy",
+      "source_qid": "Q3919658",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2f99f85baa4c36b92628023f1d038738cda1437ea902efa91c35953b97c7800e.jpg"
+    },
+    {
+      "asset_path": "logos/a7c50ce8806f986d0e99b579a981189aa5caab410f9284683b508957e7b1b204.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "a7c50ce8806f986d0e99b579a981189aa5caab410f9284683b508957e7b1b204",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Priorbank",
+      "source_name": "legacy",
+      "source_qid": "Q3919658",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a7c50ce8806f986d0e99b579a981189aa5caab410f9284683b508957e7b1b204.svg"
+    },
+    {
+      "asset_path": "logos/e928e2e54696d97b7dc3ac516d4314f6dedd431b8a9a95ab8bd2d608c6a0e590.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e928e2e54696d97b7dc3ac516d4314f6dedd431b8a9a95ab8bd2d608c6a0e590",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Priorbank",
+      "source_name": "legacy",
+      "source_qid": "Q3919658",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e928e2e54696d97b7dc3ac516d4314f6dedd431b8a9a95ab8bd2d608c6a0e590.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3919658",
+  "lookup_name": "Priorbank",
+  "member_canonical_brand_ids": [
+    "qid:Q3919658"
+  ],
+  "member_qids": [
+    "Q3919658"
+  ],
+  "official_websites": [
+    "https://www.priorbank.by/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "priorbank.by"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

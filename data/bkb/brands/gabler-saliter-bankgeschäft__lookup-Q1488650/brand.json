@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Gabler Saliter Bankgeschäft KG",
+    "Gabler-Saliter Bankgeschäft",
+    "Gabler-Saliter Bankgeschäft AG",
+    "Gabler-Saliter-Bank"
+  ],
+  "all_legitimate_domains": [
+    "gabler-saliter-bank.de"
+  ],
+  "direct_domains": [
+    "gabler-saliter-bank.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gabler-saliter-bank.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1f233e2734e196c9edb1db4d35e8e6c724b28f14f6eea62c64d776708803d064.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1f233e2734e196c9edb1db4d35e8e6c724b28f14f6eea62c64d776708803d064",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Q1488650",
+      "source_name": "legacy",
+      "source_qid": "Q1488650",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1f233e2734e196c9edb1db4d35e8e6c724b28f14f6eea62c64d776708803d064.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1488650",
+  "lookup_name": "Gabler-Saliter Bankgeschäft",
+  "member_canonical_brand_ids": [
+    "qid:Q1488650"
+  ],
+  "member_qids": [
+    "Q1488650"
+  ],
+  "official_websites": [
+    "http://www.gabler-saliter-bank.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gabler-saliter-bank.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

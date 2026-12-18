@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Emil Banca",
+    "EMILBANCA"
+  ],
+  "all_legitimate_domains": [
+    "emilbanca.it"
+  ],
+  "direct_domains": [
+    "emilbanca.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "emilbanca.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/76d85583fba343c4b831cdc41a499e1091e56ee062e158d3e554e99b8be71df9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "76d85583fba343c4b831cdc41a499e1091e56ee062e158d3e554e99b8be71df9",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Emil Banca",
+      "source_name": "legacy",
+      "source_qid": "Q126909446",
+      "source_role": "BASE",
+      "source_asset_path": "assets/76d85583fba343c4b831cdc41a499e1091e56ee062e158d3e554e99b8be71df9.png"
+    },
+    {
+      "asset_path": "logos/9e58e48cab62e4a43393e78b96078247e8f2a30328c9acf2a9f99f64f5f220dc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9e58e48cab62e4a43393e78b96078247e8f2a30328c9acf2a9f99f64f5f220dc",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Emil Banca",
+      "source_name": "legacy",
+      "source_qid": "Q126909446",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9e58e48cab62e4a43393e78b96078247e8f2a30328c9acf2a9f99f64f5f220dc.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q126909446",
+  "lookup_name": "Emil Banca",
+  "member_canonical_brand_ids": [
+    "qid:Q126909446"
+  ],
+  "member_qids": [
+    "Q126909446"
+  ],
+  "official_websites": [
+    "https://www.emilbanca.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "emilbanca.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

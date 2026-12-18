@@ -1,0 +1,56 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q483959",
+  "member_canonical_brand_ids": [
+    "qid:Q483959"
+  ],
+  "member_qids": [
+    "Q483959"
+  ],
+  "source_assets": [
+    "https://newsroom.paypal-corp.com/download/PayPal-Logo-Black-2024.zip#Logo - Black/PayPal-Logo-Black-RGB.png",
+    "https://newsroom.paypal-corp.com/download/PayPal-Logo-Black-2024.zip#Logo - Black/PayPal-Logo-Black-White-RGB.png",
+    "https://newsroom.paypal-corp.com/download/PayPal-Logo-White-2024.zip#Logo - White/PayPal-Logo-White-Black-RGB.png",
+    "https://newsroom.paypal-corp.com/download/PayPal-Logo-White-2024.zip#Logo - White/PayPal-Logo-White-RGB.png",
+    "https://newsroom.paypal-corp.com/download/PayPal-Monogram-Logo-2024.zip#Monogram/PayPal-Monogram-FullColor-Black-RGB.png",
+    "https://newsroom.paypal-corp.com/download/PayPal-Monogram-Logo-2024.zip#Monogram/PayPal-Monogram-FullColor-RGB.png",
+    "https://newsroom.paypal-corp.com/download/PayPal-Monogram-Logo-2024.zip#Monogram/PayPal-Monogram-FullColor-White-RGB.png"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q483959",
+      "revision_id": 2550188335,
+      "languages": [
+        "en",
+        "vi"
+      ],
+      "note": "Canonical name plus English and Vietnamese aliases; domain-like aliases retained as published. TheFacebook is historical."
+    }
+  ],
+  "logo_sources": [
+    {
+      "file": "PayPal-Logo-Black-2024.zip",
+      "url": "https://newsroom.paypal-corp.com/download/PayPal-Logo-Black-2024.zip",
+      "page": "https://newsroom.paypal-corp.com/media-resources"
+    },
+    {
+      "file": "PayPal-Logo-White-2024.zip",
+      "url": "https://newsroom.paypal-corp.com/download/PayPal-Logo-White-2024.zip",
+      "page": "https://newsroom.paypal-corp.com/media-resources"
+    },
+    {
+      "file": "PayPal-Monogram-Logo-2024.zip",
+      "url": "https://newsroom.paypal-corp.com/download/PayPal-Monogram-Logo-2024.zip",
+      "page": "https://newsroom.paypal-corp.com/media-resources"
+    }
+  ],
+  "notes": [
+    "Primary website domain only; not a comprehensive domain inventory.",
+    "Official logo bytes preserved; no feature vectors included.",
+    "PayPal refers to the payment service; subsidiary brands are not included."
+  ]
+}

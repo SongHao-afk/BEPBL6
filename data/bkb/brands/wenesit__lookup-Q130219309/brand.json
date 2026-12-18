@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Wenesit"
+  ],
+  "all_legitimate_domains": [
+    "wenesit.rsn-medienagentur.de"
+  ],
+  "direct_domains": [
+    "wenesit.rsn-medienagentur.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wenesit.rsn-medienagentur.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9e766e900c0cf4433332746e8c7f6b078017f05166ca97f2b896d6c707679fc9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9e766e900c0cf4433332746e8c7f6b078017f05166ca97f2b896d6c707679fc9",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q130219309",
+      "source_name": "legacy",
+      "source_qid": "Q130219309",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9e766e900c0cf4433332746e8c7f6b078017f05166ca97f2b896d6c707679fc9.png"
+    },
+    {
+      "asset_path": "logos/c00ff22f06eb8c545e255f335c9dd0186e2bbf61586820fa2cee8bd2044b006e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c00ff22f06eb8c545e255f335c9dd0186e2bbf61586820fa2cee8bd2044b006e",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Q130219309",
+      "source_name": "legacy",
+      "source_qid": "Q130219309",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c00ff22f06eb8c545e255f335c9dd0186e2bbf61586820fa2cee8bd2044b006e.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q130219309",
+  "lookup_name": "Wenesit",
+  "member_canonical_brand_ids": [
+    "qid:Q130219309"
+  ],
+  "member_qids": [
+    "Q130219309"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/20180823005556/http://wenesit.rsn-medienagentur.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

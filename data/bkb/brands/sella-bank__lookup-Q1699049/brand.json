@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Sella Bank"
+  ],
+  "all_legitimate_domains": [
+    "sella.ch"
+  ],
+  "direct_domains": [
+    "sella.ch"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sella.ch",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c8bef236a97a25050318cec0623110ceb773fb432e3871d1d7a37adf3dfbd057.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "c8bef236a97a25050318cec0623110ceb773fb432e3871d1d7a37adf3dfbd057",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q1699049",
+      "source_name": "legacy",
+      "source_qid": "Q1699049",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c8bef236a97a25050318cec0623110ceb773fb432e3871d1d7a37adf3dfbd057.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "d6e2f1d30199bdfca201939094c13ac49674bce30ed179039b77510194c6dd44"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1699049",
+  "lookup_name": "Sella Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q1699049"
+  ],
+  "member_qids": [
+    "Q1699049"
+  ],
+  "official_websites": [
+    "http://www.sella.ch/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sella.ch"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

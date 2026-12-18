@@ -1,0 +1,54 @@
+{
+  "aliases": [
+    "AMD Silo AI",
+    "Silo AI",
+    "Silo AI Oy",
+    "Silo.ai"
+  ],
+  "all_legitimate_domains": [
+    "amd.com"
+  ],
+  "direct_domains": [
+    "amd.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "amd.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/637d36ef706c905033ec2de7023b78918bfd2c4e740ad108e2c34461fa17b820.svg",
+      "sha256": "637d36ef706c905033ec2de7023b78918bfd2c4e740ad108e2c34461fa17b820",
+      "source_url": "https://www.amd.com/content/dam/code/images/header/amd-header-logo.svg",
+      "source_page": "https://www.amd.com/en.html",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "SVG"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q126286029",
+  "lookup_name": "Silo AI",
+  "member_canonical_brand_ids": [
+    "qid:Q126286029"
+  ],
+  "member_qids": [
+    "Q126286029"
+  ],
+  "official_websites": [
+    "https://www.amd.com/en/solutions/ai/silo-ai.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amd.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

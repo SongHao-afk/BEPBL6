@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "EarnIn"
+  ],
+  "all_legitimate_domains": [
+    "earnin.com"
+  ],
+  "direct_domains": [
+    "earnin.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "earnin.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "09a2ee6a0d4e9648ff8d478412b8bfcaf3d1f5dc94e63adb58b24ecad8c1db1a"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q105393657",
+  "lookup_name": "EarnIn",
+  "member_canonical_brand_ids": [
+    "qid:Q105393657"
+  ],
+  "member_qids": [
+    "Q105393657"
+  ],
+  "official_websites": [
+    "https://www.earnin.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "earnin.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

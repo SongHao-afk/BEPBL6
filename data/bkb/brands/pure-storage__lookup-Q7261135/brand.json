@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Everpure",
+    "Everpure, Inc.",
+    "Pure Storage",
+    "Pure Storage, Inc.",
+    "پیور استورج",
+    "ピュア・ストレージ",
+    "퓨어스토리지"
+  ],
+  "all_legitimate_domains": [
+    "purestorage.com"
+  ],
+  "direct_domains": [
+    "purestorage.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "purestorage.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/914f58f15f600ac3764a2a9391c2add3a8261a21d437e2d014dbbef75d768cd0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "914f58f15f600ac3764a2a9391c2add3a8261a21d437e2d014dbbef75d768cd0",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Pure Storage",
+      "source_name": "legacy",
+      "source_qid": "Q7261135",
+      "source_role": "BASE",
+      "source_asset_path": "assets/914f58f15f600ac3764a2a9391c2add3a8261a21d437e2d014dbbef75d768cd0.svg"
+    },
+    {
+      "asset_path": "logos/cfb31f9b04638141744d766f11601aa904d51f293056bf6142ceab0df71f1fa2.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "cfb31f9b04638141744d766f11601aa904d51f293056bf6142ceab0df71f1fa2",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Pure Storage",
+      "source_name": "legacy",
+      "source_qid": "Q7261135",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cfb31f9b04638141744d766f11601aa904d51f293056bf6142ceab0df71f1fa2.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7261135",
+  "lookup_name": "Pure Storage",
+  "member_canonical_brand_ids": [
+    "qid:Q7261135"
+  ],
+  "member_qids": [
+    "Q7261135"
+  ],
+  "official_websites": [
+    "https://www.purestorage.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "purestorage.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

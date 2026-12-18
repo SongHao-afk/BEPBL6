@@ -1,0 +1,77 @@
+{
+  "aliases": [
+    "ARTO",
+    "Bank Artos Indonesia",
+    "Bank Jago",
+    "Bank Jago Tbk.",
+    "Bankartos.co.id",
+    "PT Bank Artos Indonesia Tbk",
+    "PT Bank Jago Tbk."
+  ],
+  "all_legitimate_domains": [
+    "bankartos.co.id",
+    "jago.com"
+  ],
+  "direct_domains": [
+    "bankartos.co.id",
+    "jago.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bankartos.co.id",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "jago.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/324a51938e64247e002eb741d64e64237b79584dedf909031326bcce2d1bdf23.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "324a51938e64247e002eb741d64e64237b79584dedf909031326bcce2d1bdf23",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Bank Jago",
+      "source_name": "legacy",
+      "source_qid": "Q12474471",
+      "source_role": "BASE",
+      "source_asset_path": "assets/324a51938e64247e002eb741d64e64237b79584dedf909031326bcce2d1bdf23.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q12474471",
+  "lookup_name": "Bank Jago",
+  "member_canonical_brand_ids": [
+    "qid:Q12474471"
+  ],
+  "member_qids": [
+    "Q12474471"
+  ],
+  "official_websites": [
+    "http://www.bankartos.co.id",
+    "https://www.jago.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bankartos.co.id",
+    "jago.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

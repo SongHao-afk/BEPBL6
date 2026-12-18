@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Grupo financeiro Shinhan",
+    "Shinhan Bank",
+    "Шинхан Банк",
+    "شنہان بینک",
+    "شینهان بانک",
+    "新韓銀行",
+    "新韩银行",
+    "신한은행"
+  ],
+  "all_legitimate_domains": [
+    "shinhan.com"
+  ],
+  "direct_domains": [
+    "shinhan.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "shinhan.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0d5dde9c7d8bc7281ee2e101b495ef56e475d72739b29c36f832d30f34b01806.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0d5dde9c7d8bc7281ee2e101b495ef56e475d72739b29c36f832d30f34b01806",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Shinhan Bank",
+      "source_name": "legacy",
+      "source_qid": "Q487230",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0d5dde9c7d8bc7281ee2e101b495ef56e475d72739b29c36f832d30f34b01806.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q487230",
+  "lookup_name": "Shinhan Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q487230"
+  ],
+  "member_qids": [
+    "Q487230"
+  ],
+  "official_websites": [
+    "https://www.shinhan.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "shinhan.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

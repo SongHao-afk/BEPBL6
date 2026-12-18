@@ -1,0 +1,128 @@
+{
+  "aliases": [
+    "Circles.Life"
+  ],
+  "all_legitimate_domains": [
+    "circles.co",
+    "circles.life"
+  ],
+  "direct_domains": [
+    "circles.co",
+    "circles.life"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "circles.co",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "circles.life",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2283f65ec0a4ae3910bf3ef734edfac4f92afea15208f270510ed143e986de52.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2283f65ec0a4ae3910bf3ef734edfac4f92afea15208f270510ed143e986de52",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Circles.Life",
+      "source_name": "legacy",
+      "source_qid": "Q24882795",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2283f65ec0a4ae3910bf3ef734edfac4f92afea15208f270510ed143e986de52.png"
+    },
+    {
+      "asset_path": "logos/50eda13e0c48704a51c0645657b5827c5dcbbb7d3c04160107426df1763b3444.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "50eda13e0c48704a51c0645657b5827c5dcbbb7d3c04160107426df1763b3444",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Circles.Life",
+      "source_name": "legacy",
+      "source_qid": "Q24882795",
+      "source_role": "BASE",
+      "source_asset_path": "assets/50eda13e0c48704a51c0645657b5827c5dcbbb7d3c04160107426df1763b3444.png"
+    },
+    {
+      "asset_path": "logos/976c220804657c72b39e70e486df2a3480ecbba795aee1a4e4ccd737aa0e6163.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "976c220804657c72b39e70e486df2a3480ecbba795aee1a4e4ccd737aa0e6163",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Circles.Life",
+      "source_name": "legacy",
+      "source_qid": "Q24882795",
+      "source_role": "BASE",
+      "source_asset_path": "assets/976c220804657c72b39e70e486df2a3480ecbba795aee1a4e4ccd737aa0e6163.png"
+    },
+    {
+      "asset_path": "logos/fafd3b7fba60cb04618b9dba3d358663a00777b40700b9e61d91138026a4bb06.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "fafd3b7fba60cb04618b9dba3d358663a00777b40700b9e61d91138026a4bb06",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Circles.Life",
+      "source_name": "legacy",
+      "source_qid": "Q24882795",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fafd3b7fba60cb04618b9dba3d358663a00777b40700b9e61d91138026a4bb06.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q24882795",
+  "lookup_name": "Circles.Life",
+  "member_canonical_brand_ids": [
+    "qid:Q24882795"
+  ],
+  "member_qids": [
+    "Q24882795"
+  ],
+  "official_websites": [
+    "https://circles.co/",
+    "https://www.circles.life/sg/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "circles.co",
+    "circles.life"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

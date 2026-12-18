@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Bankia Bank",
+    "Santander Consumer Bank"
+  ],
+  "all_legitimate_domains": [
+    "santanderconsumer.no"
+  ],
+  "direct_domains": [
+    "santanderconsumer.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "santanderconsumer.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3ecfff6429bc48679ac68adebd64b31beaefa96cc9563f14f04d5600c14c1f4c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3ecfff6429bc48679ac68adebd64b31beaefa96cc9563f14f04d5600c14c1f4c",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Santander Consumer Bank",
+      "source_name": "legacy",
+      "source_qid": "Q113774106",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3ecfff6429bc48679ac68adebd64b31beaefa96cc9563f14f04d5600c14c1f4c.svg"
+    },
+    {
+      "asset_path": "logos/7f9b5aa8e22e20d296403d64a4633b42bc7e72fada19cfc485bc7414299a5cad.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "7f9b5aa8e22e20d296403d64a4633b42bc7e72fada19cfc485bc7414299a5cad",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Santander Consumer Bank",
+      "source_name": "legacy",
+      "source_qid": "Q113774106",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7f9b5aa8e22e20d296403d64a4633b42bc7e72fada19cfc485bc7414299a5cad.png"
+    },
+    {
+      "asset_path": "logos/7fc7afb18c5eb7c5f990f6d2e61ff4a452124ff7a8d9b1334189753ac16be896.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "7fc7afb18c5eb7c5f990f6d2e61ff4a452124ff7a8d9b1334189753ac16be896",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Santander Consumer Bank",
+      "source_name": "legacy",
+      "source_qid": "Q113774106",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7fc7afb18c5eb7c5f990f6d2e61ff4a452124ff7a8d9b1334189753ac16be896.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q113774106",
+  "lookup_name": "Santander Consumer Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q113774106"
+  ],
+  "member_qids": [
+    "Q113774106"
+  ],
+  "official_websites": [
+    "https://www.santanderconsumer.no/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "santanderconsumer.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

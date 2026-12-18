@@ -1,0 +1,86 @@
+{
+  "aliases": [
+    "Le.com",
+    "Leshi Internet Information and Technology Corp., Beijing",
+    "ال‌ای دات کام",
+    "乐视网",
+    "乐视视频",
+    "楽視網信息技術（北京）股フン有限公司",
+    "楽視視頻",
+    "樂視"
+  ],
+  "all_legitimate_domains": [
+    "le.com"
+  ],
+  "direct_domains": [
+    "le.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "le.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/10c2a74e62476e1ea89a110c03a1fdf02f926f183500492900e76389d7005ea0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "10c2a74e62476e1ea89a110c03a1fdf02f926f183500492900e76389d7005ea0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Le.com",
+      "source_name": "legacy",
+      "source_qid": "Q27808154",
+      "source_role": "BASE",
+      "source_asset_path": "assets/10c2a74e62476e1ea89a110c03a1fdf02f926f183500492900e76389d7005ea0.png"
+    },
+    {
+      "asset_path": "logos/cd1b1467892030cb8088d443e6d9febcee904113371ad60e1dee8617cd1ce448.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "cd1b1467892030cb8088d443e6d9febcee904113371ad60e1dee8617cd1ce448",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Le.com",
+      "source_name": "legacy",
+      "source_qid": "Q27808154",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cd1b1467892030cb8088d443e6d9febcee904113371ad60e1dee8617cd1ce448.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27808154",
+  "lookup_name": "Le.com",
+  "member_canonical_brand_ids": [
+    "qid:Q27808154"
+  ],
+  "member_qids": [
+    "Q27808154"
+  ],
+  "official_websites": [
+    "http://www.le.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "le.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

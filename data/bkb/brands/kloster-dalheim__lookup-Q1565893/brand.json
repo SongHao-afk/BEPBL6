@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "Augustinerchorherrenstift Dalheim",
+    "Coenobium Dalhemense",
+    "Dalheim Manastırı, Lichtenau",
+    "Kloster Dalheim",
+    "Landesmuseum für Klosterkultur"
+  ],
+  "all_legitimate_domains": [
+    "lwl.org"
+  ],
+  "direct_domains": [
+    "lwl.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lwl.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/bec1f5ea1abcb01dc73b84025a628f7fd2cdbf95494ed0326d3789f5a2aa27ff.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "bec1f5ea1abcb01dc73b84025a628f7fd2cdbf95494ed0326d3789f5a2aa27ff",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Kloster Dalheim",
+      "source_name": "legacy",
+      "source_qid": "Q1565893",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bec1f5ea1abcb01dc73b84025a628f7fd2cdbf95494ed0326d3789f5a2aa27ff.jpg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "9ec602c6001ffb46a0e36f0c45ce5536bce9e7160648020b294b3fbb38e58c49"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1565893",
+  "lookup_name": "Kloster Dalheim",
+  "member_canonical_brand_ids": [
+    "qid:Q1565893"
+  ],
+  "member_qids": [
+    "Q1565893"
+  ],
+  "official_websites": [
+    "https://www.lwl.org/LWL/Kultur/kloster-dalheim/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lwl.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

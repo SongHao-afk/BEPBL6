@@ -1,0 +1,111 @@
+{
+  "aliases": [
+    "Amazon MP3",
+    "Amazon Music",
+    "Amazon Prime Music",
+    "music.amazon.com",
+    "Prime Music",
+    "אמזון MP3",
+    "אמזון מיוזיק",
+    "آمازون میوزیک",
+    "أمازون ميوزك",
+    "亚马逊MP3",
+    "亚马逊音乐",
+    "亞馬遜MP3",
+    "亞馬遜音樂",
+    "아마존 뮤직"
+  ],
+  "all_legitimate_domains": [
+    "music.amazon.com"
+  ],
+  "direct_domains": [
+    "music.amazon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "music.amazon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/503ba4da2201a3a0519112ed8f26a703c6c96e792279f6831648c8f76d1a2f1c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "503ba4da2201a3a0519112ed8f26a703c6c96e792279f6831648c8f76d1a2f1c",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Amazon Music",
+      "source_name": "legacy",
+      "source_qid": "Q4740860",
+      "source_role": "BASE",
+      "source_asset_path": "assets/503ba4da2201a3a0519112ed8f26a703c6c96e792279f6831648c8f76d1a2f1c.svg"
+    },
+    {
+      "asset_path": "logos/87d2482692499772f8af61a6118fda7d1357d7c63c711c3b3dedee7b4bc67d09.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "87d2482692499772f8af61a6118fda7d1357d7c63c711c3b3dedee7b4bc67d09",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Amazon Music",
+      "source_name": "legacy",
+      "source_qid": "Q4740860",
+      "source_role": "BASE",
+      "source_asset_path": "assets/87d2482692499772f8af61a6118fda7d1357d7c63c711c3b3dedee7b4bc67d09.svg"
+    },
+    {
+      "asset_path": "logos/9a6cdd2eaa44353c9ed17b6cce1f1283537d444f9aae7b8412bfc82c7ab8673f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9a6cdd2eaa44353c9ed17b6cce1f1283537d444f9aae7b8412bfc82c7ab8673f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Amazon Music",
+      "source_name": "legacy",
+      "source_qid": "Q4740860",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9a6cdd2eaa44353c9ed17b6cce1f1283537d444f9aae7b8412bfc82c7ab8673f.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4740860",
+  "lookup_name": "Amazon Music",
+  "member_canonical_brand_ids": [
+    "qid:Q4740860"
+  ],
+  "member_qids": [
+    "Q4740860"
+  ],
+  "official_websites": [
+    "https://music.amazon.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amazon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

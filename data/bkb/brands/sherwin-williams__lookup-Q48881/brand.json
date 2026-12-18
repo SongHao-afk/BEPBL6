@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "Sherwin Williams",
+    "Sherwin-Williams",
+    "Sherwin-Williams Company",
+    "Sherwin-Williams Paints, Stains, Supplies and Coating Solutions",
+    "SHW",
+    "The Sherwin-Williams Company",
+    "شروین-ویلیامز",
+    "شیرون-ولیمز",
+    "シャーウィン・ウィリアムズ",
+    "捨溫-威廉斯",
+    "舍溫-威廉斯",
+    "셔윈-윌리엄스 컴퍼니",
+    "셔윈윌리암스"
+  ],
+  "all_legitimate_domains": [
+    "sherwin-williams.com"
+  ],
+  "direct_domains": [
+    "sherwin-williams.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sherwin-williams.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/44b8610d15edbc3d3cab76fa0c560515e77b591148c0838b72382d9c72cce6b4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "44b8610d15edbc3d3cab76fa0c560515e77b591148c0838b72382d9c72cce6b4",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Sherwin-Williams",
+      "source_name": "legacy",
+      "source_qid": "Q48881",
+      "source_role": "BASE",
+      "source_asset_path": "assets/44b8610d15edbc3d3cab76fa0c560515e77b591148c0838b72382d9c72cce6b4.png"
+    },
+    {
+      "asset_path": "logos/a055372f11c172e29e23bc888ec2eedbfffa37a543f316858b88d878966a24c4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a055372f11c172e29e23bc888ec2eedbfffa37a543f316858b88d878966a24c4",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Sherwin-Williams",
+      "source_name": "legacy",
+      "source_qid": "Q48881",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a055372f11c172e29e23bc888ec2eedbfffa37a543f316858b88d878966a24c4.svg"
+    },
+    {
+      "asset_path": "logos/d20e72322ce775ffbc90bde1b2d4970542245c9ec486493cae693bbfd76ba7ee.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d20e72322ce775ffbc90bde1b2d4970542245c9ec486493cae693bbfd76ba7ee",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Sherwin-Williams",
+      "source_name": "legacy",
+      "source_qid": "Q48881",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d20e72322ce775ffbc90bde1b2d4970542245c9ec486493cae693bbfd76ba7ee.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q48881",
+  "lookup_name": "Sherwin-Williams",
+  "member_canonical_brand_ids": [
+    "qid:Q48881"
+  ],
+  "member_qids": [
+    "Q48881"
+  ],
+  "official_websites": [
+    "https://www.sherwin-williams.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sherwin-williams.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

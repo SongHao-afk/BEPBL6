@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "PetsHotel"
+  ],
+  "all_legitimate_domains": [
+    "services.petsmart.com"
+  ],
+  "direct_domains": [
+    "services.petsmart.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "services.petsmart.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e2859ed9eb2017451e2f74d250dcc4644d161fcf172c7ea274f74bff253d61d7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e2859ed9eb2017451e2f74d250dcc4644d161fcf172c7ea274f74bff253d61d7",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "PetsHotel",
+      "source_name": "legacy",
+      "source_qid": "Q67141961",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e2859ed9eb2017451e2f74d250dcc4644d161fcf172c7ea274f74bff253d61d7.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q67141961",
+  "lookup_name": "PetsHotel",
+  "member_canonical_brand_ids": [
+    "qid:Q67141961"
+  ],
+  "member_qids": [
+    "Q67141961"
+  ],
+  "official_websites": [
+    "https://services.petsmart.com/petshotel"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "petsmart.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

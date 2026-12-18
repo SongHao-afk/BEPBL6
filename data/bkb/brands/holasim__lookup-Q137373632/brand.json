@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "HOLASIM"
+  ],
+  "all_legitimate_domains": [
+    "holasim.com"
+  ],
+  "direct_domains": [
+    "holasim.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "holasim.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1a82be8fe6cc607c63057e0460d81c0454d1c66fc085a015b729f5d171851788.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1a82be8fe6cc607c63057e0460d81c0454d1c66fc085a015b729f5d171851788",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "HOLASIM",
+      "source_name": "legacy",
+      "source_qid": "Q137373632",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1a82be8fe6cc607c63057e0460d81c0454d1c66fc085a015b729f5d171851788.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q137373632",
+  "lookup_name": "HOLASIM",
+  "member_canonical_brand_ids": [
+    "qid:Q137373632"
+  ],
+  "member_qids": [
+    "Q137373632"
+  ],
+  "official_websites": [
+    "https://holasim.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "holasim.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

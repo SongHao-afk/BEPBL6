@@ -1,0 +1,73 @@
+{
+  "aliases": [
+    "Jefferson-Pilot",
+    "Lincoln Financial Group",
+    "Lincoln National",
+    "Lincoln National Corporation",
+    "The Lincoln National Life Insurance Company - Separate Account BL3",
+    "شرکت لینکلن نشنال",
+    "لنکن نیشنل کارپوریشن",
+    "لینکولن نشنال قورومو",
+    "リンカーン・ナショナル"
+  ],
+  "all_legitimate_domains": [
+    "lincolnfinancial.com"
+  ],
+  "direct_domains": [
+    "lincolnfinancial.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lincolnfinancial.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1830da1dd34b001fefe59f960ee15122917f12467b833da2bd707e724dcf5757.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1830da1dd34b001fefe59f960ee15122917f12467b833da2bd707e724dcf5757",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Lincoln National Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q1825763",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1830da1dd34b001fefe59f960ee15122917f12467b833da2bd707e724dcf5757.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "5ccdef395f3560c6d03d8471cc80daed5f9d6ffb491a62290f64c4df834878aa"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1825763",
+  "lookup_name": "Lincoln National Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q1825763"
+  ],
+  "member_qids": [
+    "Q1825763"
+  ],
+  "official_websites": [
+    "https://www.lincolnfinancial.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lincolnfinancial.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

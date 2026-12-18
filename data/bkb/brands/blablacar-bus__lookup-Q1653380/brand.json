@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "BlaBlaBus",
+    "BlaBlaCar Bus",
+    "IDbus",
+    "Ouibus",
+    "ブラブラカー・バス",
+    "布拉布拉巴士"
+  ],
+  "all_legitimate_domains": [
+    "blablacar.fr"
+  ],
+  "direct_domains": [
+    "blablacar.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "blablacar.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ab6d28432a46cdce1666c8c38a97b0ea14dca99eae818b75fa9f4db91f63e612.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ab6d28432a46cdce1666c8c38a97b0ea14dca99eae818b75fa9f4db91f63e612",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "BlaBlaCar Bus",
+      "source_name": "legacy",
+      "source_qid": "Q1653380",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ab6d28432a46cdce1666c8c38a97b0ea14dca99eae818b75fa9f4db91f63e612.svg"
+    },
+    {
+      "asset_path": "logos/c4c1cb4447cf427cdf9c15b729afe640de5a95cdd1cf4f04c6b221203fc232b4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c4c1cb4447cf427cdf9c15b729afe640de5a95cdd1cf4f04c6b221203fc232b4",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "BlaBlaCar Bus",
+      "source_name": "legacy",
+      "source_qid": "Q1653380",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c4c1cb4447cf427cdf9c15b729afe640de5a95cdd1cf4f04c6b221203fc232b4.svg"
+    },
+    {
+      "asset_path": "logos/cf22b7808f2a916e9f6955d7baf56f8d7dbb4e8fbd3e69383250dbaa316f6f99.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "cf22b7808f2a916e9f6955d7baf56f8d7dbb4e8fbd3e69383250dbaa316f6f99",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "BlaBlaCar Bus",
+      "source_name": "legacy",
+      "source_qid": "Q1653380",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cf22b7808f2a916e9f6955d7baf56f8d7dbb4e8fbd3e69383250dbaa316f6f99.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1653380",
+  "lookup_name": "BlaBlaCar Bus",
+  "member_canonical_brand_ids": [
+    "qid:Q1653380"
+  ],
+  "member_qids": [
+    "Q1653380"
+  ],
+  "official_websites": [
+    "https://www.blablacar.fr/bus"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "blablacar.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

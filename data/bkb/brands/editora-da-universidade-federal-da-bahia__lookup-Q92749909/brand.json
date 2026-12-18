@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Editora da UFBA",
+    "Editora da Universidade Federal da Bahia",
+    "EDUFBA"
+  ],
+  "all_legitimate_domains": [
+    "edufba.ufba.br"
+  ],
+  "direct_domains": [
+    "edufba.ufba.br"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "edufba.ufba.br",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/57c126cc8b45a173fd0578a83efc9f7d6525f9d7a41a5d87668abaa69c067880.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "57c126cc8b45a173fd0578a83efc9f7d6525f9d7a41a5d87668abaa69c067880",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Editora da Universidade Federal da Bahia",
+      "source_name": "legacy",
+      "source_qid": "Q92749909",
+      "source_role": "BASE",
+      "source_asset_path": "assets/57c126cc8b45a173fd0578a83efc9f7d6525f9d7a41a5d87668abaa69c067880.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q92749909",
+  "lookup_name": "Editora da Universidade Federal da Bahia",
+  "member_canonical_brand_ids": [
+    "qid:Q92749909"
+  ],
+  "member_qids": [
+    "Q92749909"
+  ],
+  "official_websites": [
+    "http://www.edufba.ufba.br/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ufba.br"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

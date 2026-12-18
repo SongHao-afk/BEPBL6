@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Kyoto Chuo Shinkin Bank",
+    "中信",
+    "京都中信",
+    "京都中央信用金库",
+    "京都中央信用金庫"
+  ],
+  "all_legitimate_domains": [
+    "chushin.co.jp"
+  ],
+  "direct_domains": [
+    "chushin.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "chushin.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/605d3e9ce963847fdaa8e4c1e8b86f3e5fcd65019d51eabd232ad96082fdb5ea.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "605d3e9ce963847fdaa8e4c1e8b86f3e5fcd65019d51eabd232ad96082fdb5ea",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Kyoto Chuo Shinkin Bank",
+      "source_name": "legacy",
+      "source_qid": "Q11374844",
+      "source_role": "BASE",
+      "source_asset_path": "assets/605d3e9ce963847fdaa8e4c1e8b86f3e5fcd65019d51eabd232ad96082fdb5ea.svg"
+    },
+    {
+      "asset_path": "logos/c783b9e76defa6478e0014d63fa60d789f1024c12704c01dca5ae2caebd2bb48.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c783b9e76defa6478e0014d63fa60d789f1024c12704c01dca5ae2caebd2bb48",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Kyoto Chuo Shinkin Bank",
+      "source_name": "legacy",
+      "source_qid": "Q11374844",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c783b9e76defa6478e0014d63fa60d789f1024c12704c01dca5ae2caebd2bb48.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11374844",
+  "lookup_name": "Kyoto Chuo Shinkin Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q11374844"
+  ],
+  "member_qids": [
+    "Q11374844"
+  ],
+  "official_websites": [
+    "https://www.chushin.co.jp"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "chushin.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

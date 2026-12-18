@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "Ann Inc.",
+    "Ann Taylor",
+    "Энн Тейлор",
+    "این انک",
+    "অ্যান টেলর",
+    "アン・テイラー (衣料品販売)",
+    "安·泰勒"
+  ],
+  "all_legitimate_domains": [
+    "anntaylor.com"
+  ],
+  "direct_domains": [
+    "anntaylor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "anntaylor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3b9af24834757912e8c45a53985dd6c30d5ac9f384351851b346fa4b29d8a0fa.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3b9af24834757912e8c45a53985dd6c30d5ac9f384351851b346fa4b29d8a0fa",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Ann Taylor",
+      "source_name": "legacy",
+      "source_qid": "Q4766699",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3b9af24834757912e8c45a53985dd6c30d5ac9f384351851b346fa4b29d8a0fa.svg"
+    },
+    {
+      "asset_path": "logos/44a8f2247a1fb9e2a76d4174afdb1f84e11a0bf52119adb914c3cebf89dc52f1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "44a8f2247a1fb9e2a76d4174afdb1f84e11a0bf52119adb914c3cebf89dc52f1",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Ann Taylor",
+      "source_name": "legacy",
+      "source_qid": "Q4766699",
+      "source_role": "BASE",
+      "source_asset_path": "assets/44a8f2247a1fb9e2a76d4174afdb1f84e11a0bf52119adb914c3cebf89dc52f1.svg"
+    },
+    {
+      "asset_path": "logos/8d235b3e2ddbbedcf74a6e5ef06b472c89e8170fc8963fb002caa887cf0b8001.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8d235b3e2ddbbedcf74a6e5ef06b472c89e8170fc8963fb002caa887cf0b8001",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Ann Taylor",
+      "source_name": "legacy",
+      "source_qid": "Q4766699",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8d235b3e2ddbbedcf74a6e5ef06b472c89e8170fc8963fb002caa887cf0b8001.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4766699",
+  "lookup_name": "Ann Taylor",
+  "member_canonical_brand_ids": [
+    "qid:Q4766699"
+  ],
+  "member_qids": [
+    "Q4766699"
+  ],
+  "official_websites": [
+    "https://www.anntaylor.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "anntaylor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

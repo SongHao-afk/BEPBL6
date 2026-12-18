@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Anadolubank",
+    "Anadolubank Anonim Şirketi",
+    "آنادولوبانک",
+    "بنك الأناضول"
+  ],
+  "all_legitimate_domains": [
+    "anadolubank.com.tr"
+  ],
+  "direct_domains": [
+    "anadolubank.com.tr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "anadolubank.com.tr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8a4a59a2129db55228b2c55f9da8bff20631f82b806d6cef805a95d2d10df21a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8a4a59a2129db55228b2c55f9da8bff20631f82b806d6cef805a95d2d10df21a",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Anadolubank",
+      "source_name": "legacy",
+      "source_qid": "Q4750773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8a4a59a2129db55228b2c55f9da8bff20631f82b806d6cef805a95d2d10df21a.svg"
+    },
+    {
+      "asset_path": "logos/c81e068932cd3204d0e4c17e8909e2f143eca11a9fa9a7533edca317bedb30a4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c81e068932cd3204d0e4c17e8909e2f143eca11a9fa9a7533edca317bedb30a4",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Anadolubank",
+      "source_name": "legacy",
+      "source_qid": "Q4750773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c81e068932cd3204d0e4c17e8909e2f143eca11a9fa9a7533edca317bedb30a4.svg"
+    },
+    {
+      "asset_path": "logos/ded0d40f0f5ace8654cce79803da44f7fc7fa5333049564c02a0b919a0ab57b4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ded0d40f0f5ace8654cce79803da44f7fc7fa5333049564c02a0b919a0ab57b4",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Anadolubank",
+      "source_name": "legacy",
+      "source_qid": "Q4750773",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ded0d40f0f5ace8654cce79803da44f7fc7fa5333049564c02a0b919a0ab57b4.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4750773",
+  "lookup_name": "Anadolubank",
+  "member_canonical_brand_ids": [
+    "qid:Q4750773"
+  ],
+  "member_qids": [
+    "Q4750773"
+  ],
+  "official_websites": [
+    "https://www.anadolubank.com.tr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "anadolubank.com.tr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

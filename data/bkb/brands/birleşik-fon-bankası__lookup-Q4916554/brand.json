@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "BFB",
+    "Birleşik Fon Bankası",
+    "Fon bankası",
+    "بنك الصناديق المتحدة",
+    "بیرلسیک فون بانکاسی"
+  ],
+  "all_legitimate_domains": [
+    "fonbank.com.tr"
+  ],
+  "direct_domains": [
+    "fonbank.com.tr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fonbank.com.tr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/534c74a4764d152fdcd296c3387833cfcb46b47295c3106fb3953c364e0ea11e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "534c74a4764d152fdcd296c3387833cfcb46b47295c3106fb3953c364e0ea11e",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Birleşik Fon Bankası",
+      "source_name": "legacy",
+      "source_qid": "Q4916554",
+      "source_role": "BASE",
+      "source_asset_path": "assets/534c74a4764d152fdcd296c3387833cfcb46b47295c3106fb3953c364e0ea11e.png"
+    },
+    {
+      "asset_path": "logos/55ee0afa2abd1c943ca8aea9f19918ef54b1a8f5136a7a22c13906a32b1f9e97.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "55ee0afa2abd1c943ca8aea9f19918ef54b1a8f5136a7a22c13906a32b1f9e97",
+      "source_extension": ".gif",
+      "source_file": "logo_04.gif",
+      "source_folder": "Birleşik Fon Bankası",
+      "source_name": "legacy",
+      "source_qid": "Q4916554",
+      "source_role": "BASE",
+      "source_asset_path": "assets/55ee0afa2abd1c943ca8aea9f19918ef54b1a8f5136a7a22c13906a32b1f9e97.gif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4916554",
+  "lookup_name": "Birleşik Fon Bankası",
+  "member_canonical_brand_ids": [
+    "qid:Q4916554"
+  ],
+  "member_qids": [
+    "Q4916554"
+  ],
+  "official_websites": [
+    "http://www.fonbank.com.tr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fonbank.com.tr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

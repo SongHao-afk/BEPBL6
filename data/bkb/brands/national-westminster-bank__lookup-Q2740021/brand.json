@@ -1,0 +1,94 @@
+{
+  "aliases": [
+    "Banco Nacional de Westminster",
+    "National Westminster Bank",
+    "National Westminster Bank Plc",
+    "National Westmister Bank",
+    "NatWest",
+    "NatWest Bank",
+    "بنك ويستمنستر الوطني",
+    "ناتوست",
+    "ন্যাটওয়েস্ট ব্যাংক",
+    "నాట్ వెస్ట్",
+    "ナショナル・ウエストミンスター銀行",
+    "ナットウェスト",
+    "ナットウエスト",
+    "国民威斯敏斯特银行",
+    "國民西敏銀行",
+    "내셔널 웨스트민스터 은행"
+  ],
+  "all_legitimate_domains": [
+    "natwest.com"
+  ],
+  "direct_domains": [
+    "natwest.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "natwest.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5b81aebccb799cd03c5e61d782dedf6fdc7c501722db0914e1f91f67c64cd165.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "5b81aebccb799cd03c5e61d782dedf6fdc7c501722db0914e1f91f67c64cd165",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "National Westminster Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2740021",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5b81aebccb799cd03c5e61d782dedf6fdc7c501722db0914e1f91f67c64cd165.svg"
+    },
+    {
+      "asset_path": "logos/c6ce36530e316afc2574123466d7aff22be8e31d27369fcb02b4d6e95d9a8830.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c6ce36530e316afc2574123466d7aff22be8e31d27369fcb02b4d6e95d9a8830",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "National Westminster Bank",
+      "source_name": "legacy",
+      "source_qid": "Q2740021",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c6ce36530e316afc2574123466d7aff22be8e31d27369fcb02b4d6e95d9a8830.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2740021",
+  "lookup_name": "National Westminster Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q2740021"
+  ],
+  "member_qids": [
+    "Q2740021"
+  ],
+  "official_websites": [
+    "https://www.natwest.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "natwest.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

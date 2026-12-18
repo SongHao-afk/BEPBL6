@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "J-VST",
+    "J-VST (Czechia)",
+    "J-VST, s.r.o."
+  ],
+  "all_legitimate_domains": [
+    "j-vst.wz.cz"
+  ],
+  "direct_domains": [
+    "j-vst.wz.cz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "j-vst.wz.cz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ba056454d5a5e302462597de6b192afa04d55a712083801668a0aa7db8313acc.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "ba056454d5a5e302462597de6b192afa04d55a712083801668a0aa7db8313acc",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "J-VST (Czechia)",
+      "source_name": "legacy",
+      "source_qid": "Q41567156",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ba056454d5a5e302462597de6b192afa04d55a712083801668a0aa7db8313acc.png"
+    },
+    {
+      "asset_path": "logos/ed07293cf2b32c01614ac94651c5b03c8aeab5b6a48cca19480e6ce8207697d7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ed07293cf2b32c01614ac94651c5b03c8aeab5b6a48cca19480e6ce8207697d7",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "J-VST (Czechia)",
+      "source_name": "legacy",
+      "source_qid": "Q41567156",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ed07293cf2b32c01614ac94651c5b03c8aeab5b6a48cca19480e6ce8207697d7.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q41567156",
+  "lookup_name": "J-VST (Czechia)",
+  "member_canonical_brand_ids": [
+    "qid:Q41567156"
+  ],
+  "member_qids": [
+    "Q41567156"
+  ],
+  "official_websites": [
+    "http://www.j-vst.wz.cz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wz.cz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

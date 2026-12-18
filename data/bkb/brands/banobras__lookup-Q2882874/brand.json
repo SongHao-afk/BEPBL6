@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Banco Nacional de Obras y Servicios Públicos",
+    "Banobras",
+    "Banque nationale de travaux et services publics"
+  ],
+  "all_legitimate_domains": [
+    "gob.mx"
+  ],
+  "direct_domains": [
+    "gob.mx"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gob.mx",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4acdae09fdf2cbc28486a4dff4fbbc9b8233a266c745e47b12231b73a71fe866.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4acdae09fdf2cbc28486a4dff4fbbc9b8233a266c745e47b12231b73a71fe866",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Banobras",
+      "source_name": "legacy",
+      "source_qid": "Q2882874",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4acdae09fdf2cbc28486a4dff4fbbc9b8233a266c745e47b12231b73a71fe866.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2882874",
+  "lookup_name": "Banobras",
+  "member_canonical_brand_ids": [
+    "qid:Q2882874"
+  ],
+  "member_qids": [
+    "Q2882874"
+  ],
+  "official_websites": [
+    "https://www.gob.mx/banobras"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gob.mx"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

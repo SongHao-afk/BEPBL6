@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "Help Scout",
+    "Help Scout PBC"
+  ],
+  "all_legitimate_domains": [
+    "helpscout.com"
+  ],
+  "direct_domains": [
+    "helpscout.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "helpscout.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "769efabf6460d57a3a5384368bdf66b9905ff134cdfd2031b0c1e13fcb094bf8"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q29096441",
+  "lookup_name": "Help Scout",
+  "member_canonical_brand_ids": [
+    "qid:Q29096441"
+  ],
+  "member_qids": [
+    "Q29096441"
+  ],
+  "official_websites": [
+    "https://www.helpscout.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "helpscout.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

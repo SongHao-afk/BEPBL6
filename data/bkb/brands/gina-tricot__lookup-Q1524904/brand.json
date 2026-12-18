@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Gina Tricot",
+    "Gina Tricot Forest",
+    "Ginatricot",
+    "Jörgen Appelqvist"
+  ],
+  "all_legitimate_domains": [
+    "ginatricot.com"
+  ],
+  "direct_domains": [
+    "ginatricot.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ginatricot.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b55c94f9527c04ab4f763bed2d4148e4b02e13024522962f5d39f229a72798f0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b55c94f9527c04ab4f763bed2d4148e4b02e13024522962f5d39f229a72798f0",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Gina Tricot",
+      "source_name": "legacy",
+      "source_qid": "Q1524904",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b55c94f9527c04ab4f763bed2d4148e4b02e13024522962f5d39f229a72798f0.svg"
+    },
+    {
+      "asset_path": "logos/c9ee8b5433d3e1ec782237b8ba6edea4c62c8286b2db6d197d098c8349c6be5d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c9ee8b5433d3e1ec782237b8ba6edea4c62c8286b2db6d197d098c8349c6be5d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Gina Tricot",
+      "source_name": "legacy",
+      "source_qid": "Q1524904",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c9ee8b5433d3e1ec782237b8ba6edea4c62c8286b2db6d197d098c8349c6be5d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1524904",
+  "lookup_name": "Gina Tricot",
+  "member_canonical_brand_ids": [
+    "qid:Q1524904"
+  ],
+  "member_qids": [
+    "Q1524904"
+  ],
+  "official_websites": [
+    "https://www.ginatricot.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ginatricot.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

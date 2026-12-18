@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Citadel Federal Credit Union"
+  ],
+  "all_legitimate_domains": [
+    "citadelbanking.com"
+  ],
+  "direct_domains": [
+    "citadelbanking.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "citadelbanking.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8986b860c91d8c02c753cea18e8d5d2549d04e9c1225b47566df057450e63e32.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8986b860c91d8c02c753cea18e8d5d2549d04e9c1225b47566df057450e63e32",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Citadel Federal Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q30590435",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8986b860c91d8c02c753cea18e8d5d2549d04e9c1225b47566df057450e63e32.svg"
+    },
+    {
+      "asset_path": "logos/fa6278ce4f07269029e7523ce16875a6a4fd506d892bdb4c749c0ff6d075394b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "fa6278ce4f07269029e7523ce16875a6a4fd506d892bdb4c749c0ff6d075394b",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Citadel Federal Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q30590435",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fa6278ce4f07269029e7523ce16875a6a4fd506d892bdb4c749c0ff6d075394b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30590435",
+  "lookup_name": "Citadel Federal Credit Union",
+  "member_canonical_brand_ids": [
+    "qid:Q30590435"
+  ],
+  "member_qids": [
+    "Q30590435"
+  ],
+  "official_websites": [
+    "https://www.citadelbanking.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "citadelbanking.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Boux Avenue",
+    "Boux Avenue Ltd."
+  ],
+  "all_legitimate_domains": [
+    "bouxavenue.com"
+  ],
+  "direct_domains": [
+    "bouxavenue.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bouxavenue.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1bdf9b46f44981ec7b5afe9004f0dda8f71a66acdd07274627f24eac63ad7c3e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1bdf9b46f44981ec7b5afe9004f0dda8f71a66acdd07274627f24eac63ad7c3e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Boux Avenue",
+      "source_name": "legacy",
+      "source_qid": "Q4950489",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1bdf9b46f44981ec7b5afe9004f0dda8f71a66acdd07274627f24eac63ad7c3e.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4950489",
+  "lookup_name": "Boux Avenue",
+  "member_canonical_brand_ids": [
+    "qid:Q4950489"
+  ],
+  "member_qids": [
+    "Q4950489"
+  ],
+  "official_websites": [
+    "http://www.bouxavenue.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bouxavenue.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

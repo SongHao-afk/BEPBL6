@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "T-Mobile Deutschland",
+    "T-Mobile Germany"
+  ],
+  "all_legitimate_domains": [
+    "t-mobile.de"
+  ],
+  "direct_domains": [
+    "t-mobile.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "t-mobile.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2e81a528140b785d016deb5a0e16933051633188c84d362482e65eba291d919e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2e81a528140b785d016deb5a0e16933051633188c84d362482e65eba291d919e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "T-Mobile Deutschland",
+      "source_name": "legacy",
+      "source_qid": "Q14912369",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2e81a528140b785d016deb5a0e16933051633188c84d362482e65eba291d919e.svg"
+    },
+    {
+      "asset_path": "logos/34a39037fb3e56cb96f05895ddbe7ff7fc7209946b1bebdc5a028f98ccf8dbb5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "34a39037fb3e56cb96f05895ddbe7ff7fc7209946b1bebdc5a028f98ccf8dbb5",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "T-Mobile Deutschland",
+      "source_name": "legacy",
+      "source_qid": "Q14912369",
+      "source_role": "BASE",
+      "source_asset_path": "assets/34a39037fb3e56cb96f05895ddbe7ff7fc7209946b1bebdc5a028f98ccf8dbb5.svg"
+    },
+    {
+      "asset_path": "logos/9c17edbbcf459884bd3e80eaaf3ab24e23d79eed51be6a20ac90f08f24f129e8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "9c17edbbcf459884bd3e80eaaf3ab24e23d79eed51be6a20ac90f08f24f129e8",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "T-Mobile Deutschland",
+      "source_name": "legacy",
+      "source_qid": "Q14912369",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9c17edbbcf459884bd3e80eaaf3ab24e23d79eed51be6a20ac90f08f24f129e8.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q14912369",
+  "lookup_name": "T-Mobile Deutschland",
+  "member_canonical_brand_ids": [
+    "qid:Q14912369"
+  ],
+  "member_qids": [
+    "Q14912369"
+  ],
+  "official_websites": [
+    "https://www.t-mobile.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "t-mobile.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

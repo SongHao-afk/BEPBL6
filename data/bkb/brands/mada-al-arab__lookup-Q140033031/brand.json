@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "Mada",
+    "Mada Al-Arab",
+    "Mada Al-Arab General Services Company",
+    "مدى العرب"
+  ],
+  "all_legitimate_domains": [
+    "mada.ps"
+  ],
+  "direct_domains": [
+    "mada.ps"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mada.ps",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1832bdcfc3cd0443c08e2a2577149add09bf6769c37854bf60fd42a73757a3bd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1832bdcfc3cd0443c08e2a2577149add09bf6769c37854bf60fd42a73757a3bd",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Mada Al-Arab",
+      "source_name": "legacy",
+      "source_qid": "Q140033031",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1832bdcfc3cd0443c08e2a2577149add09bf6769c37854bf60fd42a73757a3bd.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "864d7b99ce010f587ebe52b0935fecfa2a474eca780913677bea235b7c39d7eb"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140033031",
+  "lookup_name": "Mada Al-Arab",
+  "member_canonical_brand_ids": [
+    "qid:Q140033031"
+  ],
+  "member_qids": [
+    "Q140033031"
+  ],
+  "official_websites": [
+    "https://mada.ps/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mada.ps"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

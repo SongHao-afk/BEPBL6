@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Rezine"
+  ],
+  "all_legitimate_domains": [
+    "rezine.org"
+  ],
+  "direct_domains": [
+    "rezine.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "rezine.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/398fb73875b08a425fcad952122be63d840aff9d51d752720e954258043a4997.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "398fb73875b08a425fcad952122be63d840aff9d51d752720e954258043a4997",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q104403549",
+      "source_name": "legacy",
+      "source_qid": "Q104403549",
+      "source_role": "BASE",
+      "source_asset_path": "assets/398fb73875b08a425fcad952122be63d840aff9d51d752720e954258043a4997.png"
+    },
+    {
+      "asset_path": "logos/bd225a3eca341da0cba5bb96a283c84d13d97ad4302890c2420a43849e9a2500.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "bd225a3eca341da0cba5bb96a283c84d13d97ad4302890c2420a43849e9a2500",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q104403549",
+      "source_name": "legacy",
+      "source_qid": "Q104403549",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bd225a3eca341da0cba5bb96a283c84d13d97ad4302890c2420a43849e9a2500.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q104403549",
+  "lookup_name": "Rezine",
+  "member_canonical_brand_ids": [
+    "qid:Q104403549"
+  ],
+  "member_qids": [
+    "Q104403549"
+  ],
+  "official_websites": [
+    "https://www.rezine.org"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rezine.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

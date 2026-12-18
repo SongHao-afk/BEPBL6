@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "SKB",
+    "SKB Banka D.D. Ljubljana",
+    "SKBB"
+  ],
+  "all_legitimate_domains": [
+    "skb.si"
+  ],
+  "direct_domains": [
+    "skb.si"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "skb.si",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5639ffeae1fd23ecc04371b19c276df6a295cd06acde895ea592615d9ac509ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5639ffeae1fd23ecc04371b19c276df6a295cd06acde895ea592615d9ac509ed",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "SKB Banka D.D. Ljubljana",
+      "source_name": "legacy",
+      "source_qid": "Q28771840",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5639ffeae1fd23ecc04371b19c276df6a295cd06acde895ea592615d9ac509ed.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q28771840",
+  "lookup_name": "SKB Banka D.D. Ljubljana",
+  "member_canonical_brand_ids": [
+    "qid:Q28771840"
+  ],
+  "member_qids": [
+    "Q28771840"
+  ],
+  "official_websites": [
+    "https://www.skb.si"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "skb.si"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

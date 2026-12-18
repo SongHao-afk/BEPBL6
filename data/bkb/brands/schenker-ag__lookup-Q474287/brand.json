@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "Coldsped",
+    "DB Schenker",
+    "Kiitolinja",
+    "Schenker",
+    "Schenker AG",
+    "Schenker East",
+    "Schenker Logistics",
+    "Schenker Privpak",
+    "Schenker transport",
+    "Spedition Schenker",
+    "ڈی بی شینکر",
+    "信可"
+  ],
+  "all_legitimate_domains": [
+    "dbschenker.com"
+  ],
+  "direct_domains": [
+    "dbschenker.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dbschenker.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8d5e6ad08c4185922a2102c561dbaf20d862bffeffe77d5ceacb8ba46bded0f6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "8d5e6ad08c4185922a2102c561dbaf20d862bffeffe77d5ceacb8ba46bded0f6",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Schenker AG",
+      "source_name": "legacy",
+      "source_qid": "Q474287",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8d5e6ad08c4185922a2102c561dbaf20d862bffeffe77d5ceacb8ba46bded0f6.svg"
+    },
+    {
+      "asset_path": "logos/a7fae57627a1298d3a34897e54e1b2d4c7d8711cb837b530fe27730b59401532.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a7fae57627a1298d3a34897e54e1b2d4c7d8711cb837b530fe27730b59401532",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Schenker AG",
+      "source_name": "legacy",
+      "source_qid": "Q474287",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a7fae57627a1298d3a34897e54e1b2d4c7d8711cb837b530fe27730b59401532.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q474287",
+  "lookup_name": "Schenker AG",
+  "member_canonical_brand_ids": [
+    "qid:Q474287"
+  ],
+  "member_qids": [
+    "Q474287"
+  ],
+  "official_websites": [
+    "https://www.dbschenker.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dbschenker.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "GoMobo",
+    "Olo",
+    "او.ال.او (طلبات عن طريق الانترنت)",
+    "اولو کورپوریشن"
+  ],
+  "all_legitimate_domains": [
+    "olo.com"
+  ],
+  "direct_domains": [
+    "olo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "olo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3b1c514f7dca079f2476eb31d0902998d4ae0b282ef1397da717325b71ed2246.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3b1c514f7dca079f2476eb31d0902998d4ae0b282ef1397da717325b71ed2246",
+      "source_extension": ".jpg",
+      "source_file": "logo_10.jpg",
+      "source_folder": "Olo",
+      "source_name": "legacy",
+      "source_qid": "Q5574638",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3b1c514f7dca079f2476eb31d0902998d4ae0b282ef1397da717325b71ed2246.jpg"
+    },
+    {
+      "asset_path": "logos/785e5c9cd92c3bd1004de98768a7eb0aa3c56832d794759008e78ec04c756481.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "785e5c9cd92c3bd1004de98768a7eb0aa3c56832d794759008e78ec04c756481",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Olo",
+      "source_name": "legacy",
+      "source_qid": "Q5574638",
+      "source_role": "BASE",
+      "source_asset_path": "assets/785e5c9cd92c3bd1004de98768a7eb0aa3c56832d794759008e78ec04c756481.svg"
+    },
+    {
+      "asset_path": "logos/c23d595a76ea546495dfba5060e61d536b74c1f16f80ffb5c07c8af0900d9ec5.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c23d595a76ea546495dfba5060e61d536b74c1f16f80ffb5c07c8af0900d9ec5",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "Olo",
+      "source_name": "legacy",
+      "source_qid": "Q5574638",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c23d595a76ea546495dfba5060e61d536b74c1f16f80ffb5c07c8af0900d9ec5.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5574638",
+  "lookup_name": "Olo",
+  "member_canonical_brand_ids": [
+    "qid:Q5574638"
+  ],
+  "member_qids": [
+    "Q5574638"
+  ],
+  "official_websites": [
+    "http://www.olo.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "olo.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

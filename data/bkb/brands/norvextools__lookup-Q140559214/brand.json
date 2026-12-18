@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Norvextech",
+    "NorvexTools",
+    "norvextools.eu"
+  ],
+  "all_legitimate_domains": [
+    "norvextools.eu"
+  ],
+  "direct_domains": [
+    "norvextools.eu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "norvextools.eu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/247d3d3a91d33eed2799bdeb7ce82fe0c56f1a548a8939a6125b838f0262d798.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "247d3d3a91d33eed2799bdeb7ce82fe0c56f1a548a8939a6125b838f0262d798",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "NorvexTools",
+      "source_name": "legacy",
+      "source_qid": "Q140559214",
+      "source_role": "BASE",
+      "source_asset_path": "assets/247d3d3a91d33eed2799bdeb7ce82fe0c56f1a548a8939a6125b838f0262d798.webp"
+    },
+    {
+      "asset_path": "logos/e54ddf420b2cd2d1003456f2335f203a5cc45a83a2b5312064378a071dd943a9.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "e54ddf420b2cd2d1003456f2335f203a5cc45a83a2b5312064378a071dd943a9",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "NorvexTools",
+      "source_name": "legacy",
+      "source_qid": "Q140559214",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e54ddf420b2cd2d1003456f2335f203a5cc45a83a2b5312064378a071dd943a9.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140559214",
+  "lookup_name": "NorvexTools",
+  "member_canonical_brand_ids": [
+    "qid:Q140559214"
+  ],
+  "member_qids": [
+    "Q140559214"
+  ],
+  "official_websites": [
+    "https://norvextools.eu"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "norvextools.eu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

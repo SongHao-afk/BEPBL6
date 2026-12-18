@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "HSBC Transaction Services",
+    "HSBC Transaction Services AG",
+    "International Transaction Services"
+  ],
+  "all_legitimate_domains": [
+    "hsbc-transactionservices.de"
+  ],
+  "direct_domains": [
+    "hsbc-transactionservices.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hsbc-transactionservices.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1b27cddaab767793e28801319b91e8b824ff930a1905cc21c6f1e1eaca827cec.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1b27cddaab767793e28801319b91e8b824ff930a1905cc21c6f1e1eaca827cec",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "HSBC Transaction Services",
+      "source_name": "legacy",
+      "source_qid": "Q1565916",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1b27cddaab767793e28801319b91e8b824ff930a1905cc21c6f1e1eaca827cec.svg"
+    },
+    {
+      "asset_path": "logos/75a7f78650ee0a64e5243fe8d74fa4de7db8b7f52ca4d547ecd3d5c4d8d86c49.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "75a7f78650ee0a64e5243fe8d74fa4de7db8b7f52ca4d547ecd3d5c4d8d86c49",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "HSBC Transaction Services",
+      "source_name": "legacy",
+      "source_qid": "Q1565916",
+      "source_role": "BASE",
+      "source_asset_path": "assets/75a7f78650ee0a64e5243fe8d74fa4de7db8b7f52ca4d547ecd3d5c4d8d86c49.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1565916",
+  "lookup_name": "HSBC Transaction Services",
+  "member_canonical_brand_ids": [
+    "qid:Q1565916"
+  ],
+  "member_qids": [
+    "Q1565916"
+  ],
+  "official_websites": [
+    "http://www.hsbc-transactionservices.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hsbc-transactionservices.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "Bodi šop",
+    "Body Shop",
+    "The Body Shop",
+    "The Body Shop International plc",
+    "Боди шоп",
+    "بادی شاپ",
+    "ذا بودي شوب",
+    "ذي بودي شوب",
+    "ਦ ਬਾਡੀ ਸ਼ਾਪ",
+    "ザ・ボディショップ",
+    "美体小铺",
+    "美體小舖",
+    "더바디샵"
+  ],
+  "all_legitimate_domains": [
+    "thebodyshop.com"
+  ],
+  "direct_domains": [
+    "thebodyshop.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "thebodyshop.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/368f7b363c4822513e0d520e10efbb2c9e3dde5f0e27d6469c56e3157d9c0b6d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "368f7b363c4822513e0d520e10efbb2c9e3dde5f0e27d6469c56e3157d9c0b6d",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "The Body Shop",
+      "source_name": "legacy",
+      "source_qid": "Q837851",
+      "source_role": "BASE",
+      "source_asset_path": "assets/368f7b363c4822513e0d520e10efbb2c9e3dde5f0e27d6469c56e3157d9c0b6d.svg"
+    },
+    {
+      "asset_path": "logos/bff64cd5a6d4fae75ed5a5a6d843999b05f9848af768a6b6e79a2f2411a5cb42.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "bff64cd5a6d4fae75ed5a5a6d843999b05f9848af768a6b6e79a2f2411a5cb42",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "The Body Shop",
+      "source_name": "legacy",
+      "source_qid": "Q837851",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bff64cd5a6d4fae75ed5a5a6d843999b05f9848af768a6b6e79a2f2411a5cb42.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q837851",
+  "lookup_name": "The Body Shop",
+  "member_canonical_brand_ids": [
+    "qid:Q837851"
+  ],
+  "member_qids": [
+    "Q837851"
+  ],
+  "official_websites": [
+    "https://www.thebodyshop.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "thebodyshop.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

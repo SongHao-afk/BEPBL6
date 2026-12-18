@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Republic Services",
+    "ریپابلیک سرویسز",
+    "ڕیپەبڵەک سێرڤسز",
+    "リパブリック・サービシズ"
+  ],
+  "all_legitimate_domains": [
+    "republicservices.com"
+  ],
+  "direct_domains": [
+    "republicservices.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "republicservices.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2b632bd1c8e8c45be7746b3a4cfa9265689757eea00e36d1487e42129f133e30.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "2b632bd1c8e8c45be7746b3a4cfa9265689757eea00e36d1487e42129f133e30",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Republic Services",
+      "source_name": "legacy",
+      "source_qid": "Q7314415",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2b632bd1c8e8c45be7746b3a4cfa9265689757eea00e36d1487e42129f133e30.svg"
+    },
+    {
+      "asset_path": "logos/65abfa784f8db2a144ba0d21d95f06b3ca7e6617d33eede1eaaf3d507f557d76.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "65abfa784f8db2a144ba0d21d95f06b3ca7e6617d33eede1eaaf3d507f557d76",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Republic Services",
+      "source_name": "legacy",
+      "source_qid": "Q7314415",
+      "source_role": "BASE",
+      "source_asset_path": "assets/65abfa784f8db2a144ba0d21d95f06b3ca7e6617d33eede1eaaf3d507f557d76.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7314415",
+  "lookup_name": "Republic Services",
+  "member_canonical_brand_ids": [
+    "qid:Q7314415"
+  ],
+  "member_qids": [
+    "Q7314415"
+  ],
+  "official_websites": [
+    "https://www.republicservices.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "republicservices.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

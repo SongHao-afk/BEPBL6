@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Casa del Libro",
+    "Casa del Llibre",
+    "CasaDelLibro",
+    "Espasa-Calpe"
+  ],
+  "all_legitimate_domains": [
+    "casadellibro.com"
+  ],
+  "direct_domains": [
+    "casadellibro.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "casadellibro.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6d284a53250bcc00d327ff4d07fea5653da847f9bfc537c8a6f39dadee33eeaa.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6d284a53250bcc00d327ff4d07fea5653da847f9bfc537c8a6f39dadee33eeaa",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Casa del Libro",
+      "source_name": "legacy",
+      "source_qid": "Q5755514",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6d284a53250bcc00d327ff4d07fea5653da847f9bfc537c8a6f39dadee33eeaa.svg"
+    },
+    {
+      "asset_path": "logos/945dd43910e75fba093b064e1f79d6200b813bae9c81d49f481b5113c89cd104.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "945dd43910e75fba093b064e1f79d6200b813bae9c81d49f481b5113c89cd104",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Casa del Libro",
+      "source_name": "legacy",
+      "source_qid": "Q5755514",
+      "source_role": "BASE",
+      "source_asset_path": "assets/945dd43910e75fba093b064e1f79d6200b813bae9c81d49f481b5113c89cd104.svg"
+    },
+    {
+      "asset_path": "logos/dc668d2914ca7b06e352936f0a8d704a87b8b7003df00a866fb14a69cfc65629.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "dc668d2914ca7b06e352936f0a8d704a87b8b7003df00a866fb14a69cfc65629",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Casa del Libro",
+      "source_name": "legacy",
+      "source_qid": "Q5755514",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dc668d2914ca7b06e352936f0a8d704a87b8b7003df00a866fb14a69cfc65629.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q5755514",
+  "lookup_name": "Casa del Libro",
+  "member_canonical_brand_ids": [
+    "qid:Q5755514"
+  ],
+  "member_qids": [
+    "Q5755514"
+  ],
+  "official_websites": [
+    "https://www.casadellibro.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "casadellibro.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

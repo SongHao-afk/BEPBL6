@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Lapovich Team"
+  ],
+  "all_legitimate_domains": [
+    "capitalgame.tilda.ws"
+  ],
+  "direct_domains": [
+    "capitalgame.tilda.ws"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "capitalgame.tilda.ws",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1fe4757016484157a377e9e7762b96f11995e5a44f0a1da6c8b7af506464a464.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1fe4757016484157a377e9e7762b96f11995e5a44f0a1da6c8b7af506464a464",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Lapovich Team",
+      "source_name": "legacy",
+      "source_qid": "Q111769138",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1fe4757016484157a377e9e7762b96f11995e5a44f0a1da6c8b7af506464a464.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "347708cd25ef499afd4abeb6b90189a153a0cc9b6ae55107862c9b73503f1fd7"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q111769138",
+  "lookup_name": "Lapovich Team",
+  "member_canonical_brand_ids": [
+    "qid:Q111769138"
+  ],
+  "member_qids": [
+    "Q111769138"
+  ],
+  "official_websites": [
+    "http://capitalgame.tilda.ws"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tilda.ws"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

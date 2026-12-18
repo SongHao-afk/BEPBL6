@@ -1,0 +1,103 @@
+{
+  "aliases": [
+    "Banque generale du Luxembourg",
+    "Banque générale du Luxembourg",
+    "BGL Bank",
+    "BGL BNP Paribas",
+    "BGL BNPパリバ",
+    "General Bank of Luxembourg"
+  ],
+  "all_legitimate_domains": [
+    "bgl.lu"
+  ],
+  "direct_domains": [
+    "bgl.lu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bgl.lu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1ec99faba32f93d2dae81fc3f82b59dce006d2465d577ed6942d904fb198784b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1ec99faba32f93d2dae81fc3f82b59dce006d2465d577ed6942d904fb198784b",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "BGL BNP Paribas",
+      "source_name": "legacy",
+      "source_qid": "Q795898",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1ec99faba32f93d2dae81fc3f82b59dce006d2465d577ed6942d904fb198784b.svg"
+    },
+    {
+      "asset_path": "logos/cd87e155e63f71420fd14bf9deef39e822bc683ba714d771bdf070ed1896e53e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "cd87e155e63f71420fd14bf9deef39e822bc683ba714d771bdf070ed1896e53e",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "BGL BNP Paribas",
+      "source_name": "legacy",
+      "source_qid": "Q795898",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cd87e155e63f71420fd14bf9deef39e822bc683ba714d771bdf070ed1896e53e.png"
+    },
+    {
+      "asset_path": "logos/deb9bc61972998000cbb027c7e83c5e5f14cb89bf0f49e0640ed176588bee87b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "deb9bc61972998000cbb027c7e83c5e5f14cb89bf0f49e0640ed176588bee87b",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "BGL BNP Paribas",
+      "source_name": "legacy",
+      "source_qid": "Q795898",
+      "source_role": "BASE",
+      "source_asset_path": "assets/deb9bc61972998000cbb027c7e83c5e5f14cb89bf0f49e0640ed176588bee87b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q795898",
+  "lookup_name": "BGL BNP Paribas",
+  "member_canonical_brand_ids": [
+    "qid:Q795898"
+  ],
+  "member_qids": [
+    "Q795898"
+  ],
+  "official_websites": [
+    "http://www.bgl.lu/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bgl.lu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

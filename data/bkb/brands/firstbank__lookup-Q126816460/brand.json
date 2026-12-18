@@ -1,0 +1,117 @@
+{
+  "aliases": [
+    "FirstBank"
+  ],
+  "all_legitimate_domains": [
+    "firstbankonline.com"
+  ],
+  "direct_domains": [
+    "firstbankonline.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "firstbankonline.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3431d7224c43925c33759d44df78d4d965605cd78a007612dc4723fb91e9ae61.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "3431d7224c43925c33759d44df78d4d965605cd78a007612dc4723fb91e9ae61",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "FirstBank",
+      "source_name": "legacy",
+      "source_qid": "Q126816460",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3431d7224c43925c33759d44df78d4d965605cd78a007612dc4723fb91e9ae61.jpg"
+    },
+    {
+      "asset_path": "logos/3be83dc6bde3172e3877043dbc3d7807b9f716be5db7d853f41a3ed070cdd3fe.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "3be83dc6bde3172e3877043dbc3d7807b9f716be5db7d853f41a3ed070cdd3fe",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "FirstBank",
+      "source_name": "legacy",
+      "source_qid": "Q126816460",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3be83dc6bde3172e3877043dbc3d7807b9f716be5db7d853f41a3ed070cdd3fe.png"
+    },
+    {
+      "asset_path": "logos/5a722cc2adb07212ed5123709a46ca7bb69979e6eb89e7dede485e00790d5dd7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5a722cc2adb07212ed5123709a46ca7bb69979e6eb89e7dede485e00790d5dd7",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "FirstBank",
+      "source_name": "legacy",
+      "source_qid": "Q126816460",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5a722cc2adb07212ed5123709a46ca7bb69979e6eb89e7dede485e00790d5dd7.png"
+    },
+    {
+      "asset_path": "logos/f808d2682c7fa4857af0b88e89eb819995873c4fc491348e8eb26a09434800ef.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f808d2682c7fa4857af0b88e89eb819995873c4fc491348e8eb26a09434800ef",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "FirstBank",
+      "source_name": "legacy",
+      "source_qid": "Q126816460",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f808d2682c7fa4857af0b88e89eb819995873c4fc491348e8eb26a09434800ef.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q126816460",
+  "lookup_name": "FirstBank",
+  "member_canonical_brand_ids": [
+    "qid:Q126816460"
+  ],
+  "member_qids": [
+    "Q126816460"
+  ],
+  "official_websites": [
+    "https://www.firstbankonline.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "firstbankonline.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

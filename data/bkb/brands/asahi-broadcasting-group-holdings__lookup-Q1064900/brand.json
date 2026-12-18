@@ -1,0 +1,78 @@
+{
+  "aliases": [
+    "ABC",
+    "ABCGHD",
+    "ABC電台",
+    "ABC電臺",
+    "Asahi Broadcasting Corporation",
+    "Asahi Broadcasting Group Holdings",
+    "Ashai Broadcasting Corporation",
+    "آساهی برادکستینگ",
+    "آساہی براڈکاسٹنگ کارپوریشن",
+    "อาซาฮีบรอดแคสติงคอร์ปอเรชัน",
+    "朝日放送",
+    "朝日放送GHD",
+    "朝日放送グループホールディングス",
+    "朝日放送グループホールディングス株式会社",
+    "朝日放送株式会社",
+    "朝日放送集団控股",
+    "아사히 방송",
+    "아사히 방송 그룹 홀딩스",
+    "아사히방송"
+  ],
+  "all_legitimate_domains": [
+    "corp.asahi.co.jp"
+  ],
+  "direct_domains": [
+    "corp.asahi.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "corp.asahi.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3e5affcf665a3228903e5a7d0f7dcd778da52b723cef5e4f7aa621f58d108933.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3e5affcf665a3228903e5a7d0f7dcd778da52b723cef5e4f7aa621f58d108933",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Asahi Broadcasting Group Holdings",
+      "source_name": "legacy",
+      "source_qid": "Q1064900",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3e5affcf665a3228903e5a7d0f7dcd778da52b723cef5e4f7aa621f58d108933.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1064900",
+  "lookup_name": "Asahi Broadcasting Group Holdings",
+  "member_canonical_brand_ids": [
+    "qid:Q1064900"
+  ],
+  "member_qids": [
+    "Q1064900"
+  ],
+  "official_websites": [
+    "https://corp.asahi.co.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "asahi.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

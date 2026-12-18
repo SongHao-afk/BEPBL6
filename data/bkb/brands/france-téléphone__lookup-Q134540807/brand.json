@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "Forfait mobile",
+    "France téléphone",
+    "France téléphone mobile"
+  ],
+  "all_legitimate_domains": [
+    "france-telephone.com"
+  ],
+  "direct_domains": [
+    "france-telephone.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "france-telephone.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "d1cf5efc821e3be8ed819b34b3698d04cc22500d898cb5337aa8ad3d26a678b3"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q134540807",
+  "lookup_name": "France téléphone",
+  "member_canonical_brand_ids": [
+    "qid:Q134540807"
+  ],
+  "member_qids": [
+    "Q134540807"
+  ],
+  "official_websites": [
+    "https://france-telephone.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "france-telephone.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

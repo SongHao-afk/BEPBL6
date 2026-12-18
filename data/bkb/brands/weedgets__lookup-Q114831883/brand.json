@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "W.L.L.C.",
+    "Weedgets"
+  ],
+  "all_legitimate_domains": [
+    "weedgets.com"
+  ],
+  "direct_domains": [
+    "weedgets.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "weedgets.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/88a3b0e4ce128c060af5a40da4455d8b8237f016b23bf3e334cc2d62690c2ba9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "88a3b0e4ce128c060af5a40da4455d8b8237f016b23bf3e334cc2d62690c2ba9",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Weedgets",
+      "source_name": "legacy",
+      "source_qid": "Q114831883",
+      "source_role": "BASE",
+      "source_asset_path": "assets/88a3b0e4ce128c060af5a40da4455d8b8237f016b23bf3e334cc2d62690c2ba9.png"
+    },
+    {
+      "asset_path": "logos/ad19e480b12222f851be9fa8eb5da667105903b550e90cc9972c6b75c42d57c2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ad19e480b12222f851be9fa8eb5da667105903b550e90cc9972c6b75c42d57c2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Weedgets",
+      "source_name": "legacy",
+      "source_qid": "Q114831883",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ad19e480b12222f851be9fa8eb5da667105903b550e90cc9972c6b75c42d57c2.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q114831883",
+  "lookup_name": "Weedgets",
+  "member_canonical_brand_ids": [
+    "qid:Q114831883"
+  ],
+  "member_qids": [
+    "Q114831883"
+  ],
+  "official_websites": [
+    "https://www.weedgets.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "weedgets.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

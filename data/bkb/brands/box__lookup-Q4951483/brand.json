@@ -1,0 +1,109 @@
+{
+  "aliases": [
+    "Box",
+    "Box (companie)",
+    "Box (syarikat)",
+    "Box (企業)",
+    "Box Inc.",
+    "Box, Inc.",
+    "box.com",
+    "Box公司",
+    "باکس",
+    "बक्स (कम्पनी)",
+    "বক্স (কোম্পানী)",
+    "박스"
+  ],
+  "all_legitimate_domains": [
+    "box.com"
+  ],
+  "direct_domains": [
+    "box.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "box.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ca19e6e794e649a3b84cfc4940d2e354723d90f704e7a0a2e5f45f9d85c8c45b.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ca19e6e794e649a3b84cfc4940d2e354723d90f704e7a0a2e5f45f9d85c8c45b",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Box",
+      "source_name": "legacy",
+      "source_qid": "Q4951483",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ca19e6e794e649a3b84cfc4940d2e354723d90f704e7a0a2e5f45f9d85c8c45b.jpg"
+    },
+    {
+      "asset_path": "logos/de04e9089d2abd5bf0157f05c7aa6f6d10f1a84477c6380035d585f17f719c31.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "de04e9089d2abd5bf0157f05c7aa6f6d10f1a84477c6380035d585f17f719c31",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Box",
+      "source_name": "legacy",
+      "source_qid": "Q4951483",
+      "source_role": "BASE",
+      "source_asset_path": "assets/de04e9089d2abd5bf0157f05c7aa6f6d10f1a84477c6380035d585f17f719c31.svg"
+    },
+    {
+      "asset_path": "logos/de4002add1d835de625b4a91e056a0a0556214e9e4f29f9dc74c7fbe70eea564.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "de4002add1d835de625b4a91e056a0a0556214e9e4f29f9dc74c7fbe70eea564",
+      "source_extension": ".jpg",
+      "source_file": "logo_02.jpg",
+      "source_folder": "Box",
+      "source_name": "legacy",
+      "source_qid": "Q4951483",
+      "source_role": "BASE",
+      "source_asset_path": "assets/de4002add1d835de625b4a91e056a0a0556214e9e4f29f9dc74c7fbe70eea564.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4951483",
+  "lookup_name": "Box",
+  "member_canonical_brand_ids": [
+    "qid:Q4951483"
+  ],
+  "member_qids": [
+    "Q4951483"
+  ],
+  "official_websites": [
+    "http://www.box.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "box.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

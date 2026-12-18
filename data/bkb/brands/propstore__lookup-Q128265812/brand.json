@@ -1,0 +1,58 @@
+{
+  "aliases": [
+    "Prop Store",
+    "Propstore",
+    "propstore.com"
+  ],
+  "all_legitimate_domains": [
+    "propstore.com"
+  ],
+  "direct_domains": [
+    "propstore.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "propstore.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0bc71a5f5445271be7b76f93987d904ff4e4ecdda47e575078c221d4e0356ec1.bmp",
+      "sha256": "0bc71a5f5445271be7b76f93987d904ff4e4ecdda47e575078c221d4e0356ec1",
+      "source_url": "https://content.propstore.com/public-img/favicon.ico",
+      "source_page": "https://propstore.com",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "BMP"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "72e75e8ba4cc445015958de94b2a645e803d8d6d6d1350c026207ed662c87b0b"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q128265812",
+  "lookup_name": "Propstore",
+  "member_canonical_brand_ids": [
+    "qid:Q128265812"
+  ],
+  "member_qids": [
+    "Q128265812"
+  ],
+  "official_websites": [
+    "https://propstore.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "propstore.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

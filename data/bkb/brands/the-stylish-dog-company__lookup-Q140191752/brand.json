@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Charlie & Ralph Ltd",
+    "Charlie and Ralph Limited",
+    "The Stylish Dog Co",
+    "The Stylish Dog Company"
+  ],
+  "all_legitimate_domains": [
+    "thestylishdogcompany.com"
+  ],
+  "direct_domains": [
+    "thestylishdogcompany.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "thestylishdogcompany.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/481c8eff1a690ac4a7ae9b426a6277c48922327bdb9a80d106663ec03b7ca779.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "481c8eff1a690ac4a7ae9b426a6277c48922327bdb9a80d106663ec03b7ca779",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "The Stylish Dog Company",
+      "source_name": "legacy",
+      "source_qid": "Q140191752",
+      "source_role": "BASE",
+      "source_asset_path": "assets/481c8eff1a690ac4a7ae9b426a6277c48922327bdb9a80d106663ec03b7ca779.webp"
+    },
+    {
+      "asset_path": "logos/6f31b9926b5443b0e97dc0857b966a4ab192cbfd10586171693bcc3abbbdbfe4.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6f31b9926b5443b0e97dc0857b966a4ab192cbfd10586171693bcc3abbbdbfe4",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "The Stylish Dog Company",
+      "source_name": "legacy",
+      "source_qid": "Q140191752",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6f31b9926b5443b0e97dc0857b966a4ab192cbfd10586171693bcc3abbbdbfe4.webp"
+    },
+    {
+      "asset_path": "logos/f784010cd38b68986982f9be22c08d74eb3eb6d91390538e566b5f7fcff2c7f5.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f784010cd38b68986982f9be22c08d74eb3eb6d91390538e566b5f7fcff2c7f5",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "The Stylish Dog Company",
+      "source_name": "legacy",
+      "source_qid": "Q140191752",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f784010cd38b68986982f9be22c08d74eb3eb6d91390538e566b5f7fcff2c7f5.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140191752",
+  "lookup_name": "The Stylish Dog Company",
+  "member_canonical_brand_ids": [
+    "qid:Q140191752"
+  ],
+  "member_qids": [
+    "Q140191752"
+  ],
+  "official_websites": [
+    "https://www.thestylishdogcompany.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "thestylishdogcompany.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

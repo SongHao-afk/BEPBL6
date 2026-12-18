@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Paraisten Puhelin",
+    "Partel"
+  ],
+  "all_legitimate_domains": [
+    "partel.fi"
+  ],
+  "direct_domains": [
+    "partel.fi"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "partel.fi",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3df5cfd888039f1c0cad5ce2842fc263f537dee88d8f061b21e804eac675ff33.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "3df5cfd888039f1c0cad5ce2842fc263f537dee88d8f061b21e804eac675ff33",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "Partel",
+      "source_name": "legacy",
+      "source_qid": "Q11886772",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3df5cfd888039f1c0cad5ce2842fc263f537dee88d8f061b21e804eac675ff33.webp"
+    },
+    {
+      "asset_path": "logos/3ebf16c88460f62c78dfb3272fedb1f724134dc4ead6827c0ce1e9e298c45501.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "3ebf16c88460f62c78dfb3272fedb1f724134dc4ead6827c0ce1e9e298c45501",
+      "source_extension": ".webp",
+      "source_file": "logo_04.webp",
+      "source_folder": "Partel",
+      "source_name": "legacy",
+      "source_qid": "Q11886772",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3ebf16c88460f62c78dfb3272fedb1f724134dc4ead6827c0ce1e9e298c45501.webp"
+    },
+    {
+      "asset_path": "logos/a95ffa9e6d64b3a0d33fd16829a00c3b4472d9c5cde1245d652ac56c96483100.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a95ffa9e6d64b3a0d33fd16829a00c3b4472d9c5cde1245d652ac56c96483100",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Partel",
+      "source_name": "legacy",
+      "source_qid": "Q11886772",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a95ffa9e6d64b3a0d33fd16829a00c3b4472d9c5cde1245d652ac56c96483100.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11886772",
+  "lookup_name": "Partel",
+  "member_canonical_brand_ids": [
+    "qid:Q11886772"
+  ],
+  "member_qids": [
+    "Q11886772"
+  ],
+  "official_websites": [
+    "https://partel.fi/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "partel.fi"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

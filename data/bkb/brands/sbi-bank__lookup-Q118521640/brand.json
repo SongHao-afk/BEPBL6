@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "SBI Bank",
+    "SBI Bank LLC",
+    "SBI銀行",
+    "Эс-Би-Ай Банк",
+    "Эс-Би-Ай Банк (SBI Bank)",
+    "Эс-Би-Ай Банк ООО"
+  ],
+  "all_legitimate_domains": [
+    "sbibankllc.ru"
+  ],
+  "direct_domains": [
+    "sbibankllc.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sbibankllc.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d0985802bf5f9e6bee966ee094e6b180345ee636ded5d21491d6fbaab27e5dee.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d0985802bf5f9e6bee966ee094e6b180345ee636ded5d21491d6fbaab27e5dee",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "SBI Bank",
+      "source_name": "legacy",
+      "source_qid": "Q118521640",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d0985802bf5f9e6bee966ee094e6b180345ee636ded5d21491d6fbaab27e5dee.svg"
+    },
+    {
+      "asset_path": "logos/dbf969de1b318e5b9684be18fee71f188c59607b13738db4627c50c511eb8651.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "dbf969de1b318e5b9684be18fee71f188c59607b13738db4627c50c511eb8651",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "SBI Bank",
+      "source_name": "legacy",
+      "source_qid": "Q118521640",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dbf969de1b318e5b9684be18fee71f188c59607b13738db4627c50c511eb8651.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q118521640",
+  "lookup_name": "SBI Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q118521640"
+  ],
+  "member_qids": [
+    "Q118521640"
+  ],
+  "official_websites": [
+    "https://sbibankllc.ru"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sbibankllc.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

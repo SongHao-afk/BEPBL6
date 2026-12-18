@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Everest Link"
+  ],
+  "all_legitimate_domains": [
+    "everestlink.com.np"
+  ],
+  "direct_domains": [
+    "everestlink.com.np"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "everestlink.com.np",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9e0c2d163dd2fa2c5f66cc78543e208d4e3b15224d37e0ab88e3c15b4008623e.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "9e0c2d163dd2fa2c5f66cc78543e208d4e3b15224d37e0ab88e3c15b4008623e",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Everest Link",
+      "source_name": "legacy",
+      "source_qid": "Q96377496",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9e0c2d163dd2fa2c5f66cc78543e208d4e3b15224d37e0ab88e3c15b4008623e.png"
+    },
+    {
+      "asset_path": "logos/bf753fae22166d3ec7da4c2fc4fba7fd0053c89c55bc80116400ce7af136d3d1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "bf753fae22166d3ec7da4c2fc4fba7fd0053c89c55bc80116400ce7af136d3d1",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Everest Link",
+      "source_name": "legacy",
+      "source_qid": "Q96377496",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bf753fae22166d3ec7da4c2fc4fba7fd0053c89c55bc80116400ce7af136d3d1.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q96377496",
+  "lookup_name": "Everest Link",
+  "member_canonical_brand_ids": [
+    "qid:Q96377496"
+  ],
+  "member_qids": [
+    "Q96377496"
+  ],
+  "official_websites": [
+    "http://everestlink.com.np/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "everestlink.com.np"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

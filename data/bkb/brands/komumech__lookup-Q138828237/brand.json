@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "KOMU",
+    "KomuMech",
+    "KomuMech Agency",
+    "KomuMech Agency, KOMU"
+  ],
+  "all_legitimate_domains": [
+    "komumech.vercel.app"
+  ],
+  "direct_domains": [
+    "komumech.vercel.app"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "komumech.vercel.app",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1eef54057b76eec1f80b742b0a4572da56135afb7fe0861577eacead3d44bc57.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "1eef54057b76eec1f80b742b0a4572da56135afb7fe0861577eacead3d44bc57",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "KomuMech",
+      "source_name": "legacy",
+      "source_qid": "Q138828237",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1eef54057b76eec1f80b742b0a4572da56135afb7fe0861577eacead3d44bc57.png"
+    },
+    {
+      "asset_path": "logos/408dca05cee1cf43dfc3e67a4badb19b862d472bf06b60457f88a6c1bb02d785.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "408dca05cee1cf43dfc3e67a4badb19b862d472bf06b60457f88a6c1bb02d785",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "KomuMech",
+      "source_name": "legacy",
+      "source_qid": "Q138828237",
+      "source_role": "BASE",
+      "source_asset_path": "assets/408dca05cee1cf43dfc3e67a4badb19b862d472bf06b60457f88a6c1bb02d785.png"
+    },
+    {
+      "asset_path": "logos/57619a52483b4bbeda1d1bb4c16b1591dac530c5a6b1c4454022ba021ab49567.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "57619a52483b4bbeda1d1bb4c16b1591dac530c5a6b1c4454022ba021ab49567",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "KomuMech",
+      "source_name": "legacy",
+      "source_qid": "Q138828237",
+      "source_role": "BASE",
+      "source_asset_path": "assets/57619a52483b4bbeda1d1bb4c16b1591dac530c5a6b1c4454022ba021ab49567.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q138828237",
+  "lookup_name": "KomuMech",
+  "member_canonical_brand_ids": [
+    "qid:Q138828237"
+  ],
+  "member_qids": [
+    "Q138828237"
+  ],
+  "official_websites": [
+    "https://komumech.vercel.app"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "vercel.app"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

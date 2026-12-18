@@ -1,0 +1,123 @@
+{
+  "aliases": [
+    "Amazon Books",
+    "Amazon Physical Stores",
+    "آمازون بوکس",
+    "ایمیزون بکس",
+    "আমাজন বই",
+    "アマゾン・ブックス",
+    "亞馬遜書店"
+  ],
+  "all_legitimate_domains": [
+    "amazon.com"
+  ],
+  "direct_domains": [
+    "amazon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "amazon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/101992ee9bbc9b981cd5a31d0e4b7499863f8d99727a6701e87039141b62b99c.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "101992ee9bbc9b981cd5a31d0e4b7499863f8d99727a6701e87039141b62b99c",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Amazon Books",
+      "source_name": "legacy",
+      "source_qid": "Q22906322",
+      "source_role": "BASE",
+      "source_asset_path": "assets/101992ee9bbc9b981cd5a31d0e4b7499863f8d99727a6701e87039141b62b99c.png"
+    },
+    {
+      "asset_path": "logos/4dbf6cb319667df650f1d114c0d346712a9b3b791aba8e46b0408671454c44fe.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4dbf6cb319667df650f1d114c0d346712a9b3b791aba8e46b0408671454c44fe",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Amazon Books",
+      "source_name": "legacy",
+      "source_qid": "Q22906322",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4dbf6cb319667df650f1d114c0d346712a9b3b791aba8e46b0408671454c44fe.svg"
+    },
+    {
+      "asset_path": "logos/8f8fc5a5d547cfdc519d16d568854b415832bfad43b7f97acd47301ed969aac1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "8f8fc5a5d547cfdc519d16d568854b415832bfad43b7f97acd47301ed969aac1",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Amazon Books",
+      "source_name": "legacy",
+      "source_qid": "Q22906322",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f8fc5a5d547cfdc519d16d568854b415832bfad43b7f97acd47301ed969aac1.png"
+    },
+    {
+      "asset_path": "logos/e3d85012cd6b6da4bb2e54e96f33aeaf51c32f9080c08f10ad52fa97f4b74a63.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e3d85012cd6b6da4bb2e54e96f33aeaf51c32f9080c08f10ad52fa97f4b74a63",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Amazon Books",
+      "source_name": "legacy",
+      "source_qid": "Q22906322",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e3d85012cd6b6da4bb2e54e96f33aeaf51c32f9080c08f10ad52fa97f4b74a63.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q22906322",
+  "lookup_name": "Amazon Books",
+  "member_canonical_brand_ids": [
+    "qid:Q22906322"
+  ],
+  "member_qids": [
+    "Q22906322"
+  ],
+  "official_websites": [
+    "https://www.amazon.com/gp/help/customer/display.html?nodeId=202075090"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amazon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

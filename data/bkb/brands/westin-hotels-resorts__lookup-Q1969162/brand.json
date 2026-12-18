@@ -1,0 +1,95 @@
+{
+  "aliases": [
+    "Hotel Westin",
+    "Western Hotels",
+    "Western International Hotels",
+    "Westin",
+    "Westin Hotels",
+    "Westin Hotels & Resorts",
+    "Westin Hotels and Resorts",
+    "เวสทินโฮเทลส์",
+    "ウェスティン",
+    "ウェスティンホテル&リゾート",
+    "ウェスティンホテルズ&リゾーツ",
+    "ウエスティン",
+    "威士汀",
+    "威士汀酒店",
+    "威斯汀",
+    "威斯汀酒店",
+    "웨스틴"
+  ],
+  "all_legitimate_domains": [
+    "westin.marriott.com"
+  ],
+  "direct_domains": [
+    "westin.marriott.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "westin.marriott.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0c0e342bd4bee87f83c9388f3f8d40f6273f921021c7fcea7b11e741d9e2103b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0c0e342bd4bee87f83c9388f3f8d40f6273f921021c7fcea7b11e741d9e2103b",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Westin Hotels & Resorts",
+      "source_name": "legacy",
+      "source_qid": "Q1969162",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0c0e342bd4bee87f83c9388f3f8d40f6273f921021c7fcea7b11e741d9e2103b.svg"
+    },
+    {
+      "asset_path": "logos/36adc6150d010b325ebd5b63097a6f697f1b0dbc80823a8087b05d01ddac5141.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "36adc6150d010b325ebd5b63097a6f697f1b0dbc80823a8087b05d01ddac5141",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Westin Hotels & Resorts",
+      "source_name": "legacy",
+      "source_qid": "Q1969162",
+      "source_role": "BASE",
+      "source_asset_path": "assets/36adc6150d010b325ebd5b63097a6f697f1b0dbc80823a8087b05d01ddac5141.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1969162",
+  "lookup_name": "Westin Hotels & Resorts",
+  "member_canonical_brand_ids": [
+    "qid:Q1969162"
+  ],
+  "member_qids": [
+    "Q1969162"
+  ],
+  "official_websites": [
+    "https://westin.marriott.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "marriott.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

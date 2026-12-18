@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Sysco",
+    "Sysco Corporation",
+    "سايسكو",
+    "سیسکو",
+    "シスコ",
+    "西斯科",
+    "西斯科公司"
+  ],
+  "all_legitimate_domains": [
+    "sysco.com"
+  ],
+  "direct_domains": [
+    "sysco.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sysco.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/83ec4cd51a95346f7fe6648983c6a7fd3a64639e3b73ed681d02c5deb4d56659.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "83ec4cd51a95346f7fe6648983c6a7fd3a64639e3b73ed681d02c5deb4d56659",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Sysco",
+      "source_name": "legacy",
+      "source_qid": "Q2376711",
+      "source_role": "BASE",
+      "source_asset_path": "assets/83ec4cd51a95346f7fe6648983c6a7fd3a64639e3b73ed681d02c5deb4d56659.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2376711",
+  "lookup_name": "Sysco",
+  "member_canonical_brand_ids": [
+    "qid:Q2376711"
+  ],
+  "member_qids": [
+    "Q2376711"
+  ],
+  "official_websites": [
+    "https://www.sysco.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sysco.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

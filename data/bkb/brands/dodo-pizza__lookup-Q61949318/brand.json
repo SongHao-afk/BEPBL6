@@ -1,0 +1,56 @@
+{
+  "aliases": [
+    "Dodo Pizza",
+    "Додо Пицца",
+    "דודו פיצה",
+    "بيتزا دودو",
+    "डोडो पिझ्झा",
+    "დოდო პიცა"
+  ],
+  "all_legitimate_domains": [
+    "dodopizza.ru"
+  ],
+  "direct_domains": [
+    "dodopizza.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "dodopizza.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "0ccea6963dfb900cfb4a8e9c89ecb591db15d2f435237261b86605ab21c008fe"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image1.png",
+      "sha256": "7e8c738dc91b7e0d7d33666a9b90e9b47200c5ba97a38eef7fc092d8cb92f595"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q61949318",
+  "lookup_name": "Dodo Pizza",
+  "member_canonical_brand_ids": [
+    "qid:Q61949318"
+  ],
+  "member_qids": [
+    "Q61949318"
+  ],
+  "official_websites": [
+    "https://dodopizza.ru/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "dodopizza.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

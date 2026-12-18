@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Wifirst",
+    "Wifirst SAS"
+  ],
+  "all_legitimate_domains": [
+    "wifirst.com"
+  ],
+  "direct_domains": [
+    "wifirst.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wifirst.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a2894287132806af68bd286996a8fc0fca1107cecd4ca4a96bab4b19b7f56001.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a2894287132806af68bd286996a8fc0fca1107cecd4ca4a96bab4b19b7f56001",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Wifirst",
+      "source_name": "legacy",
+      "source_qid": "Q3567989",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a2894287132806af68bd286996a8fc0fca1107cecd4ca4a96bab4b19b7f56001.svg"
+    },
+    {
+      "asset_path": "logos/a9503f253a2a58ad03aa2d3ecbac2c8cb462e294020fdfb1b054b961f9344805.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a9503f253a2a58ad03aa2d3ecbac2c8cb462e294020fdfb1b054b961f9344805",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Wifirst",
+      "source_name": "legacy",
+      "source_qid": "Q3567989",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a9503f253a2a58ad03aa2d3ecbac2c8cb462e294020fdfb1b054b961f9344805.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3567989",
+  "lookup_name": "Wifirst",
+  "member_canonical_brand_ids": [
+    "qid:Q3567989"
+  ],
+  "member_qids": [
+    "Q3567989"
+  ],
+  "official_websites": [
+    "https://www.wifirst.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wifirst.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

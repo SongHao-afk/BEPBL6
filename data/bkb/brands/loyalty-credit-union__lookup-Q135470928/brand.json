@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Central Credit Union of Florida",
+    "LOYALTY Credit Union",
+    "LOYALTY CU",
+    "Tallahassee-Leon Credit Union",
+    "Tallahassee-Leon Federal Credit Union"
+  ],
+  "all_legitimate_domains": [
+    "loyaltycu.org"
+  ],
+  "direct_domains": [
+    "loyaltycu.org"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "loyaltycu.org",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/54228a1625d23c33f1672e3fd32c12dde9290d487400b0c6302160e716fddd62.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "54228a1625d23c33f1672e3fd32c12dde9290d487400b0c6302160e716fddd62",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "LOYALTY Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q135470928",
+      "source_role": "BASE",
+      "source_asset_path": "assets/54228a1625d23c33f1672e3fd32c12dde9290d487400b0c6302160e716fddd62.webp"
+    },
+    {
+      "asset_path": "logos/a8eb0f332b3d49b6169852c2ada50a7b54777627a659847c4084fc0e2ba80bc2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a8eb0f332b3d49b6169852c2ada50a7b54777627a659847c4084fc0e2ba80bc2",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "LOYALTY Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q135470928",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a8eb0f332b3d49b6169852c2ada50a7b54777627a659847c4084fc0e2ba80bc2.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q135470928",
+  "lookup_name": "LOYALTY Credit Union",
+  "member_canonical_brand_ids": [
+    "qid:Q135470928"
+  ],
+  "member_qids": [
+    "Q135470928"
+  ],
+  "official_websites": [
+    "https://loyaltycu.org/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "loyaltycu.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

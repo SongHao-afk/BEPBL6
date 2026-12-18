@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Prime Bank",
+    "Prime Bank Kenya"
+  ],
+  "all_legitimate_domains": [
+    "primebank.co.ke"
+  ],
+  "direct_domains": [
+    "primebank.co.ke"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "primebank.co.ke",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/76269b822ebd34b42354ad0c68d9c9e654a0f67d4d1f10026c9a604824c624b2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "76269b822ebd34b42354ad0c68d9c9e654a0f67d4d1f10026c9a604824c624b2",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Prime Bank Kenya",
+      "source_name": "legacy",
+      "source_qid": "Q140811816",
+      "source_role": "BASE",
+      "source_asset_path": "assets/76269b822ebd34b42354ad0c68d9c9e654a0f67d4d1f10026c9a604824c624b2.png"
+    },
+    {
+      "asset_path": "logos/e4a1e554688c0ced35c94fe5f2b69f880bdae0d8840b3741b0c167ed245a91fe.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e4a1e554688c0ced35c94fe5f2b69f880bdae0d8840b3741b0c167ed245a91fe",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Prime Bank Kenya",
+      "source_name": "legacy",
+      "source_qid": "Q140811816",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e4a1e554688c0ced35c94fe5f2b69f880bdae0d8840b3741b0c167ed245a91fe.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140811816",
+  "lookup_name": "Prime Bank Kenya",
+  "member_canonical_brand_ids": [
+    "qid:Q140811816"
+  ],
+  "member_qids": [
+    "Q140811816"
+  ],
+  "official_websites": [
+    "https://www.primebank.co.ke/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "primebank.co.ke"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

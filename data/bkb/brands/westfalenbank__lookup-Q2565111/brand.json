@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Westfalenbank",
+    "Westfalenbank AG"
+  ],
+  "all_legitimate_domains": [
+    "westfalenbank.de"
+  ],
+  "direct_domains": [
+    "westfalenbank.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "westfalenbank.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/9bcdd1e3f38cf70ea2519de93cc1f8960c95a2961f73d4556418a8b16169768f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "9bcdd1e3f38cf70ea2519de93cc1f8960c95a2961f73d4556418a8b16169768f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Westfalenbank",
+      "source_name": "legacy",
+      "source_qid": "Q2565111",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9bcdd1e3f38cf70ea2519de93cc1f8960c95a2961f73d4556418a8b16169768f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2565111",
+  "lookup_name": "Westfalenbank",
+  "member_canonical_brand_ids": [
+    "qid:Q2565111"
+  ],
+  "member_qids": [
+    "Q2565111"
+  ],
+  "official_websites": [
+    "http://www.westfalenbank.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "westfalenbank.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

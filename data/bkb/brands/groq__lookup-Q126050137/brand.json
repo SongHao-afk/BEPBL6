@@ -1,0 +1,107 @@
+{
+  "aliases": [
+    "Groq",
+    "Groq, Inc.",
+    "غروك",
+    "গ্রোক",
+    "그록"
+  ],
+  "all_legitimate_domains": [
+    "groq.com"
+  ],
+  "direct_domains": [
+    "groq.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "groq.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/62f86752be058119931605a9b068496dc931ccb3d8210614ea373f11fdeef6a1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "62f86752be058119931605a9b068496dc931ccb3d8210614ea373f11fdeef6a1",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Groq",
+      "source_name": "legacy",
+      "source_qid": "Q126050137",
+      "source_role": "BASE",
+      "source_asset_path": "assets/62f86752be058119931605a9b068496dc931ccb3d8210614ea373f11fdeef6a1.svg"
+    },
+    {
+      "asset_path": "logos/6a19f28e02d3cc8ac2e1766ff729362c80798539fa92daf05e26d27154fa68d4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6a19f28e02d3cc8ac2e1766ff729362c80798539fa92daf05e26d27154fa68d4",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Groq",
+      "source_name": "legacy",
+      "source_qid": "Q126050137",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6a19f28e02d3cc8ac2e1766ff729362c80798539fa92daf05e26d27154fa68d4.svg"
+    },
+    {
+      "asset_path": "logos/cbc980164383f914a3ed9b6e11124ae8350232245720bfa115f34890aaaebaa3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "cbc980164383f914a3ed9b6e11124ae8350232245720bfa115f34890aaaebaa3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Groq",
+      "source_name": "legacy",
+      "source_qid": "Q126050137",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cbc980164383f914a3ed9b6e11124ae8350232245720bfa115f34890aaaebaa3.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "0ad41b188a0a824d36ec9ddc905f1a17cfe8ef617d2d35798680893524d52c09"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q126050137",
+  "lookup_name": "Groq",
+  "member_canonical_brand_ids": [
+    "qid:Q126050137"
+  ],
+  "member_qids": [
+    "Q126050137"
+  ],
+  "official_websites": [
+    "https://groq.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "groq.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

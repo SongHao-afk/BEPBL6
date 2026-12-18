@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Rockstar Games",
+    "Rockstar Store",
+    "Rockstar Warehouse"
+  ],
+  "all_legitimate_domains": [
+    "store.rockstargames.com"
+  ],
+  "direct_domains": [
+    "store.rockstargames.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "store.rockstargames.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4dcf4ef1de3975a9138a10ed9ef5f7ae99694b52c2eb5d576319713e3a3d9916.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4dcf4ef1de3975a9138a10ed9ef5f7ae99694b52c2eb5d576319713e3a3d9916",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Rockstar Store",
+      "source_name": "legacy",
+      "source_qid": "Q119072849",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4dcf4ef1de3975a9138a10ed9ef5f7ae99694b52c2eb5d576319713e3a3d9916.png"
+    },
+    {
+      "asset_path": "logos/d214a71e5a16967f8bea666ddb7a652bc8cd11a32e763456ea5cfd22d6dc9ec4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d214a71e5a16967f8bea666ddb7a652bc8cd11a32e763456ea5cfd22d6dc9ec4",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Rockstar Store",
+      "source_name": "legacy",
+      "source_qid": "Q119072849",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d214a71e5a16967f8bea666ddb7a652bc8cd11a32e763456ea5cfd22d6dc9ec4.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q119072849",
+  "lookup_name": "Rockstar Store",
+  "member_canonical_brand_ids": [
+    "qid:Q119072849"
+  ],
+  "member_qids": [
+    "Q119072849"
+  ],
+  "official_websites": [
+    "https://store.rockstargames.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "rockstargames.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

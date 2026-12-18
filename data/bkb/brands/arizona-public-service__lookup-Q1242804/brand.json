@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "APS",
+    "Arizona Public Service",
+    "アリゾナ・パブリック・サービス",
+    "アリゾナ公共サービス"
+  ],
+  "all_legitimate_domains": [
+    "aps.com"
+  ],
+  "direct_domains": [
+    "aps.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aps.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1443ad40fe06049ff53179da3cf5e773bab043148273cca12410c1f73d21b9cf.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1443ad40fe06049ff53179da3cf5e773bab043148273cca12410c1f73d21b9cf",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Arizona Public Service",
+      "source_name": "legacy",
+      "source_qid": "Q1242804",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1443ad40fe06049ff53179da3cf5e773bab043148273cca12410c1f73d21b9cf.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1242804",
+  "lookup_name": "Arizona Public Service",
+  "member_canonical_brand_ids": [
+    "qid:Q1242804"
+  ],
+  "member_qids": [
+    "Q1242804"
+  ],
+  "official_websites": [
+    "https://www.aps.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "aps.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

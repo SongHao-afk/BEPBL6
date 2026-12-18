@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "Pixel Federation",
+    "银河垃圾联盟"
+  ],
+  "all_legitimate_domains": [
+    "portal.pixelfederation.com"
+  ],
+  "direct_domains": [
+    "portal.pixelfederation.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "portal.pixelfederation.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "c24b95163eefdaa4a21b13a9e008a0b67d9efe3a4aca261f50f1aa0660b7b1f2"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q56151982",
+  "lookup_name": "Pixel Federation",
+  "member_canonical_brand_ids": [
+    "qid:Q56151982"
+  ],
+  "member_qids": [
+    "Q56151982"
+  ],
+  "official_websites": [
+    "https://portal.pixelfederation.com/fr/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pixelfederation.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Popsie Fish",
+    "Popsie Fish Co",
+    "Popsie Fish Company",
+    "Popsie's",
+    "The Popsie Fish Company"
+  ],
+  "all_legitimate_domains": [
+    "popsiefishco.com"
+  ],
+  "direct_domains": [
+    "popsiefishco.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "popsiefishco.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4c40e23f0f48e06f5342bc3d89935429b9f217ea39095eb4c40c9c0e2591160f.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4c40e23f0f48e06f5342bc3d89935429b9f217ea39095eb4c40c9c0e2591160f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "The Popsie Fish Company",
+      "source_name": "legacy",
+      "source_qid": "Q140314713",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4c40e23f0f48e06f5342bc3d89935429b9f217ea39095eb4c40c9c0e2591160f.avif"
+    },
+    {
+      "asset_path": "logos/50a54fad7d07b6894d827b96b98fac8dfe3456164a92b889c7b6e79bab87577b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "50a54fad7d07b6894d827b96b98fac8dfe3456164a92b889c7b6e79bab87577b",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "The Popsie Fish Company",
+      "source_name": "legacy",
+      "source_qid": "Q140314713",
+      "source_role": "BASE",
+      "source_asset_path": "assets/50a54fad7d07b6894d827b96b98fac8dfe3456164a92b889c7b6e79bab87577b.webp"
+    },
+    {
+      "asset_path": "logos/57e81f1fa849d8b95912580cf5c39a3ed71bf576487f0c24259c0f9b8a5be6e8.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "57e81f1fa849d8b95912580cf5c39a3ed71bf576487f0c24259c0f9b8a5be6e8",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "The Popsie Fish Company",
+      "source_name": "legacy",
+      "source_qid": "Q140314713",
+      "source_role": "BASE",
+      "source_asset_path": "assets/57e81f1fa849d8b95912580cf5c39a3ed71bf576487f0c24259c0f9b8a5be6e8.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140314713",
+  "lookup_name": "The Popsie Fish Company",
+  "member_canonical_brand_ids": [
+    "qid:Q140314713"
+  ],
+  "member_qids": [
+    "Q140314713"
+  ],
+  "official_websites": [
+    "https://popsiefishco.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "popsiefishco.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

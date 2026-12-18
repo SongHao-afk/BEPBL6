@@ -1,0 +1,112 @@
+{
+  "aliases": [
+    "Alisa Bank",
+    "Alisa Pankki",
+    "Alisa Pankki Oyj",
+    "Fellow Pankki"
+  ],
+  "all_legitimate_domains": [
+    "fellowbank.com",
+    "fellowpankki.fi"
+  ],
+  "direct_domains": [
+    "fellowbank.com",
+    "fellowpankki.fi"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "fellowbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "fellowpankki.fi",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5520a7d41b6e751ec8b9681df9d39563c850235dc795aa0fc4dd67973cb865aa.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5520a7d41b6e751ec8b9681df9d39563c850235dc795aa0fc4dd67973cb865aa",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Alisa Pankki",
+      "source_name": "legacy",
+      "source_qid": "Q112742719",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5520a7d41b6e751ec8b9681df9d39563c850235dc795aa0fc4dd67973cb865aa.svg"
+    },
+    {
+      "asset_path": "logos/5ca2970f103b04e8b7f7ddaddf6022e935e98cdeb3eb31435b9b3fa9c7e19731.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5ca2970f103b04e8b7f7ddaddf6022e935e98cdeb3eb31435b9b3fa9c7e19731",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Alisa Pankki",
+      "source_name": "legacy",
+      "source_qid": "Q112742719",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5ca2970f103b04e8b7f7ddaddf6022e935e98cdeb3eb31435b9b3fa9c7e19731.png"
+    },
+    {
+      "asset_path": "logos/bbca98b2bacef5e0053c30c6d32f2b1e3fd42cdee61828585cfbb5fd6043d1a8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "bbca98b2bacef5e0053c30c6d32f2b1e3fd42cdee61828585cfbb5fd6043d1a8",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Alisa Pankki",
+      "source_name": "legacy",
+      "source_qid": "Q112742719",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bbca98b2bacef5e0053c30c6d32f2b1e3fd42cdee61828585cfbb5fd6043d1a8.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112742719",
+  "lookup_name": "Alisa Pankki",
+  "member_canonical_brand_ids": [
+    "qid:Q112742719"
+  ],
+  "member_qids": [
+    "Q112742719"
+  ],
+  "official_websites": [
+    "https://www.fellowbank.com/",
+    "https://www.fellowpankki.fi/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fellowbank.com",
+    "fellowpankki.fi"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

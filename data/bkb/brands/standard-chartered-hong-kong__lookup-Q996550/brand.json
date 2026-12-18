@@ -1,0 +1,78 @@
+{
+  "aliases": [
+    "Standard Chartered Bank",
+    "Standard Chartered Hong Kong",
+    "استاندارد چارترد هنگ کنگ",
+    "اسٹینڈرڈ چارٹرڈ ہانگ کانگ",
+    "スタンダードチャータード銀行",
+    "印度新金山中國匯理銀行",
+    "渣打銀行",
+    "渣打銀行(香港)",
+    "渣打銀行(香港) 有限公司",
+    "渣打銀行(香港)有限公司",
+    "渣打銀行（香港）",
+    "渣打銀行（香港）有限公司",
+    "渣打银行（香港）",
+    "홍콩 스탠다드차타드은행"
+  ],
+  "all_legitimate_domains": [
+    "sc.com"
+  ],
+  "direct_domains": [
+    "sc.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sc.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e6f38c51972eba5604ed7ac633492bcdcb37e76c2b01fb71dfb187a7489f09b3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "e6f38c51972eba5604ed7ac633492bcdcb37e76c2b01fb71dfb187a7489f09b3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Standard Chartered Hong Kong",
+      "source_name": "legacy",
+      "source_qid": "Q996550",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e6f38c51972eba5604ed7ac633492bcdcb37e76c2b01fb71dfb187a7489f09b3.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "45f262b442b44985be325af5c65b1c1f47450b6346090ca04c52217374500368"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q996550",
+  "lookup_name": "Standard Chartered Hong Kong",
+  "member_canonical_brand_ids": [
+    "qid:Q996550"
+  ],
+  "member_qids": [
+    "Q996550"
+  ],
+  "official_websites": [
+    "https://www.sc.com/hk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sc.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

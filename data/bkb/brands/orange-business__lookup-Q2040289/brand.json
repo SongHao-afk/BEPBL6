@@ -1,0 +1,106 @@
+{
+  "aliases": [
+    "Equant",
+    "OBS",
+    "Orange Business",
+    "Orange Business Services",
+    "אורנג' שירותי עסקים",
+    "اورنج بزنس",
+    "اورنج بیزنس سرویسز",
+    "خزمەتگوزاری بازرگانی ئۆرەنج",
+    "橙色服务公司"
+  ],
+  "all_legitimate_domains": [
+    "orange-business.com"
+  ],
+  "direct_domains": [
+    "orange-business.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "orange-business.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2356bc3226217ac51fe71e8c771bb9183692b25f8d8a7cc4d6cf9cbfb087ccdd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2356bc3226217ac51fe71e8c771bb9183692b25f8d8a7cc4d6cf9cbfb087ccdd",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Orange Business",
+      "source_name": "legacy",
+      "source_qid": "Q2040289",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2356bc3226217ac51fe71e8c771bb9183692b25f8d8a7cc4d6cf9cbfb087ccdd.svg"
+    },
+    {
+      "asset_path": "logos/30b3913e637a4be0a6194a0ba333071cb6fcad4569aa513465c3e83ad144d085.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "30b3913e637a4be0a6194a0ba333071cb6fcad4569aa513465c3e83ad144d085",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Orange Business",
+      "source_name": "legacy",
+      "source_qid": "Q2040289",
+      "source_role": "BASE",
+      "source_asset_path": "assets/30b3913e637a4be0a6194a0ba333071cb6fcad4569aa513465c3e83ad144d085.svg"
+    },
+    {
+      "asset_path": "logos/e18560761fa475c770391b6afd3ab7aaca460a8af1b57bae65178c71afe35383.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e18560761fa475c770391b6afd3ab7aaca460a8af1b57bae65178c71afe35383",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Orange Business",
+      "source_name": "legacy",
+      "source_qid": "Q2040289",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e18560761fa475c770391b6afd3ab7aaca460a8af1b57bae65178c71afe35383.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2040289",
+  "lookup_name": "Orange Business",
+  "member_canonical_brand_ids": [
+    "qid:Q2040289"
+  ],
+  "member_qids": [
+    "Q2040289"
+  ],
+  "official_websites": [
+    "http://www.orange-business.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "orange-business.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

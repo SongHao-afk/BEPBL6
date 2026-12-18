@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Intelligent IT SRL",
+    "SmartBill"
+  ],
+  "all_legitimate_domains": [
+    "smartbill.ro"
+  ],
+  "direct_domains": [
+    "smartbill.ro"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "smartbill.ro",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/d4cf2af755a5d12b327d9f084592145dab163a94d154acb7c8a0b96680701b33.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d4cf2af755a5d12b327d9f084592145dab163a94d154acb7c8a0b96680701b33",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "SmartBill",
+      "source_name": "legacy",
+      "source_qid": "Q118957097",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d4cf2af755a5d12b327d9f084592145dab163a94d154acb7c8a0b96680701b33.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q118957097",
+  "lookup_name": "SmartBill",
+  "member_canonical_brand_ids": [
+    "qid:Q118957097"
+  ],
+  "member_qids": [
+    "Q118957097"
+  ],
+  "official_websites": [
+    "https://www.smartbill.ro/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "smartbill.ro"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

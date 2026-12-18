@@ -1,0 +1,94 @@
+{
+  "aliases": [
+    "OCBC",
+    "OCBC Bank",
+    "OCBC은행",
+    "Oversea-Chinese Banking",
+    "Oversea-Chinese Banking Corp. Ltd",
+    "Oversea-Chinese Banking Corporation",
+    "Oversea-Chinese Banking Corporation Limited",
+    "Банк OCBC",
+    "او سی بی سی بینک",
+    "اوسی‌بی‌سی بانک",
+    "بنك أو سي بي سي",
+    "ஓவர்சீ-சைனீஸ் பேங்கிங் கார்ப்ரேஷன்",
+    "华侨银行",
+    "华侨银行 (新加坡)",
+    "華僑銀行",
+    "華僑銀行有限公司"
+  ],
+  "all_legitimate_domains": [
+    "ocbc.com"
+  ],
+  "direct_domains": [
+    "ocbc.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ocbc.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8d227a089e83aaae8b7e83c77b6f312992ccaac8c796e87b931e8cb8cf5e9259.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8d227a089e83aaae8b7e83c77b6f312992ccaac8c796e87b931e8cb8cf5e9259",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Oversea-Chinese Banking Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q2042423",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8d227a089e83aaae8b7e83c77b6f312992ccaac8c796e87b931e8cb8cf5e9259.png"
+    },
+    {
+      "asset_path": "logos/a9b6f47c53862bee27cbcbaad93c9d0ab9a76aadf2655b9ca0108cc3652f25ca.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a9b6f47c53862bee27cbcbaad93c9d0ab9a76aadf2655b9ca0108cc3652f25ca",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Oversea-Chinese Banking Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q2042423",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a9b6f47c53862bee27cbcbaad93c9d0ab9a76aadf2655b9ca0108cc3652f25ca.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2042423",
+  "lookup_name": "Oversea-Chinese Banking Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q2042423"
+  ],
+  "member_qids": [
+    "Q2042423"
+  ],
+  "official_websites": [
+    "https://www.ocbc.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ocbc.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

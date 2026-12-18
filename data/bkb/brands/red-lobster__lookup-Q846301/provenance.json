@@ -1,0 +1,25 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q846301",
+  "member_canonical_brand_ids": [
+    "qid:Q846301"
+  ],
+  "member_qids": [
+    "Q846301"
+  ],
+  "source_assets": [
+    "assets/c054efe2b0a77b05554c62dee75bc101930f0a55152aef8cb2e199aef5a5257f.jpg"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.redlobster.com/static/7a0b9636/favicon.67a8782a1239.ico",
+      "asset_path": "logos/bf366e983c997a58c41bc35ad0d2910f3871e8df1214a5a2361b03009533f9b7.png"
+    }
+  ]
+}

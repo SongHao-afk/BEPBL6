@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Whop",
+    "Whop Inc"
+  ],
+  "all_legitimate_domains": [
+    "whop.com"
+  ],
+  "direct_domains": [
+    "whop.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "whop.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c10c9d6e64f2a8021194992526a23d96036ebfe7d68374e696379ecf8bb60450.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c10c9d6e64f2a8021194992526a23d96036ebfe7d68374e696379ecf8bb60450",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Whop",
+      "source_name": "legacy",
+      "source_qid": "Q122808411",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c10c9d6e64f2a8021194992526a23d96036ebfe7d68374e696379ecf8bb60450.svg"
+    },
+    {
+      "asset_path": "logos/c4dc5af93f0dcb031c089a54787df990b7e7091eb7cea5408523719c1e3af41f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "c4dc5af93f0dcb031c089a54787df990b7e7091eb7cea5408523719c1e3af41f",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Whop",
+      "source_name": "legacy",
+      "source_qid": "Q122808411",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c4dc5af93f0dcb031c089a54787df990b7e7091eb7cea5408523719c1e3af41f.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q122808411",
+  "lookup_name": "Whop",
+  "member_canonical_brand_ids": [
+    "qid:Q122808411"
+  ],
+  "member_qids": [
+    "Q122808411"
+  ],
+  "official_websites": [
+    "https://whop.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "whop.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "brsk"
+  ],
+  "all_legitimate_domains": [
+    "brsk.co.uk"
+  ],
+  "direct_domains": [
+    "brsk.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "brsk.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a074df7217524e1a5140a45c20c6f00e58fe81f60e39b7d7a5616b22c67812ed.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "a074df7217524e1a5140a45c20c6f00e58fe81f60e39b7d7a5616b22c67812ed",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "brsk",
+      "source_name": "legacy",
+      "source_qid": "Q135415964",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a074df7217524e1a5140a45c20c6f00e58fe81f60e39b7d7a5616b22c67812ed.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q135415964",
+  "lookup_name": "brsk",
+  "member_canonical_brand_ids": [
+    "qid:Q135415964"
+  ],
+  "member_qids": [
+    "Q135415964"
+  ],
+  "official_websites": [
+    "https://www.brsk.co.uk/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "brsk.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

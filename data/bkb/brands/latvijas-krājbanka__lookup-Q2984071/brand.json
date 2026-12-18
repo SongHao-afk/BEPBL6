@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Latvijas Krājbanka",
+    "لاتویاس کرایبانکا"
+  ],
+  "all_legitimate_domains": [
+    "lkb.lv"
+  ],
+  "direct_domains": [
+    "lkb.lv"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lkb.lv",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e88d9bf104623dc4aa22c65234b90f5228649f466cd8e42ebf37ebd54bedb3cc.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e88d9bf104623dc4aa22c65234b90f5228649f466cd8e42ebf37ebd54bedb3cc",
+      "source_extension": ".gif",
+      "source_file": "logo_01.gif",
+      "source_folder": "Latvijas Krājbanka",
+      "source_name": "legacy",
+      "source_qid": "Q2984071",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e88d9bf104623dc4aa22c65234b90f5228649f466cd8e42ebf37ebd54bedb3cc.gif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2984071",
+  "lookup_name": "Latvijas Krājbanka",
+  "member_canonical_brand_ids": [
+    "qid:Q2984071"
+  ],
+  "member_qids": [
+    "Q2984071"
+  ],
+  "official_websites": [
+    "http://www.lkb.lv"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lkb.lv"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

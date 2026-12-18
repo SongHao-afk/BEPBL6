@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Centre d'Atenció i Gestió de Trucades d'Urgència 112 Catalunya",
+    "Emergències 112",
+    "Service de gestion des urgences de la généralité de Catalogne"
+  ],
+  "all_legitimate_domains": [
+    "112.gencat.cat"
+  ],
+  "direct_domains": [
+    "112.gencat.cat"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "112.gencat.cat",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/54767060d9d27e973aae46e3e911771ec97c4b484e0f7fe1dde75ba286c5d9e6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "54767060d9d27e973aae46e3e911771ec97c4b484e0f7fe1dde75ba286c5d9e6",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q20103205",
+      "source_name": "legacy",
+      "source_qid": "Q20103205",
+      "source_role": "BASE",
+      "source_asset_path": "assets/54767060d9d27e973aae46e3e911771ec97c4b484e0f7fe1dde75ba286c5d9e6.png"
+    },
+    {
+      "asset_path": "logos/dfdf209d092e385368afc7ca843299a16c7805b09a45fa9439f8f7685d95545b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "dfdf209d092e385368afc7ca843299a16c7805b09a45fa9439f8f7685d95545b",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Q20103205",
+      "source_name": "legacy",
+      "source_qid": "Q20103205",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dfdf209d092e385368afc7ca843299a16c7805b09a45fa9439f8f7685d95545b.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20103205",
+  "lookup_name": "Emergències 112",
+  "member_canonical_brand_ids": [
+    "qid:Q20103205"
+  ],
+  "member_qids": [
+    "Q20103205"
+  ],
+  "official_websites": [
+    "https://112.gencat.cat/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gencat.cat"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Predixis"
+  ],
+  "all_legitimate_domains": [
+    "predixis.com"
+  ],
+  "direct_domains": [
+    "predixis.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "predixis.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "425a6902515e044a5cd2cee30dcb082a1a4e1fe7f2632340186c5415bd46fe03"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124812465",
+  "lookup_name": "Predixis",
+  "member_canonical_brand_ids": [
+    "qid:Q124812465"
+  ],
+  "member_qids": [
+    "Q124812465"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/20060202142424/http://www.predixis.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

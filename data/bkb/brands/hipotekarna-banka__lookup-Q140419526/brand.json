@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Hipotekarna banka"
+  ],
+  "all_legitimate_domains": [
+    "hipotekarnabanka.com"
+  ],
+  "direct_domains": [
+    "hipotekarnabanka.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hipotekarnabanka.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/109970ec44e333d56a1e9c68d1587f9db1e0748d9474681cfa7ad024e23a6491.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "109970ec44e333d56a1e9c68d1587f9db1e0748d9474681cfa7ad024e23a6491",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Hipotekarna banka",
+      "source_name": "legacy",
+      "source_qid": "Q140419526",
+      "source_role": "BASE",
+      "source_asset_path": "assets/109970ec44e333d56a1e9c68d1587f9db1e0748d9474681cfa7ad024e23a6491.png"
+    },
+    {
+      "asset_path": "logos/96ec88101b9a6ba64289037a9027664dd79c9de0648913d6cf1499fe0f944f9d.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "96ec88101b9a6ba64289037a9027664dd79c9de0648913d6cf1499fe0f944f9d",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Hipotekarna banka",
+      "source_name": "legacy",
+      "source_qid": "Q140419526",
+      "source_role": "BASE",
+      "source_asset_path": "assets/96ec88101b9a6ba64289037a9027664dd79c9de0648913d6cf1499fe0f944f9d.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140419526",
+  "lookup_name": "Hipotekarna banka",
+  "member_canonical_brand_ids": [
+    "qid:Q140419526"
+  ],
+  "member_qids": [
+    "Q140419526"
+  ],
+  "official_websites": [
+    "https://hipotekarnabanka.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hipotekarnabanka.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

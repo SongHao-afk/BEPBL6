@@ -1,0 +1,107 @@
+{
+  "aliases": [
+    "Bank Handlowy",
+    "Bank Handlowy S.A.",
+    "Bank Handlowy w Warszawie",
+    "Bank Handlowy w Warszawie SA.",
+    "BANK HANDLOWY W WARSZAWIE SPÓŁKA AKCYJNA",
+    "BHW",
+    "Citi Handlowy",
+    "Citibank Handlowy",
+    "بانک هندلوی",
+    "漢德洛威銀行"
+  ],
+  "all_legitimate_domains": [
+    "citibank.pl"
+  ],
+  "direct_domains": [
+    "citibank.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "citibank.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4820d47d6f5ac3048a8774663dd70af64fa34ec56a0751e1abe0fa3aa4e1f5a9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4820d47d6f5ac3048a8774663dd70af64fa34ec56a0751e1abe0fa3aa4e1f5a9",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Bank Handlowy",
+      "source_name": "legacy",
+      "source_qid": "Q4034832",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4820d47d6f5ac3048a8774663dd70af64fa34ec56a0751e1abe0fa3aa4e1f5a9.svg"
+    },
+    {
+      "asset_path": "logos/506c5acbca31b76d9358a8e806b6990a08850a8b8ebe94ce8163f78b922fb327.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "506c5acbca31b76d9358a8e806b6990a08850a8b8ebe94ce8163f78b922fb327",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Bank Handlowy",
+      "source_name": "legacy",
+      "source_qid": "Q4034832",
+      "source_role": "BASE",
+      "source_asset_path": "assets/506c5acbca31b76d9358a8e806b6990a08850a8b8ebe94ce8163f78b922fb327.svg"
+    },
+    {
+      "asset_path": "logos/7c3355df06b2e2d57819ebffbc9edd7f6eed9a5c52c13b77d0a748e8b7a898b8.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "7c3355df06b2e2d57819ebffbc9edd7f6eed9a5c52c13b77d0a748e8b7a898b8",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Bank Handlowy",
+      "source_name": "legacy",
+      "source_qid": "Q4034832",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7c3355df06b2e2d57819ebffbc9edd7f6eed9a5c52c13b77d0a748e8b7a898b8.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4034832",
+  "lookup_name": "Bank Handlowy",
+  "member_canonical_brand_ids": [
+    "qid:Q4034832"
+  ],
+  "member_qids": [
+    "Q4034832"
+  ],
+  "official_websites": [
+    "https://www.citibank.pl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "citibank.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,44 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "manual_review_20261025",
+  "lookup_brand_id": "lookup:Q5151002",
+  "member_qids": [
+    "Q5151002"
+  ],
+  "member_canonical_brand_ids": [
+    "qid:Q5151002"
+  ],
+  "source_assets": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/8b/58/cb8b5884-937e-2369-d181-c9bd3f48bd8c/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+  ],
+  "collection_date": "2026-10-25",
+  "review_status": "PENDING_USER_REVIEW",
+  "alias_sources": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q5151002",
+      "revision_id": 2534535633,
+      "languages": [
+        "en",
+        "vi"
+      ]
+    },
+    {
+      "url": "https://apps.apple.com/us/app/xfinity/id1178765645?uo=4",
+      "app_name": "Xfinity",
+      "publisher": "Comcast Interactive Media"
+    }
+  ],
+  "logo_sources": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/8b/58/cb8b5884-937e-2369-d181-c9bd3f48bd8c/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "page": "https://apps.apple.com/us/app/xfinity/id1178765645?uo=4"
+    }
+  ],
+  "notes": [
+    "Pending user review; not imported into BKB.",
+    "Original official app icon; not a separate corporate wordmark.",
+    "Domain list is curated and not exhaustive. No feature vectors.",
+    "Excluded ambiguous/historical/version aliases: Comcast"
+  ]
+}

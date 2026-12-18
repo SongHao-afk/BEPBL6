@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Peptuvia",
+    "peptuvia.com"
+  ],
+  "all_legitimate_domains": [
+    "peptuvia.com"
+  ],
+  "direct_domains": [
+    "peptuvia.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "peptuvia.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3eeb53528d3902048ef454b332231a006b861913b8638f4d57b75951005f88d2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "3eeb53528d3902048ef454b332231a006b861913b8638f4d57b75951005f88d2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Peptuvia",
+      "source_name": "legacy",
+      "source_qid": "Q141131555",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3eeb53528d3902048ef454b332231a006b861913b8638f4d57b75951005f88d2.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "98cd9592a9ba9aa77e7911020b2e04f2a0279e54a7a471428fdc409f46713b56"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q141131555",
+  "lookup_name": "Peptuvia",
+  "member_canonical_brand_ids": [
+    "qid:Q141131555"
+  ],
+  "member_qids": [
+    "Q141131555"
+  ],
+  "official_websites": [
+    "https://peptuvia.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "peptuvia.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "ContextLogic",
+    "Wish",
+    "Wish (компания)",
+    "Wish.com",
+    "ویش کورپوریشن",
+    "위시"
+  ],
+  "all_legitimate_domains": [
+    "wish.com"
+  ],
+  "direct_domains": [
+    "wish.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wish.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/05b519ea4970808574c4e63bb57a2a6c69593ebe06278ed401fab7dc6acd16c7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "05b519ea4970808574c4e63bb57a2a6c69593ebe06278ed401fab7dc6acd16c7",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Wish.com",
+      "source_name": "legacy",
+      "source_qid": "Q47796826",
+      "source_role": "BASE",
+      "source_asset_path": "assets/05b519ea4970808574c4e63bb57a2a6c69593ebe06278ed401fab7dc6acd16c7.png"
+    },
+    {
+      "asset_path": "logos/0c40de42de68c81af27207f3baa7fe9528f93f95c49780c7a9728ff3779b3b00.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "0c40de42de68c81af27207f3baa7fe9528f93f95c49780c7a9728ff3779b3b00",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Wish.com",
+      "source_name": "legacy",
+      "source_qid": "Q47796826",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0c40de42de68c81af27207f3baa7fe9528f93f95c49780c7a9728ff3779b3b00.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q47796826",
+  "lookup_name": "Wish.com",
+  "member_canonical_brand_ids": [
+    "qid:Q47796826"
+  ],
+  "member_qids": [
+    "Q47796826"
+  ],
+  "official_websites": [
+    "https://www.wish.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "wish.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,23 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q15927195",
+  "member_canonical_brand_ids": [
+    "qid:Q15927195"
+  ],
+  "member_qids": [
+    "Q15927195"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.ubot.com.tw/favicon.ico",
+      "asset_path": "logos/e5bfab15f37f485536ddf47154babb5dd5eb8291c3a5b18d4b8cd6e295fd0c67.png"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "LAWSON 100",
+    "Lawson Store 100",
+    "LAWSON商店100",
+    "STORE100",
+    "バリューローソン",
+    "ローソンSTORE100",
+    "ローソンストア100",
+    "九九プラス"
+  ],
+  "all_legitimate_domains": [
+    "store100.lawson.co.jp"
+  ],
+  "direct_domains": [
+    "store100.lawson.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "store100.lawson.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/677afd4cc1b8a44881b8aaec03dfc418c9503058c5b5f2e9870109282d9cc603.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "677afd4cc1b8a44881b8aaec03dfc418c9503058c5b5f2e9870109282d9cc603",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Lawson Store 100",
+      "source_name": "legacy",
+      "source_qid": "Q11350960",
+      "source_role": "BASE",
+      "source_asset_path": "assets/677afd4cc1b8a44881b8aaec03dfc418c9503058c5b5f2e9870109282d9cc603.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11350960",
+  "lookup_name": "Lawson Store 100",
+  "member_canonical_brand_ids": [
+    "qid:Q11350960"
+  ],
+  "member_qids": [
+    "Q11350960"
+  ],
+  "official_websites": [
+    "https://store100.lawson.co.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lawson.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

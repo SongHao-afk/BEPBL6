@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Perfumy.pl",
+    "Perfumy.pl Skoneczna Agnieszka"
+  ],
+  "all_legitimate_domains": [
+    "perfumy.pl"
+  ],
+  "direct_domains": [
+    "perfumy.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "perfumy.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0950eeb006d7b39cc39b08d01458abddc8fb1c43a7421987ca6ce7aa688f7343.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "0950eeb006d7b39cc39b08d01458abddc8fb1c43a7421987ca6ce7aa688f7343",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Perfumy.pl",
+      "source_name": "legacy",
+      "source_qid": "Q137645604",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0950eeb006d7b39cc39b08d01458abddc8fb1c43a7421987ca6ce7aa688f7343.png"
+    },
+    {
+      "asset_path": "logos/6e5553b4b287635decc3f7db1c4e9974e1a3f061b8dd2c513a9c44fc87d0f619.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "6e5553b4b287635decc3f7db1c4e9974e1a3f061b8dd2c513a9c44fc87d0f619",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Perfumy.pl",
+      "source_name": "legacy",
+      "source_qid": "Q137645604",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6e5553b4b287635decc3f7db1c4e9974e1a3f061b8dd2c513a9c44fc87d0f619.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q137645604",
+  "lookup_name": "Perfumy.pl",
+  "member_canonical_brand_ids": [
+    "qid:Q137645604"
+  ],
+  "member_qids": [
+    "Q137645604"
+  ],
+  "official_websites": [
+    "https://perfumy.pl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "perfumy.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "University Transit Service"
+  ],
+  "all_legitimate_domains": [
+    "virginia.edu"
+  ],
+  "direct_domains": [
+    "virginia.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "virginia.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5217b66c13a67ce81037643b708f0a9588a09a675bd3dea0d51bf27fff9a9e2a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5217b66c13a67ce81037643b708f0a9588a09a675bd3dea0d51bf27fff9a9e2a",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "University Transit Service",
+      "source_name": "legacy",
+      "source_qid": "Q7894966",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5217b66c13a67ce81037643b708f0a9588a09a675bd3dea0d51bf27fff9a9e2a.png"
+    },
+    {
+      "asset_path": "logos/feb9722be7a2cd570d0d96ea62b0c028c3e00243477463309a5f35167f7e87c9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "feb9722be7a2cd570d0d96ea62b0c028c3e00243477463309a5f35167f7e87c9",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "University Transit Service",
+      "source_name": "legacy",
+      "source_qid": "Q7894966",
+      "source_role": "BASE",
+      "source_asset_path": "assets/feb9722be7a2cd570d0d96ea62b0c028c3e00243477463309a5f35167f7e87c9.png"
+    },
+    {
+      "asset_path": "logos/ff69a9b5d1674be1503ee503465439c9474a56ad4997a456b80e58e2d0e935ec.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ff69a9b5d1674be1503ee503465439c9474a56ad4997a456b80e58e2d0e935ec",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "University Transit Service",
+      "source_name": "legacy",
+      "source_qid": "Q7894966",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ff69a9b5d1674be1503ee503465439c9474a56ad4997a456b80e58e2d0e935ec.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7894966",
+  "lookup_name": "University Transit Service",
+  "member_canonical_brand_ids": [
+    "qid:Q7894966"
+  ],
+  "member_qids": [
+    "Q7894966"
+  ],
+  "official_websites": [
+    "http://www.virginia.edu/parking/uts/index.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "virginia.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

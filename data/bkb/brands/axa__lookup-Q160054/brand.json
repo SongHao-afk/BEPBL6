@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "AXA",
+    "AXA (uzņēmums)",
+    "AXA Asia Pacific Holdings",
+    "AXA Assurances",
+    "AXA Banque",
+    "AXA Group",
+    "AXA Insurance",
+    "AXA Insurance Company",
+    "AXA Passion",
+    "AXA Private Equity",
+    "Axa S.A.",
+    "AXA保險公司",
+    "Finaxa",
+    "French AXA Group",
+    "Groupe AXA",
+    "Grupo asegurador AXA",
+    "Grupo francés AXA",
+    "Quixa",
+    "Seguro AXA",
+    "XA-Gruppe",
+    "Ôn-sṳ̀n",
+    "آکسا",
+    "أكسا",
+    "اكسا",
+    "اکسا",
+    "แอกซ่า",
+    "アクサ",
+    "安盛",
+    "安盛保險",
+    "安盛集团",
+    "法國安盛集團",
+    "악사그룹"
+  ],
+  "all_legitimate_domains": [
+    "axa.com"
+  ],
+  "direct_domains": [
+    "axa.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "axa.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8f302e61f7525dd6ce31df279704a66978746abdd7007605573f3c26e7cb3a71.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8f302e61f7525dd6ce31df279704a66978746abdd7007605573f3c26e7cb3a71",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "AXA",
+      "source_name": "legacy",
+      "source_qid": "Q160054",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f302e61f7525dd6ce31df279704a66978746abdd7007605573f3c26e7cb3a71.png"
+    },
+    {
+      "asset_path": "logos/d4963358dabe96076093fe7b39d6b3c30aaaf2f237e7be179581bd10d2321dc5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d4963358dabe96076093fe7b39d6b3c30aaaf2f237e7be179581bd10d2321dc5",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "AXA",
+      "source_name": "legacy",
+      "source_qid": "Q160054",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d4963358dabe96076093fe7b39d6b3c30aaaf2f237e7be179581bd10d2321dc5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q160054",
+  "lookup_name": "AXA",
+  "member_canonical_brand_ids": [
+    "qid:Q160054"
+  ],
+  "member_qids": [
+    "Q160054"
+  ],
+  "official_websites": [
+    "https://www.axa.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "axa.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

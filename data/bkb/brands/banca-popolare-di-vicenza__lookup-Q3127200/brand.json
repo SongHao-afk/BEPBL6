@@ -1,0 +1,77 @@
+{
+  "aliases": [
+    "Intesa Sanpaolo"
+  ],
+  "all_legitimate_domains": [
+    "intesasanpaolo.com"
+  ],
+  "direct_domains": [
+    "intesasanpaolo.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "intesasanpaolo.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "MANUAL_REVIEW"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/559bde803d8dedb905509859f3c1d14c9837788f2d5cf6ee26f1518f528d0cf8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "559bde803d8dedb905509859f3c1d14c9837788f2d5cf6ee26f1518f528d0cf8",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Banca Popolare di Vicenza",
+      "source_name": "legacy",
+      "source_qid": "Q3127200",
+      "source_role": "BASE",
+      "source_asset_path": "assets/559bde803d8dedb905509859f3c1d14c9837788f2d5cf6ee26f1518f528d0cf8.png"
+    },
+    {
+      "asset_path": "logos/d9561fa4d3be12499d6736cc0781352340f9a9b209c977ccc233ac737d2c9e4d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d9561fa4d3be12499d6736cc0781352340f9a9b209c977ccc233ac737d2c9e4d",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Banca Popolare di Vicenza",
+      "source_name": "legacy",
+      "source_qid": "Q3127200",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d9561fa4d3be12499d6736cc0781352340f9a9b209c977ccc233ac737d2c9e4d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3127200",
+  "lookup_name": "Intesa Sanpaolo",
+  "member_canonical_brand_ids": [
+    "qid:Q3127200"
+  ],
+  "member_qids": [
+    "Q3127200"
+  ],
+  "official_websites": [
+    "https://intesasanpaolo.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

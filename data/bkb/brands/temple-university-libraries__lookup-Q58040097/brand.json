@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Temple University Libraries",
+    "Temple University Library System"
+  ],
+  "all_legitimate_domains": [
+    "library.temple.edu"
+  ],
+  "direct_domains": [
+    "library.temple.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "library.temple.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/38ab73ea000d7d901bc08fcd800e56cefec5b598570579074cf29e0c72e16e3a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "38ab73ea000d7d901bc08fcd800e56cefec5b598570579074cf29e0c72e16e3a",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Temple University Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q58040097",
+      "source_role": "BASE",
+      "source_asset_path": "assets/38ab73ea000d7d901bc08fcd800e56cefec5b598570579074cf29e0c72e16e3a.svg"
+    },
+    {
+      "asset_path": "logos/4e68069c1301ca7e76da59ada061f2d286e2d2407ee0411e61feac138c3240d7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4e68069c1301ca7e76da59ada061f2d286e2d2407ee0411e61feac138c3240d7",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Temple University Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q58040097",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4e68069c1301ca7e76da59ada061f2d286e2d2407ee0411e61feac138c3240d7.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "ccd68ae2c08a2e2fd133a3e67040cf35b9bf3cc92ab438f0494c6e5326e6dc50"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q58040097",
+  "lookup_name": "Temple University Libraries",
+  "member_canonical_brand_ids": [
+    "qid:Q58040097"
+  ],
+  "member_qids": [
+    "Q58040097"
+  ],
+  "official_websites": [
+    "https://library.temple.edu/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "temple.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

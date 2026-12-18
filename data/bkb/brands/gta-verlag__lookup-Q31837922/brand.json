@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "gta Verlag"
+  ],
+  "all_legitimate_domains": [
+    "verlag.gta.arch.ethz.ch"
+  ],
+  "direct_domains": [
+    "verlag.gta.arch.ethz.ch"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "verlag.gta.arch.ethz.ch",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/71e49dc4a56649ea159058d82f2de705fc61e4d8bc688280eb4141c347aaf6e2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "71e49dc4a56649ea159058d82f2de705fc61e4d8bc688280eb4141c347aaf6e2",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "gta Verlag",
+      "source_name": "legacy",
+      "source_qid": "Q31837922",
+      "source_role": "BASE",
+      "source_asset_path": "assets/71e49dc4a56649ea159058d82f2de705fc61e4d8bc688280eb4141c347aaf6e2.png"
+    },
+    {
+      "asset_path": "logos/86dd894134035293a87059751bfb90e756a2372f772d911b9c232ee4f6c6fa52.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "86dd894134035293a87059751bfb90e756a2372f772d911b9c232ee4f6c6fa52",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "gta Verlag",
+      "source_name": "legacy",
+      "source_qid": "Q31837922",
+      "source_role": "BASE",
+      "source_asset_path": "assets/86dd894134035293a87059751bfb90e756a2372f772d911b9c232ee4f6c6fa52.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q31837922",
+  "lookup_name": "gta Verlag",
+  "member_canonical_brand_ids": [
+    "qid:Q31837922"
+  ],
+  "member_qids": [
+    "Q31837922"
+  ],
+  "official_websites": [
+    "https://www.verlag.gta.arch.ethz.ch"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ethz.ch"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

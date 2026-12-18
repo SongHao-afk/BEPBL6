@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "ADP",
+    "ADPグループ",
+    "Aeroports de Paris",
+    "Aeropuertos de Paris",
+    "Aeropuertos de París",
+    "Airports of Paris",
+    "Aéroport de Paris",
+    "Aéroports de Paris",
+    "Groupe ADP",
+    "جروب أيه دي بي",
+    "گروه ای‌دی‌پی",
+    "گروپ اے ڈی پی",
+    "アエロポール・ドゥ・パリ",
+    "エアロポール・ドゥ・パリ",
+    "パリ空港公団",
+    "パリ空港公団（Aéroports de Paris）",
+    "パリ空港公社",
+    "巴黎机场管理局",
+    "巴黎机场集团建筑设计公司",
+    "巴黎機場公司",
+    "巴黎機場管理局",
+    "巴黎機場集團建築設計公司",
+    "아에로포르 드 파리"
+  ],
+  "all_legitimate_domains": [
+    "parisaeroport.fr"
+  ],
+  "direct_domains": [
+    "parisaeroport.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "parisaeroport.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ee9e69afc0bb9506ea0b46e5fb9af2e134e8330ac8430e4d1bfd4d9f6b951f30.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ee9e69afc0bb9506ea0b46e5fb9af2e134e8330ac8430e4d1bfd4d9f6b951f30",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Groupe ADP",
+      "source_name": "legacy",
+      "source_qid": "Q794563",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ee9e69afc0bb9506ea0b46e5fb9af2e134e8330ac8430e4d1bfd4d9f6b951f30.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q794563",
+  "lookup_name": "Groupe ADP",
+  "member_canonical_brand_ids": [
+    "qid:Q794563"
+  ],
+  "member_qids": [
+    "Q794563"
+  ],
+  "official_websites": [
+    "https://www.parisaeroport.fr/fr/homepage-groupe"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "parisaeroport.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

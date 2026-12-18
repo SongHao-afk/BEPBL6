@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "AMC",
+    "Association Minéralogique du Canada",
+    "MAC",
+    "Mineralogical Association of Canada"
+  ],
+  "all_legitimate_domains": [
+    "mac-amc.myshopify.com"
+  ],
+  "direct_domains": [
+    "mac-amc.myshopify.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mac-amc.myshopify.com",
+      "is_legitimate_domain": true,
+      "platform": "myshopify.com",
+      "role": "HOSTED_TENANT",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2807152beba46b69bfeeaad45467b5caa988dbe3e28632804795fc2f95bf55ac.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "2807152beba46b69bfeeaad45467b5caa988dbe3e28632804795fc2f95bf55ac",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Mineralogical Association of Canada",
+      "source_name": "legacy",
+      "source_qid": "Q55139944",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2807152beba46b69bfeeaad45467b5caa988dbe3e28632804795fc2f95bf55ac.webp"
+    },
+    {
+      "asset_path": "logos/a98f28f0cb9530569206f35722581bec1101191e17cf8c436f25e7874d6c412a.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a98f28f0cb9530569206f35722581bec1101191e17cf8c436f25e7874d6c412a",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Mineralogical Association of Canada",
+      "source_name": "legacy",
+      "source_qid": "Q55139944",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a98f28f0cb9530569206f35722581bec1101191e17cf8c436f25e7874d6c412a.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q55139944",
+  "lookup_name": "Mineralogical Association of Canada",
+  "member_canonical_brand_ids": [
+    "qid:Q55139944"
+  ],
+  "member_qids": [
+    "Q55139944"
+  ],
+  "official_websites": [
+    "https://mac-amc.myshopify.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "myshopify.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

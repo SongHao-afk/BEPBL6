@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "GTBank Kenya",
+    "Guaranty Trust Bank Kenya"
+  ],
+  "all_legitimate_domains": [
+    "gtbank.com"
+  ],
+  "direct_domains": [
+    "gtbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gtbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "c37c761c883b64aae77fa5e05660bf91431fb54079be9a353f389236b29762b5"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140811810",
+  "lookup_name": "Guaranty Trust Bank Kenya",
+  "member_canonical_brand_ids": [
+    "qid:Q140811810"
+  ],
+  "member_qids": [
+    "Q140811810"
+  ],
+  "official_websites": [
+    "https://www.gtbank.com/ke"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gtbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

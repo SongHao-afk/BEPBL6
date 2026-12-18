@@ -1,0 +1,96 @@
+{
+  "aliases": [
+    "Brinker International, Inc.",
+    "Chili's",
+    "Chili's Grill & Bar",
+    "Chilis",
+    "Chili’s",
+    "It's Just Wings",
+    "צ'ילי'ס",
+    "צ'ילי'ס גריל אנד בר",
+    "צ'יליס",
+    "تشيليز",
+    "شيليز",
+    "شيليز غرل أند بار",
+    "چیلیز",
+    "チリズ",
+    "チリズ・グリル・アンド・バー",
+    "チリーズ",
+    "チリーズ・グリル・アンド・バー",
+    "칠리스"
+  ],
+  "all_legitimate_domains": [
+    "chilis.com"
+  ],
+  "direct_domains": [
+    "chilis.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "chilis.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4c1a0028cbb42c5facbb8424bd00a91cc129c49d42c2d8dc53b5eac47d9cc3ef.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4c1a0028cbb42c5facbb8424bd00a91cc129c49d42c2d8dc53b5eac47d9cc3ef",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Chili's",
+      "source_name": "legacy",
+      "source_qid": "Q1072948",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4c1a0028cbb42c5facbb8424bd00a91cc129c49d42c2d8dc53b5eac47d9cc3ef.svg"
+    },
+    {
+      "asset_path": "logos/8c8428b258a43dffbbab371e0a932b61cb9f076278e92cd3134388163508eeec.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8c8428b258a43dffbbab371e0a932b61cb9f076278e92cd3134388163508eeec",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Chili's",
+      "source_name": "legacy",
+      "source_qid": "Q1072948",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8c8428b258a43dffbbab371e0a932b61cb9f076278e92cd3134388163508eeec.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1072948",
+  "lookup_name": "Chili's",
+  "member_canonical_brand_ids": [
+    "qid:Q1072948"
+  ],
+  "member_qids": [
+    "Q1072948"
+  ],
+  "official_websites": [
+    "https://www.chilis.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "chilis.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

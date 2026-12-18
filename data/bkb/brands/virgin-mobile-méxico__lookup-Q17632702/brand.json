@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Virgin Mobile Mexico",
+    "Virgin Mobile México"
+  ],
+  "all_legitimate_domains": [
+    "virginmobile.mx"
+  ],
+  "direct_domains": [
+    "virginmobile.mx"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "virginmobile.mx",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/59d2e7ac41255009402d0f0d9c77ce5c2414d95ee1781f005b4bba63d58171ab.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "59d2e7ac41255009402d0f0d9c77ce5c2414d95ee1781f005b4bba63d58171ab",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Virgin Mobile México",
+      "source_name": "legacy",
+      "source_qid": "Q17632702",
+      "source_role": "BASE",
+      "source_asset_path": "assets/59d2e7ac41255009402d0f0d9c77ce5c2414d95ee1781f005b4bba63d58171ab.png"
+    },
+    {
+      "asset_path": "logos/d5a88e54ab65e84f9273d681bff2b764eb770b9a13c171ce5eb1f95d0247dab8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d5a88e54ab65e84f9273d681bff2b764eb770b9a13c171ce5eb1f95d0247dab8",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Virgin Mobile México",
+      "source_name": "legacy",
+      "source_qid": "Q17632702",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d5a88e54ab65e84f9273d681bff2b764eb770b9a13c171ce5eb1f95d0247dab8.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q17632702",
+  "lookup_name": "Virgin Mobile México",
+  "member_canonical_brand_ids": [
+    "qid:Q17632702"
+  ],
+  "member_qids": [
+    "Q17632702"
+  ],
+  "official_websites": [
+    "http://www.virginmobile.mx"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "virginmobile.mx"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

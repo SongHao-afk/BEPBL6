@@ -1,0 +1,133 @@
+{
+  "aliases": [
+    "B & M",
+    "B & M Retail",
+    "B & M Stores",
+    "B and M",
+    "B and M Retail",
+    "B and M Stores",
+    "B en M",
+    "B&M",
+    "B&M Bargains",
+    "B&M European Retail Value",
+    "B&M European Retail Value S.A.",
+    "B&M Homestore",
+    "B&M Retail",
+    "B&M Stores",
+    "B&Mリテール",
+    "B&M超市",
+    "بي أند إم"
+  ],
+  "all_legitimate_domains": [
+    "bmstores.co.uk"
+  ],
+  "direct_domains": [
+    "bmstores.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bmstores.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/775b1bc7a4fc688881bf1d1f201a51dde807203233c7bba62b4be53252fe3677.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "775b1bc7a4fc688881bf1d1f201a51dde807203233c7bba62b4be53252fe3677",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "B&M",
+      "source_name": "legacy",
+      "source_qid": "Q4836931",
+      "source_role": "BASE",
+      "source_asset_path": "assets/775b1bc7a4fc688881bf1d1f201a51dde807203233c7bba62b4be53252fe3677.png"
+    },
+    {
+      "asset_path": "logos/8a382199204ce6309e456a511c3e26adeac3e3cd461e30ea1e059893dd5f35e3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8a382199204ce6309e456a511c3e26adeac3e3cd461e30ea1e059893dd5f35e3",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "B&M",
+      "source_name": "legacy",
+      "source_qid": "Q4836931",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8a382199204ce6309e456a511c3e26adeac3e3cd461e30ea1e059893dd5f35e3.png"
+    },
+    {
+      "asset_path": "logos/df3852fa4d1e0302728690a2a9e7d259808a298408cdd235f28cb446629d5614.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "df3852fa4d1e0302728690a2a9e7d259808a298408cdd235f28cb446629d5614",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "B&M",
+      "source_name": "legacy",
+      "source_qid": "Q4836931",
+      "source_role": "BASE",
+      "source_asset_path": "assets/df3852fa4d1e0302728690a2a9e7d259808a298408cdd235f28cb446629d5614.png"
+    },
+    {
+      "asset_path": "logos/e4d4a25bae8150bb63598d61a412171c3299603319357c99a842de275833155c.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e4d4a25bae8150bb63598d61a412171c3299603319357c99a842de275833155c",
+      "source_extension": ".jpg",
+      "source_file": "logo_07.jpg",
+      "source_folder": "B&M",
+      "source_name": "legacy",
+      "source_qid": "Q4836931",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e4d4a25bae8150bb63598d61a412171c3299603319357c99a842de275833155c.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4836931",
+  "lookup_name": "B&M",
+  "member_canonical_brand_ids": [
+    "qid:Q4836931"
+  ],
+  "member_qids": [
+    "Q4836931"
+  ],
+  "official_websites": [
+    "https://www.bmstores.co.uk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bmstores.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Volksbank Sangerhausen"
+  ],
+  "all_legitimate_domains": [
+    "volksbank-sangerhausen.de"
+  ],
+  "direct_domains": [
+    "volksbank-sangerhausen.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "volksbank-sangerhausen.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3a8664d9ca58c3bcc4194ff6f6364cc38e95062aee22a03dfbd7d9ba2223f564.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3a8664d9ca58c3bcc4194ff6f6364cc38e95062aee22a03dfbd7d9ba2223f564",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Q61747278",
+      "source_name": "legacy",
+      "source_qid": "Q61747278",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3a8664d9ca58c3bcc4194ff6f6364cc38e95062aee22a03dfbd7d9ba2223f564.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q61747278",
+  "lookup_name": "Volksbank Sangerhausen",
+  "member_canonical_brand_ids": [
+    "qid:Q61747278"
+  ],
+  "member_qids": [
+    "Q61747278"
+  ],
+  "official_websites": [
+    "https://www.volksbank-sangerhausen.de/privatkunden.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "volksbank-sangerhausen.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

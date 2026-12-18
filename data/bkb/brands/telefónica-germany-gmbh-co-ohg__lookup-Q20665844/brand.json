@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "o2 Telefónica",
+    "Telefónica Germany GmbH & Co. OHG"
+  ],
+  "all_legitimate_domains": [
+    "telefonica.de"
+  ],
+  "direct_domains": [
+    "telefonica.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "telefonica.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1a1cb4d11463979fee7a2c4e51b5e5d0e32182c7bae0d0b3ad20ffca78958a24.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "1a1cb4d11463979fee7a2c4e51b5e5d0e32182c7bae0d0b3ad20ffca78958a24",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Telefónica Germany GmbH & Co. OHG",
+      "source_name": "legacy",
+      "source_qid": "Q20665844",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1a1cb4d11463979fee7a2c4e51b5e5d0e32182c7bae0d0b3ad20ffca78958a24.png"
+    },
+    {
+      "asset_path": "logos/ebb3c2def1de3705e7c09276bd9b6eada56ab5177247cebaa50fa7b465dea2fd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ebb3c2def1de3705e7c09276bd9b6eada56ab5177247cebaa50fa7b465dea2fd",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Telefónica Germany GmbH & Co. OHG",
+      "source_name": "legacy",
+      "source_qid": "Q20665844",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ebb3c2def1de3705e7c09276bd9b6eada56ab5177247cebaa50fa7b465dea2fd.svg"
+    },
+    {
+      "asset_path": "logos/f38de2f60654d5bd16534d0f49aec56c694b352dfc3f08485f08629a715d77dd.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f38de2f60654d5bd16534d0f49aec56c694b352dfc3f08485f08629a715d77dd",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Telefónica Germany GmbH & Co. OHG",
+      "source_name": "legacy",
+      "source_qid": "Q20665844",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f38de2f60654d5bd16534d0f49aec56c694b352dfc3f08485f08629a715d77dd.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20665844",
+  "lookup_name": "Telefónica Germany GmbH & Co. OHG",
+  "member_canonical_brand_ids": [
+    "qid:Q20665844"
+  ],
+  "member_qids": [
+    "Q20665844"
+  ],
+  "official_websites": [
+    "http://www.telefonica.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "telefonica.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

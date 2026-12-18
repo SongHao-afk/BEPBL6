@@ -1,0 +1,63 @@
+{
+  "aliases": [
+    "Felissimo",
+    "Felissimo Corporation",
+    "フェリシモ",
+    "株式会社フェリシモ"
+  ],
+  "all_legitimate_domains": [
+    "felissimo.co.jp"
+  ],
+  "direct_domains": [
+    "felissimo.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "felissimo.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c3329df0aebd467f526e434de755ca3faea0c90767d181af636d4103948863da.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c3329df0aebd467f526e434de755ca3faea0c90767d181af636d4103948863da",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Felissimo Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q11332729",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c3329df0aebd467f526e434de755ca3faea0c90767d181af636d4103948863da.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11332729",
+  "lookup_name": "Felissimo Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q11332729"
+  ],
+  "member_qids": [
+    "Q11332729"
+  ],
+  "official_websites": [
+    "http://www.felissimo.co.jp/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "felissimo.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

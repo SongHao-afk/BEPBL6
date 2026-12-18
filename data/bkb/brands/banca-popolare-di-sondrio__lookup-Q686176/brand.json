@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "Banca Popolare di Sondrio",
+    "Banca Popolare di Sondrio Società Per Azioni",
+    "BPS",
+    "بانكا بوبولاري دي سوندريو",
+    "بانکا پاپیولر"
+  ],
+  "all_legitimate_domains": [
+    "popso.it"
+  ],
+  "direct_domains": [
+    "popso.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "popso.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/64a87572fc7fefd3cdc319da0ac8cc87d808043ca2e48317e60f803858ef54ba.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "64a87572fc7fefd3cdc319da0ac8cc87d808043ca2e48317e60f803858ef54ba",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Banca Popolare di Sondrio",
+      "source_name": "legacy",
+      "source_qid": "Q686176",
+      "source_role": "BASE",
+      "source_asset_path": "assets/64a87572fc7fefd3cdc319da0ac8cc87d808043ca2e48317e60f803858ef54ba.svg"
+    },
+    {
+      "asset_path": "logos/fb3508bb8201a7c46b8c8e00bd35fcf4a3d3266b0e0d928674be7af30eab6d37.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "fb3508bb8201a7c46b8c8e00bd35fcf4a3d3266b0e0d928674be7af30eab6d37",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Banca Popolare di Sondrio",
+      "source_name": "legacy",
+      "source_qid": "Q686176",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fb3508bb8201a7c46b8c8e00bd35fcf4a3d3266b0e0d928674be7af30eab6d37.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q686176",
+  "lookup_name": "Banca Popolare di Sondrio",
+  "member_canonical_brand_ids": [
+    "qid:Q686176"
+  ],
+  "member_qids": [
+    "Q686176"
+  ],
+  "official_websites": [
+    "https://www.popso.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "popso.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

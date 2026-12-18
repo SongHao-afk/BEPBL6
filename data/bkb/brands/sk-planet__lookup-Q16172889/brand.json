@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "SK Planet",
+    "SKプラネット",
+    "SK星球",
+    "SK플래닛",
+    "에스케이플래닛"
+  ],
+  "all_legitimate_domains": [
+    "skplanet.com"
+  ],
+  "direct_domains": [
+    "skplanet.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "skplanet.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/f4e394e308ea53abb01c7804b76ea4a614668a4cb20d6639d5c446d82a2d43a6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f4e394e308ea53abb01c7804b76ea4a614668a4cb20d6639d5c446d82a2d43a6",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "SK Planet",
+      "source_name": "legacy",
+      "source_qid": "Q16172889",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f4e394e308ea53abb01c7804b76ea4a614668a4cb20d6639d5c446d82a2d43a6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q16172889",
+  "lookup_name": "SK Planet",
+  "member_canonical_brand_ids": [
+    "qid:Q16172889"
+  ],
+  "member_qids": [
+    "Q16172889"
+  ],
+  "official_websites": [
+    "https://www.skplanet.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "skplanet.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

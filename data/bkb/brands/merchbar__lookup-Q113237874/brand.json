@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Merchbar"
+  ],
+  "all_legitimate_domains": [
+    "merchbar.com"
+  ],
+  "direct_domains": [
+    "merchbar.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "merchbar.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "9bd10c6a5f7093eb063119d981cc4ed113b79b80ecd7c0f4ede70f8e25029b5c"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q113237874",
+  "lookup_name": "Merchbar",
+  "member_canonical_brand_ids": [
+    "qid:Q113237874"
+  ],
+  "member_qids": [
+    "Q113237874"
+  ],
+  "official_websites": [
+    "https://www.merchbar.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "merchbar.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

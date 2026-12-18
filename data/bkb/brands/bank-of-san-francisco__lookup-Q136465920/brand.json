@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Bank of San Francisco"
+  ],
+  "all_legitimate_domains": [
+    "bankbsf.com"
+  ],
+  "direct_domains": [
+    "bankbsf.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bankbsf.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/182854a9e8ae683c37de95d44b8ccd046e18b93ef401abaf8dd98c240024eb26.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "182854a9e8ae683c37de95d44b8ccd046e18b93ef401abaf8dd98c240024eb26",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Bank_of_San_Francisco",
+      "source_name": "person_filtered",
+      "source_qid": "Q136465920",
+      "source_role": "FILTERED",
+      "source_asset_path": "assets/182854a9e8ae683c37de95d44b8ccd046e18b93ef401abaf8dd98c240024eb26.svg"
+    },
+    {
+      "asset_path": "logos/1fc7ed336889aa2cfb261118e7ded2837fd5e62ca2c1ac43a2e56eef8ce3d341.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1fc7ed336889aa2cfb261118e7ded2837fd5e62ca2c1ac43a2e56eef8ce3d341",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Bank_of_San_Francisco",
+      "source_name": "person_filtered",
+      "source_qid": "Q136465920",
+      "source_role": "FILTERED",
+      "source_asset_path": "assets/1fc7ed336889aa2cfb261118e7ded2837fd5e62ca2c1ac43a2e56eef8ce3d341.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q136465920",
+  "lookup_name": "Bank of San Francisco",
+  "member_canonical_brand_ids": [
+    "qid:Q136465920"
+  ],
+  "member_qids": [
+    "Q136465920"
+  ],
+  "official_websites": [
+    "https://www.bankbsf.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bankbsf.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

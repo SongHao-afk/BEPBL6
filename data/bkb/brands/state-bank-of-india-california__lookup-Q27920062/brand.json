@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "SBI California",
+    "SBI USA",
+    "SBIC",
+    "State Bank of India (California)",
+    "State Bank of India, California",
+    "סטייט בנק אוף אינדיה (קליפורניה)"
+  ],
+  "all_legitimate_domains": [
+    "sbical.bank"
+  ],
+  "direct_domains": [
+    "sbical.bank"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sbical.bank",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/082cc771146c6288ea2c9518d7818107847e1b97220e6aa7a647feb0858e224d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "082cc771146c6288ea2c9518d7818107847e1b97220e6aa7a647feb0858e224d",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "State Bank of India (California)",
+      "source_name": "legacy",
+      "source_qid": "Q27920062",
+      "source_role": "BASE",
+      "source_asset_path": "assets/082cc771146c6288ea2c9518d7818107847e1b97220e6aa7a647feb0858e224d.png"
+    },
+    {
+      "asset_path": "logos/289a1a914cf30b7d5130d671708628a6f21c61cc5513b0a67cb390db1bdf97f3.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "289a1a914cf30b7d5130d671708628a6f21c61cc5513b0a67cb390db1bdf97f3",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "State Bank of India (California)",
+      "source_name": "legacy",
+      "source_qid": "Q27920062",
+      "source_role": "BASE",
+      "source_asset_path": "assets/289a1a914cf30b7d5130d671708628a6f21c61cc5513b0a67cb390db1bdf97f3.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27920062",
+  "lookup_name": "State Bank of India (California)",
+  "member_canonical_brand_ids": [
+    "qid:Q27920062"
+  ],
+  "member_qids": [
+    "Q27920062"
+  ],
+  "official_websites": [
+    "https://www.sbical.bank/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sbical.bank"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

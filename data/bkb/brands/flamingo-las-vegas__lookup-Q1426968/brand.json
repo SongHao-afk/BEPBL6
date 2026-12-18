@@ -1,0 +1,58 @@
+{
+  "aliases": [
+    "Fabulous Flamingo",
+    "Flamingo",
+    "Flamingo Hilton",
+    "Flamingo Hilton Las Vegas",
+    "Flamingo Las Vegas",
+    "Hotel e Cassino Flamingo",
+    "فلامينجو لاس فيجاس",
+    "فلامينغو لاس فيغاس",
+    "فلامینگو لاس وگاس",
+    "フラミンゴ (ホテル)",
+    "フラミンゴ・ラスベガス",
+    "火鶴酒店",
+    "플라밍고 라스베이거스"
+  ],
+  "all_legitimate_domains": [
+    "caesars.com"
+  ],
+  "direct_domains": [
+    "caesars.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "caesars.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "85e3ee805aca46ec38120d726aab7b1314069c4a532d552034aa9f5006f52779"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1426968",
+  "lookup_name": "Flamingo Las Vegas",
+  "member_canonical_brand_ids": [
+    "qid:Q1426968"
+  ],
+  "member_qids": [
+    "Q1426968"
+  ],
+  "official_websites": [
+    "https://www.caesars.com/flamingo-las-vegas"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "caesars.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

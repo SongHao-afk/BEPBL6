@@ -1,0 +1,118 @@
+{
+  "aliases": [
+    "AMBOSS",
+    "AMBOSS GmbH"
+  ],
+  "all_legitimate_domains": [
+    "amboss.com"
+  ],
+  "direct_domains": [
+    "amboss.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "amboss.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1e017d4e927bedd968cd3a04ed9f72442248e04c2020fa6a4322e57be38547e4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "1e017d4e927bedd968cd3a04ed9f72442248e04c2020fa6a4322e57be38547e4",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "AMBOSS",
+      "source_name": "legacy",
+      "source_qid": "Q130854126",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1e017d4e927bedd968cd3a04ed9f72442248e04c2020fa6a4322e57be38547e4.svg"
+    },
+    {
+      "asset_path": "logos/3dce8e892d9eaba13d2abe309a7792c87908fa4e7a8d0660c5a572aff1069ec7.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3dce8e892d9eaba13d2abe309a7792c87908fa4e7a8d0660c5a572aff1069ec7",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "AMBOSS",
+      "source_name": "legacy",
+      "source_qid": "Q130854126",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3dce8e892d9eaba13d2abe309a7792c87908fa4e7a8d0660c5a572aff1069ec7.svg"
+    },
+    {
+      "asset_path": "logos/6aa835fefd9993341a2a4c4fabc1404f698e1791f348def21328cbc2b3c836a1.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "6aa835fefd9993341a2a4c4fabc1404f698e1791f348def21328cbc2b3c836a1",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "AMBOSS",
+      "source_name": "legacy",
+      "source_qid": "Q130854126",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6aa835fefd9993341a2a4c4fabc1404f698e1791f348def21328cbc2b3c836a1.png"
+    },
+    {
+      "asset_path": "logos/fd8454412eaa4d5066d0b00376cc20ff546f529b68a73899e4f12edfe0b12684.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "fd8454412eaa4d5066d0b00376cc20ff546f529b68a73899e4f12edfe0b12684",
+      "source_extension": ".webp",
+      "source_file": "logo_03.webp",
+      "source_folder": "AMBOSS",
+      "source_name": "legacy",
+      "source_qid": "Q130854126",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fd8454412eaa4d5066d0b00376cc20ff546f529b68a73899e4f12edfe0b12684.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q130854126",
+  "lookup_name": "AMBOSS",
+  "member_canonical_brand_ids": [
+    "qid:Q130854126"
+  ],
+  "member_qids": [
+    "Q130854126"
+  ],
+  "official_websites": [
+    "https://www.amboss.com/de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "amboss.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Forest - Agro",
+    "Forest - Agro (Czechia)",
+    "FOREST-AGRO spol. s r.o."
+  ],
+  "all_legitimate_domains": [
+    "forestagro.estranky.cz"
+  ],
+  "direct_domains": [
+    "forestagro.estranky.cz"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "forestagro.estranky.cz",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/73d416916b570ac1ca46b74378301b2380fba503ee9b722c3aadf8d816245b4b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "73d416916b570ac1ca46b74378301b2380fba503ee9b722c3aadf8d816245b4b",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Forest - Agro (Czechia)",
+      "source_name": "legacy",
+      "source_qid": "Q36878959",
+      "source_role": "BASE",
+      "source_asset_path": "assets/73d416916b570ac1ca46b74378301b2380fba503ee9b722c3aadf8d816245b4b.png"
+    },
+    {
+      "asset_path": "logos/d2a0fdef9f9706a5208f633a6cb7ff1de37308f8c597f85722ff13306215cd00.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d2a0fdef9f9706a5208f633a6cb7ff1de37308f8c597f85722ff13306215cd00",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Forest - Agro (Czechia)",
+      "source_name": "legacy",
+      "source_qid": "Q36878959",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d2a0fdef9f9706a5208f633a6cb7ff1de37308f8c597f85722ff13306215cd00.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q36878959",
+  "lookup_name": "Forest - Agro (Czechia)",
+  "member_canonical_brand_ids": [
+    "qid:Q36878959"
+  ],
+  "member_qids": [
+    "Q36878959"
+  ],
+  "official_websites": [
+    "http://www.forestagro.estranky.cz/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "estranky.cz"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "State University of Medan",
+    "UNIMED",
+    "Universitas Negeri Medan",
+    "Ŝtata Universitato Medano",
+    "جامعة ميدان الحكومية",
+    "دانشگاه ایالتی مدان"
+  ],
+  "all_legitimate_domains": [
+    "unimed.ac.id"
+  ],
+  "direct_domains": [
+    "unimed.ac.id"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "unimed.ac.id",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/b256ee159df718765bc4bd2de3ab2ee641db5166bda5eddd7795fb358aa0fa9e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "b256ee159df718765bc4bd2de3ab2ee641db5166bda5eddd7795fb358aa0fa9e",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "State University of Medan",
+      "source_name": "legacy",
+      "source_qid": "Q7603611",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b256ee159df718765bc4bd2de3ab2ee641db5166bda5eddd7795fb358aa0fa9e.svg"
+    },
+    {
+      "asset_path": "logos/d821f4f66172a295085924d2e2daeccab3746d851c14fad2f814061fd5b8f577.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d821f4f66172a295085924d2e2daeccab3746d851c14fad2f814061fd5b8f577",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "State University of Medan",
+      "source_name": "legacy",
+      "source_qid": "Q7603611",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d821f4f66172a295085924d2e2daeccab3746d851c14fad2f814061fd5b8f577.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7603611",
+  "lookup_name": "State University of Medan",
+  "member_canonical_brand_ids": [
+    "qid:Q7603611"
+  ],
+  "member_qids": [
+    "Q7603611"
+  ],
+  "official_websites": [
+    "http://www.unimed.ac.id"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "unimed.ac.id"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

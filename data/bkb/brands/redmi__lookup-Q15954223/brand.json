@@ -1,0 +1,119 @@
+{
+  "aliases": [
+    "Redmi",
+    "Redmi电视A55",
+    "Xiaomi Redmi",
+    "רדמי",
+    "ردمی",
+    "ريدمي",
+    "شاومي ريدمي",
+    "ڕێدمی",
+    "रेडमी",
+    "রেডমি",
+    "റെഡ്‌മി",
+    "เรดหมี่",
+    "ᱨᱮᱰᱢᱤ",
+    "レッドミー",
+    "小米紅米",
+    "小米红米",
+    "紅米",
+    "红米",
+    "红米(手机品牌)",
+    "红米电视A55",
+    "ꯔꯦꯗꯃꯤ",
+    "레드미"
+  ],
+  "all_legitimate_domains": [
+    "mi.com"
+  ],
+  "direct_domains": [
+    "mi.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mi.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4e1f832af14ad8140676c3dad223f9906c13c6c0c6180cd951cfa6ed2cf41293.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4e1f832af14ad8140676c3dad223f9906c13c6c0c6180cd951cfa6ed2cf41293",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "Redmi",
+      "source_name": "legacy",
+      "source_qid": "Q15954223",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4e1f832af14ad8140676c3dad223f9906c13c6c0c6180cd951cfa6ed2cf41293.png"
+    },
+    {
+      "asset_path": "logos/b6c7e7d3c78f13d1e111d3bcf4649dbb8776ffd9fb7f0e06dfb9bf5297073f93.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "b6c7e7d3c78f13d1e111d3bcf4649dbb8776ffd9fb7f0e06dfb9bf5297073f93",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Redmi",
+      "source_name": "legacy",
+      "source_qid": "Q15954223",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b6c7e7d3c78f13d1e111d3bcf4649dbb8776ffd9fb7f0e06dfb9bf5297073f93.svg"
+    },
+    {
+      "asset_path": "logos/ff46392c9f703222f78dd517d8e6059764483503652c5bcaa0730c40e8f965ac.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ff46392c9f703222f78dd517d8e6059764483503652c5bcaa0730c40e8f965ac",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Redmi",
+      "source_name": "legacy",
+      "source_qid": "Q15954223",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ff46392c9f703222f78dd517d8e6059764483503652c5bcaa0730c40e8f965ac.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q15954223",
+  "lookup_name": "Redmi",
+  "member_canonical_brand_ids": [
+    "qid:Q15954223"
+  ],
+  "member_qids": [
+    "Q15954223"
+  ],
+  "official_websites": [
+    "https://www.mi.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mi.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

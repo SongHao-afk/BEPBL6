@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Aerokuzbass"
+  ],
+  "all_legitimate_domains": [
+    "aerokuzbass.narod.ru"
+  ],
+  "direct_domains": [
+    "aerokuzbass.narod.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aerokuzbass.narod.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/f6dcadbadc637057a6ec7278ef766a496ef99da70b6117d120027ac985636111.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "f6dcadbadc637057a6ec7278ef766a496ef99da70b6117d120027ac985636111",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Aerokuzbass",
+      "source_name": "legacy",
+      "source_qid": "Q2745353",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f6dcadbadc637057a6ec7278ef766a496ef99da70b6117d120027ac985636111.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2745353",
+  "lookup_name": "Aerokuzbass",
+  "member_canonical_brand_ids": [
+    "qid:Q2745353"
+  ],
+  "member_qids": [
+    "Q2745353"
+  ],
+  "official_websites": [
+    "http://www.aerokuzbass.narod.ru"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "narod.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

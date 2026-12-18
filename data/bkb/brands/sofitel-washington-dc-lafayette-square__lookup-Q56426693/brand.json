@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Accor Live Limitless",
+    "Sofitel Lafayette Square Washington DC",
+    "Sofitel Washington DC Lafayette Square"
+  ],
+  "all_legitimate_domains": [
+    "accorhotels.com"
+  ],
+  "direct_domains": [
+    "accorhotels.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "accorhotels.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ae5ff39ea852b8ff2aec39585da04ac5cd5dcc7751549ffb7fcde07b42407ddb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "ae5ff39ea852b8ff2aec39585da04ac5cd5dcc7751549ffb7fcde07b42407ddb",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Sofitel Washington DC Lafayette Square",
+      "source_name": "legacy",
+      "source_qid": "Q56426693",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ae5ff39ea852b8ff2aec39585da04ac5cd5dcc7751549ffb7fcde07b42407ddb.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q56426693",
+  "lookup_name": "Sofitel Washington DC Lafayette Square",
+  "member_canonical_brand_ids": [
+    "qid:Q56426693"
+  ],
+  "member_qids": [
+    "Q56426693"
+  ],
+  "official_websites": [
+    "https://www.accorhotels.com/gb/hotel-3293-sofitel-washington-dc-lafayette-square/index.shtml"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accorhotels.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

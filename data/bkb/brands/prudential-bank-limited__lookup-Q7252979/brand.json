@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Prudential Bank",
+    "Prudential Bank Limited"
+  ],
+  "all_legitimate_domains": [
+    "prudentialbank.com.gh"
+  ],
+  "direct_domains": [
+    "prudentialbank.com.gh"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "prudentialbank.com.gh",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4c79e422bc710e5e61d7e3c9df64b251544cf33112a814bbc2b0faf8ec71f9fd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "4c79e422bc710e5e61d7e3c9df64b251544cf33112a814bbc2b0faf8ec71f9fd",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Prudential Bank Limited",
+      "source_name": "legacy",
+      "source_qid": "Q7252979",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4c79e422bc710e5e61d7e3c9df64b251544cf33112a814bbc2b0faf8ec71f9fd.png"
+    },
+    {
+      "asset_path": "logos/e9741aa4bd45ca4176b4b49e45e6ef2a60885657b9948b47c19113fb11ff11cd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e9741aa4bd45ca4176b4b49e45e6ef2a60885657b9948b47c19113fb11ff11cd",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Prudential Bank Limited",
+      "source_name": "legacy",
+      "source_qid": "Q7252979",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e9741aa4bd45ca4176b4b49e45e6ef2a60885657b9948b47c19113fb11ff11cd.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7252979",
+  "lookup_name": "Prudential Bank Limited",
+  "member_canonical_brand_ids": [
+    "qid:Q7252979"
+  ],
+  "member_qids": [
+    "Q7252979"
+  ],
+  "official_websites": [
+    "http://www.prudentialbank.com.gh"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "prudentialbank.com.gh"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

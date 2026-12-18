@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "C24",
+    "C24 Bank",
+    "C24 Bank GmbH"
+  ],
+  "all_legitimate_domains": [
+    "c24.de"
+  ],
+  "direct_domains": [
+    "c24.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "c24.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1cfa14d7d8e832b2a1e5b3b64a6d6dc6b157b99448684ea5a82d78b6a5077805.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1cfa14d7d8e832b2a1e5b3b64a6d6dc6b157b99448684ea5a82d78b6a5077805",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "C24 Bank",
+      "source_name": "legacy",
+      "source_qid": "Q131727312",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1cfa14d7d8e832b2a1e5b3b64a6d6dc6b157b99448684ea5a82d78b6a5077805.svg"
+    },
+    {
+      "asset_path": "logos/347aa66eace2bf457b37b29e23b062af3aeaed6562d0cc2fcfa876c66f073552.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "347aa66eace2bf457b37b29e23b062af3aeaed6562d0cc2fcfa876c66f073552",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "C24 Bank",
+      "source_name": "legacy",
+      "source_qid": "Q131727312",
+      "source_role": "BASE",
+      "source_asset_path": "assets/347aa66eace2bf457b37b29e23b062af3aeaed6562d0cc2fcfa876c66f073552.svg"
+    },
+    {
+      "asset_path": "logos/4a5c21cba9966ea4d7eada8e11e1b4bd0f159b0230952aa6c9d8794ada73247d.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4a5c21cba9966ea4d7eada8e11e1b4bd0f159b0230952aa6c9d8794ada73247d",
+      "source_extension": ".webp",
+      "source_file": "logo_03.webp",
+      "source_folder": "C24 Bank",
+      "source_name": "legacy",
+      "source_qid": "Q131727312",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4a5c21cba9966ea4d7eada8e11e1b4bd0f159b0230952aa6c9d8794ada73247d.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q131727312",
+  "lookup_name": "C24 Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q131727312"
+  ],
+  "member_qids": [
+    "Q131727312"
+  ],
+  "official_websites": [
+    "https://www.c24.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "c24.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

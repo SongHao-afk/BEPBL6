@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Scandic Gothenburg Central",
+    "Scandic Göteborg Central"
+  ],
+  "all_legitimate_domains": [
+    "scandichotels.com"
+  ],
+  "direct_domains": [
+    "scandichotels.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "scandichotels.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e0f78373f8e11842fae36b1686e052ea7f0ba2f7e7d5ea91844efdebecb9349d.png",
+      "sha256": "e0f78373f8e11842fae36b1686e052ea7f0ba2f7e7d5ea91844efdebecb9349d",
+      "source_url": "https://www.scandichotels.com/favicon.ico",
+      "source_page": "https://www.scandichotels.com/en",
+      "quality_class": "FAVICON",
+      "quality_reason": "VISUALLY_REVIEWED_OFFICIAL_WEBSITE",
+      "source_name": "official-website-audit-2026-10-23",
+      "detected_format": "PNG"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "1f68f2275c2b136e6fa6a243416af138265f780277f9d0f795c4bbdaa2a8e7b6"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q119727680",
+  "lookup_name": "Scandic Gothenburg Central",
+  "member_canonical_brand_ids": [
+    "qid:Q119727680"
+  ],
+  "member_qids": [
+    "Q119727680"
+  ],
+  "official_websites": [
+    "https://www.scandichotels.com/da/hoteller/scandic-goteborg-central",
+    "https://www.scandichotels.com/de/hotels/scandic-goteborg-central",
+    "https://www.scandichotels.com/en/hotels/scandic-goteborg-central",
+    "https://www.scandichotels.com/fi/hotellit/scandic-goteborg-central",
+    "https://www.scandichotels.com/no/hotell/scandic-goteborg-central",
+    "https://www.scandichotels.com/sv/hotell/scandic-goteborg-central"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "scandichotels.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

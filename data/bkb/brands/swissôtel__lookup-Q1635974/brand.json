@@ -1,0 +1,71 @@
+{
+  "aliases": [
+    "Accor",
+    "Swissotel",
+    "Swissotel Hotels & Resorts",
+    "Swissotel Hotels and Resorts",
+    "Swissôtel",
+    "Swissôtel Hotels & Resorts",
+    "Swissôtel Hotels and Resorts",
+    "سوئیس‌اوتل",
+    "スイスホテル",
+    "スイスホテル ホテル&リゾート",
+    "瑞士酒店",
+    "스위소텔"
+  ],
+  "all_legitimate_domains": [
+    "swissotel.accor.com"
+  ],
+  "direct_domains": [
+    "swissotel.accor.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "swissotel.accor.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7fa1bc7615eeb23f943ddef48d21fb96c80a20eb3fefe2cb73b36dab1c5f7202.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7fa1bc7615eeb23f943ddef48d21fb96c80a20eb3fefe2cb73b36dab1c5f7202",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Swissôtel",
+      "source_name": "legacy",
+      "source_qid": "Q1635974",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7fa1bc7615eeb23f943ddef48d21fb96c80a20eb3fefe2cb73b36dab1c5f7202.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1635974",
+  "lookup_name": "Swissôtel",
+  "member_canonical_brand_ids": [
+    "qid:Q1635974"
+  ],
+  "member_qids": [
+    "Q1635974"
+  ],
+  "official_websites": [
+    "https://swissotel.accor.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "accor.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

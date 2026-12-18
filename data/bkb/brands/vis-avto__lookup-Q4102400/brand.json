@@ -1,0 +1,49 @@
+{
+  "aliases": [
+    "VAZInterService",
+    "VIS-AVTO",
+    "ВАЗИНТЕРСЕРВИС",
+    "ВИС-АВТО"
+  ],
+  "all_legitimate_domains": [
+    "lada.ru"
+  ],
+  "direct_domains": [
+    "lada.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "lada.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "175d262a89e823c2474abce888e2855e2e3affc4ac11fd9b15a21638fa9ea870"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4102400",
+  "lookup_name": "VIS-AVTO",
+  "member_canonical_brand_ids": [
+    "qid:Q4102400"
+  ],
+  "member_qids": [
+    "Q4102400"
+  ],
+  "official_websites": [
+    "http://www.lada.ru/cars/specialmodels.html"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "lada.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

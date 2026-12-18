@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Disney's Wilderness Lodge",
+    "Disney's Wilderness Lodge Resort",
+    "Disney’s Wilderness Lodge",
+    "迪士尼維德尼斯旅館",
+    "迪士尼荒野小屋"
+  ],
+  "all_legitimate_domains": [
+    "disneyworld.disney.go.com"
+  ],
+  "direct_domains": [
+    "disneyworld.disney.go.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "disneyworld.disney.go.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1606dc919e49907dc84fad020e8f4d9d2fb78ac799369a97eb0498271960986b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "1606dc919e49907dc84fad020e8f4d9d2fb78ac799369a97eb0498271960986b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Disney's Wilderness Lodge",
+      "source_name": "legacy",
+      "source_qid": "Q3030347",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1606dc919e49907dc84fad020e8f4d9d2fb78ac799369a97eb0498271960986b.png"
+    },
+    {
+      "asset_path": "logos/5cab288d0b2c34069cd39fc326bad38b88f5ba73762fb6380a59ccf16b452c68.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "5cab288d0b2c34069cd39fc326bad38b88f5ba73762fb6380a59ccf16b452c68",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Disney's Wilderness Lodge",
+      "source_name": "legacy",
+      "source_qid": "Q3030347",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5cab288d0b2c34069cd39fc326bad38b88f5ba73762fb6380a59ccf16b452c68.png"
+    },
+    {
+      "asset_path": "logos/74008a349dba06c896c79a3e60f2316b419ea05da534ed937f7bb3243da9989b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "74008a349dba06c896c79a3e60f2316b419ea05da534ed937f7bb3243da9989b",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Disney's Wilderness Lodge",
+      "source_name": "legacy",
+      "source_qid": "Q3030347",
+      "source_role": "BASE",
+      "source_asset_path": "assets/74008a349dba06c896c79a3e60f2316b419ea05da534ed937f7bb3243da9989b.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3030347",
+  "lookup_name": "Disney's Wilderness Lodge",
+  "member_canonical_brand_ids": [
+    "qid:Q3030347"
+  ],
+  "member_qids": [
+    "Q3030347"
+  ],
+  "official_websites": [
+    "https://disneyworld.disney.go.com/resorts/wilderness-lodge-resort/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "go.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

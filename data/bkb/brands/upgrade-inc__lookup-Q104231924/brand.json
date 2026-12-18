@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Upgrade",
+    "Upgrade Inc.",
+    "Upgrade, Inc."
+  ],
+  "all_legitimate_domains": [
+    "upgrade.com"
+  ],
+  "direct_domains": [
+    "upgrade.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "upgrade.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/16c12d01b1220b967dc4352e789616909847b409c95a858144928b6f578320e9.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "16c12d01b1220b967dc4352e789616909847b409c95a858144928b6f578320e9",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Upgrade, Inc",
+      "source_name": "legacy",
+      "source_qid": "Q104231924",
+      "source_role": "BASE",
+      "source_asset_path": "assets/16c12d01b1220b967dc4352e789616909847b409c95a858144928b6f578320e9.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "0fe74afeeb492a6aa4e1ee3147b8163a9a14583ea9f280d5c944d0963005235b"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q104231924",
+  "lookup_name": "Upgrade, Inc.",
+  "member_canonical_brand_ids": [
+    "qid:Q104231924"
+  ],
+  "member_qids": [
+    "Q104231924"
+  ],
+  "official_websites": [
+    "https://www.upgrade.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "upgrade.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

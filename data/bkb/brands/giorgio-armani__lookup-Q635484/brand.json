@@ -1,0 +1,126 @@
+{
+  "aliases": [
+    "Armani",
+    "Armani Jeans",
+    "Emporio Armani",
+    "Giorgio Armani",
+    "Giorgio Armani S.p.A",
+    "Giorgio Armani S.p.A.",
+    "Giorgio Armani SpA",
+    "Αρμάνι",
+    "Армани",
+    "Армани (компанија)",
+    "ארמני (חברה)",
+    "آرمانی",
+    "أرماني",
+    "ارماني",
+    "जोर्जो अर्मानी",
+    "ਆਰਮਾਨੀ",
+    "અરમાની",
+    "ಅರ್ಮಾನಿ",
+    "അർമാനി",
+    "อาร์มานี",
+    "ᱟᱨᱢᱟᱱᱤ",
+    "アルマーニ",
+    "ジョルジオ・アルマーニ",
+    "ジョルジオ・アルマーニS.p.A.",
+    "亞曼尼",
+    "阿尔曼尼",
+    "阿爾曼尼",
+    "阿玛尼",
+    "아르마니"
+  ],
+  "all_legitimate_domains": [
+    "armani.com"
+  ],
+  "direct_domains": [
+    "armani.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "armani.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/069efaf77d0babdf54d8d7e816fcee5d399558f48cefac7e2480b1dd9731e500.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "069efaf77d0babdf54d8d7e816fcee5d399558f48cefac7e2480b1dd9731e500",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Giorgio Armani",
+      "source_name": "legacy",
+      "source_qid": "Q635484",
+      "source_role": "BASE",
+      "source_asset_path": "assets/069efaf77d0babdf54d8d7e816fcee5d399558f48cefac7e2480b1dd9731e500.png"
+    },
+    {
+      "asset_path": "logos/4afcf002f64fc8fb47bf0cbcbc4d9d9107d0aaa02556c7d8dc8b1c1da65c5eca.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4afcf002f64fc8fb47bf0cbcbc4d9d9107d0aaa02556c7d8dc8b1c1da65c5eca",
+      "source_extension": ".svg",
+      "source_file": "logo_08.svg",
+      "source_folder": "Giorgio Armani",
+      "source_name": "legacy",
+      "source_qid": "Q635484",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4afcf002f64fc8fb47bf0cbcbc4d9d9107d0aaa02556c7d8dc8b1c1da65c5eca.svg"
+    },
+    {
+      "asset_path": "logos/9adad02dca3a9a73eab7d872336b886c8abeba86bbba7d1f49d30f46d35fe21f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9adad02dca3a9a73eab7d872336b886c8abeba86bbba7d1f49d30f46d35fe21f",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Giorgio Armani",
+      "source_name": "legacy",
+      "source_qid": "Q635484",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9adad02dca3a9a73eab7d872336b886c8abeba86bbba7d1f49d30f46d35fe21f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q635484",
+  "lookup_name": "Giorgio Armani",
+  "member_canonical_brand_ids": [
+    "qid:Q635484"
+  ],
+  "member_qids": [
+    "Q635484"
+  ],
+  "official_websites": [
+    "https://armani.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "armani.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

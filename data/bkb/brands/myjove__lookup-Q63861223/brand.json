@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "JOVE",
+    "MyJOVE",
+    "MyJOVE Corporation"
+  ],
+  "all_legitimate_domains": [
+    "jove.com"
+  ],
+  "direct_domains": [
+    "jove.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jove.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "e1b1076bbb054b8f9f1a49a592700739933795575e74f7363ec649920513a250"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q63861223",
+  "lookup_name": "MyJOVE",
+  "member_canonical_brand_ids": [
+    "qid:Q63861223"
+  ],
+  "member_qids": [
+    "Q63861223"
+  ],
+  "official_websites": [
+    "https://www.jove.com/about/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "jove.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

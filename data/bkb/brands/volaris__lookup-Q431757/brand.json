@@ -1,0 +1,147 @@
+{
+  "aliases": [
+    "Volaris",
+    "Volaris Air",
+    "Volaris Airline",
+    "Volaris Airlines",
+    "Volaris航空",
+    "Volaris（墨西哥廉航）",
+    "ولاریس",
+    "وولاریس",
+    "वोलारीस एअरलाइन्स",
+    "ವೋಳರಿಸ್",
+    "ボラリス",
+    "볼라리스 항공"
+  ],
+  "all_legitimate_domains": [
+    "volaris.com"
+  ],
+  "direct_domains": [
+    "volaris.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "volaris.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/013ff47bc3f60e0150e613aaf0f8a6ec042c5efda21d9dbf47f813b7798a2155.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "013ff47bc3f60e0150e613aaf0f8a6ec042c5efda21d9dbf47f813b7798a2155",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Volaris",
+      "source_name": "legacy",
+      "source_qid": "Q431757",
+      "source_role": "BASE",
+      "source_asset_path": "assets/013ff47bc3f60e0150e613aaf0f8a6ec042c5efda21d9dbf47f813b7798a2155.png"
+    },
+    {
+      "asset_path": "logos/1021beb713e50460db81227996139368785dc871637004a25670f202fa6c1bf6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "1021beb713e50460db81227996139368785dc871637004a25670f202fa6c1bf6",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Volaris",
+      "source_name": "legacy",
+      "source_qid": "Q431757",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1021beb713e50460db81227996139368785dc871637004a25670f202fa6c1bf6.svg"
+    },
+    {
+      "asset_path": "logos/5d6850c2d4af50f14cab12a46b0c03b1736b0b8867cceba80d1975e643954865.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5d6850c2d4af50f14cab12a46b0c03b1736b0b8867cceba80d1975e643954865",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "Volaris",
+      "source_name": "legacy",
+      "source_qid": "Q431757",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5d6850c2d4af50f14cab12a46b0c03b1736b0b8867cceba80d1975e643954865.png"
+    },
+    {
+      "asset_path": "logos/9dd0cff1bb3a6c40caecbca94895fdd0fb496cfa7fdadc2a9b1f019e48fb4559.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "9dd0cff1bb3a6c40caecbca94895fdd0fb496cfa7fdadc2a9b1f019e48fb4559",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Volaris",
+      "source_name": "legacy",
+      "source_qid": "Q431757",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9dd0cff1bb3a6c40caecbca94895fdd0fb496cfa7fdadc2a9b1f019e48fb4559.svg"
+    },
+    {
+      "asset_path": "logos/e7992b48935dbfa782db39a6f350c04812fc30d65fb3eb0ce834ad7c0c02d3b0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e7992b48935dbfa782db39a6f350c04812fc30d65fb3eb0ce834ad7c0c02d3b0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Volaris",
+      "source_name": "legacy",
+      "source_qid": "Q431757",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e7992b48935dbfa782db39a6f350c04812fc30d65fb3eb0ce834ad7c0c02d3b0.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q431757",
+  "lookup_name": "Volaris",
+  "member_canonical_brand_ids": [
+    "qid:Q431757"
+  ],
+  "member_qids": [
+    "Q431757"
+  ],
+  "official_websites": [
+    "http://www.volaris.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "volaris.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

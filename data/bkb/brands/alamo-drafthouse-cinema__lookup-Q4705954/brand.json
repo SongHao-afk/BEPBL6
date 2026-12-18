@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "Alamo Drafthouse Cinema",
+    "Alamo Drafthouse院線",
+    "אלאמו דראפטהאוס",
+    "سينما ألامو درافتهاوس",
+    "سینما آلامو درفت‌هاوس",
+    "アラモ・ドラフトハウス・シネマ",
+    "阿拉摩庫房影院",
+    "阿拉莫库房影院",
+    "阿拉莫库房电影院",
+    "阿拉莫庫房劇場",
+    "阿拉莫庫房影院",
+    "阿拉莫庫房戲院",
+    "阿拉莫庫房電影院"
+  ],
+  "all_legitimate_domains": [
+    "drafthouse.com"
+  ],
+  "direct_domains": [
+    "drafthouse.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "drafthouse.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5e8aca1f4c2ea954aae68de9c7ae5d087eb2e2f8c723bba23c3000c61bc1d786.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "5e8aca1f4c2ea954aae68de9c7ae5d087eb2e2f8c723bba23c3000c61bc1d786",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Alamo Drafthouse Cinema",
+      "source_name": "legacy",
+      "source_qid": "Q4705954",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5e8aca1f4c2ea954aae68de9c7ae5d087eb2e2f8c723bba23c3000c61bc1d786.png"
+    },
+    {
+      "asset_path": "logos/fe2e8e4556ea3f9268a9a5246be28b3b6bdbc3b181f11e62d40d599ec9440dbc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "fe2e8e4556ea3f9268a9a5246be28b3b6bdbc3b181f11e62d40d599ec9440dbc",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Alamo Drafthouse Cinema",
+      "source_name": "legacy",
+      "source_qid": "Q4705954",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fe2e8e4556ea3f9268a9a5246be28b3b6bdbc3b181f11e62d40d599ec9440dbc.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4705954",
+  "lookup_name": "Alamo Drafthouse Cinema",
+  "member_canonical_brand_ids": [
+    "qid:Q4705954"
+  ],
+  "member_qids": [
+    "Q4705954"
+  ],
+  "official_websites": [
+    "https://www.drafthouse.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "drafthouse.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

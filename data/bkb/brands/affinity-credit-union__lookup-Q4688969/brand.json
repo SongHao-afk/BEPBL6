@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "Affinity",
+    "Affinity Credit Union"
+  ],
+  "all_legitimate_domains": [
+    "affinitycu.ca"
+  ],
+  "direct_domains": [
+    "affinitycu.ca"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "affinitycu.ca",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0d7076f6caf95eef6d054bd12447eda9bf489980e42204f651c0f7d946dc85d5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0d7076f6caf95eef6d054bd12447eda9bf489980e42204f651c0f7d946dc85d5",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Affinity Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q4688969",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0d7076f6caf95eef6d054bd12447eda9bf489980e42204f651c0f7d946dc85d5.svg"
+    },
+    {
+      "asset_path": "logos/e24a4332e741ceaca2b74214eeca09bf24153a5f628ed442b0456e199930cc72.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e24a4332e741ceaca2b74214eeca09bf24153a5f628ed442b0456e199930cc72",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Affinity Credit Union",
+      "source_name": "legacy",
+      "source_qid": "Q4688969",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e24a4332e741ceaca2b74214eeca09bf24153a5f628ed442b0456e199930cc72.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4688969",
+  "lookup_name": "Affinity Credit Union",
+  "member_canonical_brand_ids": [
+    "qid:Q4688969"
+  ],
+  "member_qids": [
+    "Q4688969"
+  ],
+  "official_websites": [
+    "https://www.affinitycu.ca/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "affinitycu.ca"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

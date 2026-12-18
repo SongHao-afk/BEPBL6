@@ -1,0 +1,49 @@
+{
+  "aliases": [
+    "Banco Unicaja",
+    "Unicaja",
+    "Unicaja Banco",
+    "ウニカハ銀行"
+  ],
+  "all_legitimate_domains": [
+    "unicajabanco.es"
+  ],
+  "direct_domains": [
+    "unicajabanco.es"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "unicajabanco.es",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "cc9954a2e847dfcbb55ecc64614a708c225bce3642b6d3e85a4791529ddb894f"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q20908850",
+  "lookup_name": "Unicaja Banco",
+  "member_canonical_brand_ids": [
+    "qid:Q20908850"
+  ],
+  "member_qids": [
+    "Q20908850"
+  ],
+  "official_websites": [
+    "https://www.unicajabanco.es"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "unicajabanco.es"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

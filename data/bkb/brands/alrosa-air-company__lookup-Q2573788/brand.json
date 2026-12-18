@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Alrosa",
+    "Alrosa (empresa aérea)",
+    "ALROSA (havayolu)",
+    "ALROSA Air Company",
+    "Alrosa Airlines",
+    "Alrosa Mirny Air Enterprise",
+    "Alrosa Mirnyj Air Enterprise",
+    "Ałrosa Awiakompania",
+    "Авиакомпания АЛРОСА",
+    "Алроса",
+    "Алроса (авиокомпанија)",
+    "Алроса (ширкати ҳавопаймоӣ)",
+    "Алроса хампанньа Мирнайдааҕы көтөр предприятиета",
+    "ЗАО \"Авиакомпания АЛРОСА",
+    "Мирнинское авиапредприятие",
+    "Ալրոսա (ավիաընկերություն)",
+    "آلروسا",
+    "الروسا",
+    "アルローサ航空",
+    "亞羅莎空中服務",
+    "亞羅莎米爾尼空中交通",
+    "阿尔罗莎米尔内航空",
+    "알로사 항공"
+  ],
+  "all_legitimate_domains": [
+    "aero.alrosa.ru"
+  ],
+  "direct_domains": [
+    "aero.alrosa.ru"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aero.alrosa.ru",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2e97526963e8bf3af99dbf19fa4d6e0a6cd263aaadc4b7aad2fb6fcab11d7955.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "2e97526963e8bf3af99dbf19fa4d6e0a6cd263aaadc4b7aad2fb6fcab11d7955",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "ALROSA Air Company",
+      "source_name": "legacy",
+      "source_qid": "Q2573788",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2e97526963e8bf3af99dbf19fa4d6e0a6cd263aaadc4b7aad2fb6fcab11d7955.png"
+    },
+    {
+      "asset_path": "logos/643bbfef13d2a16cb0554bf957a737f9b153b865150eff6dc3a9c57f14b2eb6d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "643bbfef13d2a16cb0554bf957a737f9b153b865150eff6dc3a9c57f14b2eb6d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "ALROSA Air Company",
+      "source_name": "legacy",
+      "source_qid": "Q2573788",
+      "source_role": "BASE",
+      "source_asset_path": "assets/643bbfef13d2a16cb0554bf957a737f9b153b865150eff6dc3a9c57f14b2eb6d.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2573788",
+  "lookup_name": "ALROSA Air Company",
+  "member_canonical_brand_ids": [
+    "qid:Q2573788"
+  ],
+  "member_qids": [
+    "Q2573788"
+  ],
+  "official_websites": [
+    "https://aero.alrosa.ru"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "alrosa.ru"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

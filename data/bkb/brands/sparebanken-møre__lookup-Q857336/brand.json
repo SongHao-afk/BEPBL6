@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Sparebanken Møre",
+    "اسپیربانکن مور"
+  ],
+  "all_legitimate_domains": [
+    "sbm.no"
+  ],
+  "direct_domains": [
+    "sbm.no"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sbm.no",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4bbe6f79368ff139c6f2066b50ffb44d54aa15e6b3dccb2428aa96413162fcd5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4bbe6f79368ff139c6f2066b50ffb44d54aa15e6b3dccb2428aa96413162fcd5",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "Sparebanken Møre",
+      "source_name": "legacy",
+      "source_qid": "Q857336",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4bbe6f79368ff139c6f2066b50ffb44d54aa15e6b3dccb2428aa96413162fcd5.svg"
+    },
+    {
+      "asset_path": "logos/98217bd09dbfd71a561162749af47de0a97604b0074a054497cfd6227e29c407.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "98217bd09dbfd71a561162749af47de0a97604b0074a054497cfd6227e29c407",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Sparebanken Møre",
+      "source_name": "legacy",
+      "source_qid": "Q857336",
+      "source_role": "BASE",
+      "source_asset_path": "assets/98217bd09dbfd71a561162749af47de0a97604b0074a054497cfd6227e29c407.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "7aa29649df7a888389a46d9aadc97b74536c949ef8be5a4314df5ff009c0bb9e"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q857336",
+  "lookup_name": "Sparebanken Møre",
+  "member_canonical_brand_ids": [
+    "qid:Q857336"
+  ],
+  "member_qids": [
+    "Q857336"
+  ],
+  "official_websites": [
+    "https://sbm.no"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sbm.no"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

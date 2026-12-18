@@ -1,0 +1,93 @@
+{
+  "aliases": [
+    "Nuvemshop",
+    "Tiendanube"
+  ],
+  "all_legitimate_domains": [
+    "nuvemshop.com.br",
+    "tiendanube.com"
+  ],
+  "direct_domains": [
+    "nuvemshop.com.br",
+    "tiendanube.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nuvemshop.com.br",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "tiendanube.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "AUTO_STRONG_LOOKUP_EVIDENCE",
+  "logos": [
+    {
+      "asset_path": "logos/27f9233e52d0db00acd57790a7cdc0d1731a2db35ac7bd0463a41c4220a6356a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "27f9233e52d0db00acd57790a7cdc0d1731a2db35ac7bd0463a41c4220a6356a",
+      "source_extension": ".png",
+      "source_file": "logo_12.png",
+      "source_folder": "Nuvemshop [Q134008242]",
+      "source_name": "legacy",
+      "source_qid": "Q134008242",
+      "source_role": "BASE",
+      "source_asset_path": "assets/27f9233e52d0db00acd57790a7cdc0d1731a2db35ac7bd0463a41c4220a6356a.png"
+    },
+    {
+      "asset_path": "logos/3cb6e1cc3496dba760534680320f1a6626fea7eb314803cda47edb0ad5fab4bb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3cb6e1cc3496dba760534680320f1a6626fea7eb314803cda47edb0ad5fab4bb",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Nuvemshop",
+      "source_name": "legacy",
+      "source_qid": "Q130337189",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3cb6e1cc3496dba760534680320f1a6626fea7eb314803cda47edb0ad5fab4bb.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q130337189",
+  "lookup_name": "Nuvemshop",
+  "member_canonical_brand_ids": [
+    "qid:Q130337189",
+    "qid:Q134008242"
+  ],
+  "member_qids": [
+    "Q130337189",
+    "Q134008242"
+  ],
+  "official_websites": [
+    "https://www.nuvemshop.com.br/",
+    "https://www.tiendanube.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nuvemshop.com.br",
+    "tiendanube.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

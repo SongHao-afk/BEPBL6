@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Hibu",
+    "Hibu Inc",
+    "Hibu Inc.",
+    "hibü",
+    "Yell Group",
+    "ہیبو",
+    "イエル・グループ",
+    "希布"
+  ],
+  "all_legitimate_domains": [
+    "hibu.com"
+  ],
+  "direct_domains": [
+    "hibu.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hibu.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/44c12c96c4dfd122316df4ff74772c1f4a6c23b2de6721750ec09e3b8263cdae.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "44c12c96c4dfd122316df4ff74772c1f4a6c23b2de6721750ec09e3b8263cdae",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Hibu",
+      "source_name": "legacy",
+      "source_qid": "Q504967",
+      "source_role": "BASE",
+      "source_asset_path": "assets/44c12c96c4dfd122316df4ff74772c1f4a6c23b2de6721750ec09e3b8263cdae.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q504967",
+  "lookup_name": "Hibu",
+  "member_canonical_brand_ids": [
+    "qid:Q504967"
+  ],
+  "member_qids": [
+    "Q504967"
+  ],
+  "official_websites": [
+    "https://hibu.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hibu.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

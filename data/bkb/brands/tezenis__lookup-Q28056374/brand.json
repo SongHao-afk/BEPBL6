@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Tezenis",
+    "Тедзенис",
+    "Тезенис",
+    "テゼニス"
+  ],
+  "all_legitimate_domains": [
+    "tezenis.com"
+  ],
+  "direct_domains": [
+    "tezenis.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tezenis.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2cb2dd3f7f175578e33827bdcc236532219c991fdee48e1a6cc4ebb62e654f63.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "2cb2dd3f7f175578e33827bdcc236532219c991fdee48e1a6cc4ebb62e654f63",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "Tezenis",
+      "source_name": "legacy",
+      "source_qid": "Q28056374",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2cb2dd3f7f175578e33827bdcc236532219c991fdee48e1a6cc4ebb62e654f63.svg"
+    },
+    {
+      "asset_path": "logos/d886df4363d223ae6571f72a7ea9ca71ee701fc75f36b69d9f69e8ed48d26773.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d886df4363d223ae6571f72a7ea9ca71ee701fc75f36b69d9f69e8ed48d26773",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Tezenis",
+      "source_name": "legacy",
+      "source_qid": "Q28056374",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d886df4363d223ae6571f72a7ea9ca71ee701fc75f36b69d9f69e8ed48d26773.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q28056374",
+  "lookup_name": "Tezenis",
+  "member_canonical_brand_ids": [
+    "qid:Q28056374"
+  ],
+  "member_qids": [
+    "Q28056374"
+  ],
+  "official_websites": [
+    "https://www.tezenis.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tezenis.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "Bank With Stifel",
+    "Stifel Bank"
+  ],
+  "all_legitimate_domains": [
+    "bankwithstifel.com"
+  ],
+  "direct_domains": [
+    "bankwithstifel.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bankwithstifel.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/281304c359aaa316db37e4d0dcca1e71eb65c95f0bfd90b21feadbb4240549d6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "281304c359aaa316db37e4d0dcca1e71eb65c95f0bfd90b21feadbb4240549d6",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Bank With Stifel",
+      "source_name": "legacy",
+      "source_qid": "Q137426328",
+      "source_role": "BASE",
+      "source_asset_path": "assets/281304c359aaa316db37e4d0dcca1e71eb65c95f0bfd90b21feadbb4240549d6.svg"
+    },
+    {
+      "asset_path": "logos/3af27438157963312cb7bf27f7c836f81943fac414f361abdbc2c008145e4fee.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "3af27438157963312cb7bf27f7c836f81943fac414f361abdbc2c008145e4fee",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Bank With Stifel",
+      "source_name": "legacy",
+      "source_qid": "Q137426328",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3af27438157963312cb7bf27f7c836f81943fac414f361abdbc2c008145e4fee.webp"
+    },
+    {
+      "asset_path": "logos/a3fa401470c0162101c86d1687a902ef3367897f233912770cce37661b0844c7.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a3fa401470c0162101c86d1687a902ef3367897f233912770cce37661b0844c7",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Bank With Stifel",
+      "source_name": "legacy",
+      "source_qid": "Q137426328",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a3fa401470c0162101c86d1687a902ef3367897f233912770cce37661b0844c7.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q137426328",
+  "lookup_name": "Bank With Stifel",
+  "member_canonical_brand_ids": [
+    "qid:Q137426328"
+  ],
+  "member_qids": [
+    "Q137426328"
+  ],
+  "official_websites": [
+    "https://bankwithstifel.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bankwithstifel.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

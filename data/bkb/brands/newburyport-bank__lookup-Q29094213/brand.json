@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Newburyport Bank",
+    "Newburyport Five Cents Savings Bank"
+  ],
+  "all_legitimate_domains": [
+    "newburyportbank.com"
+  ],
+  "direct_domains": [
+    "newburyportbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "newburyportbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5b4be4a0997a079120c2282f9e0e62721d811404db586ba31b8a7531e378f7ac.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "5b4be4a0997a079120c2282f9e0e62721d811404db586ba31b8a7531e378f7ac",
+      "source_extension": ".webp",
+      "source_file": "logo_07.webp",
+      "source_folder": "Newburyport Bank",
+      "source_name": "legacy",
+      "source_qid": "Q29094213",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5b4be4a0997a079120c2282f9e0e62721d811404db586ba31b8a7531e378f7ac.webp"
+    },
+    {
+      "asset_path": "logos/8768e6504075a02dbc5b7a965e055151196e073ddee277c38b4f15e4ce3c724f.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8768e6504075a02dbc5b7a965e055151196e073ddee277c38b4f15e4ce3c724f",
+      "source_extension": ".webp",
+      "source_file": "logo_03.webp",
+      "source_folder": "Newburyport Bank",
+      "source_name": "legacy",
+      "source_qid": "Q29094213",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8768e6504075a02dbc5b7a965e055151196e073ddee277c38b4f15e4ce3c724f.webp"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "ee3b2333e83437ad7928858c9179555c900959fc7c7cea4c5fb2d21f8627d33a"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q29094213",
+  "lookup_name": "Newburyport Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q29094213"
+  ],
+  "member_qids": [
+    "Q29094213"
+  ],
+  "official_websites": [
+    "https://www.newburyportbank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "newburyportbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

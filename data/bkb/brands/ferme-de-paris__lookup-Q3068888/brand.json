@@ -1,0 +1,123 @@
+{
+  "aliases": [
+    "Ferme de Paris",
+    "Ferme Georges Ville"
+  ],
+  "all_legitimate_domains": [
+    "paris.fr"
+  ],
+  "direct_domains": [
+    "paris.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "paris.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/44d1047a4fead87a5c180adb1b377ab3745233a31dff3aed011094598a3769f8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "44d1047a4fead87a5c180adb1b377ab3745233a31dff3aed011094598a3769f8",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Ferme de Paris",
+      "source_name": "legacy",
+      "source_qid": "Q3068888",
+      "source_role": "BASE",
+      "source_asset_path": "assets/44d1047a4fead87a5c180adb1b377ab3745233a31dff3aed011094598a3769f8.png"
+    },
+    {
+      "asset_path": "logos/6b7d94caab9ad2284f1c6dbc5514e89440903855cc806af5c6bfd430d8160f14.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "6b7d94caab9ad2284f1c6dbc5514e89440903855cc806af5c6bfd430d8160f14",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Ferme de Paris",
+      "source_name": "legacy",
+      "source_qid": "Q3068888",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6b7d94caab9ad2284f1c6dbc5514e89440903855cc806af5c6bfd430d8160f14.png"
+    },
+    {
+      "asset_path": "logos/724951e7c34c2141841eac5c55db2aa05adce818af73008c4049b53e3e8c5091.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "724951e7c34c2141841eac5c55db2aa05adce818af73008c4049b53e3e8c5091",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Ferme de Paris",
+      "source_name": "legacy",
+      "source_qid": "Q3068888",
+      "source_role": "BASE",
+      "source_asset_path": "assets/724951e7c34c2141841eac5c55db2aa05adce818af73008c4049b53e3e8c5091.png"
+    },
+    {
+      "asset_path": "logos/d45ed0a7dfe301b4b685f12861570d5ad33a56057e7628c2f0f87fd72e485b6c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "d45ed0a7dfe301b4b685f12861570d5ad33a56057e7628c2f0f87fd72e485b6c",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Ferme de Paris",
+      "source_name": "legacy",
+      "source_qid": "Q3068888",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d45ed0a7dfe301b4b685f12861570d5ad33a56057e7628c2f0f87fd72e485b6c.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "abc87b47c2e899b99efb1bb8df1451ffbff3c68dd2ecb4da3fb36796276b0fba"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3068888",
+  "lookup_name": "Ferme de Paris",
+  "member_canonical_brand_ids": [
+    "qid:Q3068888"
+  ],
+  "member_qids": [
+    "Q3068888"
+  ],
+  "official_websites": [
+    "https://www.paris.fr/equipements/la-ferme-de-paris-6597"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "paris.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

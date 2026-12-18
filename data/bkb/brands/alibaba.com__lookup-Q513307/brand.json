@@ -1,0 +1,50 @@
+{
+  "aliases": [
+    "alibaba.com",
+    "Alibaba.com Limited",
+    "علي بابا",
+    "علی بابا.کام",
+    "阿里巴巴网络"
+  ],
+  "all_legitimate_domains": [
+    "alibaba.com"
+  ],
+  "direct_domains": [
+    "alibaba.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "alibaba.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/Screenshot 2026-10-17 211159.png",
+      "sha256": "ce67cfe6198a152afca3b73495f710917a6972dfd5efaeba87d8c125cf9ddd9b"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q513307",
+  "lookup_name": "alibaba.com",
+  "member_canonical_brand_ids": [
+    "qid:Q513307"
+  ],
+  "member_qids": [
+    "Q513307"
+  ],
+  "official_websites": [
+    "https://www.alibaba.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "alibaba.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

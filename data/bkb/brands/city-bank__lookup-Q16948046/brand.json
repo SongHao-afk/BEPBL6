@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "City Bank"
+  ],
+  "all_legitimate_domains": [
+    "citybankplc.com"
+  ],
+  "direct_domains": [
+    "citybankplc.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "citybankplc.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e00ed0c777fc7adc00acb0a0c76ac44defcbfd645764aecc8f8a51104e2824e8.ico",
+      "canonical_content_type": "image/x-icon",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/x-icon",
+      "detected_format": "ICO",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e00ed0c777fc7adc00acb0a0c76ac44defcbfd645764aecc8f8a51104e2824e8",
+      "source_extension": ".ico",
+      "source_file": "logo_01.ico",
+      "source_folder": "City_Bank",
+      "source_name": "person_filtered",
+      "source_qid": "Q16948046",
+      "source_role": "FILTERED",
+      "source_asset_path": "assets/e00ed0c777fc7adc00acb0a0c76ac44defcbfd645764aecc8f8a51104e2824e8.ico"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q16948046",
+  "lookup_name": "City Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q16948046"
+  ],
+  "member_qids": [
+    "Q16948046"
+  ],
+  "official_websites": [
+    "https://www.citybankplc.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "citybankplc.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

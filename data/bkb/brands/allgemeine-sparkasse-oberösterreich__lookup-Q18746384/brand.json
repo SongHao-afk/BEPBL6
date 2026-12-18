@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "Allgemeine Sparkasse Oberösterreich",
+    "Allgemeine Sparkasse Oberösterreich Bankaktiengesellschaft",
+    "Erste Bank und Sparkassen",
+    "Sparkasse Oberösterreich"
+  ],
+  "all_legitimate_domains": [
+    "sparkasse.at"
+  ],
+  "direct_domains": [
+    "sparkasse.at"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sparkasse.at",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/40166dfdac9b1cf85406a58d65112a38dfe9f63165fcc251682d8f541d797b0a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "40166dfdac9b1cf85406a58d65112a38dfe9f63165fcc251682d8f541d797b0a",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Allgemeine Sparkasse Oberösterreich",
+      "source_name": "legacy",
+      "source_qid": "Q18746384",
+      "source_role": "BASE",
+      "source_asset_path": "assets/40166dfdac9b1cf85406a58d65112a38dfe9f63165fcc251682d8f541d797b0a.svg"
+    },
+    {
+      "asset_path": "logos/699a0abfad131975a2122a73d9854389dfeb69fb38ea818d803f25ae94eb90a0.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "699a0abfad131975a2122a73d9854389dfeb69fb38ea818d803f25ae94eb90a0",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Allgemeine Sparkasse Oberösterreich",
+      "source_name": "legacy",
+      "source_qid": "Q18746384",
+      "source_role": "BASE",
+      "source_asset_path": "assets/699a0abfad131975a2122a73d9854389dfeb69fb38ea818d803f25ae94eb90a0.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q18746384",
+  "lookup_name": "Allgemeine Sparkasse Oberösterreich",
+  "member_canonical_brand_ids": [
+    "qid:Q18746384"
+  ],
+  "member_qids": [
+    "Q18746384"
+  ],
+  "official_websites": [
+    "https://www.sparkasse.at"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sparkasse.at"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

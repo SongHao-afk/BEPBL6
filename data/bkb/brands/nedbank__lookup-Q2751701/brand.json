@@ -1,0 +1,87 @@
+{
+  "aliases": [
+    "Nedbank",
+    "ندبنک",
+    "نیڈ بینک",
+    "ネッドバンク",
+    "ネッド銀行",
+    "ネドバンク",
+    "ネド銀行",
+    "莱利银行",
+    "萊利銀行"
+  ],
+  "all_legitimate_domains": [
+    "nedbank.co.za"
+  ],
+  "direct_domains": [
+    "nedbank.co.za"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "nedbank.co.za",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/c60db9ded6e8ce0b40261fd7298bae435bbb5bddacf75d76b1e3286210289d98.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c60db9ded6e8ce0b40261fd7298bae435bbb5bddacf75d76b1e3286210289d98",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Nedbank",
+      "source_name": "legacy",
+      "source_qid": "Q2751701",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c60db9ded6e8ce0b40261fd7298bae435bbb5bddacf75d76b1e3286210289d98.svg"
+    },
+    {
+      "asset_path": "logos/cece126ecaad51a0fd19f03f4a8394328e7956297780dea5fed0eb4b7d2218c3.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "cece126ecaad51a0fd19f03f4a8394328e7956297780dea5fed0eb4b7d2218c3",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Nedbank",
+      "source_name": "legacy",
+      "source_qid": "Q2751701",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cece126ecaad51a0fd19f03f4a8394328e7956297780dea5fed0eb4b7d2218c3.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2751701",
+  "lookup_name": "Nedbank",
+  "member_canonical_brand_ids": [
+    "qid:Q2751701"
+  ],
+  "member_qids": [
+    "Q2751701"
+  ],
+  "official_websites": [
+    "http://www.nedbank.co.za/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nedbank.co.za"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

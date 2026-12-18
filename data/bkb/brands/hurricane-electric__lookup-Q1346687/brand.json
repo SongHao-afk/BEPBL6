@@ -1,0 +1,87 @@
+{
+  "aliases": [
+    "AS6939",
+    "HE",
+    "he.net",
+    "henet",
+    "Hurricane Electric",
+    "Hurricane Electric Internet Services",
+    "طوفان الکتریکی",
+    "هاریکئین الکتریک",
+    "ハリケーン・エレクトリック"
+  ],
+  "all_legitimate_domains": [
+    "he.net"
+  ],
+  "direct_domains": [
+    "he.net"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "he.net",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/13834f9f1468f97a38c50e47886b5aea03c929bc3b55b4e48ed7d5c516f6ec63.gif",
+      "canonical_content_type": "image/gif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/gif",
+      "detected_format": "GIF",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "13834f9f1468f97a38c50e47886b5aea03c929bc3b55b4e48ed7d5c516f6ec63",
+      "source_extension": ".gif",
+      "source_file": "logo_01.gif",
+      "source_folder": "Hurricane Electric",
+      "source_name": "legacy",
+      "source_qid": "Q1346687",
+      "source_role": "BASE",
+      "source_asset_path": "assets/13834f9f1468f97a38c50e47886b5aea03c929bc3b55b4e48ed7d5c516f6ec63.gif"
+    },
+    {
+      "asset_path": "logos/c22a2090a680dabf45766c2443f76d4699f14822c2cd9f8f9b0efb527e1a77b8.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c22a2090a680dabf45766c2443f76d4699f14822c2cd9f8f9b0efb527e1a77b8",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Hurricane Electric",
+      "source_name": "legacy",
+      "source_qid": "Q1346687",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c22a2090a680dabf45766c2443f76d4699f14822c2cd9f8f9b0efb527e1a77b8.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1346687",
+  "lookup_name": "Hurricane Electric",
+  "member_canonical_brand_ids": [
+    "qid:Q1346687"
+  ],
+  "member_qids": [
+    "Q1346687"
+  ],
+  "official_websites": [
+    "https://he.net/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "he.net"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

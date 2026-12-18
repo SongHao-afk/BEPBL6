@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "Damatic",
+    "L-3 Valmarine",
+    "Wärtsilä Valmarine"
+  ],
+  "all_legitimate_domains": [
+    "valmarine.com"
+  ],
+  "direct_domains": [
+    "valmarine.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "valmarine.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "be67288a922a078ac5c807ba19e41d82b24e31ee5358138bee9c40d58899f9c9"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q124956455",
+  "lookup_name": "L-3 Valmarine",
+  "member_canonical_brand_ids": [
+    "qid:Q124956455"
+  ],
+  "member_qids": [
+    "Q124956455"
+  ],
+  "official_websites": [
+    "https://web.archive.org/web/20010518184129/http://www.valmarine.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "archive.org"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

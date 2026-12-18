@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Renfe Viajeros",
+    "Renfe Viajeros, SME, SA"
+  ],
+  "all_legitimate_domains": [
+    "renfe.com"
+  ],
+  "direct_domains": [
+    "renfe.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "renfe.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4fd285880d3e50aa10dc6e2824e25b3b772ff888f66936bd49992dfcf93a8f93.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4fd285880d3e50aa10dc6e2824e25b3b772ff888f66936bd49992dfcf93a8f93",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Renfe Viajeros",
+      "source_name": "legacy",
+      "source_qid": "Q82953173",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4fd285880d3e50aa10dc6e2824e25b3b772ff888f66936bd49992dfcf93a8f93.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q82953173",
+  "lookup_name": "Renfe Viajeros",
+  "member_canonical_brand_ids": [
+    "qid:Q82953173"
+  ],
+  "member_qids": [
+    "Q82953173"
+  ],
+  "official_websites": [
+    "https://www.renfe.com/es/es/grupo-renfe/gobierno-corporativo-y-transparencia/transparencia/renfe-viajeros-sme-sa/organizacion"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "renfe.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

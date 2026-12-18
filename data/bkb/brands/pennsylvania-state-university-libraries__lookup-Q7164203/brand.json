@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Biblioteques de la Universitat Estatal de Pennsilvània",
+    "Knjižnice Državne univerze Pensilvanije",
+    "Penn State Library",
+    "Penn State University Libraries",
+    "Pennsylvania State University Libraries",
+    "Pennsylvania State University Library"
+  ],
+  "all_legitimate_domains": [
+    "libraries.psu.edu"
+  ],
+  "direct_domains": [
+    "libraries.psu.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "libraries.psu.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e6e45cd8ed6d76a1923ed79df1b67df21f7abc6bd9c497d6ad66a0f57d4db55d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e6e45cd8ed6d76a1923ed79df1b67df21f7abc6bd9c497d6ad66a0f57d4db55d",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Pennsylvania State University Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q7164203",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e6e45cd8ed6d76a1923ed79df1b67df21f7abc6bd9c497d6ad66a0f57d4db55d.png"
+    },
+    {
+      "asset_path": "logos/eaf3a1e8c4f1499778c0ffe06aa55276ed78403471295ab8dc6c126764af6615.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "eaf3a1e8c4f1499778c0ffe06aa55276ed78403471295ab8dc6c126764af6615",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Pennsylvania State University Libraries",
+      "source_name": "legacy",
+      "source_qid": "Q7164203",
+      "source_role": "BASE",
+      "source_asset_path": "assets/eaf3a1e8c4f1499778c0ffe06aa55276ed78403471295ab8dc6c126764af6615.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7164203",
+  "lookup_name": "Pennsylvania State University Libraries",
+  "member_canonical_brand_ids": [
+    "qid:Q7164203"
+  ],
+  "member_qids": [
+    "Q7164203"
+  ],
+  "official_websites": [
+    "https://libraries.psu.edu"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "psu.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

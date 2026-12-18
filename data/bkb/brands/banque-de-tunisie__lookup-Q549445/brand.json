@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "Banque de Tunisie",
+    "הבנק של תוניסיה",
+    "البنك التونسي",
+    "بنك تونس"
+  ],
+  "all_legitimate_domains": [
+    "bt.com.tn"
+  ],
+  "direct_domains": [
+    "bt.com.tn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bt.com.tn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0007a94fa35879ba85dc71039812ffe2291531bf144ea37006e0c35230805dfd.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "0007a94fa35879ba85dc71039812ffe2291531bf144ea37006e0c35230805dfd",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Banque de Tunisie",
+      "source_name": "legacy",
+      "source_qid": "Q549445",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0007a94fa35879ba85dc71039812ffe2291531bf144ea37006e0c35230805dfd.png"
+    },
+    {
+      "asset_path": "logos/64b255fa507fc1682ba4e344829983b0ce82bae74762954a89422351b5ffbcc4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "64b255fa507fc1682ba4e344829983b0ce82bae74762954a89422351b5ffbcc4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Banque de Tunisie",
+      "source_name": "legacy",
+      "source_qid": "Q549445",
+      "source_role": "BASE",
+      "source_asset_path": "assets/64b255fa507fc1682ba4e344829983b0ce82bae74762954a89422351b5ffbcc4.png"
+    },
+    {
+      "asset_path": "logos/c874fe91ccd441fcf19e9b2fa861eba6b88ffa18ffa6ff78c51d15106e0c0727.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "c874fe91ccd441fcf19e9b2fa861eba6b88ffa18ffa6ff78c51d15106e0c0727",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Banque de Tunisie",
+      "source_name": "legacy",
+      "source_qid": "Q549445",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c874fe91ccd441fcf19e9b2fa861eba6b88ffa18ffa6ff78c51d15106e0c0727.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q549445",
+  "lookup_name": "Banque de Tunisie",
+  "member_canonical_brand_ids": [
+    "qid:Q549445"
+  ],
+  "member_qids": [
+    "Q549445"
+  ],
+  "official_websites": [
+    "http://www.bt.com.tn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bt.com.tn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

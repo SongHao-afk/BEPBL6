@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Cherry Tree",
+    "The Fox and Pheasant"
+  ],
+  "all_legitimate_domains": [
+    "tesco.com"
+  ],
+  "direct_domains": [
+    "tesco.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tesco.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/09b003cf708f6ca20c7b4b19c20d14ed349345078621c03458d17a10ee387f90.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "PLATFORM_ASSET",
+      "quality_reason": "HIGH_FREQUENCY_COMMON_OR_EXTERNAL_HOST",
+      "sha256": "09b003cf708f6ca20c7b4b19c20d14ed349345078621c03458d17a10ee387f90",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "The Fox and Pheasant",
+      "source_name": "legacy",
+      "source_qid": "Q127600899",
+      "source_role": "BASE",
+      "source_asset_path": "assets/09b003cf708f6ca20c7b4b19c20d14ed349345078621c03458d17a10ee387f90.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q127600899",
+  "lookup_name": "The Fox and Pheasant",
+  "member_canonical_brand_ids": [
+    "qid:Q127600899"
+  ],
+  "member_qids": [
+    "Q127600899"
+  ],
+  "official_websites": [
+    "https://www.tesco.com/store-locator/west-drayton/223-station-rd"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tesco.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

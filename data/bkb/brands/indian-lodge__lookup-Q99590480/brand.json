@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Indian Lodge"
+  ],
+  "all_legitimate_domains": [
+    "tpwd.texas.gov"
+  ],
+  "direct_domains": [
+    "tpwd.texas.gov"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tpwd.texas.gov",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/bd450bef2f30905e740cd47432de4cf8f2df906e7f53e05cf2365e072f451738.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "bd450bef2f30905e740cd47432de4cf8f2df906e7f53e05cf2365e072f451738",
+      "source_extension": ".png",
+      "source_file": "logo_09.png",
+      "source_folder": "Indian Lodge",
+      "source_name": "legacy",
+      "source_qid": "Q99590480",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bd450bef2f30905e740cd47432de4cf8f2df906e7f53e05cf2365e072f451738.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q99590480",
+  "lookup_name": "Indian Lodge",
+  "member_canonical_brand_ids": [
+    "qid:Q99590480"
+  ],
+  "member_qids": [
+    "Q99590480"
+  ],
+  "official_websites": [
+    "https://tpwd.texas.gov/state-parks/indian-lodge"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "texas.gov"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

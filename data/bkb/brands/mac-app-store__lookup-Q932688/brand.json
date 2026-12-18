@@ -1,0 +1,78 @@
+{
+  "aliases": [
+    "App Store",
+    "App Store (macOS)",
+    "Apple",
+    "Apple Mac App Store",
+    "Mac App Store",
+    "MAS",
+    "Мак ап стор",
+    "فروشگاه مک اپ",
+    "متجر برامج الماك",
+    "مەک ئاپ ستۆر",
+    "मैक ऐप स्टोर",
+    "ആപ്പ് സ്റ്റോർ",
+    "แมคแอพสโตร์",
+    "맥 앱 스토어"
+  ],
+  "all_legitimate_domains": [
+    "apple.com"
+  ],
+  "direct_domains": [
+    "apple.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "apple.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/80383508be4e7240a10567625301f3cb9bf40af99eca45925e5ab3283687deb3.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "80383508be4e7240a10567625301f3cb9bf40af99eca45925e5ab3283687deb3",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Mac App Store",
+      "source_name": "legacy",
+      "source_qid": "Q932688",
+      "source_role": "BASE",
+      "source_asset_path": "assets/80383508be4e7240a10567625301f3cb9bf40af99eca45925e5ab3283687deb3.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "030ccf4f0dc0f7a62a054b1d5c60031291e369760a9a68f508915e64a302764f"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q932688",
+  "lookup_name": "Mac App Store",
+  "member_canonical_brand_ids": [
+    "qid:Q932688"
+  ],
+  "member_qids": [
+    "Q932688"
+  ],
+  "official_websites": [
+    "https://www.apple.com/app-store/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "apple.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

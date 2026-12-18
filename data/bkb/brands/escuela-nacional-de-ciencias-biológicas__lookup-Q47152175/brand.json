@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "Escuela Nacional de Ciencias Biológicas"
+  ],
+  "all_legitimate_domains": [
+    "encb.ipn.mx"
+  ],
+  "direct_domains": [
+    "encb.ipn.mx"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "encb.ipn.mx",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2b21c2dd505f8c512da845b6bcf722bbf1764a4f817d37acca048e92ff7e5bf3.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2b21c2dd505f8c512da845b6bcf722bbf1764a4f817d37acca048e92ff7e5bf3",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Escuela Nacional de Ciencias Biológicas",
+      "source_name": "legacy",
+      "source_qid": "Q47152175",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2b21c2dd505f8c512da845b6bcf722bbf1764a4f817d37acca048e92ff7e5bf3.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "7f77f5d730cb3809a8034bbb39fbd365473665cfcc1754abe5b69865a5e485c9"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q47152175",
+  "lookup_name": "Escuela Nacional de Ciencias Biológicas",
+  "member_canonical_brand_ids": [
+    "qid:Q47152175"
+  ],
+  "member_qids": [
+    "Q47152175"
+  ],
+  "official_websites": [
+    "http://www.encb.ipn.mx/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ipn.mx"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

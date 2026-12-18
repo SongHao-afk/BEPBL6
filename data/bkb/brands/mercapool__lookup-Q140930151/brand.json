@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Mercapool"
+  ],
+  "all_legitimate_domains": [
+    "mercapool.com"
+  ],
+  "direct_domains": [
+    "mercapool.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "mercapool.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "cdae035bf59224b87a10479415da3e882f973fad043ea2bd8de3577c565056b9"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140930151",
+  "lookup_name": "Mercapool",
+  "member_canonical_brand_ids": [
+    "qid:Q140930151"
+  ],
+  "member_qids": [
+    "Q140930151"
+  ],
+  "official_websites": [
+    "https://www.mercapool.com/es/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mercapool.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

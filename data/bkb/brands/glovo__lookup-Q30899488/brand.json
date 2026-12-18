@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "Glovo",
+    "جلوفو",
+    "گلاوو",
+    "გლოვო",
+    "글로보"
+  ],
+  "all_legitimate_domains": [
+    "glovoapp.com"
+  ],
+  "direct_domains": [
+    "glovoapp.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "glovoapp.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/7fd8bc608881535fe5feaad505ba6d8708913dc38112db296ca46613917c39b0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7fd8bc608881535fe5feaad505ba6d8708913dc38112db296ca46613917c39b0",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Glovo",
+      "source_name": "legacy",
+      "source_qid": "Q30899488",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7fd8bc608881535fe5feaad505ba6d8708913dc38112db296ca46613917c39b0.svg"
+    },
+    {
+      "asset_path": "logos/c98c4e3a884e3c13194263280de64185bab2fc8f98bcb568f4c352e4602d870d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c98c4e3a884e3c13194263280de64185bab2fc8f98bcb568f4c352e4602d870d",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Glovo",
+      "source_name": "legacy",
+      "source_qid": "Q30899488",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c98c4e3a884e3c13194263280de64185bab2fc8f98bcb568f4c352e4602d870d.png"
+    },
+    {
+      "asset_path": "logos/cd8c4893bcdae62ca3c826296649dd96d635629375e4701320e164289005b156.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "cd8c4893bcdae62ca3c826296649dd96d635629375e4701320e164289005b156",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Glovo",
+      "source_name": "legacy",
+      "source_qid": "Q30899488",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cd8c4893bcdae62ca3c826296649dd96d635629375e4701320e164289005b156.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30899488",
+  "lookup_name": "Glovo",
+  "member_canonical_brand_ids": [
+    "qid:Q30899488"
+  ],
+  "member_qids": [
+    "Q30899488"
+  ],
+  "official_websites": [
+    "http://www.glovoapp.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "glovoapp.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

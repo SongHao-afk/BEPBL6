@@ -1,0 +1,101 @@
+{
+  "aliases": [
+    "EverBank",
+    "Sterling Bank",
+    "Sterling Bank & Trust",
+    "TIAA Bank"
+  ],
+  "all_legitimate_domains": [
+    "sterlingbank.com"
+  ],
+  "direct_domains": [
+    "sterlingbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sterlingbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3eea9719bcfaab610a6bc01fac55220674a416dc4bd77694b892e4bb238a40c6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3eea9719bcfaab610a6bc01fac55220674a416dc4bd77694b892e4bb238a40c6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Sterling Bank & Trust",
+      "source_name": "legacy",
+      "source_qid": "Q128605247",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3eea9719bcfaab610a6bc01fac55220674a416dc4bd77694b892e4bb238a40c6.svg"
+    },
+    {
+      "asset_path": "logos/4dd1cb04290a961e813d13b911515f2024f49da9716058b047d787efa31a1cec.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "4dd1cb04290a961e813d13b911515f2024f49da9716058b047d787efa31a1cec",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Sterling Bank & Trust",
+      "source_name": "legacy",
+      "source_qid": "Q128605247",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4dd1cb04290a961e813d13b911515f2024f49da9716058b047d787efa31a1cec.svg"
+    },
+    {
+      "asset_path": "logos/4fedac8df5938edb6f8399add7047965abc67032cf24bf2994614bd721da7a72.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "4fedac8df5938edb6f8399add7047965abc67032cf24bf2994614bd721da7a72",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "Sterling Bank & Trust",
+      "source_name": "legacy",
+      "source_qid": "Q128605247",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4fedac8df5938edb6f8399add7047965abc67032cf24bf2994614bd721da7a72.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q128605247",
+  "lookup_name": "Sterling Bank & Trust",
+  "member_canonical_brand_ids": [
+    "qid:Q128605247"
+  ],
+  "member_qids": [
+    "Q128605247"
+  ],
+  "official_websites": [
+    "https://www.sterlingbank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sterlingbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

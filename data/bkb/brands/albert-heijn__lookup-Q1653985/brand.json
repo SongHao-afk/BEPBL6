@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "ah",
+    "Albert Heijn",
+    "Albert Heijn (supermarkt)",
+    "Albert Heijn B.V.",
+    "البرٹ ہیجن",
+    "アルバート・ハイン",
+    "알버트 하인"
+  ],
+  "all_legitimate_domains": [
+    "ah.nl"
+  ],
+  "direct_domains": [
+    "ah.nl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ah.nl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/189be2f8dd890d264b74a818135cb584834c99deaf9aab860520bbf6d7ae44e6.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "189be2f8dd890d264b74a818135cb584834c99deaf9aab860520bbf6d7ae44e6",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Albert Heijn",
+      "source_name": "legacy",
+      "source_qid": "Q1653985",
+      "source_role": "BASE",
+      "source_asset_path": "assets/189be2f8dd890d264b74a818135cb584834c99deaf9aab860520bbf6d7ae44e6.svg"
+    },
+    {
+      "asset_path": "logos/39cf512b838f3b3eb18504771264a991eff185477f5276a2156f25f91b6531f5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "39cf512b838f3b3eb18504771264a991eff185477f5276a2156f25f91b6531f5",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Albert Heijn",
+      "source_name": "legacy",
+      "source_qid": "Q1653985",
+      "source_role": "BASE",
+      "source_asset_path": "assets/39cf512b838f3b3eb18504771264a991eff185477f5276a2156f25f91b6531f5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1653985",
+  "lookup_name": "Albert Heijn",
+  "member_canonical_brand_ids": [
+    "qid:Q1653985"
+  ],
+  "member_qids": [
+    "Q1653985"
+  ],
+  "official_websites": [
+    "https://www.ah.nl/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ah.nl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

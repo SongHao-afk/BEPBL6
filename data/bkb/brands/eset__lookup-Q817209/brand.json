@@ -1,0 +1,109 @@
+{
+  "aliases": [
+    "ESET",
+    "ESET North America",
+    "Eset, s. r. o.",
+    "ESET, s.r.o.",
+    "ESET, spol. s r.o.",
+    "Nod32",
+    "إسيت",
+    "ايست",
+    "ای سیٹ",
+    "ایست(شرکت)",
+    "伊西斯",
+    "艾西斯"
+  ],
+  "all_legitimate_domains": [
+    "eset.com"
+  ],
+  "direct_domains": [
+    "eset.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "eset.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/36bbb70889bee1718c62eac6eefb4315aef7c499a66de64c74bb0f52a3497f2d.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "36bbb70889bee1718c62eac6eefb4315aef7c499a66de64c74bb0f52a3497f2d",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "ESET",
+      "source_name": "legacy",
+      "source_qid": "Q817209",
+      "source_role": "BASE",
+      "source_asset_path": "assets/36bbb70889bee1718c62eac6eefb4315aef7c499a66de64c74bb0f52a3497f2d.png"
+    },
+    {
+      "asset_path": "logos/e0d8d46a258fc1ced9e4bf549c3555266b5196f1fd2a7ac453f7ba18add64c52.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e0d8d46a258fc1ced9e4bf549c3555266b5196f1fd2a7ac453f7ba18add64c52",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "ESET",
+      "source_name": "legacy",
+      "source_qid": "Q817209",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e0d8d46a258fc1ced9e4bf549c3555266b5196f1fd2a7ac453f7ba18add64c52.png"
+    },
+    {
+      "asset_path": "logos/e7776762ba4ef0b9f6fe828ed7e785bb76f3d61f26fb0887c557be1493444511.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "e7776762ba4ef0b9f6fe828ed7e785bb76f3d61f26fb0887c557be1493444511",
+      "source_extension": ".svg",
+      "source_file": "logo_07.svg",
+      "source_folder": "ESET",
+      "source_name": "legacy",
+      "source_qid": "Q817209",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e7776762ba4ef0b9f6fe828ed7e785bb76f3d61f26fb0887c557be1493444511.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q817209",
+  "lookup_name": "ESET",
+  "member_canonical_brand_ids": [
+    "qid:Q817209"
+  ],
+  "member_qids": [
+    "Q817209"
+  ],
+  "official_websites": [
+    "https://www.eset.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "eset.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

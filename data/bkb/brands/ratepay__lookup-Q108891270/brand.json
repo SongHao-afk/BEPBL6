@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Ratepay"
+  ],
+  "all_legitimate_domains": [
+    "ratepay.com"
+  ],
+  "direct_domains": [
+    "ratepay.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ratepay.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/449d1074ddffa5314f3a22d5410d638a49843c56847af9572dc3c746b06b5fac.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "449d1074ddffa5314f3a22d5410d638a49843c56847af9572dc3c746b06b5fac",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Q108891270",
+      "source_name": "legacy",
+      "source_qid": "Q108891270",
+      "source_role": "BASE",
+      "source_asset_path": "assets/449d1074ddffa5314f3a22d5410d638a49843c56847af9572dc3c746b06b5fac.svg"
+    },
+    {
+      "asset_path": "logos/ac5bf185501c858a322afdc8ac77d30b946321f227f179a92d54b0d587e1ea20.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "ac5bf185501c858a322afdc8ac77d30b946321f227f179a92d54b0d587e1ea20",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Q108891270",
+      "source_name": "legacy",
+      "source_qid": "Q108891270",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ac5bf185501c858a322afdc8ac77d30b946321f227f179a92d54b0d587e1ea20.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q108891270",
+  "lookup_name": "Ratepay",
+  "member_canonical_brand_ids": [
+    "qid:Q108891270"
+  ],
+  "member_qids": [
+    "Q108891270"
+  ],
+  "official_websites": [
+    "https://www.ratepay.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "ratepay.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

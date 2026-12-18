@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Office",
+    "Office Holdings",
+    "Office Holdings Ltd",
+    "Office Shoes",
+    "آفس ہولڈنگز"
+  ],
+  "all_legitimate_domains": [
+    "office.co.uk"
+  ],
+  "direct_domains": [
+    "office.co.uk"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "office.co.uk",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/66aa304a247b6083b26a3498f00297b45a762c24daa55ca88090bf15bbee84cc.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "66aa304a247b6083b26a3498f00297b45a762c24daa55ca88090bf15bbee84cc",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Office Holdings",
+      "source_name": "legacy",
+      "source_qid": "Q7079121",
+      "source_role": "BASE",
+      "source_asset_path": "assets/66aa304a247b6083b26a3498f00297b45a762c24daa55ca88090bf15bbee84cc.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7079121",
+  "lookup_name": "Office Holdings",
+  "member_canonical_brand_ids": [
+    "qid:Q7079121"
+  ],
+  "member_qids": [
+    "Q7079121"
+  ],
+  "official_websites": [
+    "https://www.office.co.uk"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "office.co.uk"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

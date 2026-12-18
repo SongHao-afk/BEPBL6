@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "Gympass",
+    "Wellhub"
+  ],
+  "all_legitimate_domains": [
+    "gympass.com"
+  ],
+  "direct_domains": [
+    "gympass.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "gympass.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "9af9daa9048309e9e4b32c0d5fbd8834a9d9b82150427337eca89208d2fe16aa"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q99622088",
+  "lookup_name": "Gympass",
+  "member_canonical_brand_ids": [
+    "qid:Q99622088"
+  ],
+  "member_qids": [
+    "Q99622088"
+  ],
+  "official_websites": [
+    "https://www.gympass.com/us"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gympass.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

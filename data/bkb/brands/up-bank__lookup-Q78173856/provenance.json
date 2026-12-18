@@ -1,0 +1,32 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q78173856",
+  "member_canonical_brand_ids": [
+    "qid:Q78173856"
+  ],
+  "member_qids": [
+    "Q78173856"
+  ],
+  "source_assets": [
+    "audit-20261023/ff411f3ae475b4101c5233ed3075a9a0954d8c65b426777aeff325e2d92d5628.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/ff411f3ae475b4101c5233ed3075a9a0954d8c65b426777aeff325e2d92d5628.png",
+          "source_url": "https://up.com.au/favicon.ico",
+          "source_page": "https://up.com.au"
+        }
+      ]
+    }
+  ]
+}

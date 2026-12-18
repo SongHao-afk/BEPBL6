@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "IA",
+    "Infamous Adventures"
+  ],
+  "all_legitimate_domains": [
+    "infamousadventures.itch.io"
+  ],
+  "direct_domains": [
+    "infamousadventures.itch.io"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "infamousadventures.itch.io",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/83711443d0f076c64b48286ff5ec5296502bda7aedf1f07cb4649a5657a29704.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "83711443d0f076c64b48286ff5ec5296502bda7aedf1f07cb4649a5657a29704",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Infamous Adventures",
+      "source_name": "legacy",
+      "source_qid": "Q6028784",
+      "source_role": "BASE",
+      "source_asset_path": "assets/83711443d0f076c64b48286ff5ec5296502bda7aedf1f07cb4649a5657a29704.svg"
+    },
+    {
+      "asset_path": "logos/b6f119b494dc1665d0c43b53576b7141388775f4af44210da9f110f6c9b10ae0.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b6f119b494dc1665d0c43b53576b7141388775f4af44210da9f110f6c9b10ae0",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Infamous Adventures",
+      "source_name": "legacy",
+      "source_qid": "Q6028784",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b6f119b494dc1665d0c43b53576b7141388775f4af44210da9f110f6c9b10ae0.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6028784",
+  "lookup_name": "Infamous Adventures",
+  "member_canonical_brand_ids": [
+    "qid:Q6028784"
+  ],
+  "member_qids": [
+    "Q6028784"
+  ],
+  "official_websites": [
+    "https://infamousadventures.itch.io"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "itch.io"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

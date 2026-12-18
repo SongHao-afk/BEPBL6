@@ -1,0 +1,70 @@
+{
+  "aliases": [
+    "Action",
+    "Action (enseigne)",
+    "Action (winkel)",
+    "Action (магазин)",
+    "Action Nederland",
+    "Action Nederland B.V.",
+    "Action.nl",
+    "أكتيون",
+    "اکشن استور",
+    "行动",
+    "行動"
+  ],
+  "all_legitimate_domains": [
+    "action.com"
+  ],
+  "direct_domains": [
+    "action.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "action.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/4bb9c2887159e8ddd945a5a2a22079b9b550f0535337c68824c4d4a52bee6270.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "4bb9c2887159e8ddd945a5a2a22079b9b550f0535337c68824c4d4a52bee6270",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Action",
+      "source_name": "legacy",
+      "source_qid": "Q2634111",
+      "source_role": "BASE",
+      "source_asset_path": "assets/4bb9c2887159e8ddd945a5a2a22079b9b550f0535337c68824c4d4a52bee6270.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2634111",
+  "lookup_name": "Action",
+  "member_canonical_brand_ids": [
+    "qid:Q2634111"
+  ],
+  "member_qids": [
+    "Q2634111"
+  ],
+  "official_websites": [
+    "https://www.action.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "action.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

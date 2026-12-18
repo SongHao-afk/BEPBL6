@@ -1,0 +1,71 @@
+{
+  "aliases": [
+    "Coinbase",
+    "Coinbase Global",
+    "Coinbase, Inc. (Oakland, CA)"
+  ],
+  "all_legitimate_domains": [
+    "coinbase.com"
+  ],
+  "direct_domains": [
+    "coinbase.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "coinbase.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE",
+      "source_url": "https://coinbase.com/",
+      "verification_sources": [
+        "https://www.wikidata.org/wiki/Q16972754",
+        "http://www.coinbase.com"
+      ]
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/coinbase-official-app.jpg",
+      "sha256": "023439efb170d25772b247d04ce0e0f0bb6fc5587ee3cc448225a63479aa14ce",
+      "canonical_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "format_status": "VERIFIED",
+      "extension_mismatch": false,
+      "quality_class": "LOGO",
+      "quality_reason": "OFFICIAL_APP_STORE_ICON",
+      "source_extension": ".jpg",
+      "source_file": "coinbase-official-app.jpg",
+      "source_folder": "https://apps.apple.com/us/app/coinbase-buy-crypto-stocks/id886427730?uo=4",
+      "source_name": "official_app_store",
+      "source_qid": "Q16972754",
+      "source_role": "BASE",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/bb/11/b4bb1146-1e34-ff68-70a1-64d133c0afae/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/coinbase-buy-crypto-stocks/id886427730?uo=4",
+      "source_asset_path": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/bb/11/b4bb1146-1e34-ff68-70a1-64d133c0afae/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "width": 512,
+      "height": 512,
+      "app_name": "Coinbase: Buy Crypto & Stocks",
+      "publisher": "Coinbase, Inc."
+    }
+  ],
+  "lookup_brand_id": "lookup:Q16972754",
+  "lookup_name": "Coinbase",
+  "member_canonical_brand_ids": [
+    "qid:Q16972754"
+  ],
+  "member_qids": [
+    "Q16972754"
+  ],
+  "official_websites": [
+    "https://coinbase.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "coinbase.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "manual_review_20261025"
+}

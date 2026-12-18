@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "The Two Barbers",
+    "Thetwobarbers.com",
+    "Two Barbers"
+  ],
+  "all_legitimate_domains": [
+    "thetwobarbers.com"
+  ],
+  "direct_domains": [
+    "thetwobarbers.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "thetwobarbers.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2e090672129e725dd1e3fc7c53148eb0dc3a11877428445f482f9a382b0eb165.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2e090672129e725dd1e3fc7c53148eb0dc3a11877428445f482f9a382b0eb165",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "The Two Barbers",
+      "source_name": "legacy",
+      "source_qid": "Q138566498",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2e090672129e725dd1e3fc7c53148eb0dc3a11877428445f482f9a382b0eb165.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q138566498",
+  "lookup_name": "The Two Barbers",
+  "member_canonical_brand_ids": [
+    "qid:Q138566498"
+  ],
+  "member_qids": [
+    "Q138566498"
+  ],
+  "official_websites": [
+    "https://thetwobarbers.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "thetwobarbers.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

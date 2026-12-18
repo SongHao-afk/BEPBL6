@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Gran Hotel Manzana Kempinski La Habana"
+  ],
+  "all_legitimate_domains": [
+    "kempinski.com"
+  ],
+  "direct_domains": [
+    "kempinski.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "kempinski.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/366284de305cf5161168c8584fa69a16caa7e3f9e46b26a8f7c1b6635aee234f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "366284de305cf5161168c8584fa69a16caa7e3f9e46b26a8f7c1b6635aee234f",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Gran Hotel Manzana Kempinski La Habana",
+      "source_name": "legacy",
+      "source_qid": "Q30024621",
+      "source_role": "BASE",
+      "source_asset_path": "assets/366284de305cf5161168c8584fa69a16caa7e3f9e46b26a8f7c1b6635aee234f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30024621",
+  "lookup_name": "Gran Hotel Manzana Kempinski La Habana",
+  "member_canonical_brand_ids": [
+    "qid:Q30024621"
+  ],
+  "member_qids": [
+    "Q30024621"
+  ],
+  "official_websites": [
+    "https://www.kempinski.com/en/havana/gran-hotel-kempinski-la-habana/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "kempinski.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

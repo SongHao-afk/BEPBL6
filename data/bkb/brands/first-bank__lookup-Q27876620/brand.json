@@ -1,0 +1,117 @@
+{
+  "aliases": [
+    "First Bank"
+  ],
+  "all_legitimate_domains": [
+    "first.bank"
+  ],
+  "direct_domains": [
+    "first.bank"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "first.bank",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2afcd18733da9931db804c9a4939c12c31156e6ffbe901bf6466eb2a8ef83610.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "2afcd18733da9931db804c9a4939c12c31156e6ffbe901bf6466eb2a8ef83610",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "First Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27876620",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2afcd18733da9931db804c9a4939c12c31156e6ffbe901bf6466eb2a8ef83610.png"
+    },
+    {
+      "asset_path": "logos/696f8282d418b52a95beb037fb9ebcc4382e8a2ae66139b6cea8136c5d671800.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "696f8282d418b52a95beb037fb9ebcc4382e8a2ae66139b6cea8136c5d671800",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "First Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27876620",
+      "source_role": "BASE",
+      "source_asset_path": "assets/696f8282d418b52a95beb037fb9ebcc4382e8a2ae66139b6cea8136c5d671800.png"
+    },
+    {
+      "asset_path": "logos/87ce75593719ee85a07db886edff850bcfa8c9ace9277a013673b7d6a5072a93.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "87ce75593719ee85a07db886edff850bcfa8c9ace9277a013673b7d6a5072a93",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "First Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27876620",
+      "source_role": "BASE",
+      "source_asset_path": "assets/87ce75593719ee85a07db886edff850bcfa8c9ace9277a013673b7d6a5072a93.png"
+    },
+    {
+      "asset_path": "logos/9eca911fc20f4f8ec31b7497ecfdeac2d74909909420c48b3a9cf6e5b88c94f6.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9eca911fc20f4f8ec31b7497ecfdeac2d74909909420c48b3a9cf6e5b88c94f6",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "First Bank",
+      "source_name": "legacy",
+      "source_qid": "Q27876620",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9eca911fc20f4f8ec31b7497ecfdeac2d74909909420c48b3a9cf6e5b88c94f6.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q27876620",
+  "lookup_name": "First Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q27876620"
+  ],
+  "member_qids": [
+    "Q27876620"
+  ],
+  "official_websites": [
+    "https://www.first.bank/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "first.bank"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

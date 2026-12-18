@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Public Bank",
+    "Public Bank Berhad",
+    "Public Bank Bhd.",
+    "بنك بيرهاد العام",
+    "پابلیک بانک برحد",
+    "پبلک بینک برہاد",
+    "பப்ளிக் வங்கி",
+    "பப்ளிக் வங்கி பெர்காட்",
+    "パブリック銀行",
+    "大众银行",
+    "大眾銀行"
+  ],
+  "all_legitimate_domains": [
+    "pbebank.com",
+    "publicbankgroup.com"
+  ],
+  "direct_domains": [
+    "pbebank.com",
+    "publicbankgroup.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "pbebank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "publicbankgroup.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ebc6eae1823d3224f8460921df330799304908b960a25b94b9d6b2df4b1fd204.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ebc6eae1823d3224f8460921df330799304908b960a25b94b9d6b2df4b1fd204",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Public Bank Berhad",
+      "source_name": "legacy",
+      "source_qid": "Q3046561",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ebc6eae1823d3224f8460921df330799304908b960a25b94b9d6b2df4b1fd204.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3046561",
+  "lookup_name": "Public Bank Berhad",
+  "member_canonical_brand_ids": [
+    "qid:Q3046561"
+  ],
+  "member_qids": [
+    "Q3046561"
+  ],
+  "official_websites": [
+    "https://publicbankgroup.com",
+    "https://www.pbebank.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "pbebank.com",
+    "publicbankgroup.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

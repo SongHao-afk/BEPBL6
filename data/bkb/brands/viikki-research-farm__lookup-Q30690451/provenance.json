@@ -1,0 +1,23 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q30690451",
+  "member_canonical_brand_ids": [
+    "qid:Q30690451"
+  ],
+  "member_qids": [
+    "Q30690451"
+  ],
+  "source_assets": [],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "added_source": "https://www.helsinki.fi/themes/custom/helsingin_yliopisto/favicon.ico",
+      "asset_path": "logos/ce2976120e61bae2e4512608bee489077ce1a282a10335c11cc67cd3493dd6ae.png"
+    }
+  ]
+}

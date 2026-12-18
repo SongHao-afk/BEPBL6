@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "OGA Brewing Company"
+  ],
+  "all_legitimate_domains": [
+    "drunkbatbeer.cart.fc2.com"
+  ],
+  "direct_domains": [
+    "drunkbatbeer.cart.fc2.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "drunkbatbeer.cart.fc2.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "d669759cd7d4b7a43ea004b8ebba3bdd30d3d878b5e68ee578bff7c3fb92de93"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140418803",
+  "lookup_name": "OGA Brewing Company",
+  "member_canonical_brand_ids": [
+    "qid:Q140418803"
+  ],
+  "member_qids": [
+    "Q140418803"
+  ],
+  "official_websites": [
+    "http://drunkbatbeer.cart.fc2.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "fc2.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

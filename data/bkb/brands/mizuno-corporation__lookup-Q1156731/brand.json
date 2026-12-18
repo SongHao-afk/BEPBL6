@@ -1,0 +1,134 @@
+{
+  "aliases": [
+    "Mizuno",
+    "Mizuno Corp.",
+    "Mizuno Corporation",
+    "R.K. Mizuno",
+    "מיזונו",
+    "ميزونو",
+    "میزانو",
+    "میزونو",
+    "มิซุโนะคอร์เปอเรชัน",
+    "ミズノ",
+    "ミズノ ； Mizuno",
+    "ミズノ株式会社",
+    "美津浓",
+    "美津濃",
+    "美津濃株式会社",
+    "美津濃運動用品株式会社",
+    "미즈노"
+  ],
+  "all_legitimate_domains": [
+    "corp.mizuno.com"
+  ],
+  "direct_domains": [
+    "corp.mizuno.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "corp.mizuno.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/968623c875029ec135d69a9527d4b9554e3262bc3ab998656a06083385a43631.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "968623c875029ec135d69a9527d4b9554e3262bc3ab998656a06083385a43631",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Mizuno Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q1156731",
+      "source_role": "BASE",
+      "source_asset_path": "assets/968623c875029ec135d69a9527d4b9554e3262bc3ab998656a06083385a43631.webp"
+    },
+    {
+      "asset_path": "logos/d4e0033b1aed314363eb8d0ab8285a4c65e602716cd4d43b84ecbcd3f989b08f.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "d4e0033b1aed314363eb8d0ab8285a4c65e602716cd4d43b84ecbcd3f989b08f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Mizuno Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q1156731",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d4e0033b1aed314363eb8d0ab8285a4c65e602716cd4d43b84ecbcd3f989b08f.webp"
+    },
+    {
+      "asset_path": "logos/d94c5e4326f09a2d6d27370457b3d9d74aa23bfda0b38d10b41774eda667d314.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "d94c5e4326f09a2d6d27370457b3d9d74aa23bfda0b38d10b41774eda667d314",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Mizuno Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q1156731",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d94c5e4326f09a2d6d27370457b3d9d74aa23bfda0b38d10b41774eda667d314.svg"
+    },
+    {
+      "asset_path": "logos/ed41cff6d67b6e6ce1e1f70f9c3e98f53cb773755093710663e721322283b8a9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ed41cff6d67b6e6ce1e1f70f9c3e98f53cb773755093710663e721322283b8a9",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Mizuno Corporation",
+      "source_name": "legacy",
+      "source_qid": "Q1156731",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ed41cff6d67b6e6ce1e1f70f9c3e98f53cb773755093710663e721322283b8a9.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1156731",
+  "lookup_name": "Mizuno Corporation",
+  "member_canonical_brand_ids": [
+    "qid:Q1156731"
+  ],
+  "member_qids": [
+    "Q1156731"
+  ],
+  "official_websites": [
+    "https://corp.mizuno.com/en",
+    "https://corp.mizuno.com/jp"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "mizuno.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

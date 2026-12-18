@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "UC Press",
+    "University of Cincinnati Press",
+    "یونیورسٹی آف سنسناٹی پریس"
+  ],
+  "all_legitimate_domains": [
+    "ucincinnatipress.uc.edu"
+  ],
+  "direct_domains": [
+    "ucincinnatipress.uc.edu"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "ucincinnatipress.uc.edu",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e0a1b01aa8a60aeeb5c787d029917c52386864c717caab4c65cf420bbd0d0ee2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e0a1b01aa8a60aeeb5c787d029917c52386864c717caab4c65cf420bbd0d0ee2",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "University of Cincinnati Press",
+      "source_name": "legacy",
+      "source_qid": "Q112875906",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e0a1b01aa8a60aeeb5c787d029917c52386864c717caab4c65cf420bbd0d0ee2.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "17e4e5536f51cb3b87146f4c1e9dd132d0bacc65b69729b29d8b560609849fd5"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q112875906",
+  "lookup_name": "University of Cincinnati Press",
+  "member_canonical_brand_ids": [
+    "qid:Q112875906"
+  ],
+  "member_qids": [
+    "Q112875906"
+  ],
+  "official_websites": [
+    "http://ucincinnatipress.uc.edu/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "uc.edu"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

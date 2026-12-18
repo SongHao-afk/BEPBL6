@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Hornet",
+    "ฮอร์เนต"
+  ],
+  "all_legitimate_domains": [
+    "hornet.com"
+  ],
+  "direct_domains": [
+    "hornet.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "hornet.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/61cef79183bb29744d00e45513ca3ee47d38afbf10523c402ed810bf1c373f36.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "61cef79183bb29744d00e45513ca3ee47d38afbf10523c402ed810bf1c373f36",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "Hornet",
+      "source_name": "legacy",
+      "source_qid": "Q33137556",
+      "source_role": "BASE",
+      "source_asset_path": "assets/61cef79183bb29744d00e45513ca3ee47d38afbf10523c402ed810bf1c373f36.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "d8a0d11a2e25530da57352e8eb91e7473f8c05abd48656f3112485c4f46da38f"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q33137556",
+  "lookup_name": "Hornet",
+  "member_canonical_brand_ids": [
+    "qid:Q33137556"
+  ],
+  "member_qids": [
+    "Q33137556"
+  ],
+  "official_websites": [
+    "https://hornet.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "hornet.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

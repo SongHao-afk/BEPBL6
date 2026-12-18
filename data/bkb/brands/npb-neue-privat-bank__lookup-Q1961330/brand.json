@@ -1,0 +1,61 @@
+{
+  "aliases": [
+    "Neue Privat Bank",
+    "NPB Neue Privat Bank"
+  ],
+  "all_legitimate_domains": [
+    "npb-bank.ch"
+  ],
+  "direct_domains": [
+    "npb-bank.ch"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "npb-bank.ch",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ed359a44ec26605b182c4caec7438e78280f6f279eb3428a01727a59883c2a48.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "ed359a44ec26605b182c4caec7438e78280f6f279eb3428a01727a59883c2a48",
+      "source_extension": ".jpg",
+      "source_file": "logo_01.jpg",
+      "source_folder": "Q1961330",
+      "source_name": "legacy",
+      "source_qid": "Q1961330",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ed359a44ec26605b182c4caec7438e78280f6f279eb3428a01727a59883c2a48.jpg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1961330",
+  "lookup_name": "NPB Neue Privat Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q1961330"
+  ],
+  "member_qids": [
+    "Q1961330"
+  ],
+  "official_websites": [
+    "http://www.npb-bank.ch/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "npb-bank.ch"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "Oracle Field Service",
+    "Oracle Field Service Management",
+    "TOA Technologies"
+  ],
+  "all_legitimate_domains": [
+    "oracle.com"
+  ],
+  "direct_domains": [
+    "oracle.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "oracle.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "d83b366fdcbc62dee9cf9d30091961c28fc8e03264c1fd51a93aad150885cba2"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7670948",
+  "lookup_name": "TOA Technologies",
+  "member_canonical_brand_ids": [
+    "qid:Q7670948"
+  ],
+  "member_qids": [
+    "Q7670948"
+  ],
+  "official_websites": [
+    "https://www.oracle.com/cx/service/field-service-management/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "oracle.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

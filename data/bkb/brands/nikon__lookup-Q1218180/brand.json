@@ -1,0 +1,148 @@
+{
+  "aliases": [
+    "Kabushiki-gaisha Nikon",
+    "Nikon",
+    "Nikon Corp",
+    "Nikon Corporation",
+    "Nippon Kogaku",
+    "Nippon Kogaku K.K.",
+    "Nippon Kōgaku",
+    "Nippon Kōgaku K.K.",
+    "Nippon Kōgaku Kōgyō Kabushikigaisha",
+    "Никон",
+    "Никон Корпорейшън",
+    "ניקון",
+    "نيكون",
+    "نکون",
+    "نیکون",
+    "নিকন",
+    "நிக்கன்",
+    "నికాన్",
+    "ನಿಕಾನ್",
+    "നിക്കോണ്",
+    "നിക്കോൺ കോർപ്പറേഷൻ",
+    "നൈക്കൺ",
+    "นิกอน",
+    "นิคอน",
+    "นิคอน (กล้องถ่ายรูป)",
+    "นิคอน คอร์ปอเรชัน",
+    "ニコン",
+    "ニコンのカメラ製品一覧",
+    "尼康",
+    "尼康公司",
+    "尼康有限公司",
+    "尼康株式會社",
+    "日本光学",
+    "日本光学工業",
+    "日本光学工業株式会社",
+    "日本光學",
+    "日本光學工業",
+    "株式会社ニコン",
+    "藝康",
+    "니콘",
+    "니콘 주식회사"
+  ],
+  "all_legitimate_domains": [
+    "jp.nikon.com",
+    "nikon.com"
+  ],
+  "direct_domains": [
+    "jp.nikon.com",
+    "nikon.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "jp.nikon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    },
+    {
+      "hostname": "nikon.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1c54dd72d399cf0ef511bb925372d475b039964d142deaed7cecd5183c8c305f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "1c54dd72d399cf0ef511bb925372d475b039964d142deaed7cecd5183c8c305f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Nikon",
+      "source_name": "legacy",
+      "source_qid": "Q1218180",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1c54dd72d399cf0ef511bb925372d475b039964d142deaed7cecd5183c8c305f.svg"
+    },
+    {
+      "asset_path": "logos/2e97b751e634af14e7fe6040fb6677f2d8165a649e378561aee2829117b0e885.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2e97b751e634af14e7fe6040fb6677f2d8165a649e378561aee2829117b0e885",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Nikon",
+      "source_name": "legacy",
+      "source_qid": "Q1218180",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2e97b751e634af14e7fe6040fb6677f2d8165a649e378561aee2829117b0e885.svg"
+    },
+    {
+      "asset_path": "logos/449bab29e259c46b7264ed19886e5a0e2ef567250d01163c8e2cd1bbce486c53.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "449bab29e259c46b7264ed19886e5a0e2ef567250d01163c8e2cd1bbce486c53",
+      "source_extension": ".svg",
+      "source_file": "logo_06.svg",
+      "source_folder": "Nikon",
+      "source_name": "legacy",
+      "source_qid": "Q1218180",
+      "source_role": "BASE",
+      "source_asset_path": "assets/449bab29e259c46b7264ed19886e5a0e2ef567250d01163c8e2cd1bbce486c53.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1218180",
+  "lookup_name": "Nikon",
+  "member_canonical_brand_ids": [
+    "qid:Q1218180"
+  ],
+  "member_qids": [
+    "Q1218180"
+  ],
+  "official_websites": [
+    "https://www.jp.nikon.com/",
+    "https://www.nikon.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "nikon.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

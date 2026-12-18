@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "The Trade Desk",
+    "The Trade Desk, Inc.",
+    "Trade Desk",
+    "ترید دسک"
+  ],
+  "all_legitimate_domains": [
+    "thetradedesk.com"
+  ],
+  "direct_domains": [
+    "thetradedesk.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "thetradedesk.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/876c28171b54cc02c82834116b3a68060e763f24324c29734ca6b8a4c7658641.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "876c28171b54cc02c82834116b3a68060e763f24324c29734ca6b8a4c7658641",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Trade Desk",
+      "source_name": "legacy",
+      "source_qid": "Q60744565",
+      "source_role": "BASE",
+      "source_asset_path": "assets/876c28171b54cc02c82834116b3a68060e763f24324c29734ca6b8a4c7658641.svg"
+    },
+    {
+      "asset_path": "logos/9bf461898c5d3ebd84b8d31fda39e4ff0281f41401e36bb76f77fdc3404b8f84.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "9bf461898c5d3ebd84b8d31fda39e4ff0281f41401e36bb76f77fdc3404b8f84",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Trade Desk",
+      "source_name": "legacy",
+      "source_qid": "Q60744565",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9bf461898c5d3ebd84b8d31fda39e4ff0281f41401e36bb76f77fdc3404b8f84.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q60744565",
+  "lookup_name": "Trade Desk",
+  "member_canonical_brand_ids": [
+    "qid:Q60744565"
+  ],
+  "member_qids": [
+    "Q60744565"
+  ],
+  "official_websites": [
+    "http://www.thetradedesk.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "thetradedesk.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

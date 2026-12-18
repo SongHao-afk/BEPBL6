@@ -1,0 +1,122 @@
+{
+  "aliases": [
+    "Careem",
+    "Careem Networks FZ LLC",
+    "شركة كريم",
+    "كريم",
+    "کریم نتورکس",
+    "کریم نیٹ ورک"
+  ],
+  "all_legitimate_domains": [
+    "careem.com"
+  ],
+  "direct_domains": [
+    "careem.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "careem.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/6f4540ed92f1e067e5c0a0d41ed8181ddc6aa7a5327b94ab68e35dae970f07f1.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "6f4540ed92f1e067e5c0a0d41ed8181ddc6aa7a5327b94ab68e35dae970f07f1",
+      "source_extension": ".svg",
+      "source_file": "logo_10.svg",
+      "source_folder": "Careem",
+      "source_name": "legacy",
+      "source_qid": "Q25112257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6f4540ed92f1e067e5c0a0d41ed8181ddc6aa7a5327b94ab68e35dae970f07f1.svg"
+    },
+    {
+      "asset_path": "logos/87b877bd69386626552368aafdae4e0c57065dfbd16c172de35e806746749d63.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "BRAND_TOKEN_ON_BRAND_DOMAIN",
+      "sha256": "87b877bd69386626552368aafdae4e0c57065dfbd16c172de35e806746749d63",
+      "source_extension": ".webp",
+      "source_file": "logo_02.webp",
+      "source_folder": "Careem",
+      "source_name": "legacy",
+      "source_qid": "Q25112257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/87b877bd69386626552368aafdae4e0c57065dfbd16c172de35e806746749d63.avif"
+    },
+    {
+      "asset_path": "logos/a7f94cbde6db2f33ac587fe2cfcd96faae0f88b9088075a1e68df853553fea55.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "a7f94cbde6db2f33ac587fe2cfcd96faae0f88b9088075a1e68df853553fea55",
+      "source_extension": ".svg",
+      "source_file": "logo_09.svg",
+      "source_folder": "Careem",
+      "source_name": "legacy",
+      "source_qid": "Q25112257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a7f94cbde6db2f33ac587fe2cfcd96faae0f88b9088075a1e68df853553fea55.svg"
+    },
+    {
+      "asset_path": "logos/e7744f2f1f5249597c55070188a830ca0f0c1d6c219aa27ff15111e51d01886a.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "e7744f2f1f5249597c55070188a830ca0f0c1d6c219aa27ff15111e51d01886a",
+      "source_extension": ".webp",
+      "source_file": "logo_01.webp",
+      "source_folder": "Careem",
+      "source_name": "legacy",
+      "source_qid": "Q25112257",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e7744f2f1f5249597c55070188a830ca0f0c1d6c219aa27ff15111e51d01886a.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q25112257",
+  "lookup_name": "Careem",
+  "member_canonical_brand_ids": [
+    "qid:Q25112257"
+  ],
+  "member_qids": [
+    "Q25112257"
+  ],
+  "official_websites": [
+    "https://www.careem.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "careem.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

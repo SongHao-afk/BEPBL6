@@ -1,0 +1,108 @@
+{
+  "aliases": [
+    "Princess Cruise Lines",
+    "Princess Cruises",
+    "פרינסס קרוזס",
+    "برنسيس للرحلات البحرية",
+    "پرنسس کروزز",
+    "プリンセス・クルーズ",
+    "公主游轮",
+    "公主遊輪",
+    "公主邮轮",
+    "公主郵輪",
+    "프린세스 크루즈"
+  ],
+  "all_legitimate_domains": [
+    "princess.com"
+  ],
+  "direct_domains": [
+    "princess.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "princess.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0171b369850f320a8f3f3e23d55479556688933ce945b5731235c6a418216597.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "HIGH_FREQUENCY_BRAND_LOGO",
+      "sha256": "0171b369850f320a8f3f3e23d55479556688933ce945b5731235c6a418216597",
+      "source_extension": ".png",
+      "source_file": "logo_04.png",
+      "source_folder": "Princess Cruises",
+      "source_name": "legacy",
+      "source_qid": "Q745700",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0171b369850f320a8f3f3e23d55479556688933ce945b5731235c6a418216597.png"
+    },
+    {
+      "asset_path": "logos/9af509daeb5bca5e98cfa56dbfa5d0299ecb3fa983e1c2e6e7e027d5088368c4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "9af509daeb5bca5e98cfa56dbfa5d0299ecb3fa983e1c2e6e7e027d5088368c4",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "Princess Cruises",
+      "source_name": "legacy",
+      "source_qid": "Q745700",
+      "source_role": "BASE",
+      "source_asset_path": "assets/9af509daeb5bca5e98cfa56dbfa5d0299ecb3fa983e1c2e6e7e027d5088368c4.svg"
+    },
+    {
+      "asset_path": "logos/e8ce18a79b7ce222d8c53faf620971afbfebd44ba70d434f181d9fb2f5f96fb2.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e8ce18a79b7ce222d8c53faf620971afbfebd44ba70d434f181d9fb2f5f96fb2",
+      "source_extension": ".png",
+      "source_file": "logo_10.png",
+      "source_folder": "Princess Cruises",
+      "source_name": "legacy",
+      "source_qid": "Q745700",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e8ce18a79b7ce222d8c53faf620971afbfebd44ba70d434f181d9fb2f5f96fb2.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q745700",
+  "lookup_name": "Princess Cruises",
+  "member_canonical_brand_ids": [
+    "qid:Q745700"
+  ],
+  "member_qids": [
+    "Q745700"
+  ],
+  "official_websites": [
+    "https://www.princess.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "princess.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

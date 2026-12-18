@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "T.J. Maxx",
+    "T.J.Maxx",
+    "TJ Maxx",
+    "تی‌جی‌مکس",
+    "ٹی جے میکس"
+  ],
+  "all_legitimate_domains": [
+    "tjmaxx.tjx.com"
+  ],
+  "direct_domains": [
+    "tjmaxx.tjx.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "tjmaxx.tjx.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/f1b8f95a505f2447bfa8e72ef097999cf977ead32f49e26dab62175d1a5674c5.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f1b8f95a505f2447bfa8e72ef097999cf977ead32f49e26dab62175d1a5674c5",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "T.J. Maxx",
+      "source_name": "legacy",
+      "source_qid": "Q10860683",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f1b8f95a505f2447bfa8e72ef097999cf977ead32f49e26dab62175d1a5674c5.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q10860683",
+  "lookup_name": "T.J. Maxx",
+  "member_canonical_brand_ids": [
+    "qid:Q10860683"
+  ],
+  "member_qids": [
+    "Q10860683"
+  ],
+  "official_websites": [
+    "http://tjmaxx.tjx.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "tjx.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "Enel",
+    "Enel Energia",
+    "Enel Energia S.p.a.",
+    "Enel Italia"
+  ],
+  "all_legitimate_domains": [
+    "enel.it"
+  ],
+  "direct_domains": [
+    "enel.it"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "enel.it",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0b437afd0fb00ac37340fba6c4ddb148522b342618dda786a3d2212198ee2fb0.jpg",
+      "canonical_content_type": "image/jpeg",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "CONTENT_IMAGE",
+      "quality_reason": "CONTENT_PATH_TOKEN",
+      "sha256": "0b437afd0fb00ac37340fba6c4ddb148522b342618dda786a3d2212198ee2fb0",
+      "source_extension": ".jpg",
+      "source_file": "logo_03.jpg",
+      "source_folder": "Enel Italia",
+      "source_name": "legacy",
+      "source_qid": "Q134570415",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0b437afd0fb00ac37340fba6c4ddb148522b342618dda786a3d2212198ee2fb0.jpg"
+    },
+    {
+      "asset_path": "logos/0b8f87a06249a96512e54afd3a813441c7ce0f33ed8079b65b1fcec67d76dd3c.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "0b8f87a06249a96512e54afd3a813441c7ce0f33ed8079b65b1fcec67d76dd3c",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Enel Italia",
+      "source_name": "legacy",
+      "source_qid": "Q134570415",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0b8f87a06249a96512e54afd3a813441c7ce0f33ed8079b65b1fcec67d76dd3c.svg"
+    },
+    {
+      "asset_path": "logos/542b876b84e958ea27a85886b9a44a9d44f729ec41aaf3b698e6f1189008ec9b.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "542b876b84e958ea27a85886b9a44a9d44f729ec41aaf3b698e6f1189008ec9b",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Enel Italia",
+      "source_name": "legacy",
+      "source_qid": "Q134570415",
+      "source_role": "BASE",
+      "source_asset_path": "assets/542b876b84e958ea27a85886b9a44a9d44f729ec41aaf3b698e6f1189008ec9b.svg"
+    },
+    {
+      "asset_path": "logos/fee4652f2033c221a8beb01c0d04bc0d722088a0e3457e0bb111dd99c5e82bbb.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "fee4652f2033c221a8beb01c0d04bc0d722088a0e3457e0bb111dd99c5e82bbb",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Enel Italia",
+      "source_name": "legacy",
+      "source_qid": "Q134570415",
+      "source_role": "BASE",
+      "source_asset_path": "assets/fee4652f2033c221a8beb01c0d04bc0d722088a0e3457e0bb111dd99c5e82bbb.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q134570415",
+  "lookup_name": "Enel Italia",
+  "member_canonical_brand_ids": [
+    "qid:Q134570415"
+  ],
+  "member_qids": [
+    "Q134570415"
+  ],
+  "official_websites": [
+    "https://www.enel.it/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "enel.it"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

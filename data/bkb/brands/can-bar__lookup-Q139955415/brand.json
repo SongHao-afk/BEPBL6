@@ -1,0 +1,102 @@
+{
+  "aliases": [
+    "CAN-BAR",
+    "can-bar.pl",
+    "CAN-BAR®",
+    "CanBar",
+    "kanister barek"
+  ],
+  "all_legitimate_domains": [
+    "can-bar.pl"
+  ],
+  "direct_domains": [
+    "can-bar.pl"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "can-bar.pl",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/884176c23c0e5be66663a71c706a9c2ffab7b4b3677ad6166ab3f93881a02784.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "884176c23c0e5be66663a71c706a9c2ffab7b4b3677ad6166ab3f93881a02784",
+      "source_extension": ".png",
+      "source_file": "logo_06.png",
+      "source_folder": "CAN-BAR",
+      "source_name": "legacy",
+      "source_qid": "Q139955415",
+      "source_role": "BASE",
+      "source_asset_path": "assets/884176c23c0e5be66663a71c706a9c2ffab7b4b3677ad6166ab3f93881a02784.webp"
+    },
+    {
+      "asset_path": "logos/df504423726d9bc98a3cc3db2623e500e39503071835a5f52168f25e86ab8b6e.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "df504423726d9bc98a3cc3db2623e500e39503071835a5f52168f25e86ab8b6e",
+      "source_extension": ".png",
+      "source_file": "logo_05.png",
+      "source_folder": "CAN-BAR",
+      "source_name": "legacy",
+      "source_qid": "Q139955415",
+      "source_role": "BASE",
+      "source_asset_path": "assets/df504423726d9bc98a3cc3db2623e500e39503071835a5f52168f25e86ab8b6e.webp"
+    },
+    {
+      "asset_path": "logos/ee39593f51de5028bf4b0baa57cd19113779d3e81f0137bf2562c3dc95607233.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ee39593f51de5028bf4b0baa57cd19113779d3e81f0137bf2562c3dc95607233",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "CAN-BAR",
+      "source_name": "legacy",
+      "source_qid": "Q139955415",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ee39593f51de5028bf4b0baa57cd19113779d3e81f0137bf2562c3dc95607233.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139955415",
+  "lookup_name": "CAN-BAR",
+  "member_canonical_brand_ids": [
+    "qid:Q139955415"
+  ],
+  "member_qids": [
+    "Q139955415"
+  ],
+  "official_websites": [
+    "https://can-bar.pl"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "can-bar.pl"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

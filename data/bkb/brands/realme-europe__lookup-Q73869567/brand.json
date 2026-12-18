@@ -1,0 +1,66 @@
+{
+  "aliases": [
+    "Realme Europe",
+    "ريلمي أوروبا"
+  ],
+  "all_legitimate_domains": [
+    "realme.com"
+  ],
+  "direct_domains": [
+    "realme.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "realme.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/ad7b4342680f8e706441bc5498a172aa056aa3d020fa448bf7e2da93ffacd401.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "ad7b4342680f8e706441bc5498a172aa056aa3d020fa448bf7e2da93ffacd401",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Realme Europe",
+      "source_name": "legacy",
+      "source_qid": "Q73869567",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ad7b4342680f8e706441bc5498a172aa056aa3d020fa448bf7e2da93ffacd401.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "43cf84893f1c8042b0da94bccefbb9adf97e142b4520722b8e8cc8ed7bbfdbc0"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q73869567",
+  "lookup_name": "Realme Europe",
+  "member_canonical_brand_ids": [
+    "qid:Q73869567"
+  ],
+  "member_qids": [
+    "Q73869567"
+  ],
+  "official_websites": [
+    "https://realme.com/eu"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "realme.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

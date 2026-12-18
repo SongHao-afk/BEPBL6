@@ -1,0 +1,73 @@
+{
+  "aliases": [
+    "X.com",
+    "X.com (банка)",
+    "إكس دوت كوم",
+    "ئێکس دۆت کۆم",
+    "اكس دوت كوم",
+    "ایکس دات کام",
+    "एक्स.कॉम",
+    "এক্স.কম",
+    "เอ็กซ์.คอม"
+  ],
+  "all_legitimate_domains": [
+    "x.com"
+  ],
+  "direct_domains": [
+    "x.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "x.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8d8bab744ce8aa149812ede94a4f1ba58d4f5d0895ef3295c1df255bc03c5e33.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "8d8bab744ce8aa149812ede94a4f1ba58d4f5d0895ef3295c1df255bc03c5e33",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "X.com",
+      "source_name": "legacy",
+      "source_qid": "Q30686532",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8d8bab744ce8aa149812ede94a4f1ba58d4f5d0895ef3295c1df255bc03c5e33.svg"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/9e52b6f6b71be2e3bda34c68d49e0aaf0c35436dad1aa367bba74bfb7c29eace.svg",
+      "sha256": "9e52b6f6b71be2e3bda34c68d49e0aaf0c35436dad1aa367bba74bfb7c29eace"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q30686532",
+  "lookup_name": "X.com",
+  "member_canonical_brand_ids": [
+    "qid:Q30686532"
+  ],
+  "member_qids": [
+    "Q30686532"
+  ],
+  "official_websites": [
+    "http://www.x.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "x.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

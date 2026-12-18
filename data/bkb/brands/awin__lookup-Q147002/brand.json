@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "Awin",
+    "Zanox",
+    "Zanox.de"
+  ],
+  "all_legitimate_domains": [
+    "awin.com"
+  ],
+  "direct_domains": [
+    "awin.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "awin.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0e0a81e9e75409d3ecb1097e1d8913edb150b2be9f8300aca7d415370c097d89.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "0e0a81e9e75409d3ecb1097e1d8913edb150b2be9f8300aca7d415370c097d89",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Awin",
+      "source_name": "legacy",
+      "source_qid": "Q147002",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0e0a81e9e75409d3ecb1097e1d8913edb150b2be9f8300aca7d415370c097d89.png"
+    },
+    {
+      "asset_path": "logos/7575635ac4c681076e9c78da7c2ec5b3df742496445af888de2e7d15e9b587ee.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "7575635ac4c681076e9c78da7c2ec5b3df742496445af888de2e7d15e9b587ee",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Awin",
+      "source_name": "legacy",
+      "source_qid": "Q147002",
+      "source_role": "BASE",
+      "source_asset_path": "assets/7575635ac4c681076e9c78da7c2ec5b3df742496445af888de2e7d15e9b587ee.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q147002",
+  "lookup_name": "Awin",
+  "member_canonical_brand_ids": [
+    "qid:Q147002"
+  ],
+  "member_qids": [
+    "Q147002"
+  ],
+  "official_websites": [
+    "https://www.awin.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "awin.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

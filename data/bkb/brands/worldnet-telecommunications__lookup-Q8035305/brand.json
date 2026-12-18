@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "WorldNet Telecommunications"
+  ],
+  "all_legitimate_domains": [
+    "worldnetpr.com"
+  ],
+  "direct_domains": [
+    "worldnetpr.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "worldnetpr.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/25d925217fe641b2779216c4d946086a2b1471b0c7846ca7f32b01ad1ca0e863.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "25d925217fe641b2779216c4d946086a2b1471b0c7846ca7f32b01ad1ca0e863",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "WorldNet Telecommunications",
+      "source_name": "legacy",
+      "source_qid": "Q8035305",
+      "source_role": "BASE",
+      "source_asset_path": "assets/25d925217fe641b2779216c4d946086a2b1471b0c7846ca7f32b01ad1ca0e863.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "74058275a44ad7521eef6e679aeea6cd57b357b3fe179f00fdeef24304a2a07a"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q8035305",
+  "lookup_name": "WorldNet Telecommunications",
+  "member_canonical_brand_ids": [
+    "qid:Q8035305"
+  ],
+  "member_qids": [
+    "Q8035305"
+  ],
+  "official_websites": [
+    "https://www.worldnetpr.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "worldnetpr.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

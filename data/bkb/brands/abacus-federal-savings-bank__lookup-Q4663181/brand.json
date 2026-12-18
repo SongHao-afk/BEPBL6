@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Abacus Bank",
+    "Abacus Federal Savings Bank",
+    "ایبکس فیڈرل سیونگز بینک",
+    "بانک فدرال آباکوس",
+    "国宝银行",
+    "國寶銀行"
+  ],
+  "all_legitimate_domains": [
+    "abacusbank.com"
+  ],
+  "direct_domains": [
+    "abacusbank.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "abacusbank.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/8f2196ae8c4c05b0318e1a9712f93a327e1423e38e4e635af4da6fb2c1fe36ed.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "8f2196ae8c4c05b0318e1a9712f93a327e1423e38e4e635af4da6fb2c1fe36ed",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Abacus Federal Savings Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4663181",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8f2196ae8c4c05b0318e1a9712f93a327e1423e38e4e635af4da6fb2c1fe36ed.png"
+    },
+    {
+      "asset_path": "logos/d5bfdf932defa35f345cfa6c346666576375030b5bda2191c37a7aef9cde8936.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "d5bfdf932defa35f345cfa6c346666576375030b5bda2191c37a7aef9cde8936",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Abacus Federal Savings Bank",
+      "source_name": "legacy",
+      "source_qid": "Q4663181",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d5bfdf932defa35f345cfa6c346666576375030b5bda2191c37a7aef9cde8936.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4663181",
+  "lookup_name": "Abacus Federal Savings Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q4663181"
+  ],
+  "member_qids": [
+    "Q4663181"
+  ],
+  "official_websites": [
+    "http://www.abacusbank.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "abacusbank.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

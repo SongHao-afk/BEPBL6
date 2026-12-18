@@ -1,0 +1,105 @@
+{
+  "aliases": [
+    "Bang Bros",
+    "Bangbros",
+    "Bangbros.com",
+    "بنگ بروز",
+    "ब्याङ ब्रोस",
+    "ব্যাং ব্রোস",
+    "バン・ブロス",
+    "뱅 브로스"
+  ],
+  "all_legitimate_domains": [
+    "bangbros.com"
+  ],
+  "direct_domains": [
+    "bangbros.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "bangbros.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/671eb6ba90cf6082a6241931a65c1d981ea8db2039cdaa3de834b630f9d2b7c4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "671eb6ba90cf6082a6241931a65c1d981ea8db2039cdaa3de834b630f9d2b7c4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Bang Bros",
+      "source_name": "legacy",
+      "source_qid": "Q806473",
+      "source_role": "BASE",
+      "source_asset_path": "assets/671eb6ba90cf6082a6241931a65c1d981ea8db2039cdaa3de834b630f9d2b7c4.png"
+    },
+    {
+      "asset_path": "logos/e050133722e5dc46caf6071b886370b5f94598101b781d06ccf67a58a6c24d3f.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "e050133722e5dc46caf6071b886370b5f94598101b781d06ccf67a58a6c24d3f",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Bang Bros",
+      "source_name": "legacy",
+      "source_qid": "Q806473",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e050133722e5dc46caf6071b886370b5f94598101b781d06ccf67a58a6c24d3f.png"
+    },
+    {
+      "asset_path": "logos/f414d949e8bcc9af0a205d64e2fbd17eb0464ae2380366a232e0d617633d9caa.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "f414d949e8bcc9af0a205d64e2fbd17eb0464ae2380366a232e0d617633d9caa",
+      "source_extension": ".png",
+      "source_file": "logo_11.png",
+      "source_folder": "Bang Bros",
+      "source_name": "legacy",
+      "source_qid": "Q806473",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f414d949e8bcc9af0a205d64e2fbd17eb0464ae2380366a232e0d617633d9caa.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q806473",
+  "lookup_name": "Bang Bros",
+  "member_canonical_brand_ids": [
+    "qid:Q806473"
+  ],
+  "member_qids": [
+    "Q806473"
+  ],
+  "official_websites": [
+    "https://bangbros.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "bangbros.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

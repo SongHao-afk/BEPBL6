@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "EAPC",
+    "Escola d'Administració Pública de Catalunya",
+    "Escuela de Administración Pública de Cataluña",
+    "Public Administration School of Catalonia"
+  ],
+  "all_legitimate_domains": [
+    "eapc.gencat.cat"
+  ],
+  "direct_domains": [
+    "eapc.gencat.cat"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "eapc.gencat.cat",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/30b84e6fb4b59d7f79b54d31b61c7c132222ac0e90cb4483609cafaaab837d92.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "30b84e6fb4b59d7f79b54d31b61c7c132222ac0e90cb4483609cafaaab837d92",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Public Administration School of Catalonia",
+      "source_name": "legacy",
+      "source_qid": "Q14529898",
+      "source_role": "BASE",
+      "source_asset_path": "assets/30b84e6fb4b59d7f79b54d31b61c7c132222ac0e90cb4483609cafaaab837d92.png"
+    },
+    {
+      "asset_path": "logos/ea33c2ed1f931562a97766ec795fae99d318671441c2e6faa4886760b3377ead.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "ea33c2ed1f931562a97766ec795fae99d318671441c2e6faa4886760b3377ead",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Public Administration School of Catalonia",
+      "source_name": "legacy",
+      "source_qid": "Q14529898",
+      "source_role": "BASE",
+      "source_asset_path": "assets/ea33c2ed1f931562a97766ec795fae99d318671441c2e6faa4886760b3377ead.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q14529898",
+  "lookup_name": "Public Administration School of Catalonia",
+  "member_canonical_brand_ids": [
+    "qid:Q14529898"
+  ],
+  "member_qids": [
+    "Q14529898"
+  ],
+  "official_websites": [
+    "https://eapc.gencat.cat/ca/inici"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "gencat.cat"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

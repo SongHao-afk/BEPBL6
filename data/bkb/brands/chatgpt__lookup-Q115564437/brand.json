@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "ChatGPT",
+    "Chat Generative Pre-trained Transformer",
+    "Chatbot Generative Pre-trained Transformer",
+    "Chat generative pre-trained transformer",
+    "Chat GPT",
+    "Chatgpt"
+  ],
+  "all_legitimate_domains": [
+    "chatgpt.com"
+  ],
+  "direct_domains": [
+    "chatgpt.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "chatgpt.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE",
+      "source_url": "https://chatgpt.com/"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/chatgpt-official.jpg",
+      "sha256": "c948d3ad2bc7e88f72c38bcda9484501e3896bffc5b6b4744356d8e268f34e75",
+      "canonical_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "format_status": "VERIFIED",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "quality_class": "LOGO",
+      "quality_reason": "OFFICIAL_APP_STORE_ICON",
+      "source_extension": ".jpg",
+      "source_file": "chatgpt-official.jpg",
+      "source_folder": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "source_name": "official_app_store",
+      "source_qid": "Q115564437",
+      "source_role": "BASE",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/3b/1d/423b1d61-1b55-0bca-d3b9-1ce597c7b4b0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "source_asset_path": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/3b/1d/423b1d61-1b55-0bca-d3b9-1ce597c7b4b0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "lookup_brand_id": "lookup:Q115564437",
+  "lookup_name": "ChatGPT",
+  "member_canonical_brand_ids": [
+    "qid:Q115564437"
+  ],
+  "member_qids": [
+    "Q115564437"
+  ],
+  "official_websites": [
+    "https://chatgpt.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "chatgpt.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "manual_review_20261025"
+}

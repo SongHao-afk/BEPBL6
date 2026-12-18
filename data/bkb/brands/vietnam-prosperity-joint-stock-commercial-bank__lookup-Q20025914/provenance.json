@@ -1,0 +1,32 @@
+{
+  "contract": "brand-folder-provenance",
+  "contract_version": 1,
+  "source_version": "v0006",
+  "source_bkb_manifest": "output/versions/v0006/bkb/manifest.json",
+  "source_bkb_manifest_sha256": "4a68f7689ea91ebf8eb539d119cd28a0acedabca8f79a90ab57a3175f0cd40d8",
+  "source_lookup_records": "output/versions/v0006/bkb/lookup_brands.jsonl",
+  "lookup_brand_id": "lookup:Q20025914",
+  "member_canonical_brand_ids": [
+    "qid:Q20025914"
+  ],
+  "member_qids": [
+    "Q20025914"
+  ],
+  "source_assets": [
+    "audit-20261023/a99377a3b977a54ce41708385a2818ee6c5010bf88f8d5e022de3636c52d6498.png"
+  ],
+  "audits": [
+    {
+      "date": "2026-10-23",
+      "report": "D:\\Crawl_BKB\\logo_audit_last3000\\applied.json",
+      "removed_logo_files": [],
+      "added_sources": [
+        {
+          "asset_path": "logos/a99377a3b977a54ce41708385a2818ee6c5010bf88f8d5e022de3636c52d6498.png",
+          "source_url": "https://www.vpbank.com.vn/favicon.ico",
+          "source_page": "https://www.vpbank.com.vn/"
+        }
+      ]
+    }
+  ]
+}

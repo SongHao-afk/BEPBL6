@@ -1,0 +1,114 @@
+{
+  "aliases": [
+    "7 and I",
+    "7 and I Holdings",
+    "7-Eleven",
+    "7-Eleven Japan",
+    "7-Eleven Japó",
+    "711 Japan",
+    "Sebun-Irebun Japan",
+    "SEJ",
+    "Seven-Eleven Japan",
+    "Seven-Eleven Japan Co., Ltd.",
+    "เซเว่น-อีเลฟเว่น เจแปน",
+    "セブン-イレブン",
+    "セブン-イレブン・ジャパン",
+    "セブンイレブンジャパン",
+    "セブンイレブン・ジャパン",
+    "세븐일레븐"
+  ],
+  "all_legitimate_domains": [
+    "sej.co.jp"
+  ],
+  "direct_domains": [
+    "sej.co.jp"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "sej.co.jp",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2f5693ddd5b213a21d2baac3e0086d7a7a2de3ba9a58011f1d17131ab257f30a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2f5693ddd5b213a21d2baac3e0086d7a7a2de3ba9a58011f1d17131ab257f30a",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "7-Eleven Japan",
+      "source_name": "legacy",
+      "source_qid": "Q11278357",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2f5693ddd5b213a21d2baac3e0086d7a7a2de3ba9a58011f1d17131ab257f30a.png"
+    },
+    {
+      "asset_path": "logos/3547dc2704a6ebab0724faa606f94c9327c6f0383ba8076b0516f30068135ec8.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3547dc2704a6ebab0724faa606f94c9327c6f0383ba8076b0516f30068135ec8",
+      "source_extension": ".svg",
+      "source_file": "logo_04.svg",
+      "source_folder": "7-Eleven Japan",
+      "source_name": "legacy",
+      "source_qid": "Q11278357",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3547dc2704a6ebab0724faa606f94c9327c6f0383ba8076b0516f30068135ec8.svg"
+    },
+    {
+      "asset_path": "logos/be3200f1ee095d42081a1528c83641cc6f291847a96e7f64d696cc714e93113f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "be3200f1ee095d42081a1528c83641cc6f291847a96e7f64d696cc714e93113f",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "7-Eleven Japan",
+      "source_name": "legacy",
+      "source_qid": "Q11278357",
+      "source_role": "BASE",
+      "source_asset_path": "assets/be3200f1ee095d42081a1528c83641cc6f291847a96e7f64d696cc714e93113f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q11278357",
+  "lookup_name": "7-Eleven Japan",
+  "member_canonical_brand_ids": [
+    "qid:Q11278357"
+  ],
+  "member_qids": [
+    "Q11278357"
+  ],
+  "official_websites": [
+    "https://www.sej.co.jp/company/",
+    "https://www.sej.co.jp/company/en/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "sej.co.jp"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

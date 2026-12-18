@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "Würzburg University Press"
+  ],
+  "all_legitimate_domains": [
+    "wup.uni-wuerzburg.de"
+  ],
+  "direct_domains": [
+    "wup.uni-wuerzburg.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "wup.uni-wuerzburg.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/675bae861aee000f7c2d314d21b9c49ad9c7249fb2d7567ae3e44f3b5e823939.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "675bae861aee000f7c2d314d21b9c49ad9c7249fb2d7567ae3e44f3b5e823939",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Würzburg University Press",
+      "source_name": "legacy",
+      "source_qid": "Q107930616",
+      "source_role": "BASE",
+      "source_asset_path": "assets/675bae861aee000f7c2d314d21b9c49ad9c7249fb2d7567ae3e44f3b5e823939.svg"
+    },
+    {
+      "asset_path": "logos/a14aa1d5d57556d4a6c62be41694f6fb33d01a268a07f209df6acc3b81511155.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "a14aa1d5d57556d4a6c62be41694f6fb33d01a268a07f209df6acc3b81511155",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "Würzburg University Press",
+      "source_name": "legacy",
+      "source_qid": "Q107930616",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a14aa1d5d57556d4a6c62be41694f6fb33d01a268a07f209df6acc3b81511155.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q107930616",
+  "lookup_name": "Würzburg University Press",
+  "member_canonical_brand_ids": [
+    "qid:Q107930616"
+  ],
+  "member_qids": [
+    "Q107930616"
+  ],
+  "official_websites": [
+    "http://www.wup.uni-wuerzburg.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "uni-wuerzburg.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

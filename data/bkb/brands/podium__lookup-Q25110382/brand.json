@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "Podium",
+    "Podium.co"
+  ],
+  "all_legitimate_domains": [
+    "podium.com"
+  ],
+  "direct_domains": [
+    "podium.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "podium.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/384e676453b2a08bf0f9c80542f139073febe8c1fc0c06cc5d97cf63a2de0350.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "384e676453b2a08bf0f9c80542f139073febe8c1fc0c06cc5d97cf63a2de0350",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Podium",
+      "source_name": "legacy",
+      "source_qid": "Q25110382",
+      "source_role": "BASE",
+      "source_asset_path": "assets/384e676453b2a08bf0f9c80542f139073febe8c1fc0c06cc5d97cf63a2de0350.avif"
+    },
+    {
+      "asset_path": "logos/8263f9c3e2c7aa5568d6eb4109b01a68fc883ebb899eff40fd142c495b5f2329.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "8263f9c3e2c7aa5568d6eb4109b01a68fc883ebb899eff40fd142c495b5f2329",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Podium",
+      "source_name": "legacy",
+      "source_qid": "Q25110382",
+      "source_role": "BASE",
+      "source_asset_path": "assets/8263f9c3e2c7aa5568d6eb4109b01a68fc883ebb899eff40fd142c495b5f2329.png"
+    },
+    {
+      "asset_path": "logos/dec5662ef5d5459803c762bf66a88687a4fab5b31354781c41dcc2d7bdb9b0db.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "dec5662ef5d5459803c762bf66a88687a4fab5b31354781c41dcc2d7bdb9b0db",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Podium",
+      "source_name": "legacy",
+      "source_qid": "Q25110382",
+      "source_role": "BASE",
+      "source_asset_path": "assets/dec5662ef5d5459803c762bf66a88687a4fab5b31354781c41dcc2d7bdb9b0db.avif"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "adb716b162912aaa130c60be30ff0f588e21cc859d55c53c1caeb067d359b3cd"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q25110382",
+  "lookup_name": "Podium",
+  "member_canonical_brand_ids": [
+    "qid:Q25110382"
+  ],
+  "member_qids": [
+    "Q25110382"
+  ],
+  "official_websites": [
+    "https://www.podium.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "podium.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

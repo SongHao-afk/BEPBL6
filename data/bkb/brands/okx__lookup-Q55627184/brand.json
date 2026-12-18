@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "Aux Cayes FinTech Co. Ltd.",
+    "OKEx",
+    "OKX",
+    "OKX App",
+    "OKX Crypto",
+    "OKX Exchange",
+    "OKX.com",
+    "أوكي أكس",
+    "أوكي إي أكس",
+    "اوکی اکس",
+    "欧易",
+    "歐易"
+  ],
+  "all_legitimate_domains": [
+    "okx.com"
+  ],
+  "direct_domains": [
+    "okx.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "okx.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2c13b2131e9568bf6946cf6e980440040a3dd09ec5a4ca750b7ec1c2310a7903.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "2c13b2131e9568bf6946cf6e980440040a3dd09ec5a4ca750b7ec1c2310a7903",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "OKX",
+      "source_name": "legacy",
+      "source_qid": "Q55627184",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2c13b2131e9568bf6946cf6e980440040a3dd09ec5a4ca750b7ec1c2310a7903.png"
+    },
+    {
+      "asset_path": "logos/53fe3b44ed1c78aa0ff36379719e1037675af261e112ff18e15e34fcfd50bb6f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "53fe3b44ed1c78aa0ff36379719e1037675af261e112ff18e15e34fcfd50bb6f",
+      "source_extension": ".svg",
+      "source_file": "logo_11.svg",
+      "source_folder": "OKX",
+      "source_name": "legacy",
+      "source_qid": "Q55627184",
+      "source_role": "BASE",
+      "source_asset_path": "assets/53fe3b44ed1c78aa0ff36379719e1037675af261e112ff18e15e34fcfd50bb6f.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q55627184",
+  "lookup_name": "OKX",
+  "member_canonical_brand_ids": [
+    "qid:Q55627184"
+  ],
+  "member_qids": [
+    "Q55627184"
+  ],
+  "official_websites": [
+    "https://www.okx.com/cn"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "okx.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

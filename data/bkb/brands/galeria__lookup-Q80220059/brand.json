@@ -1,0 +1,64 @@
+{
+  "aliases": [
+    "Galeria",
+    "Galeria Karstadt Kaufhof",
+    "Galeria Kaufhof",
+    "Karstadt",
+    "Kaufhof"
+  ],
+  "all_legitimate_domains": [
+    "galeria.de"
+  ],
+  "direct_domains": [
+    "galeria.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "galeria.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/1e66e6551de8d09b9d30966d96c28c1d2dcaf48924ba7c2b452bcb68306c07c9.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "1e66e6551de8d09b9d30966d96c28c1d2dcaf48924ba7c2b452bcb68306c07c9",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Galeria",
+      "source_name": "legacy",
+      "source_qid": "Q80220059",
+      "source_role": "BASE",
+      "source_asset_path": "assets/1e66e6551de8d09b9d30966d96c28c1d2dcaf48924ba7c2b452bcb68306c07c9.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q80220059",
+  "lookup_name": "Galeria",
+  "member_canonical_brand_ids": [
+    "qid:Q80220059"
+  ],
+  "member_qids": [
+    "Q80220059"
+  ],
+  "official_websites": [
+    "https://www.galeria.de/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "galeria.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

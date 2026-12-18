@@ -1,0 +1,62 @@
+{
+  "aliases": [
+    "Anpartsselskabet MWI",
+    "MonkeWorld",
+    "MonkeWorld International ApS"
+  ],
+  "all_legitimate_domains": [
+    "monkeworld.com"
+  ],
+  "direct_domains": [
+    "monkeworld.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "monkeworld.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/5da4aafb76e635cdf1fdc1ee367ca4b0395cc2c92152479f3dfbfd316c5d696c.avif",
+      "canonical_content_type": "image/avif",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/avif",
+      "detected_format": "AVIF",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "5da4aafb76e635cdf1fdc1ee367ca4b0395cc2c92152479f3dfbfd316c5d696c",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "MonkeWorld",
+      "source_name": "legacy",
+      "source_qid": "Q140915792",
+      "source_role": "BASE",
+      "source_asset_path": "assets/5da4aafb76e635cdf1fdc1ee367ca4b0395cc2c92152479f3dfbfd316c5d696c.avif"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q140915792",
+  "lookup_name": "MonkeWorld",
+  "member_canonical_brand_ids": [
+    "qid:Q140915792"
+  ],
+  "member_qids": [
+    "Q140915792"
+  ],
+  "official_websites": [
+    "https://monkeworld.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "monkeworld.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Grok",
+    "Grok chatbot",
+    "Grok 3",
+    "Grok AI"
+  ],
+  "all_legitimate_domains": [
+    "grok.com"
+  ],
+  "direct_domains": [
+    "grok.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "grok.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE",
+      "source_url": "https://grok.com/"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/grok-official.jpg",
+      "sha256": "e914ed30efa9e2a87694ac5b85a89a479275a665e1b08bfb07ad5b3ea15bbda4",
+      "canonical_content_type": "image/jpeg",
+      "detected_format": "JPEG",
+      "format_status": "VERIFIED",
+      "content_type_mismatch": false,
+      "extension_mismatch": false,
+      "quality_class": "LOGO",
+      "quality_reason": "OFFICIAL_APP_STORE_ICON",
+      "source_extension": ".jpg",
+      "source_file": "grok-official.jpg",
+      "source_folder": "https://apps.apple.com/us/app/grok-ai/id6670324846",
+      "source_name": "official_app_store",
+      "source_qid": "Q123361035",
+      "source_role": "BASE",
+      "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/4e/12/e04e12ac-6e63-e89b-db2c-7a6c4c1b074a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/grok-ai/id6670324846",
+      "source_asset_path": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/4e/12/e04e12ac-6e63-e89b-db2c-7a6c4c1b074a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "lookup_brand_id": "lookup:Q123361035",
+  "lookup_name": "Grok",
+  "member_canonical_brand_ids": [
+    "qid:Q123361035"
+  ],
+  "member_qids": [
+    "Q123361035"
+  ],
+  "official_websites": [
+    "https://grok.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "grok.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "manual_review_20261025"
+}

@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "AeroMobile",
+    "AeroMobile Communications"
+  ],
+  "all_legitimate_domains": [
+    "aeromobile.net"
+  ],
+  "direct_domains": [
+    "aeromobile.net"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "aeromobile.net",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/a7f1271318b5d33954081f3426045f074b050568491fb70a9ffa6333c3756346.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "a7f1271318b5d33954081f3426045f074b050568491fb70a9ffa6333c3756346",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "AeroMobile",
+      "source_name": "legacy",
+      "source_qid": "Q4688104",
+      "source_role": "BASE",
+      "source_asset_path": "assets/a7f1271318b5d33954081f3426045f074b050568491fb70a9ffa6333c3756346.webp"
+    },
+    {
+      "asset_path": "logos/f9748417b99b18622bc878dfd1ddbd0f72b5b0c8777ced233da6bd572018690b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f9748417b99b18622bc878dfd1ddbd0f72b5b0c8777ced233da6bd572018690b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "AeroMobile",
+      "source_name": "legacy",
+      "source_qid": "Q4688104",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f9748417b99b18622bc878dfd1ddbd0f72b5b0c8777ced233da6bd572018690b.webp"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4688104",
+  "lookup_name": "AeroMobile",
+  "member_canonical_brand_ids": [
+    "qid:Q4688104"
+  ],
+  "member_qids": [
+    "Q4688104"
+  ],
+  "official_websites": [
+    "https://www.aeromobile.net/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "aeromobile.net"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Epicentr K",
+    "EpiCentre K",
+    "Епіцентр",
+    "Епіцентр К",
+    "Эпицентр",
+    "Эпицентр К",
+    "اپیسنتر"
+  ],
+  "all_legitimate_domains": [
+    "epicentrk.ua"
+  ],
+  "direct_domains": [
+    "epicentrk.ua"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "epicentrk.ua",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/3b776dd6c61974b6f20640661a9c8e722c464a93b0004931fb0b8e5875fd0c8b.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "3b776dd6c61974b6f20640661a9c8e722c464a93b0004931fb0b8e5875fd0c8b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Epicentr K",
+      "source_name": "legacy",
+      "source_qid": "Q4532244",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3b776dd6c61974b6f20640661a9c8e722c464a93b0004931fb0b8e5875fd0c8b.webp"
+    },
+    {
+      "asset_path": "logos/c05c4da384e9ab77d284ebd5f67d11494fb30f0cdb8ef68b0a904e5344350cd7.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "c05c4da384e9ab77d284ebd5f67d11494fb30f0cdb8ef68b0a904e5344350cd7",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Epicentr K",
+      "source_name": "legacy",
+      "source_qid": "Q4532244",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c05c4da384e9ab77d284ebd5f67d11494fb30f0cdb8ef68b0a904e5344350cd7.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q4532244",
+  "lookup_name": "Epicentr K",
+  "member_canonical_brand_ids": [
+    "qid:Q4532244"
+  ],
+  "member_qids": [
+    "Q4532244"
+  ],
+  "official_websites": [
+    "https://epicentrk.ua/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "epicentrk.ua"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

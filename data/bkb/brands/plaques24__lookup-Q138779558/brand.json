@@ -1,0 +1,100 @@
+{
+  "aliases": [
+    "Plaques 24",
+    "Plaques 24, plaques24.fr",
+    "Plaques24"
+  ],
+  "all_legitimate_domains": [
+    "plaques24.fr"
+  ],
+  "direct_domains": [
+    "plaques24.fr"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "plaques24.fr",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/578bc1dcc5c64de14514a5b1697f1f6cb3d6a17d1d0eb056818769c786cc052e.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "578bc1dcc5c64de14514a5b1697f1f6cb3d6a17d1d0eb056818769c786cc052e",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "Plaques24",
+      "source_name": "legacy",
+      "source_qid": "Q138779558",
+      "source_role": "BASE",
+      "source_asset_path": "assets/578bc1dcc5c64de14514a5b1697f1f6cb3d6a17d1d0eb056818769c786cc052e.svg"
+    },
+    {
+      "asset_path": "logos/6371e9823f13d5f045a62a0ee923185f0443def47741221bde0da5a1c92e0dd6.webp",
+      "canonical_content_type": "image/webp",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/webp",
+      "detected_format": "WEBP",
+      "extension_mismatch": true,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "6371e9823f13d5f045a62a0ee923185f0443def47741221bde0da5a1c92e0dd6",
+      "source_extension": ".png",
+      "source_file": "logo_07.png",
+      "source_folder": "Plaques24",
+      "source_name": "legacy",
+      "source_qid": "Q138779558",
+      "source_role": "BASE",
+      "source_asset_path": "assets/6371e9823f13d5f045a62a0ee923185f0443def47741221bde0da5a1c92e0dd6.webp"
+    },
+    {
+      "asset_path": "logos/af664c671cdde97297564376ba1ab81ad7b643352b52068ec9deff5d091508b4.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "af664c671cdde97297564376ba1ab81ad7b643352b52068ec9deff5d091508b4",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Plaques24",
+      "source_name": "legacy",
+      "source_qid": "Q138779558",
+      "source_role": "BASE",
+      "source_asset_path": "assets/af664c671cdde97297564376ba1ab81ad7b643352b52068ec9deff5d091508b4.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q138779558",
+  "lookup_name": "Plaques24",
+  "member_canonical_brand_ids": [
+    "qid:Q138779558"
+  ],
+  "member_qids": [
+    "Q138779558"
+  ],
+  "official_websites": [
+    "https://www.plaques24.fr"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "plaques24.fr"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

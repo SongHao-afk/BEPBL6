@@ -1,0 +1,51 @@
+{
+  "aliases": [
+    "Zcaler",
+    "Zscaler",
+    "Zscaler, Inc.",
+    "زی‌اسکیلر",
+    "ज़ीस्केलर",
+    "지스케일러"
+  ],
+  "all_legitimate_domains": [
+    "zscaler.com"
+  ],
+  "direct_domains": [
+    "zscaler.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "zscaler.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/Screenshot 2026-10-17 225658.png",
+      "sha256": "a7920459ad6ad6877c89070931825cc59f468552322e5d28eb1f5225b046857f"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q8074786",
+  "lookup_name": "Zscaler",
+  "member_canonical_brand_ids": [
+    "qid:Q8074786"
+  ],
+  "member_qids": [
+    "Q8074786"
+  ],
+  "official_websites": [
+    "https://www.zscaler.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "zscaler.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

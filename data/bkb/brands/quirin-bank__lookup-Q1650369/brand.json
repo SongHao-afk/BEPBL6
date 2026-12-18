@@ -1,0 +1,98 @@
+{
+  "aliases": [
+    "Quirin Bank"
+  ],
+  "all_legitimate_domains": [
+    "quirinbank.de"
+  ],
+  "direct_domains": [
+    "quirinbank.de"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "quirinbank.de",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/57b853160fdcef09a6fb40dc4ab721821a11e204a418c318b34e598cbe9ddf64.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "57b853160fdcef09a6fb40dc4ab721821a11e204a418c318b34e598cbe9ddf64",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Q1650369",
+      "source_name": "legacy",
+      "source_qid": "Q1650369",
+      "source_role": "BASE",
+      "source_asset_path": "assets/57b853160fdcef09a6fb40dc4ab721821a11e204a418c318b34e598cbe9ddf64.svg"
+    },
+    {
+      "asset_path": "logos/becc78ab6d41d115518066265928a8bbfb4ef2571fd1df581733a008fc0f074b.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "becc78ab6d41d115518066265928a8bbfb4ef2571fd1df581733a008fc0f074b",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Q1650369",
+      "source_name": "legacy",
+      "source_qid": "Q1650369",
+      "source_role": "BASE",
+      "source_asset_path": "assets/becc78ab6d41d115518066265928a8bbfb4ef2571fd1df581733a008fc0f074b.png"
+    },
+    {
+      "asset_path": "logos/c65e31de1a1b1dcf6c3f2065add11025dbe70f1ff62ecbdef51d516aa41e66b5.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "c65e31de1a1b1dcf6c3f2065add11025dbe70f1ff62ecbdef51d516aa41e66b5",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Q1650369",
+      "source_name": "legacy",
+      "source_qid": "Q1650369",
+      "source_role": "BASE",
+      "source_asset_path": "assets/c65e31de1a1b1dcf6c3f2065add11025dbe70f1ff62ecbdef51d516aa41e66b5.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q1650369",
+  "lookup_name": "Quirin Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q1650369"
+  ],
+  "member_qids": [
+    "Q1650369"
+  ],
+  "official_websites": [
+    "http://www.quirinbank.de"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "quirinbank.de"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "Velora",
+    "Velora Goods",
+    "Velora Goods LLC"
+  ],
+  "all_legitimate_domains": [
+    "veloragoods.com"
+  ],
+  "direct_domains": [
+    "veloragoods.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "veloragoods.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/32524c7bccd91fbeffbd98ba78dde8ed34bb3470af875b17feb0d764dd29609a.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "32524c7bccd91fbeffbd98ba78dde8ed34bb3470af875b17feb0d764dd29609a",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Velora Goods",
+      "source_name": "legacy",
+      "source_qid": "Q139587824",
+      "source_role": "BASE",
+      "source_asset_path": "assets/32524c7bccd91fbeffbd98ba78dde8ed34bb3470af875b17feb0d764dd29609a.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "7ad5761b61eb1045ffae436ae76dc62858e38ab401307f7afc29d46e1b6e1138"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q139587824",
+  "lookup_name": "Velora Goods",
+  "member_canonical_brand_ids": [
+    "qid:Q139587824"
+  ],
+  "member_qids": [
+    "Q139587824"
+  ],
+  "official_websites": [
+    "https://www.veloragoods.com"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "veloragoods.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

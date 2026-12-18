@@ -1,0 +1,125 @@
+{
+  "aliases": [
+    "Rakuten Viki",
+    "Rakuten Viki - Video Streaming",
+    "Viki",
+    "Viki (dịch vụ truyền phát trực tiếp)",
+    "Viki (perkhidmatan penstriman)",
+    "Viki (situs web)",
+    "فيكي",
+    "ویکی",
+    "日本樂天VIKI"
+  ],
+  "all_legitimate_domains": [
+    "viki.com"
+  ],
+  "direct_domains": [
+    "viki.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "viki.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/0a917b31042f2a4c2c488d616df4d87c65659b216dbdbf8d67b56fcd07d7dde4.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "0a917b31042f2a4c2c488d616df4d87c65659b216dbdbf8d67b56fcd07d7dde4",
+      "source_extension": ".png",
+      "source_file": "logo_02.png",
+      "source_folder": "Viki",
+      "source_name": "legacy",
+      "source_qid": "Q7929430",
+      "source_role": "BASE",
+      "source_asset_path": "assets/0a917b31042f2a4c2c488d616df4d87c65659b216dbdbf8d67b56fcd07d7dde4.png"
+    },
+    {
+      "asset_path": "logos/3bce354bc3fd4724311f0d914b238f46d3f54b537a2768c9d0d8728581f4fe60.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "WIKIMEDIA_LOGO_SOURCE",
+      "sha256": "3bce354bc3fd4724311f0d914b238f46d3f54b537a2768c9d0d8728581f4fe60",
+      "source_extension": ".svg",
+      "source_file": "logo_05.svg",
+      "source_folder": "Viki",
+      "source_name": "legacy",
+      "source_qid": "Q7929430",
+      "source_role": "BASE",
+      "source_asset_path": "assets/3bce354bc3fd4724311f0d914b238f46d3f54b537a2768c9d0d8728581f4fe60.svg"
+    },
+    {
+      "asset_path": "logos/b5585cf4f6f774700fb8baaf2f29b079ceea7c9ae5252c599c03611ec6b42a4f.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "UNKNOWN",
+      "quality_reason": "INSUFFICIENT_LOGO_EVIDENCE",
+      "sha256": "b5585cf4f6f774700fb8baaf2f29b079ceea7c9ae5252c599c03611ec6b42a4f",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Viki",
+      "source_name": "legacy",
+      "source_qid": "Q7929430",
+      "source_role": "BASE",
+      "source_asset_path": "assets/b5585cf4f6f774700fb8baaf2f29b079ceea7c9ae5252c599c03611ec6b42a4f.svg"
+    },
+    {
+      "asset_path": "logos/bf1f59eb24c0d67edf93f92406907eb6bc967ab297b1ab82761aef17f45db335.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "bf1f59eb24c0d67edf93f92406907eb6bc967ab297b1ab82761aef17f45db335",
+      "source_extension": ".png",
+      "source_file": "logo_03.png",
+      "source_folder": "Viki",
+      "source_name": "legacy",
+      "source_qid": "Q7929430",
+      "source_role": "BASE",
+      "source_asset_path": "assets/bf1f59eb24c0d67edf93f92406907eb6bc967ab297b1ab82761aef17f45db335.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q7929430",
+  "lookup_name": "Viki",
+  "member_canonical_brand_ids": [
+    "qid:Q7929430"
+  ],
+  "member_qids": [
+    "Q7929430"
+  ],
+  "official_websites": [
+    "https://www.viki.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "viki.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "The Botanist",
+    "The Botanist Bath"
+  ],
+  "all_legitimate_domains": [
+    "thebotanist.uk.com"
+  ],
+  "direct_domains": [
+    "thebotanist.uk.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "thebotanist.uk.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/82ccf62613d947e8e8dbbde43c1afecd67a84fe32adbd4add2c995b8fa54472d.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "82ccf62613d947e8e8dbbde43c1afecd67a84fe32adbd4add2c995b8fa54472d",
+      "source_extension": ".svg",
+      "source_file": "logo_02.svg",
+      "source_folder": "The Botanist",
+      "source_name": "legacy",
+      "source_qid": "Q99593291",
+      "source_role": "BASE",
+      "source_asset_path": "assets/82ccf62613d947e8e8dbbde43c1afecd67a84fe32adbd4add2c995b8fa54472d.svg"
+    },
+    {
+      "asset_path": "logos/d6749ffc76d0a8412c5242e520bd1787dc2aa9791d0f982e7ad448f7ec60c9be.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "d6749ffc76d0a8412c5242e520bd1787dc2aa9791d0f982e7ad448f7ec60c9be",
+      "source_extension": ".png",
+      "source_file": "logo_08.png",
+      "source_folder": "The Botanist",
+      "source_name": "legacy",
+      "source_qid": "Q99593291",
+      "source_role": "BASE",
+      "source_asset_path": "assets/d6749ffc76d0a8412c5242e520bd1787dc2aa9791d0f982e7ad448f7ec60c9be.png"
+    },
+    {
+      "source_name": "manual_addition",
+      "asset_path": "logos/image.png",
+      "sha256": "bbb21860aa96549af85bff6ec142dc8f4e844dd2ecbaaa8f7e2cd743f7c681cd"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q99593291",
+  "lookup_name": "The Botanist",
+  "member_canonical_brand_ids": [
+    "qid:Q99593291"
+  ],
+  "member_qids": [
+    "Q99593291"
+  ],
+  "official_websites": [
+    "http://thebotanist.uk.com/locations/bath"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "uk.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

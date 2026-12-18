@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Maurices"
+  ],
+  "all_legitimate_domains": [
+    "maurices.com"
+  ],
+  "direct_domains": [
+    "maurices.com"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "maurices.com",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/e16764f9e29ac268358940c53fc66e12bf0ccf4ec6df1690c7088333207cb981.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "FAVICON",
+      "quality_reason": "FAVICON_PATH_TOKEN",
+      "sha256": "e16764f9e29ac268358940c53fc66e12bf0ccf4ec6df1690c7088333207cb981",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "Maurices",
+      "source_name": "legacy",
+      "source_qid": "Q6793571",
+      "source_role": "BASE",
+      "source_asset_path": "assets/e16764f9e29ac268358940c53fc66e12bf0ccf4ec6df1690c7088333207cb981.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q6793571",
+  "lookup_name": "Maurices",
+  "member_canonical_brand_ids": [
+    "qid:Q6793571"
+  ],
+  "member_qids": [
+    "Q6793571"
+  ],
+  "official_websites": [
+    "https://www.maurices.com/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "maurices.com"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

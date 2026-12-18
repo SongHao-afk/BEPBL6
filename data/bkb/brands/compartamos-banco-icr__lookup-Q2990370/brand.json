@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "Banco Compartamos",
+    "Compartamos",
+    "Compartamos Banco",
+    "Compartamos Banco ICR",
+    "کمپارتاموس بانکو",
+    "コンパルタモスバンコ",
+    "コンパルタモス銀行"
+  ],
+  "all_legitimate_domains": [
+    "compartamos.com.mx"
+  ],
+  "direct_domains": [
+    "compartamos.com.mx"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "compartamos.com.mx",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/2db5ac040edc2b7f05c77794ea6cbe9b41ab0d201ac182f0d05e0905da68c632.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "2db5ac040edc2b7f05c77794ea6cbe9b41ab0d201ac182f0d05e0905da68c632",
+      "source_extension": ".svg",
+      "source_file": "logo_03.svg",
+      "source_folder": "Compartamos Banco ICR",
+      "source_name": "legacy",
+      "source_qid": "Q2990370",
+      "source_role": "BASE",
+      "source_asset_path": "assets/2db5ac040edc2b7f05c77794ea6cbe9b41ab0d201ac182f0d05e0905da68c632.svg"
+    },
+    {
+      "asset_path": "logos/f0d476759b6e8079f720d9053af6aa165df30daa7436c0898a0476a635a0800a.svg",
+      "canonical_content_type": "image/svg+xml",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/svg+xml",
+      "detected_format": "SVG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "f0d476759b6e8079f720d9053af6aa165df30daa7436c0898a0476a635a0800a",
+      "source_extension": ".svg",
+      "source_file": "logo_01.svg",
+      "source_folder": "Compartamos Banco ICR",
+      "source_name": "legacy",
+      "source_qid": "Q2990370",
+      "source_role": "BASE",
+      "source_asset_path": "assets/f0d476759b6e8079f720d9053af6aa165df30daa7436c0898a0476a635a0800a.svg"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q2990370",
+  "lookup_name": "Compartamos Banco ICR",
+  "member_canonical_brand_ids": [
+    "qid:Q2990370"
+  ],
+  "member_qids": [
+    "Q2990370"
+  ],
+  "official_websites": [
+    "https://www.compartamos.com.mx"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "compartamos.com.mx"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}

@@ -1,0 +1,69 @@
+{
+  "aliases": [
+    "CGB",
+    "China Guangfa Bank",
+    "Guangdong Development Bank",
+    "چائنا گوانگفا بینک",
+    "چاینا گوانگفا بنک",
+    "广东发展银行",
+    "广发行",
+    "广发银行",
+    "広発銀行",
+    "廣發銀行"
+  ],
+  "all_legitimate_domains": [
+    "cgbchina.com.cn"
+  ],
+  "direct_domains": [
+    "cgbchina.com.cn"
+  ],
+  "domain_evidence": [
+    {
+      "hostname": "cgbchina.com.cn",
+      "is_legitimate_domain": true,
+      "platform": null,
+      "role": "BRAND_CONTROLLED",
+      "source_kind": "OFFICIAL_WEBSITE"
+    }
+  ],
+  "group_policy": "SINGLE_ENTITY",
+  "logos": [
+    {
+      "asset_path": "logos/cf529023c472de9813079f005b4dc0649c73200707dc1c29a4c2109ae767c595.png",
+      "canonical_content_type": "image/png",
+      "content_type_mismatch": false,
+      "declared_content_type": "image/png",
+      "detected_format": "PNG",
+      "extension_mismatch": false,
+      "format_status": "VERIFIED",
+      "quality_class": "BRAND_LOGO",
+      "quality_reason": "LOGO_URL_ON_BRAND_DOMAIN",
+      "sha256": "cf529023c472de9813079f005b4dc0649c73200707dc1c29a4c2109ae767c595",
+      "source_extension": ".png",
+      "source_file": "logo_01.png",
+      "source_folder": "China Guangfa Bank",
+      "source_name": "legacy",
+      "source_qid": "Q3118744",
+      "source_role": "BASE",
+      "source_asset_path": "assets/cf529023c472de9813079f005b4dc0649c73200707dc1c29a4c2109ae767c595.png"
+    }
+  ],
+  "lookup_brand_id": "lookup:Q3118744",
+  "lookup_name": "China Guangfa Bank",
+  "member_canonical_brand_ids": [
+    "qid:Q3118744"
+  ],
+  "member_qids": [
+    "Q3118744"
+  ],
+  "official_websites": [
+    "http://www.cgbchina.com.cn/"
+  ],
+  "propagated_domains": [],
+  "schema_version": 5,
+  "source_domains": [
+    "cgbchina.com.cn"
+  ],
+  "brand_library_contract_version": 1,
+  "source_version": "v0006"
+}
