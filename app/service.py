@@ -10,7 +10,7 @@ from pathlib import Path
 
 from .config import Settings
 from .bkb import BKBStore
-from .brand_analysis import BrandDiscovery
+from .brand_analysis import BrandDiscovery, RemoteBrandDiscovery
 
 log = logging.getLogger(__name__)
 # One checkpoint carries weights, scalers and per-mode VAL thresholds. MODELS_DIR must hold ONE of these
@@ -33,6 +33,9 @@ class UPIGService:
         self._lock = threading.Lock()
         self.bkb = BKBStore(config.bkb_dir)
         self.brand_discovery = BrandDiscovery(config.brand_discovery_dir, self.bkb)
+        if config.brand_discovery_url.startswith(("http://", "https://")):
+            self.brand_discovery = RemoteBrandDiscovery(config.brand_discovery_url, self.brand_discovery,
+                                                        config.brand_discovery_timeout_seconds)
 
     def initialize(self):
         # The BKB index loads in a second; only a first run without index.json reads every brand folder.

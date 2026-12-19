@@ -29,6 +29,9 @@ class Settings:
     cors_origins: tuple[str, ...] = ()
     brand_discovery_enabled: bool = True
     brand_discovery_dir: Path = ROOT.parent / "Brand_Discovery"
+    # Brand_Discovery review server on the LAN that runs the BIR model, e.g. http://172.20.10.3:8000; empty = local only.
+    brand_discovery_url: str = ""
+    brand_discovery_timeout_seconds: float = 180
     # Brand Knowledge Base folder (brands/, index.json, proposals/); None = no BKB. See tools/import_bkb.py.
     bkb_dir: Path | None = None
     # Admin of the web app (BKB review). Only the PBKDF2 hash of the password is kept: python -m app.admin
@@ -69,6 +72,8 @@ class Settings:
             brand_discovery_enabled=_bool("BRAND_DISCOVERY_ENABLED", True),
             brand_discovery_dir=(ROOT / (os.getenv("BRAND_DISCOVERY_DIR", "").strip()
                                          or "../Brand_Discovery")).resolve(),
+            brand_discovery_url=os.getenv("BRAND_DISCOVERY_URL", "").strip(),
+            brand_discovery_timeout_seconds=max(10.0, float(os.getenv("BRAND_DISCOVERY_TIMEOUT_SECONDS", 180))),
             admin_username=os.getenv("ADMIN_USERNAME", cls.admin_username).strip(),
             admin_password_hash=os.getenv("ADMIN_PASSWORD_HASH", "").strip() or cls.admin_password_hash,
             admin_token_secret=os.getenv("ADMIN_TOKEN_SECRET", "").strip(),

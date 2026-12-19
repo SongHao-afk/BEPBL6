@@ -210,3 +210,62 @@ def test_native_catalog_can_run_without_backend_index_and_broken_model(tmp_path)
     assert fallback["candidates"] == result["candidates"]
     assert not fallback["identity_verified"]
     assert snapshot.read_bytes() == original
+
+def _live_page(url, name, tag, facts):
+    rows = "".join(f'<div class="fact"><dt>{label}</dt><dd>{value}</dd></div>' for label, value in facts.items())
+    return (f'<main><form><input type="hidden" name="csrf" value=""><input type="text" id="live-url" name="url" '
+            f'value="{url}"></form><section class="panel" id="website-detail"><div class="heading-row"><h2>{name}</h2>'
+            f'<span class="tag {tag}" title="x">y</span></div><dl class="facts">{rows}</dl></section></main>')
+
+
+class _ReviewServer:
+    """Stands in for the Brand_Discovery review server: form POST /recognize, then its page /?tab=live."""
+
+    def __init__(self, page, statuses=(303,)):
+        self.page, self.statuses, self.posts = page, list(statuses), []
+
+    def post(self, url, **kwargs):
+        self.posts.append((url, kwargs["data"]))
+        return Mock(status_code=self.statuses.pop(0) if len(self.statuses) > 1 else self.statuses[0])
+
+    def get(self, url, **kwargs):
+        return Mock(status_code=200, text=self.page, raise_for_status=lambda: None)
+
+
+def test_remote_review_server_adds_its_verdict_and_never_breaks_local_matches(discovery, monkeypatch):
+    from app.brand_analysis import RemoteBrandDiscovery, parse_live_page
+
+    monkeypatch.setattr("app.brand_analysis.time.sleep", lambda seconds: None)
+    html = "<title>Sign in</title>"
+    page = _live_page("https://login.example.org/", "Sign in", "bkb-existing", {"Ứng viên BKB": "PayPal"})
+    seen = parse_live_page(page, "https://login.example.org/x")
+    assert seen["status"] == "POSSIBLE_EXISTING" and seen["bkb_names"] == "PayPal"
+    with pytest.raises(RuntimeError, match="REMOTE_RESULT_MISMATCH"):  # the page shows another website's result
+        parse_live_page(page, "https://other.example.net/")
+
+    server = _ReviewServer(page, statuses=(409, 303))  # busy once, then accepted
+    remote = RemoteBrandDiscovery("http://review.test:8000/", discovery, timeout=60, session=server)
+    data = remote.analyze("https://login.example.org/", html)
+    assert [url for url, _ in server.posts] == ["http://review.test:8000/recognize"] * 2
+    assert server.posts[0][1]["url"] == "https://login.example.org/" and server.posts[0][1]["csrf"] == ""
+    assert data["status"] == "POSSIBLE_EXISTING" and data["brand_name"] == "PayPal"
+    assert data["candidates"][0]["domain_in_bkb"] is False and "bir" in data["candidates"][0]["match_sources"]
+    assert data["bkb"] == {"status": "POSSIBLE_EXISTING", "classification_reason": "REMOTE_BIR",
+                           "brand_id": "lookup:Q2", "brand_name": "PayPal"}
+
+    outside = _live_page("https://www.example.org/", "Example", "bkb-not-found", {
+        "Wikidata (gợi ý)": 'Example Org · <a href="https://www.wikidata.org/wiki/Q42">Q42</a> · x', "Mô tả": "An example."})
+    data = RemoteBrandDiscovery("http://review.test:8000", discovery, session=_ReviewServer(outside)).analyze(
+        "https://www.example.org/", "<p>hello</p>")
+    assert data["status"] == "NEEDS_VERIFICATION" and data["site_name"] == "Example Org"
+    assert data["candidate_profile"] == {"description_hint": "An example."} and data["bkb"]["status"] == "NOT_FOUND"
+
+    local = discovery.analyze("https://shopee.vn/", "<title>Shopee</title>")
+    for server in (_ReviewServer(page, statuses=(403,)), _ReviewServer(page)):  # refused, or someone else's result
+        data = RemoteBrandDiscovery("http://review.test:8000", discovery, timeout=10, session=server).analyze(
+            "https://shopee.vn/", "<title>Shopee</title>")
+        assert data["bkb"]["classification_reason"].startswith("REMOTE_")
+        assert {**data, "bkb": local["bkb"]} == local
+    url_only = _ReviewServer(page)
+    RemoteBrandDiscovery("http://review.test:8000", discovery, session=url_only).analyze("https://shopee.vn/")
+    assert not url_only.posts

@@ -3,17 +3,22 @@ from __future__ import annotations
 
 import base64
 import csv
+import html as html_text
 import logging
+import re
 import sys
 import tempfile
 import threading
+import time
+import uuid
 from importlib import import_module
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import requests
 import tldextract
 
-from .bkb import BKBError, BKBStore, hostname_of, sniff_image
+from .bkb import BKBError, BKBStore, compact, hostname_of, registered_domain, sniff_image
 
 log = logging.getLogger(__name__)
 _extract = tldextract.TLDExtract(suffix_list_urls=(), cache_dir=None, include_psl_private_domains=True)
@@ -240,3 +245,112 @@ class BrandDiscovery:
                         "brand_id": classified[0]["brand_id"] if classified else None,
                         "brand_name": classified[0]["name"] if classified else None},
             }
+
+_REMOTE_GROUPS = {"bkb-existing": "POSSIBLE_EXISTING", "bkb-not-found": "NOT_FOUND", "bkb-unknown": "NOT_CHECKED"}
+
+
+def _plain(fragment: str | None) -> str:
+    return " ".join(html_text.unescape(re.sub(r"<[^>]+>", " ", fragment or "")).split())
+
+
+def parse_live_page(page: str, page_url: str) -> dict:
+    """The last recognition shown by a Brand_Discovery review server (its page /?tab=live)."""
+    shown = re.search(r'id="live-url"[^>]*\bvalue="([^"]*)"', page)
+    shown_host = hostname_of(html_text.unescape(shown.group(1))) if shown else None
+    asked_host = hostname_of(page_url)
+    # The server keeps one result for everybody: use it only when it is for the website that was sent.
+    if not shown_host or not asked_host or registered_domain(shown_host) != registered_domain(asked_host):
+        raise RuntimeError("REMOTE_RESULT_MISMATCH")
+    head = re.search(r'id="website-detail".*?<h2>(.*?)</h2>\s*<span class="tag (bkb-[a-z-]+)"', page, re.S)
+    if not head or head.group(2) not in _REMOTE_GROUPS:
+        raise RuntimeError("REMOTE_PAGE_UNREADABLE")
+
+    def fact(label):
+        found = re.search(r"<dt[^>]*>" + re.escape(label) + r"</dt>\s*<dd>(.*?)</dd>", page, re.S)
+        return found.group(1) if found else None
+
+    wikidata = fact("Wikidata (gợi ý)")
+    qid = re.search(r"wikidata\.org/wiki/(Q[1-9][0-9]{0,11})", wikidata or "")
+    return {"status": _REMOTE_GROUPS[head.group(2)], "name": _plain(head.group(1))[:200],
+            "bkb_names": _plain(fact("Ứng viên BKB"))[:400],
+            "lookup_name": _plain(wikidata).split(" · ")[0][:200] if wikidata else "",
+            "lookup_qid": qid.group(1) if qid else None,
+            "description": _plain(fact("Mô tả"))[:600]}
+
+
+class RemoteBrandDiscovery:
+    """Adds the verdict of a Brand_Discovery review server on the LAN to the local result. The BIR model runs there.
+
+    That server has no JSON API: a recognition is its form ``POST /recognize`` and the result is its page
+    ``/?tab=live``. It runs one recognition at a time and keeps only the last result, so calls are serialized here.
+    The local name and domain matches are always kept, and any failure of the server leaves them unchanged.
+    """
+
+    def __init__(self, base_url: str, local: BrandDiscovery, timeout: float = 180.0, session=None):
+        self.base_url = base_url.rstrip("/")
+        self.local = local
+        self.timeout = timeout
+        self.session = session or requests.Session()
+        self._lock = threading.Lock()
+
+    def _recognize(self, page_url: str) -> dict:
+        deadline = time.monotonic() + self.timeout
+        with self._lock:
+            while True:
+                response = self.session.post(self.base_url + "/recognize", allow_redirects=False, timeout=self.timeout,
+                                             data={"csrf": "", "url": page_url, "progress_id": uuid.uuid4().hex})
+                # 409: the server is busy with another recognition.
+                if response.status_code != 409 or time.monotonic() + 5 > deadline:
+                    break
+                time.sleep(5)
+            if response.status_code not in (302, 303):
+                raise RuntimeError("REMOTE_BUSY" if response.status_code == 409 else
+                                   "REMOTE_NOT_VERIFIED" if response.status_code == 422 else "REMOTE_UNAVAILABLE")
+            page = self.session.get(self.base_url + "/?tab=live", timeout=30)
+            page.raise_for_status()
+            return parse_live_page(page.text, page_url)
+
+    def analyze(self, url: str, html: str | None = None, final_url: str | None = None) -> dict:
+        result = self.local.analyze(url, html, final_url)
+        if not html:
+            return result  # URL-only checks stay local: the server needs to load the page
+        try:
+            seen = self._recognize(final_url or url)
+        except Exception as exc:
+            reason = str(exc) if re.fullmatch(r"REMOTE_[A-Z_]+", str(exc)) else "REMOTE_UNAVAILABLE"
+            log.warning("Remote Brand_Discovery gave no result (%s: %s)", type(exc).__name__, reason)
+            result["bkb"] = {**result["bkb"], "classification_reason": reason}
+            return result
+        return self._merge(result, seen)
+
+    def _merge(self, result: dict, seen: dict) -> dict:
+        bkb = self.local.bkb
+        verdict = {"status": seen["status"], "classification_reason": "REMOTE_BIR", "brand_id": None, "brand_name": None}
+        if seen["status"] == "POSSIBLE_EXISTING":
+            names = [seen["bkb_names"], *seen["bkb_names"].split(", ")]
+            with bkb.lock:
+                ids = [f"lookup:{seen['lookup_qid']}"] if seen["lookup_qid"] else []
+                ids += [brand_id for name in names if name for brand_id in bkb.by_name.get(compact(name), [])]
+                classified = [{"brand_id": b, "name": bkb.brands[b]["name"], "match_sources": ["remote"]}
+                              for b in dict.fromkeys(ids) if b in bkb.brands]
+            verdict["brand_name"] = seen["bkb_names"][:200] or None
+            if classified:
+                verdict.update(brand_id=classified[0]["brand_id"], brand_name=classified[0]["name"])
+                rows = self.local._candidates(result["site_host"], {"candidates": []}, classified, [])
+                known = {row["brand_id"] for row in rows}
+                rows += [row for row in result["candidates"] if row["brand_id"] not in known]
+                rows.sort(key=_candidate_priority, reverse=True)
+                single = rows[0] if len(rows) == 1 else None
+                result.update(status="POSSIBLE_EXISTING", candidate_profile=None, candidates=rows[:5],
+                              candidates_truncated=len(rows) > 5 or result["candidates_truncated"],
+                              brand_name=single["name"] if single else None,
+                              logos=self.local._logo(single["brand_id"]) if single else [])
+        elif not result["candidates"]:
+            name = result["site_name"] or seen["lookup_name"] or seen["name"]
+            if name:
+                result.update(status="NEEDS_VERIFICATION", site_name=name,
+                              site_name_source=result["site_name_source"] or "remote")
+                if not result["candidate_profile"] and seen["description"]:
+                    result["candidate_profile"] = {"description_hint": seen["description"]}
+        result["bkb"] = verdict
+        return result
