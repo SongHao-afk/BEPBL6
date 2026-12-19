@@ -10,6 +10,7 @@ from fastapi.responses import FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+from .admin import AdminAuth, TooManyAttempts
 from .bkb import BKBError
 from .config import Settings
 from .explanation import RagExplainer
@@ -52,6 +53,11 @@ class ApprovePayload(BaseModel):
     force: bool = Field(False, description="add although a BKB brand has the same name or domain")
 
 
+class LoginPayload(BaseModel):
+    username: str = Field(..., min_length=1, max_length=64)
+    password: str = Field(..., min_length=1, max_length=200)
+
+
 class RejectPayload(BaseModel):
     reason: str | None = Field(None, max_length=500)
 
@@ -65,6 +71,7 @@ def create_app(config: Settings | None = None) -> FastAPI:
     cfg = config or Settings.from_env()
     service = UPIGService(cfg)
     explainer = RagExplainer(cfg)
+    admin = AdminAuth(cfg.admin_username, cfg.admin_password_hash, cfg.admin_token_secret, cfg.admin_session_seconds)
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
@@ -83,11 +90,15 @@ def create_app(config: Settings | None = None) -> FastAPI:
     app.state.cfg = cfg
     if cfg.cors_origins:
         app.add_middleware(CORSMiddleware, allow_origins=list(cfg.cors_origins),
-                           allow_methods=["GET", "POST"], allow_headers=["Content-Type", "X-API-Key"])
+                           allow_methods=["GET", "POST"], allow_headers=["Content-Type", "X-API-Key", "X-Admin-Token"])
 
     def require_api_key(x_api_key: str | None = Header(default=None, alias="X-API-Key")):
         if cfg.api_key and not hmac.compare_digest(x_api_key or "", cfg.api_key):
             raise HTTPException(status_code=401, detail="Missing or invalid X-API-Key")
+
+    def require_admin(x_admin_token: str | None = Header(default=None, alias="X-Admin-Token")):
+        if not admin.check(x_admin_token):
+            raise HTTPException(status_code=401, detail="Admin sign-in required")
 
     def require_model():
         if not service.ready:
@@ -183,6 +194,22 @@ def create_app(config: Settings | None = None) -> FastAPI:
             raise HTTPException(status_code=404, detail="Scan not found or expired")
         return state
 
+    # ------------------------------------------------------------ Admin
+    @app.post("/api/v1/admin/login", tags=["admin"], dependencies=[Depends(require_api_key)])
+    def admin_login(payload: LoginPayload, request: Request):
+        """Sign in as the admin. Send the returned token as X-Admin-Token to the review routes."""
+        try:
+            session = admin.login(payload.username, payload.password, request.client.host if request.client else "")
+        except TooManyAttempts:
+            raise HTTPException(status_code=429, detail="Too many wrong sign-ins. Try again in a few minutes.") from None
+        if not session:
+            raise HTTPException(status_code=401, detail="Wrong user name or password")
+        return session
+
+    @app.get("/api/v1/admin/me", tags=["admin"], dependencies=[Depends(require_api_key), Depends(require_admin)])
+    def admin_me():
+        return {"username": admin.username}
+
     # ------------------------------------------------------------ Brand Knowledge Base
     @app.get("/api/v1/bkb", tags=["bkb"], dependencies=[Depends(require_api_key)])
     def bkb_stats():
@@ -213,12 +240,13 @@ def create_app(config: Settings | None = None) -> FastAPI:
         path, kind = bkb_call(bkb().brand_logo, brand_id, number)
         return FileResponse(path, media_type=kind, headers=LOGO_HEADERS)
 
-    @app.get("/api/v1/bkb/proposals", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    @app.get("/api/v1/bkb/proposals", tags=["bkb"], dependencies=[Depends(require_api_key), Depends(require_admin)])
     def bkb_proposals(state: str = Query("PENDING", pattern="^(PENDING|APPROVED|REJECTED|ALL)$")):
         """Brands Brand Lookup found that are not in the BKB, newest first."""
         return {"proposals": bkb().proposals(None if state == "ALL" else state)}
 
-    @app.get("/api/v1/bkb/proposals/{proposal_id}", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    @app.get("/api/v1/bkb/proposals/{proposal_id}", tags=["bkb"],
+             dependencies=[Depends(require_api_key), Depends(require_admin)])
     def bkb_proposal(proposal_id: str):
         return bkb_call(bkb().proposal, proposal_id)
 
@@ -228,14 +256,16 @@ def create_app(config: Settings | None = None) -> FastAPI:
         path, kind = bkb_call(bkb().proposal_logo, proposal_id, name)
         return FileResponse(path, media_type=kind, headers=LOGO_HEADERS)
 
-    @app.post("/api/v1/bkb/proposals/{proposal_id}/approve", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    @app.post("/api/v1/bkb/proposals/{proposal_id}/approve", tags=["bkb"],
+              dependencies=[Depends(require_api_key), Depends(require_admin)])
     def bkb_approve(proposal_id: str, payload: ApprovePayload):
         """Add the brand to the BKB: a new brands/<slug>__lookup-<id>/ folder with brand.json, embedding_input.json,
         provenance.json and logos/, plus its line in manifest.json and index.json. 409 with detail.conflicts when
         the BKB already has a brand with the same name or domain (send force=true to add it anyway)."""
         return bkb_call(bkb().approve, proposal_id, payload.model_dump(exclude_unset=True))
 
-    @app.post("/api/v1/bkb/proposals/{proposal_id}/reject", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    @app.post("/api/v1/bkb/proposals/{proposal_id}/reject", tags=["bkb"],
+              dependencies=[Depends(require_api_key), Depends(require_admin)])
     def bkb_reject(proposal_id: str, payload: RejectPayload):
         return bkb_call(bkb().reject, proposal_id, payload.reason)
 

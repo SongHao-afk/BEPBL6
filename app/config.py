@@ -35,6 +35,12 @@ class Settings:
     brand_lookup_cache_ttl_seconds: int = 86400
     # Brand Knowledge Base folder (brands/, index.json, proposals/); None = no BKB. See tools/import_bkb.py.
     bkb_dir: Path | None = None
+    # Admin of the web app (BKB review). Only the PBKDF2 hash of the password is kept: python -m app.admin
+    admin_username: str = "admin"
+    admin_password_hash: str = field(
+        default="pbkdf2_sha256$600000$wv++o25HQam6E3yfkzTgEA==$12rjAUEIAZ/HvL1dbH1X54H6XQamSkXCxjLYNW9iOJU=", repr=False)
+    admin_token_secret: str = field(default="", repr=False)  # empty = a random one per process
+    admin_session_seconds: int = 8 * 3600
     rag_explain_url: str = ""  # RAGCLAUDE demo server, e.g. http://127.0.0.1:8001; empty = no explanation
     rag_explain_timeout_seconds: float = 240
     # Same value as RAG_API_KEY on the RAG machine; needed when RAG runs on another machine.
@@ -66,6 +72,10 @@ class Settings:
             brand_lookup_timeout_seconds=max(.1, float(os.getenv("BRAND_LOOKUP_TIMEOUT_SECONDS", 180))),
             brand_lookup_http_timeout_seconds=max(.1, float(os.getenv("BRAND_LOOKUP_HTTP_TIMEOUT_SECONDS", 15))),
             brand_lookup_cache_ttl_seconds=max(0, int(os.getenv("BRAND_LOOKUP_CACHE_TTL_SECONDS", 86400))),
+            admin_username=os.getenv("ADMIN_USERNAME", cls.admin_username).strip(),
+            admin_password_hash=os.getenv("ADMIN_PASSWORD_HASH", "").strip() or cls.admin_password_hash,
+            admin_token_secret=os.getenv("ADMIN_TOKEN_SECRET", "").strip(),
+            admin_session_seconds=max(60, int(os.getenv("ADMIN_SESSION_SECONDS", 8 * 3600))),
             rag_explain_url=os.getenv("RAG_EXPLAIN_URL", "").strip(),
             rag_explain_timeout_seconds=max(5.0, float(os.getenv("RAG_EXPLAIN_TIMEOUT_SECONDS", 240))),
             rag_explain_api_key=os.getenv("RAG_EXPLAIN_API_KEY", "").strip(),

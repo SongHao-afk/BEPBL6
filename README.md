@@ -181,17 +181,20 @@ works as before and `brand_analysis.bkb` is null):
 5. `NOT_IN_BKB` stores a proposal (name, aliases, official domains, logos already downloaded by the lookup
    service, sources, the URL seen). The same brand seen again only adds an observation.
 
-A reviewer then approves or rejects it (web app page **BKB review**). Approving writes a new
+A reviewer then approves or rejects it (web app, admin page **BKB Review**). Approving writes a new
 `brands/<slug>__lookup-<id>/` folder with `brand.json` in the same 16 keys as the existing brands
 (`schema_version` 5, `domain_evidence` with `source_kind: MANUAL_REVIEW`), `embedding_input.json`,
 `provenance.json` (who/when/which proposal) and the chosen logos, and adds the brand to `manifest.json` and
 `index.json`. The id is `lookup:Q<wikidata id>` when the reviewer gives one, else `lookup:NEW<12 hex>`.
 The new brand is used by the next lookup right away. Logo embeddings are not computed here.
 
-All routes need `X-API-Key`:
+All routes need `X-API-Key`; the proposal routes (list, one proposal, approve, reject) also need an admin token
+in `X-Admin-Token`:
 
 | Method | Route | Purpose |
 |---|---|---|
+| POST | `/api/v1/admin/login` | `{"username", "password"}` -> `{token, expires_at, username}`; 401 when wrong, 429 after 5 wrong sign-ins in 5 minutes |
+| GET | `/api/v1/admin/me` | checks an admin token |
 | GET | `/api/v1/bkb` | availability, number of brands, pending proposals (also in `/health`) |
 | POST | `/api/v1/bkb/check` | `{"url", "texts": []}` -> BKB candidates for a URL, nothing is fetched |
 | GET | `/api/v1/bkb/brands?q=` | search by name, alias or domain |
@@ -202,7 +205,14 @@ All routes need `X-API-Key`:
 | POST | `/api/v1/bkb/proposals/{id}/reject` | `{"reason"}` |
 
 Approve answers 409 with `detail.conflicts` when the BKB already has a brand with the same name or domain;
-`force: true` adds it anyway. Anyone holding the API key can review: there are no separate reviewer accounts.
+`force: true` adds it anyway.
+
+Only the admin can review. There is one admin account: `ADMIN_USERNAME` (default `admin`) and
+`ADMIN_PASSWORD_HASH`, a salted PBKDF2-SHA256 hash; the password itself is stored nowhere. Without
+`ADMIN_PASSWORD_HASH` the built-in default hash is used; set your own with `python -m app.admin`, which asks for
+the password and prints the line for `.env`. A token lasts 8 hours (`ADMIN_SESSION_SECONDS`) and is signed with
+`ADMIN_TOKEN_SECRET`; when that is empty a new secret is made at every start, so admins sign in again after a
+restart. In the web app the admin signs in at `/admin`.
 Tests: `tests/test_bkb.py`.
 
 ## 1. Checkpoint (required)

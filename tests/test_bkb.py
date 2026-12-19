@@ -12,6 +12,7 @@ from app.config import Settings
 
 PNG = b"\x89PNG\r\n\x1a\n" + b"\x00" * 40
 KEY = {"X-API-Key": "test-secret"}
+ADMIN = {}          # KEY plus the admin token; filled by the api fixture
 
 
 def brand_json(brand_id, name, aliases, domains):
@@ -236,6 +237,9 @@ def api(root, tmp_path):
                               enable_requests=False, bkb_dir=root))
     with TestClient(app) as client:
         app.state.service.bkb.load()
+        token = client.post("/api/v1/admin/login", headers=KEY, json={"username": "admin", "password": "admin1806"})
+        ADMIN.clear()
+        ADMIN.update(KEY, **{"X-Admin-Token": token.json()["token"]})
         yield client, app.state.service.bkb
 
 
@@ -246,7 +250,8 @@ def test_api_needs_the_key_and_a_bkb(api, tmp_path):
     from app.main import create_app
     with TestClient(create_app(Settings(models_dir=tmp_path / "missing", api_key="test-secret"))) as no_bkb:
         assert no_bkb.get("/health").json()["bkb"]["available"] is False
-        assert no_bkb.get("/api/v1/bkb/proposals", headers=KEY).status_code == 503
+        token = no_bkb.post("/api/v1/admin/login", headers=KEY, json={"username": "admin", "password": "admin1806"})
+        assert no_bkb.get("/api/v1/bkb/proposals", headers={**KEY, "X-Admin-Token": token.json()["token"]}).status_code == 503
 
 
 def test_api_check_search_and_brand(api):
@@ -265,18 +270,21 @@ def test_api_review_flow(api, root):
     client, store = api
     proposal = store.propose(lookup_result("Shopee Pay", ["shopee.vn"]), "https://pay.shopee.vn/", [logo()])
     base = f"/api/v1/bkb/proposals/{proposal['id']}"
-    assert [p["id"] for p in client.get("/api/v1/bkb/proposals", headers=KEY).json()["proposals"]] == [proposal["id"]]
+    assert client.get("/api/v1/bkb/proposals", headers=KEY).status_code == 401            # the API key alone is not enough
+    assert client.post(f"{base}/approve", headers=KEY, json={}).status_code == 401
+    assert client.post(f"{base}/reject", headers=KEY, json={}).status_code == 401
+    assert [p["id"] for p in client.get("/api/v1/bkb/proposals", headers=ADMIN).json()["proposals"]] == [proposal["id"]]
     assert client.get(f"{base}/logos/{proposal['logos'][0]['file']}", headers=KEY).content == PNG
     assert client.get(f"{base}/logos/..%2Fproposal.json", headers=KEY).status_code == 404
-    conflict = client.post(f"{base}/approve", headers=KEY, json={})
+    conflict = client.post(f"{base}/approve", headers=ADMIN, json={})
     assert conflict.status_code == 409 and conflict.json()["detail"]["conflicts"][0]["name"] == "Shopee"
-    done = client.post(f"{base}/approve", headers=KEY,
+    done = client.post(f"{base}/approve", headers=ADMIN,
                        json={"force": True, "lookup_name": "ShopeePay", "all_legitimate_domains": ["shopeepay.vn"]})
     assert done.status_code == 200 and done.json()["brand"]["lookup_name"] == "ShopeePay"
     assert (root / "brands" / done.json()["brand"]["folder"] / "brand.json").is_file()
-    assert client.post(f"{base}/reject", headers=KEY, json={}).status_code == 409
+    assert client.post(f"{base}/reject", headers=ADMIN, json={}).status_code == 409
     other = store.propose(lookup_result(), "https://www.datadoghq.com/")
-    assert client.post(f"/api/v1/bkb/proposals/{other['id']}/reject", headers=KEY,
+    assert client.post(f"/api/v1/bkb/proposals/{other['id']}/reject", headers=ADMIN,
                        json={"reason": "later"}).json()["status"] == "REJECTED"
     assert client.get("/api/v1/bkb", headers=KEY).json() == {"available": True, "error": None, "brands": 3,
                                                            "pending_proposals": 0}
