@@ -46,6 +46,33 @@ Run `python -m pytest -q tests/test_brand_analysis.py tests/test_bkb.py`
 from `bephishing` with both source trees available. The tests use local
 fixtures and require no external brand service.
 
+### Optional: Brand_Discovery review server (BIR on another machine)
+
+When this machine has no `models/bir*` files, the BIR verdict can come from
+a machine that runs the Brand_Discovery review server:
+
+```dotenv
+# LAN address or an https tunnel of the review server; empty = local only
+BRAND_DISCOVERY_URL=http://192.168.2.20:8000
+BRAND_DISCOVERY_TIMEOUT_SECONDS=180
+```
+
+For each page scan the backend first makes its local result, then posts the
+URL to the server's `/recognize` form and reads its result page. The server
+handles one URL at a time (HTTP 409 while busy, retried until the timeout).
+Its verdict is merged into `brand_analysis`: `bkb.classification_reason` is
+`REMOTE_BIR` when it answered, otherwise `REMOTE_BUSY`, `REMOTE_NOT_VERIFIED`,
+`REMOTE_UNAVAILABLE` or `REMOTE_RESULT_MISMATCH`, and the local matches are
+kept. URL-only results never ask the server. `logos` holds the logo of the
+candidate the clients show; `logo_brand_id` names it.
+
+### Scans without brand identification
+
+`POST /api/v1/scans` accepts `"brand": false`: the scan skips brand
+identification and `result.brand_analysis` is `null`. The browser extension
+uses it for its automatic scans and sends a normal scan only when the user
+asks for the brand.
+
 ## U-PIG API
 
 Backend HTTP for your **trained U-PIG** network (URL Transformer + URL numeric features, HTML Byte-CNN + 26 security features, MobileNetV3-Small screenshot encoder, typed relational graph). Derived from the uploaded U-PIG test script. It is **not** the older M1–M5 late-fusion model.
