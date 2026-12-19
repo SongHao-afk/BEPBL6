@@ -11,6 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from .admin import AdminAuth, TooManyAttempts
+from .archive import DriveArchive
 from .bkb import BKBError
 from .config import Settings
 from .explanation import RagExplainer
@@ -71,14 +72,17 @@ def create_app(config: Settings | None = None) -> FastAPI:
     cfg = config or Settings.from_env()
     service = UPIGService(cfg)
     explainer = RagExplainer(cfg)
+    archive = DriveArchive(cfg)
     admin = AdminAuth(cfg.admin_username, cfg.admin_password_hash, cfg.admin_token_secret, cfg.admin_session_seconds)
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         service.initialize()
-        app.state.scans = ScanManager(service, cfg.max_pending_scans, cfg.job_ttl_seconds, explainer=explainer)
+        app.state.scans = ScanManager(service, cfg.max_pending_scans, cfg.job_ttl_seconds, explainer=explainer,
+                                      archive=archive)
         yield
         app.state.scans.close()
+        archive.close()
 
     app = FastAPI(
         title="U-PIG Phishing Detection API",
@@ -122,6 +126,7 @@ def create_app(config: Settings | None = None) -> FastAPI:
                 "model_loaded": service.ready, "model_error": service.model_error,
                 "browser_enabled": cfg.enable_browser,
                 "explanation_enabled": explainer.available(),
+                "drive_archive": archive.stats(),
                 "queue": app.state.scans.counts()}
 
     @app.get("/ready", tags=["service"])

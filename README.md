@@ -215,6 +215,22 @@ the password and prints the line for `.env`. A token lasts 8 hours (`ADMIN_SESSI
 restart. In the web app the admin signs in at `/admin`.
 Tests: `tests/test_bkb.py`.
 
+## Copy of every scan in Google Drive
+
+With `DRIVE_ARCHIVE_URL` set, every finished scan (`POST /api/v1/scans`) is also stored in a Google Drive folder, one
+sub-folder per scan named `<UTC time>_<host>_<PHISHING|BENIGN>_<scan id>`:
+
+- `data.txt`: scan id, time, URL, the prediction and score, which inputs were used, the brand lookup and BKB check,
+  the Vietnamese explanation's headline and signs, then the whole result as JSON (without the XAI arrays and logos);
+- `screenshot.jpg`: the page as the crawler captured it, when there is one.
+
+Drive is written through an Apps Script web app the folder's owner deploys once, so the backend keeps no Google
+credentials: follow the steps at the top of `tools/drive_archive.gs`, then set `DRIVE_ARCHIVE_URL` (the web app URL)
+and `DRIVE_ARCHIVE_TOKEN` (the `TOKEN` chosen in the script) in `.env` and restart. Uploads run on their own thread
+and never delay or fail a scan; `/health` shows `drive_archive: {enabled, saved, failed, last_error}`. Synchronous
+`/api/v1/predict` calls are not archived. Everyone's scanned URLs and screenshots end up in that folder, so share it
+only with people who should see them.
+
 ## 1. Checkpoint (required)
 
 The backend runs **U-PIG v7-HTMLBIASED** (`upig-v7-htmlbiased-xai`) by default, trained by the Kaggle

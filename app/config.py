@@ -41,6 +41,10 @@ class Settings:
         default="pbkdf2_sha256$600000$wv++o25HQam6E3yfkzTgEA==$12rjAUEIAZ/HvL1dbH1X54H6XQamSkXCxjLYNW9iOJU=", repr=False)
     admin_token_secret: str = field(default="", repr=False)  # empty = a random one per process
     admin_session_seconds: int = 8 * 3600
+    # Google Apps Script web app that stores each finished scan in a Drive folder (tools/drive_archive.gs).
+    drive_archive_url: str = field(default="", repr=False)
+    drive_archive_token: str = field(default="", repr=False)
+    drive_archive_timeout_seconds: float = 60
     rag_explain_url: str = ""  # RAGCLAUDE demo server, e.g. http://127.0.0.1:8001; empty = no explanation
     rag_explain_timeout_seconds: float = 240
     # Same value as RAG_API_KEY on the RAG machine; needed when RAG runs on another machine.
@@ -76,6 +80,9 @@ class Settings:
             admin_password_hash=os.getenv("ADMIN_PASSWORD_HASH", "").strip() or cls.admin_password_hash,
             admin_token_secret=os.getenv("ADMIN_TOKEN_SECRET", "").strip(),
             admin_session_seconds=max(60, int(os.getenv("ADMIN_SESSION_SECONDS", 8 * 3600))),
+            drive_archive_url=os.getenv("DRIVE_ARCHIVE_URL", "").strip(),
+            drive_archive_token=os.getenv("DRIVE_ARCHIVE_TOKEN", "").strip(),
+            drive_archive_timeout_seconds=max(5.0, float(os.getenv("DRIVE_ARCHIVE_TIMEOUT_SECONDS", 60))),
             rag_explain_url=os.getenv("RAG_EXPLAIN_URL", "").strip(),
             rag_explain_timeout_seconds=max(5.0, float(os.getenv("RAG_EXPLAIN_TIMEOUT_SECONDS", 240))),
             rag_explain_api_key=os.getenv("RAG_EXPLAIN_API_KEY", "").strip(),

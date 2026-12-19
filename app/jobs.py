@@ -30,8 +30,9 @@ class QueueFull(Exception):
 
 
 class ScanManager:
-    def __init__(self, service, capacity: int = 8, ttl_seconds: int = 3600, explainer=None):
+    def __init__(self, service, capacity: int = 8, ttl_seconds: int = 3600, explainer=None, archive=None):
         self.service = service
+        self.archive = archive  # app.archive.DriveArchive, or None: a copy of each finished scan goes to Drive
         self.explainer = explainer  # app.explanation.RagExplainer, or None
         self.capacity = capacity
         self.ttl_seconds = ttl_seconds
@@ -92,6 +93,8 @@ class ScanManager:
                            _updated=time.monotonic())
             if ask:
                 self.explain_executor.submit(self._add_sources, job_id, explanation)
+            if self.archive is not None:
+                self.archive.submit(job_id, url, result, shot, explanation)
         except Exception as exc:
             log.exception("U-PIG scan %s failed", job_id)
             with self.lock:
