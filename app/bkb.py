@@ -326,6 +326,35 @@ class BKBStore:
                             break
             return [self.summary(b) | {"logos": self.brands[b]["logos"]} for b in hits[:limit]]
 
+    def browse(self, query: str = "", offset: int = 0, limit: int = 24) -> dict:
+        """One page of the BKB for the admin library. Without a query: every brand, by name. With one: brands of
+        that domain and brands with exactly that name first, then every brand whose name, alias or domain
+        contains it."""
+        if not self.ready:
+            return {"total": 0, "offset": offset, "brands": []}
+        key, text = compact(query), str(query or "").strip().casefold()
+        by_name = lambda brand_id: (self.brands[brand_id]["name"].casefold(), brand_id)
+        with self.lock:
+            if not key:
+                ids = sorted(self.brands, key=by_name)
+            else:
+                host = hostname_of(query)
+                ids = list(self._by_host(host)) if host else []
+                ids += [b for b in self.by_name.get(key, []) if b not in ids]
+                first, rest = set(ids), set()
+                if len(key) >= 2:
+                    for name_key, found in self.by_name.items():
+                        if key in name_key:
+                            rest.update(found)
+                    for domain, found in self.by_domain.items():
+                        if text in domain:
+                            rest.update(found)
+                ids += sorted(rest - first, key=by_name)
+            page = [{"brand_id": b, "name": self.brands[b]["name"], "aliases": self.brands[b]["aliases"][:40],
+                     "domains": self.brands[b]["domains"][:40], "logos": self.brands[b]["logos"]}
+                    for b in ids[offset:offset + limit]]
+            return {"total": len(ids), "offset": offset, "brands": page}
+
     # ------------------------------------------------------------------ brand folders
     def _folder(self, brand_id: str) -> Path:
         entry = self.brands.get(brand_id)

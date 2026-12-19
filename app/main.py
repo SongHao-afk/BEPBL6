@@ -235,6 +235,12 @@ def create_app(config: Settings | None = None) -> FastAPI:
     def bkb_search(q: str = Query(..., min_length=2, max_length=200), limit: int = Query(20, ge=1, le=50)):
         return {"brands": bkb().search(q, limit)}
 
+    @app.get("/api/v1/bkb/library", tags=["bkb"], dependencies=[Depends(require_api_key)])
+    def bkb_library(q: str = Query("", max_length=200), offset: int = Query(0, ge=0, le=1_000_000),
+                    limit: int = Query(24, ge=1, le=60)):
+        """One page of the whole BKB (or of a search in it), for the admin library page."""
+        return bkb().browse(q, offset, limit)
+
     @app.get("/api/v1/bkb/brands/{brand_id}", tags=["bkb"], dependencies=[Depends(require_api_key)])
     def bkb_brand(brand_id: str):
         return bkb_call(bkb().brand, brand_id)

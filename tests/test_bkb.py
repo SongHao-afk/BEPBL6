@@ -266,6 +266,20 @@ def test_api_check_search_and_brand(api):
     assert client.get("/api/v1/bkb/brands/lookup:Q2/logos/5", headers=KEY).status_code == 404
 
 
+def test_library_lists_every_brand_by_name_and_searches_names_aliases_and_domains(api):
+    client, store = api
+    everything = client.get("/api/v1/bkb/library", headers=KEY).json()
+    names = [brand["name"] for brand in everything["brands"]]
+    assert everything["total"] == len(store.brands) == len(names) and names == sorted(names, key=str.casefold)
+    page = client.get("/api/v1/bkb/library", headers=KEY, params={"offset": 1, "limit": 2}).json()
+    assert [brand["name"] for brand in page["brands"]] == names[1:3] and page["total"] == everything["total"]
+    found = client.get("/api/v1/bkb/library", headers=KEY, params={"q": "payp"}).json()
+    assert found["total"] == 1 and found["brands"][0]["name"] == "PayPal" and found["brands"][0]["logos"] >= 1
+    assert client.get("/api/v1/bkb/library", headers=KEY, params={"q": "shopee.vn"}).json()["brands"][0]["name"] == "Shopee"
+    assert client.get("/api/v1/bkb/library", headers=KEY, params={"q": "no such brand"}).json() == {"total": 0, "offset": 0, "brands": []}
+    assert client.get("/api/v1/bkb/library", headers=KEY, params={"limit": 500}).status_code == 422
+
+
 def test_api_review_flow(api, root):
     client, store = api
     proposal = store.propose(lookup_result("Shopee Pay", ["shopee.vn"]), "https://pay.shopee.vn/", [logo()])
