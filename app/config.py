@@ -27,12 +27,8 @@ class Settings:
     job_ttl_seconds: int = 3600
     api_key: str = ""
     cors_origins: tuple[str, ...] = ()
-    brand_lookup_enabled: bool = False
-    brand_lookup_base_url: str = ""
-    brand_lookup_api_path: str = ""
-    brand_lookup_timeout_seconds: float = 180
-    brand_lookup_http_timeout_seconds: float = 15
-    brand_lookup_cache_ttl_seconds: int = 86400
+    brand_discovery_enabled: bool = True
+    brand_discovery_dir: Path = ROOT.parent / "Brand_Discovery"
     # Brand Knowledge Base folder (brands/, index.json, proposals/); None = no BKB. See tools/import_bkb.py.
     bkb_dir: Path | None = None
     # Admin of the web app (BKB review). Only the PBKDF2 hash of the password is kept: python -m app.admin
@@ -70,12 +66,9 @@ class Settings:
             job_ttl_seconds=max(60, int(os.getenv("JOB_TTL_SECONDS", 3600))),
             api_key=os.getenv("API_KEY", ""),
             cors_origins=tuple(s.strip() for s in os.getenv("CORS_ORIGINS", "").split(",") if s.strip()),
-            brand_lookup_enabled=_bool("BRAND_LOOKUP_ENABLED", False),
-            brand_lookup_base_url=os.getenv("BRAND_LOOKUP_BASE_URL", "").strip(),
-            brand_lookup_api_path=os.getenv("BRAND_LOOKUP_API_PATH", "").strip(),
-            brand_lookup_timeout_seconds=max(.1, float(os.getenv("BRAND_LOOKUP_TIMEOUT_SECONDS", 180))),
-            brand_lookup_http_timeout_seconds=max(.1, float(os.getenv("BRAND_LOOKUP_HTTP_TIMEOUT_SECONDS", 15))),
-            brand_lookup_cache_ttl_seconds=max(0, int(os.getenv("BRAND_LOOKUP_CACHE_TTL_SECONDS", 86400))),
+            brand_discovery_enabled=_bool("BRAND_DISCOVERY_ENABLED", True),
+            brand_discovery_dir=(ROOT / (os.getenv("BRAND_DISCOVERY_DIR", "").strip()
+                                         or "../Brand_Discovery")).resolve(),
             admin_username=os.getenv("ADMIN_USERNAME", cls.admin_username).strip(),
             admin_password_hash=os.getenv("ADMIN_PASSWORD_HASH", "").strip() or cls.admin_password_hash,
             admin_token_secret=os.getenv("ADMIN_TOKEN_SECRET", "").strip(),

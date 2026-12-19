@@ -195,7 +195,7 @@
                   "      <tr><td>HTTP status</td><td>{{http_status}}</td></tr>",
                   "      <tr><td>Thời gian</td><td>{{elapsed_ms}} ms</td></tr>",
                   "      <tr><td>Cảnh báo</td><td>{{warning}}</td></tr>",
-                  "      <tr><td>Brand Lookup</td><td>{{brand}}</td></tr>",
+                  "      <tr><td>Brand Discovery</td><td>{{brand}}</td></tr>",
                   "    </table>`;",
                   "  pm.visualizer.set(template, {",
                   "    prediction: r.prediction,",

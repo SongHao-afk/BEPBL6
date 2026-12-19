@@ -140,7 +140,7 @@ def create_app(config: Settings | None = None) -> FastAPI:
 
     @app.post("/api/v1/predict", tags=["inference"], dependencies=[Depends(require_api_key)])
     def predict_url(payload: URLPayload):
-        """URL-only U-PIG prediction, optionally enriched by external Brand Lookup."""
+        """URL-only U-PIG prediction with optional local Brand_Discovery hints."""
         require_model()
         try:
             url = normalize_http_url(payload.url)
@@ -223,7 +223,7 @@ def create_app(config: Settings | None = None) -> FastAPI:
     @app.post("/api/v1/bkb/check", tags=["bkb"], dependencies=[Depends(require_api_key)])
     def bkb_check(payload: BKBCheckPayload):
         """BKB brands that may be the brand of this URL (by its domain, then by names in the address and texts).
-        This is what Brand Lookup sends to the lookup service as bkb_candidates. Nothing is fetched."""
+        The check reads only the local BKB."""
         try:
             url = normalize_http_url(payload.url)
         except UnsafeURL as exc:
@@ -253,7 +253,7 @@ def create_app(config: Settings | None = None) -> FastAPI:
 
     @app.get("/api/v1/bkb/proposals", tags=["bkb"], dependencies=[Depends(require_api_key), Depends(require_admin)])
     def bkb_proposals(state: str = Query("PENDING", pattern="^(PENDING|APPROVED|REJECTED|ALL)$")):
-        """Brands Brand Lookup found that are not in the BKB, newest first."""
+        """Existing brand review proposals, newest first."""
         return {"proposals": bkb().proposals(None if state == "ALL" else state)}
 
     @app.get("/api/v1/bkb/proposals/{proposal_id}", tags=["bkb"],

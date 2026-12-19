@@ -7,8 +7,8 @@ Layout of BKB_DIR (same brand-folder format as data_bkb_v0006_embedded):
   proposals/<id>/          brands the lookup found that are NOT in the BKB, waiting for a reviewer
 
 The store answers three questions:
-  candidates(url)          BKB brands that may be the brand of this URL (sent to the lookup service)
-  match(name, ...)         is the brand the lookup service found already in the BKB?
+  candidates(url)          BKB brands that may be the brand of this URL
+  match(name, ...)         is the proposed brand already in the BKB?
   approve(proposal, ...)   a reviewer adds a new brand, written in the current brand-folder format
 Nothing here fetches anything from the network.
 """
@@ -243,7 +243,7 @@ class BKBStore:
         return found
 
     def summary(self, brand_id: str, reason: str | None = None) -> dict:
-        """What is sent to the lookup service and shown in the web app: short and Latin-first."""
+        """Compact local brand summary, Latin aliases first."""
         entry = self.brands[brand_id]
         names = sorted(dict.fromkeys(a for a in entry["aliases"] if a != entry["name"]),
                        key=lambda a: (not a.isascii(), len(a)))
@@ -279,7 +279,7 @@ class BKBStore:
             return [self.summary(b, found[b]) for b in ordered[:MAX_CANDIDATES]]
 
     def match(self, name: str | None, aliases=(), domains=()) -> tuple[dict, str] | None:
-        """Is this brand (as the lookup service described it) in the BKB? -> (index entry, 'domain' | 'name')."""
+        """Is this proposed brand in the BKB? -> (index entry, 'domain' | 'name')."""
         if not self.ready:
             return None
         with self.lock:

@@ -10,7 +10,7 @@ from pathlib import Path
 
 from .config import Settings
 from .bkb import BKBStore
-from .brand_lookup import BrandLookupClient
+from .brand_analysis import BrandDiscovery
 
 log = logging.getLogger(__name__)
 # One checkpoint carries weights, scalers and per-mode VAL thresholds. MODELS_DIR must hold ONE of these
@@ -32,7 +32,7 @@ class UPIGService:
         self.model_error: str | None = None
         self._lock = threading.Lock()
         self.bkb = BKBStore(config.bkb_dir)
-        self.brand_lookup = BrandLookupClient(config, bkb=self.bkb)
+        self.brand_discovery = BrandDiscovery(config.brand_discovery_dir, self.bkb)
 
     def initialize(self):
         # The BKB index loads in a second; only a first run without index.json reads every brand folder.
@@ -150,18 +150,16 @@ class UPIGService:
             log.exception("XAI explanation failed")
             return {"status": "FAILED", "error": f"{type(exc).__name__}: {str(exc)[:150]}"}
 
-    def _attach_brand_analysis(self, result: dict, url: str):
-        result['brand_analysis'] = None
-        if (not self.config.brand_lookup_enabled
-                or not self.config.brand_lookup_base_url.strip()
-                or not self.config.brand_lookup_api_path.strip()):
+    def _attach_brand_analysis(self, result: dict, url: str, html: str | None = None):
+        result["brand_analysis"] = None
+        if not self.config.brand_discovery_enabled:
             return result
         try:
-            log.info('U-PIG prediction is %s; starting optional Brand Lookup', result.get('prediction'))
-            result['brand_analysis'] = self.brand_lookup.lookup(url)
+            result["brand_analysis"] = self.brand_discovery.analyze(url, html, result.get("final_url"))
         except Exception as exc:
-            log.warning('Brand enrichment unavailable (%s)', type(exc).__name__)
-            result['brand_analysis'] = {'status': 'UNAVAILABLE'}
+            # Exceptions may contain untrusted page data or a private URL.
+            log.warning("Brand_Discovery unavailable (%s)", type(exc).__name__)
+            result["brand_analysis"] = {"provider": "brand_discovery", "status": "UNAVAILABLE"}
         return result
 
     def scan_url(self, url: str, explain: bool = False):
@@ -204,7 +202,7 @@ class UPIGService:
                 result["xai"] = self._explain(url, html, screenshot)
             # The temporary folder is deleted on exit: keep a JPEG copy so the app can show what was captured.
             preview = self._screenshot_preview(crawl.get("screenshot"))
-        result = self._attach_brand_analysis(result, url)
+        result = self._attach_brand_analysis(result, url, crawl.get("html"))
         if preview:
             result[SCREENSHOT_KEY] = preview
         return result

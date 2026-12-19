@@ -54,6 +54,18 @@ def test_folder_name_and_text():
     assert "[explanation]" not in data_text("x", "https://a.b/", {"prediction": "BENIGN"}, None, NOW)
 
 
+def test_archive_keeps_discovery_evidence_separate_from_bkb_classification():
+    analysis = {"provider": "brand_discovery", "status": "POSSIBLE_EXISTING", "scope": "PAGE",
+                "site_host": "shop.example.org", "site_name": "Local Shop", "identity_verified": False,
+                "candidates": [{"name": "Local Shop"}, {"name": "Shop Plus"}],
+                "bkb": {"status": "NOT_CHECKED", "classification_reason": "BIR_NOT_CONFIGURED"}}
+    text = data_text("sample", "https://shop.example.org/", {**RESULT, "brand_analysis": analysis})
+    assert "brand_provider: brand_discovery" in text
+    assert "brand_candidates: Local Shop, Shop Plus" in text
+    assert "identity_verified: False" in text
+    assert "classification_reason: BIR_NOT_CONFIGURED" in text
+
+
 def test_upload():
     session = MagicMock()
     session.post.return_value = answer({"ok": True, "folder_url": "https://drive.google.com/x"})

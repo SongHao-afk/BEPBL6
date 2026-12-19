@@ -1,10 +1,7 @@
 import base64
 import json
-from dataclasses import replace
-from unittest.mock import Mock
 
 import pytest
-import requests
 from fastapi.testclient import TestClient
 
 from app.bkb import BRAND_KEYS, BKBError, BKBStore
@@ -179,54 +176,21 @@ def test_reject(store):
         store.proposal("../../etc")
 
 
-# ---------------------------------------------------------------- Brand Lookup client
-def response(data):
-    r = requests.Response()
-    r.status_code = 200
-    r._content = json.dumps(data).encode()
-    r._content_consumed = True
-    return r
+def test_discovery_uses_real_brand_folders_and_picks_up_approvals(store):
+    from app.brand_analysis import BrandDiscovery
 
-
-def lookup_client(store, data):
-    from app.brand_lookup import BrandLookupClient
-    config = replace(Settings(), brand_lookup_enabled=True, brand_lookup_base_url="https://lookup.test",
-                     brand_lookup_api_path="/api/jobs")
-    session = Mock()
-    session.request.return_value = response(data)
-    return BrandLookupClient(config, session=session, bkb=store), session
-
-
-def test_lookup_sends_candidates_and_reports_in_bkb(store):
-    c, session = lookup_client(store, {"brand_name": "Shopee", "official_domains": ["shopee.vn"]})
-    result = c.lookup("https://shopee-verify.blogspot.com/login?token=SECRET")
-    sent = session.request.call_args_list[0].kwargs["json"]
-    assert sent["url"] == "https://shopee-verify.blogspot.com/login"
-    assert [b["brand_id"] for b in sent["bkb_candidates"]] == ["lookup:Q1"]
-    assert result["bkb"]["status"] == "IN_BKB" and result["bkb"]["brand_id"] == "lookup:Q1"
-    assert result["bkb"]["domain_in_bkb"] is False and result["bkb"]["proposal_id"] is None
-    assert store.proposals() == []
-
-
-def test_lookup_trusts_upstream_only_for_a_brand_the_bkb_has(store):
-    c, _ = lookup_client(store, {"brand_name": "Xiapi", "bkb": {"status": "IN_BKB", "brand_id": "lookup:Q1",
-                                                                 "matched_by": "chatgpt"}})
-    info = c.lookup("https://shopee.vn/")["bkb"]
-    assert (info["status"], info["matched_by"], info["domain_in_bkb"]) == ("IN_BKB", "chatgpt", True)
-    c, _ = lookup_client(store, {"brand_name": "Datadog", "official_domains": ["datadoghq.com"],
-                                 "bkb": {"status": "IN_BKB", "brand_id": "lookup:Q999"}})
-    info = c.lookup("https://www.datadoghq.com/")["bkb"]
-    assert info["status"] == "NOT_IN_BKB"
-    assert store.proposal(info["proposal_id"])["lookup_name"] == "Datadog"
-
-
-def test_lookup_without_brand_or_without_bkb(store):
-    c, _ = lookup_client(store, {})
-    assert c.lookup("https://unknown.test")["bkb"]["status"] == "UNKNOWN"
-    assert store.proposals() == []
-    c, session = lookup_client(None, {"brand_name": "Shopee"})
-    assert c.lookup("https://shopee.vn")["bkb"] is None
-    assert session.request.call_args.kwargs["json"] == {"url": "https://shopee.vn/"}
+    engine = BrandDiscovery(Settings().brand_discovery_dir, store)
+    result = engine.analyze("https://shopee.vn/")
+    assert result["brand_name"] == "Shopee"
+    assert result["logos"][0]["data_uri"].startswith("data:image/png;base64,")
+    page = "https://www.datadoghq.com/"
+    assert engine.analyze(page, "<title>Datadog</title>")["status"] == "NEEDS_VERIFICATION"
+    assert not store.proposals()
+    proposal = store.propose(lookup_result(), page)
+    store.approve(proposal["id"])
+    data = engine.analyze(page, "<title>Datadog</title>")
+    assert data["precheck_status"] == "POSSIBLE_EXISTING"
+    assert data["candidates"][0]["domain_in_bkb"] is True
 
 
 # ---------------------------------------------------------------- API
