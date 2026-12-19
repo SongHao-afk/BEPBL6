@@ -1,8 +1,53 @@
 # U-PIG Phishing Detection API — FastAPI + Flutter Client
 
+## Toàn bộ hệ thống
+
+Hệ thống gồm sáu repo. BEPBL6 (repo này) là trung tâm: ba ứng dụng phía người dùng chỉ gọi BEPBL6, còn BEPBL6 gọi tiếp dịch vụ thương hiệu và dịch vụ RAG. Không ứng dụng nào gọi thẳng Brand_Discovery hay RAG.
+
+```mermaid
+flowchart LR
+  web[PBL6_web<br>trang web] --> be
+  ext[PBL6_extension<br>extension Chrome/Edge] --> be
+  app[UIPBL6<br>app Flutter] --> be
+  be[BEPBL6<br>máy chủ U-PIG] --> bd[Brand_Discovery<br>nhận diện thương hiệu]
+  be --> rag[rag_PBL6<br>nguồn dẫn chứng]
+  be --> drive[(Google Drive<br>bản sao lượt quét)]
+```
+
+| Repo | Việc | Bắt buộc? |
+| --- | --- | --- |
+| [BEPBL6](https://github.com/SongHao-afk/BEPBL6) (repo này) | Mở trang, chụp ảnh, chấm điểm bằng mô hình U-PIG, dò thương hiệu trong BKB, viết giải thích | Có |
+| [PBL6_web](https://github.com/akariNguyen/web_pbl6) | Trang web: quét, lịch sử, bảng điều khiển, duyệt BKB cho admin | Một trong ba ứng dụng |
+| [PBL6_extension](https://github.com/akariNguyen/extension_pbl6) | Extension: tự quét trang đang mở, cảnh báo khi gặp phishing | Một trong ba ứng dụng |
+| [UIPBL6](https://github.com/SongHao-afk/UIPBL6) | App Flutter cho Android, Windows, trình duyệt | Một trong ba ứng dụng |
+| [Brand_Discovery](https://github.com/TruongNgocKien1106/Brand_Discovery) | Mã nhận diện thương hiệu; kèm máy chủ review chạy mô hình BIR | Mã nguồn: có. Máy chủ review: không |
+| [rag_PBL6](https://github.com/SongHao-afk/rag_PBL6) | Tìm và dịch nguồn dẫn chứng cho phần giải thích | Không |
+
+### Thứ tự chạy
+
+1. **Brand_Discovery.** Clone vào cạnh thư mục BEPBL6 (hoặc đặt `BRAND_DISCOVERY_DIR`). BEPBL6 nạp thẳng mã này, không cần chạy gì thêm. Nếu máy chạy BEPBL6 không có mô hình BIR, chạy máy chủ review của Brand_Discovery trên máy có mô hình rồi đặt `BRAND_DISCOVERY_URL`; xem [mục review server](#optional-brand_discovery-review-server-bir-on-another-machine).
+2. **rag_PBL6** (nếu muốn có nguồn dẫn chứng). Chạy theo README của repo đó rồi lấy địa chỉ của nó.
+3. **BEPBL6.** Điền `.env` theo bảng dưới, rồi chạy theo [mục 2](#2-run-locally-windows--powershell). Dùng `--host 0.0.0.0` để máy khác và điện thoại gọi vào được.
+4. **Ứng dụng.** Mỗi ứng dụng chỉ cần địa chỉ BEPBL6 (`http://<IP máy chạy BEPBL6>:<cổng>`) và `API_KEY`; cách khai báo nằm trong README của từng repo.
+
+### Các biến `.env` của BEPBL6 nối các phần với nhau
+
+| Biến | Nối tới | Để trống thì |
+| --- | --- | --- |
+| `API_KEY` | Khóa mà web, extension, app phải gửi kèm | Ai trong mạng cũng gọi được |
+| `BRAND_DISCOVERY_DIR` | Thư mục mã Brand_Discovery (mặc định `../Brand_Discovery`) | Dùng mặc định |
+| `BRAND_DISCOVERY_URL` | Máy chủ review của Brand_Discovery (mô hình BIR) | Chỉ dò BKB tại chỗ theo tên miền và tên |
+| `RAG_EXPLAIN_URL`, `RAG_EXPLAIN_API_KEY` | Dịch vụ rag_PBL6 | Vẫn có giải thích, không có nguồn dẫn chứng |
+| `DRIVE_ARCHIVE_URL`, `DRIVE_ARCHIVE_TOKEN` | Apps Script ghi bản sao lượt quét lên Google Drive | Không lưu lên Drive |
+| `CORS_ORIGINS` | Trang web hoặc app chạy trong trình duyệt gọi thẳng, không qua proxy | Trình duyệt không gọi thẳng được; web qua proxy Vite, extension và app cài trên máy vẫn chạy |
+
+Khi dịch vụ thương hiệu hoặc RAG không trả lời, lượt quét vẫn xong: kết quả chấm điểm giữ nguyên, chỉ thiếu phần của dịch vụ đó.
+
+Phần còn lại của README này viết bằng tiếng Anh và chỉ nói về BEPBL6.
+
 ## Local Brand Discovery
 
-Keep `Brand_Discovery` alongside `bephishing` on the backend machine, or set
+Keep `Brand_Discovery` alongside `BEPBL6` on the backend machine, or set
 `BRAND_DISCOVERY_DIR` to its project root. It must contain `src/brand_discovery`.
 FastAPI imports the Python package in-process. Flutter only needs its existing
 U-PIG API origin. The default backend settings in `.env` are
@@ -43,7 +88,7 @@ BIR classification. `NOT_CHECKED` with `BIR_NOT_CONFIGURED` still permits
 ordinary name and domain matches.
 
 Run `python -m pytest -q tests/test_brand_analysis.py tests/test_bkb.py`
-from `bephishing` with both source trees available. The tests use local
+from `BEPBL6` with both source trees available. The tests use local
 fixtures and require no external brand service.
 
 ### Optional: Brand_Discovery review server (BIR on another machine)
