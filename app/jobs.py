@@ -42,7 +42,7 @@ class ScanManager:
         self.explain_executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="upig_explain")
         self._closed = False
 
-    def submit(self, url: str, explain: bool = False) -> dict:
+    def submit(self, url: str, explain: bool = False, brand: bool = True) -> dict:
         with self.lock:
             if self._closed:
                 raise RuntimeError("Scan service is stopping")
@@ -64,15 +64,15 @@ class ScanManager:
                 "_explain": explain,
             }
             self.jobs[job_id] = job
-            self.executor.submit(self._run, job_id, url, explain)
+            self.executor.submit(self._run, job_id, url, explain, brand)
             return self._public(job)
 
-    def _run(self, job_id: str, url: str, explain: bool = False):
+    def _run(self, job_id: str, url: str, explain: bool = False, brand: bool = True):
         with self.lock:
             job = self.jobs[job_id]
             job.update(status="running", started_at=iso_now(), _updated=time.monotonic())
         try:
-            result = self.service.scan_url(url, explain=True) if explain else self.service.scan_url(url)
+            result = self.service.scan_url(url, **({"explain": True} if explain else {}), **({} if brand else {"brand": False}))
             shot = result.pop(SCREENSHOT_KEY, None) if isinstance(result, dict) else None
             explanation, reason = self._build_explanation(result, job_id) if explain else (None, None)
             with self.lock:

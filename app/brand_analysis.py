@@ -190,6 +190,13 @@ class BrandDiscovery:
                 continue
         return []
 
+    def _shown_logo(self, candidates) -> dict:
+        # The BKB logo of the candidate a client shows first: the one whose BKB domains include the website,
+        # else the first. logo_brand_id says whose logo it is, because several candidates may remain.
+        shown = next((row for row in candidates if row["domain_in_bkb"] is True), candidates[0] if candidates else None)
+        logos = self._logo(shown["brand_id"]) if shown else []
+        return {"logos": logos, "logo_brand_id": shown["brand_id"] if logos else None}
+
     def analyze(self, url: str, html: str | None = None, final_url: str | None = None) -> dict:
         # The optional BIR model and its frozen inputs are shared across requests.
         with self._lock:
@@ -235,7 +242,7 @@ class BrandDiscovery:
                 "site_name_source": name_source,
                 "candidate_profile": None if candidates else profile,
                 "brand_name": single["name"] if single else None,
-                "logos": self._logo(single["brand_id"]) if single else [],
+                **self._shown_logo(candidates),
                 "identity_verified": False,
                 "precheck_status": check["status"],
                 "discovery_status": discovery,
@@ -343,8 +350,7 @@ class RemoteBrandDiscovery:
                 single = rows[0] if len(rows) == 1 else None
                 result.update(status="POSSIBLE_EXISTING", candidate_profile=None, candidates=rows[:5],
                               candidates_truncated=len(rows) > 5 or result["candidates_truncated"],
-                              brand_name=single["name"] if single else None,
-                              logos=self.local._logo(single["brand_id"]) if single else [])
+                              brand_name=single["name"] if single else None, **self.local._shown_logo(rows))
         elif not result["candidates"]:
             name = result["site_name"] or seen["lookup_name"] or seen["name"]
             if name:
